@@ -2554,8 +2554,8 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7722
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2542e265-d3a3-4917-ad21-8b5806720917
-atualizado_na_fonte: "2026-08-03 17:43:13"
-extraido_em: "2026-10-15"
+atualizado_na_fonte: "2026-11-23 08:55:33"
+extraido_em: "2026-11-24"
 paginas: 138
 percentual_tachado: 17.2
 paginas_escaneadas: []
@@ -2577,7 +2577,7 @@ ISENÇÕES, INCENTIVOS E BENEFÍCIOS FISCAIS
 ANEXO 1.2 DA ISENÇÃO POR TEMPO DETERMINADO Alterações:
 Decreto nº 19.892/03, Decreto nº 20.216/03, Decreto nº 20.272/04, Decreto nº 20.273/04, Decreto nº 20.275/04, Decreto nº 20.276/04, Decreto nº 20.417/04, Decreto nº 20.424/04 Decreto nº 20.609/04, Decreto nº 20.907/04, Decreto nº 21.378/05, Decreto nº 21.404/05 Decreto nº 21.405/05, Decreto nº 21.406/05, Decreto nº 21.602/05, Decreto nº 21.603/05 Decreto nº 21.604/05, Decreto nº 21.612/05, Decreto nº 21.903/06, Decreto nº 22.198/06 Decreto nº 22.199/06, Decreto nº 22.500/06, Decreto nº 22.502/06, Decreto nº 22.506/06 Decreto nº 22.843/06, Decreto nº 22.848/06, Decreto nº 22.850/06, Decreto nº 23.227/07 Decreto nº 23.232/07, Decreto nº 23.234/07, Decreto nº 23.235/07, Decreto nº 23.236/07 Decreto nº 23.240/07, Decreto nº 23.251/07, Decreto nº 23.253/07, Decreto nº 23.254/07 Decreto nº 23.255/07, Decreto nº 23.256/07, Decreto nº 23.269/07, Decreto nº 23.271/07 Decreto nº 23.274/07, Decreto nº 23.367/07, Decreto nº 23.368/07, Decreto nº 23.552/07 Decreto nº 23.553/07, Decreto nº 23.555/07, Decreto nº 23.559/07, Decreto nº 23.560/07 Decreto nº 23.561/07, Decreto nº 23.650/07, Decreto nº 23.652/07, Decreto nº 23.809/08 Decreto nº 24.022/08, Decreto nº 24.025/08, Decreto nº 24.038/08, Decreto nº 24.040/08 Decreto nº 24.223/08, Decreto nº 24.225/08, Decreto nº 24.430/08, Decreto nº 24.442/08 Decreto nº 24.630/08, Decreto nº 25.014/08, Decreto nº 25.020/08, Decreto nº 25.022/08 Decreto nº 25.023/08, Decreto nº 25.127/09, Decreto nº 25.312/09, Decreto nº 25.371/09 Decreto nº 25.667/08, Decreto nº 25.669/09, Decreto nº 26.243/09, Decreto nº 26.249/09 Decreto nº 26.257/09, Decreto nº 26.277/10, Decreto nº 26.399/10, Decreto nº 26.453/10
 
-Resoluções Administrativas nº: 06/11, 09/11, 11/12, 16/12, 35/12, 38/12, 41/12, 01/13, 09/13, 13/13, 19/13, 21/13, 26/13, 40/13, 47/13, 63/13, 72/13, 73/13, 74/13, 75/13, 03/14, 04/14, 08/15, 24/15, 03/16, 03/17, 09/17, 17/19, 18/19, 02/20, 20/20; 24/20, 41/20, 04/21, 05/21, 09/21, 10/21, 28/21, 43/21, 44/21, 45/21, 46/21, 50/21, 57/21, 58/21, 61/21, 62/21, 31/22, 32/22, 39/22, 40/22, 41/22, 51/22, 62/22, 63/22, 71/22, 72/22, 73/22, 75/22, 77/22, 81/22,86/22, 07/23, 21/23, 03/24,08/24, 01/25, 11/25; 12/25, 17/25, 18/25, 21/25, 29/25, 30/25, 31/25, 32/25, 46/25, 51/25, 14/26, 15/26, 16/26
+Resoluções Administrativas nº: 06/11, 09/11, 11/12, 16/12, 35/12, 38/12, 41/12, 01/13, 09/13, 13/13, 19/13, 21/13, 26/13, 40/13, 47/13, 63/13, 72/13, 73/13, 74/13, 75/13, 03/14, 04/14, 08/15, 24/15, 03/16, 03/17, 09/17, 17/19, 18/19, 02/20, 20/20; 24/20, 41/20, 04/21, 05/21, 09/21, 10/21, 28/21, 43/21, 44/21, 45/21, 46/21, 50/21, 57/21, 58/21, 61/21, 62/21, 31/22, 32/22, 39/22, 40/22, 41/22, 51/22, 62/22, 63/22, 71/22, 72/22, 73/22, 75/22, 77/22, 81/22,86/22, 07/23, 21/23, 03/24,08/24, 01/25, 11/25; 12/25, 17/25, 18/25, 21/25, 29/25, 30/25, 31/25, 32/25, 46/25, 51/25, 14/26, 15/26, 16/26, 29/26
 
 
 Art. 1° São isentas do ICMS conforme artigo 9° do RICMS:
@@ -5436,13 +5436,21 @@ Mucato de Morfina 10 mg/ml - solução oral - por frasco de 60 ml Mucato de Morf
 
 
 Sulfato de Morfina Pentaidratada
-2939.11.62
 
-Sulfato de Morfina Pentaidratada 10 mg/ml - solução oral - por frasco de 60 ml
+~~2939.11.62~~
+3003.49.90/
+3004.49.90
+(NR – RA 29/26)
+
+Sulfato de Morfina Pentaidratada
+10 mg/ml - solução oral - por frasco de 60 ml
 
 
 Sulfato de Morfina Pentaidratada 10 mg/ml - por ampola de 1 ml Sulfato de Morfina Pentaidratada 10 mg - por comprimido Sulfato de Morfina Pentaidratada 30 mg - por comprimido
 
+3004.49.90
+
+(NR – RA 29/26)
 
 Sulfato de Morfina Pentaidratada LC 30 mg - por cápsula
 
@@ -5456,8 +5464,7 @@ Sulfato de Morfina Pentaidratada LC 100 mg - por cápsula
 Tartarato de Morfina
 2939.11.69
 
-Tartarato de Morfina
-10 mg/ml - solução oral - por frasco de 60 ml Tartarato de Morfina 10 mg/ml - por ampola de 1 ml Tartarato de Morfina 10 mg - por comprimido Tartarato de Morfina 30 mg - por comprimido Tartarato de Morfina LC 30 mg - por cápsula
+Tartarato de Morfina 10 mg/ml - solução oral - por frasco de 60 ml Tartarato de Morfina 10 mg/ml - por ampola de 1 ml Tartarato de Morfina 10 mg - por comprimido Tartarato de Morfina 30 mg - por comprimido Tartarato de Morfina LC 30 mg - por cápsula
 
 
 Tartarato de Morfina LC 60 mg - por cápsula Tartarato de Morfina LC 100 mg - por cápsula
@@ -5935,18 +5942,18 @@ Sirolimo 1mg/ml solução oral - por frasco de 60 ml
 
 ~~Somatropina - 4 UI - injetável - por frasco ampola~~
 ~~3003.39.11/~~
-~~3004.39.11 Somatropina - 12~~
-
-~~UI - Injetável - por frasco ampola 96 Somatropina~~
+~~3004.39.11 Somatropina - 12 U Injetável - por frasco ampola 96 Somatropina~~
 ~~2937.11.00 Somatropina - 4 UI - injetável - por frasco ampola ou carpule~~
 
 3003.90.33
 3004.90.99
 
+~~Somatropina - 12 UI - Injetável - por frasco- ampola ou carpule~~
+
 <!-- p. 56 -->
 5
 
-~~Somatropina - 12 UI - Injetável - por frasco ampola ou carpule Somatropina - 15 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida ou carpule~~
+~~Somatropina - 15 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida ou carpule~~
 
 ~~Somatropina - 16 UI - por frasco-ampola (com ou sem dispositivo de aplicaçao) ou seringa preenchida ou carpule~~
 
@@ -5960,26 +5967,21 @@ Sirolimo 1mg/ml solução oral - por frasco de 60 ml
 
 ~~Item 96 – alterado pela RA 44/21~~
 
-
-
-
-Somatropina - 4 UI - injetável - por frasco-ampola ou carpule
-
-
-Somatropina - 12 UI - Injetável - por frasco-ampola ou carpule Somatropina - 15 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule
-
-<!-- p. 57 -->
-5
-
 96
 
 Somatropina
 
 2937.11.00
 
-Somatropina - 16 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule
+Somatropina - 4 UI - injetável - por frasco-ampola ou carpule
 
 3003.39.29/ 3004.
+
+Somatropina - 12 UI - Injetável - por frasco-ampola ou carpule Somatropina - 15 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule Somatropina - 16 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule
+
+<!-- p. 57 -->
+5
+
 Somatropina - 18 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule Somatropina - 24 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule Somatropina - 30 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule Somatropina - 36 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule Somatropina - 45 UI - por frascoampola (com ou sem dispositivo de aplicação) ou seringa preenchida ou carpule Item 96 NR - Resolução Administrativa nº 86/22
 
 
@@ -5995,11 +5997,17 @@ Sulfassalazina 500 mg - (por comprimido)
 
 2934.99.99
 
-(NR Resolução Administrativa 73/13)
+(NR Resolução
+
+Administrativa
+
+73/13)
 
 Tacrolimo 1 mg - por cápsula Tacrolimo 5 mg – por cápsula
 
-3003.90.88/ 3004.90.78
+3003.90.88/
+
+3004.90.78
 
 (NR Resolução Administrativa 73/13)
 
@@ -6014,9 +6022,6 @@ Tacrolimo 1 mg - por cápsula Tacrolimo 5 mg – por cápsula
 2914.70.90 Tolcapona 100 mg - por comprimido
 
 3003.90.99/ 3004.90.99
-
-<!-- p. 58 -->
-5
 
 ~~99 Tolcapona~~
 ~~2914.70.90~~
@@ -6034,25 +6039,26 @@ Tacrolimo 1 mg - por cápsula Tacrolimo 5 mg – por cápsula
 
 2935.00.99
 
-Topiramato 100 mg - comprimido
-
-por
+Topiramato 100 mg - por comprimido
 
 3003.90.89/
 3004.90.79
-2935.00.99
 
-Topiramato 25 mg - comprimido
-
-por
+<!-- p. 58 -->
+5
 
 2935.00.99
 
-Topiramato 50 mg - comprimido
+Topiramato 25 mg - por comprimido
 
-por
+2935.00.99
 
-~~101 Toxina Botulínica tipo A~~
+Topiramato 50 mg - por comprimido
+
+~~101~~
+
+~~Toxina Botulínica tipo A~~
+
 ~~3002.90.92~~
 
 ~~Toxina Botulínica tipo A - 100 UI - injetável (por frasco/ampola)~~
@@ -6069,9 +6075,11 @@ Botulínica tipo A
 
 3002.90.92
 
-Toxina Botulínica tipo A - 100 UI - injetável (por frasco/ampola) __________________ _
+Toxina Botulínica tipo A -
+100 UI - injetável (por frasco/ampola) ___________________
 
-Toxina Botulínica tipo A - 500 UI - injetável - (por frasco/ampola)
+Toxina Botulínica tipo A -
+500 UI - injetável - (por frasco/ampola)
 
 3002.90.92/3002.49.92
 
@@ -6089,18 +6097,15 @@ Toxina Botulínica tipo A - 500 UI - injetável - (por frasco/ampola)
 
 Cloridrato de Triexifenidil 5 mg - por comprimido
 
-103 Triptorrelina
+103
+
+Triptorrelina
+
 2937.90.90
 
-Triptorelina 3,75 injetável - por frasco ampola
-
+Triptorelina 3,75 m injetável - por frasco ampola
 3003.39.18/
-3004.39.18
-
-<!-- p. 59 -->
-5
-
-Acetato Triptorrelina
+3004.39.18 Acetato Triptorrelina
 
 Acetato de Triptorelina 3,75 mg - injetável - por frasco ampola
 
@@ -6116,18 +6121,15 @@ comprimido
 3003.90.49/
 3004.90.39
 
-105
-
-Ziprasidona
-
-2933.59.19
+105 Ziprasidona
+~~2933.59.19~~
 
 Ziprasidona 80 mg - por comprimido
-
 3003.90.79/
-3004.90.69
+3004.90.69 Ziprasidona 40 mg - por comprimido
 
-Ziprasidona 40 mg - por comprimido
+<!-- p. 59 -->
+5
 
 Cloridrato Ziprasidona Monoidratada
 
@@ -6180,9 +6182,6 @@ de Cloridrato de Ziprasidona 80 mg - por comprimido Cloridrato de Ziprasidona 40
 3002.10.19 Soro Anti-Escorpiônico
 3002.10.19
 
-<!-- p. 60 -->
-5
-
 116 Soro Anti-Lactrodectus
 3002.10.19 Soro Anti-Lactrodectus
 3002.10.19
@@ -6222,6 +6221,9 @@ de Cloridrato de Ziprasidona 80 mg - por comprimido Cloridrato de Ziprasidona 40
 Amarela
 3002.41.29 Vacina contra Febre Amarela
 3002.41.29
+
+<!-- p. 60 -->
+5
 
 ~~123 Vacina contra Haemóphilus~~
 ~~3002.20.29 Vacina contra Haemóphilus~~
@@ -6287,9 +6289,6 @@ Canina
 3002.41.29 Vacina Dupla Infantil
 3002.41.29
 
-<!-- p. 61 -->
-5
-
 ~~131 Vacina Tetravalente~~
 ~~3002.20.29 Vacina Tetravalente~~
 ~~3002.20.29~~
@@ -6329,6 +6328,9 @@ Vacinas - Outras vacinas para medicina humana
 
 medicina humana
 3002.41.29
+
+<!-- p. 61 -->
+5
 
 ~~135 Fosfato de Oseltamivir~~
 ~~2933.59.49~~
@@ -6385,8 +6387,6 @@ Atorvastatina 40 mg - por comprimido
 
 3004.90.69 Atorvastatina 80 mg - por comprimido
 
-<!-- p. 62 -->
-5
 
 Atorvastatina Lactona
 
@@ -6425,13 +6425,16 @@ por
 3004.40.90
 
 141 Budesonida
-2937.29.90
-
-Budesonida 400 mcg - por cápsula inalante
+2937.29.90 Budesonida 400 mcg - por cápsula inalante
 
 3003.39.99/
 
-3004.39.99 Budesonida 200 mcg - aerosol bucal - 200 doses
+3004.39.99
+
+<!-- p. 62 -->
+5
+
+Budesonida 200 mcg - aerosol bucal - 200 doses
 
 Budesonida 200 mcg - pó inalante - 200 doses
 
@@ -6469,12 +6472,14 @@ Clobazam 10 mg - por comprimido
 2937.19.90
 
 Danazol 50 mg - por cápsula
+
 3003.39.39/
 
 3004.39.39 Danazol 200 mg - por cápsula
 
 146 Entecavir
 2933.59.49 Entecavir 0,5 mg - por comprimido
+
 3003.90.79/
 
 3004.90.69
@@ -6505,9 +6510,7 @@ Bromidrato de Fenoterol
 Bromidato de Fenoterol 100 mcg - dose - aerosol 200 doses - 10 ml - c/ adaptador
 
 ~~149~~ ~~Iloprosta~~
-~~2918.19.90~~
-
-~~Iloprosta 10 mcg/ml solução p~~
+~~2918.19.90 Iloprosta 10 mcg/ml solução p~~
 ~~3003.90.39/~~
 
 ~~3004.90.29~~
@@ -6517,15 +6520,11 @@ Bromidato de Fenoterol 100 mcg - dose - aerosol 200 doses - 10 ml - c/ adaptador
 
 nebulização (ampola de 1 ml)
 
+Iloprosta 10 mcg/ml solução para nebulização (ampola de 2 ml)
 
 3004.39.99/
 
 3004.90.29
-
-<!-- p. 63 -->
-5
-
-Iloprosta 10 mcg/ml solução para nebulização (ampola de 2 ml)
 
 (Item 149 – Alterado pela RA 44/21)
 
@@ -6558,20 +6557,20 @@ Metotrexato 2,5 mg - por comprimido
 
 3004.90.99
 
-154
-
-Octreotida
-
-2937.19.90
-
-Octreotida 0,5 mg/ml, injetável - por frascoampola
+154 Octreotida
+2937.19.90 Octreotida 0,5 mg/ml, injetável - por frascoampola
 3003.39.26
+
+<!-- p. 63 -->
+5
+
+Acetato de Octreotida
+
+Acetato de Octreotida 0,5 mg/ml, injetável - por frasco-ampola
 
 3003.39.29/
 
-3004.39.29 Acetato de Octreotida
-
-Acetato de Octreotida 0,5 mg/ml, injetável - por frasco-ampola
+3004.39.29
 
 155 Primidona
 2933.79.90
@@ -6658,9 +6657,6 @@ Embonato de Triptorrelina Embonato de Triptorelina 11,25 mg - injetável - por f
 
 3002.15.90
 
-<!-- p. 64 -->
-5
-
 (Item 162 – Alterado pela RA 44/21)
 
 163
@@ -6688,12 +6684,16 @@ Insulina Humana NPH
 100 Ui/ml sol inj ct frasco ampola vd inc x 5 ml
 
 165 Alfavelaglicerase
-3507.90.39
+3507.90.39 Alfavelaglicerase 200 U.I. - injetável - por frasco-ampola
 
-Alfavelaglicerase 200 U.I. - injetável - por frasco-ampola
 3003.90.99/
 
-3004.90.99 Alfavelaglicerase 400 U.I. - injetável - por frasco-ampola
+3004.90.99
+
+<!-- p. 64 -->
+5
+
+Alfavelaglicerase 400 U.I. - injetável - por frasco-ampola
 
 166 Miglustate
 2933.39.99 Miglustate 100 mg - por cápsula
@@ -6783,12 +6783,7 @@ Dipropionato de beclometasona
 2937.22.90
 
 Dipropionato de beclometasona 50 mcg
-3004.32.90 Dipropionato de beclometasona 200 mcg – solução aerossol
-
-<!-- p. 65 -->
-5
-
-(Item 174 – NR - RA 21/2025 com efeito a partir de 01.01.26)
+3004.32.90 Dipropionato de beclometasona 200 mcg – solução aerossol (Item 174 – NR - RA 21/2025 com efeito a partir de 01.01.26)
 
 ~~175~~
 
@@ -6837,6 +6832,9 @@ Maleato de timolol 2,5 mg
 
 Maleato de timolol 5 mg
 3004.90.77
+
+<!-- p. 65 -->
+5
 
 181 Noretisterona
 2937.23.99 Noretisterona 0,35 mg
@@ -6906,9 +6904,6 @@ Abatacepte 250 mg po liof inj ct fa + ser desc
 Abatacepte SC inj 125 mg 4 ser pré + disp + ext
 3002.10.29
 
-<!-- p. 66 -->
-5
-
 (Item 187 – Alterado pela RA 44/21)
 
 188 Golimumabe
@@ -6948,10 +6943,13 @@ inc
 3004.90.79
 
 194 Ambrisentana
-2933.59.49 Ambrisentana - concentrações 5mg e 10mg, caixa com 30 comprimidos
-
+2933.59.49 Ambrisentana - concentrações 5mg e 10mg,
 3004.90.79
 
+<!-- p. 66 -->
+5
+
+caixa com 30 comprimidos
 195 Palivizumabe
 3002.15.90 Palivizumabe 50 mg. - pó - liofilizado injetável ct frasco ampola vd inc + ampola diluente x 1 ml; ou solução líquida injetável em frasco ampola
 
@@ -6997,13 +6995,10 @@ Insulina Asparte
 3002.10.38
 
 202 Bimatoprosta
-2924.29.99 Bimatorposta 0,3 mg/ml solução oftálmica
+2924.29.99 Bimatorposta 0,3 mg/ml solução oftálmica (frasco 3ml)
+
 3003.90.59 /
 
-<!-- p. 67 -->
-5
-
-(frasco 3ml)
 3004.90.49
 
 203 Brimonidina
@@ -7055,8 +7050,10 @@ Daclatasvir 30mg (por comprimido revestido)
 
 210 Fingolimode
 2934.99.99 Fingolimode 0,5mg (por cápsula)
-
 3004.90.39
+
+<!-- p. 67 -->
+5
 
 ~~211~~
 
@@ -7147,16 +7144,13 @@ rápida)
 
 Eritropoietina Humana
 
+Recombinante
+
 3001.20.90
 
 Eritropoetina Humana Recombinante - 1.000 U – por injetável – (por frasco/ampola)
 
-3001.20.90 Eritropoetina Humana Recombinante - 2.000 U – por injetável – (por frasco/ampola)
-
-<!-- p. 68 -->
-5
-
-Recombinante Eritropoetina Humana Recombinante - 3.000 U – por injetável – (por frasco/ampola) Eritropoetina Humana Recombinante - 4.000 U – por injetável – (por frasco/ampola) Eritropoetina Humana Recombinante - 10.000 U – por injetável – (por frasco/ampola)
+3001.20.90 Eritropoetina Humana Recombinante - 2.000 U – por injetável – (por frasco/ampola) Eritropoetina Humana Recombinante - 3.000 U – por injetável – (por frasco/ampola) Eritropoetina Humana Recombinante - 4.000 U – por injetável – (por frasco/ampola) Eritropoetina Humana Recombinante - 10.000 U – por injetável – (por frasco/ampola)
 221
 
 Insulina Glulisina
@@ -7166,17 +7160,25 @@ Insulina Glulisina
 100 u/ml sol inj ct 1 carp vd inc x 3 ml
 
 3004.39.29 100 u/ml sol inj ct 5 carp vd inc x 3 ml 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas 100 u/ml sol inj ct 5 carp vd inc x 5 ml
+
+
+
+100 ui/ml sol inj ct 5 carp vd inc x 3 ml
+
+100 ui/ml sol inj ct 1 carp vd inc x 3 ml
+
+<!-- p. 68 -->
+5
+
 222
 
 Insulina Lispro
 
 2937.19.90
 
-100 ui/ml sol inj ct 5 carp vd inc x 3 ml
+100 u/ml sol inj ct 2 carp vd inc x 3 ml
 
-3004.39.29
-
-100 ui/ml sol inj ct 1 carp vd inc x 3 ml 100 u/ml sol inj ct 2 carp vd inc x 3 ml 100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas 100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas
+3004.39.29 100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas 100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas
 223 Insulina Humana NPH
 2937.12.00 Caneta Injetável 100 UI/ML x 3 ML
 
@@ -7249,16 +7251,13 @@ Tofacitinibe 5mg, comprimido revestido
 
 3004.90.99
 
+~~233~~
 
+~~Insulina Degludeca~~
 
+~~2937.19.90~~
 
-~~TRESIBA 100 U/ML SOL INJ CT 1 CAR VD TRANS X 3 ML X 1 SIST APLIC PLAS~~
-
-<!-- p. 69 -->
-5
-
-~~233 Insulina Degludeca~~
-~~2937.19.90 (FLEXTOUCH) TRESIBA 100 U/ML SOL INJ CT 5 CAR VD TRANS X 3 ML (PENFILL)~~
+~~TRESIBA 100 U/ML SOL INJ CT 1 CAR VD TRANS X 3 ML X 1 SIST APLIC PLAS (FLEXTOUCH) TRESIBA 100 U/ML SOL INJ CT 5 CAR VD TRANS X 3 ML (PENFILL)~~
 
 ~~3004.39.29~~
 
@@ -7277,7 +7276,12 @@ Insulina Degludeca
 100 U/ML SOL INJ CT 1 CAR VD TRANS X 3 ML X 1 SIST APLIC PLAS (FLEXTOUCH) ATIVA
 100 U/ML SOL INJ CT 2 CAR VD TRANS X 3 ML X 2 SIST APLIC PLAS (FLEXTOUCH) ATIVA
 100 U/ML SOL INJ CT 3 CAR VD TRANS X 3 ML X 3 SIST APLIC PLAS (FLEXTOUCH) ATIVA
-100 U/ML SOL INJ CT 5 CAR VD TRANS X 3 ML X 5 SIST APLIC PLAS (FLEXTOUCH) ATIVA
+100 U/ML SOL INJ CT 5 CAR VD TRANS X 3 ML X 5 SIST APLIC PLAS (FLEXTOUCH)
+
+<!-- p. 69 -->
+5
+
+ATIVA
 200 U/ML SOL INJ CT 1 CAR VD TRANS X 3 ML X 1 SIST APLIC PLAS (FLEXTOUCH) ATIVA
 200 U/ML SOL INJ CT 2 CAR VD TRANS X 3 ML X 2 SIST APLIC PLAS (FLEXTOUCH) ATIVA
 200 U/ML SOL INJ CT 3 CAR VD TRANS X 3 ML X 3 SIST APLIC PLAS (FLEXTOUCH) ATIVA
@@ -7295,29 +7299,21 @@ Insulina Degludeca
 ~~100 Ul/ML SOL INJ CT CARP VD INC X 3 ML + SISTEMA APLIC PLAS~~
 ~~100 Ul/ML SOL INJ CT CARP VD INC X 3 ML~~
 ~~100 Ul/ML SOL INJ CT FA VD INC X 10 ML~~
+234
 
+Insulina Glargina
 
 2937.12.00
 100 UI/ML SOL INJ CT 1 CAR VD TRANS X 3 ML
 
+3004.39.29
 
 100 UI/ML SOL INJ CT 1 CAR VD TRANS X 3 ML + 1 CAN APLIC
 100 UI/ML SOL INJ CT 1 CARP VD INC X 3 ML + 1 SIST APLIC 60 UI PLAS
 100 UI/ML SOL INJ CT 1 CARP VD INC X 3 ML
 100 UI/ML SOL INJ CT 1 CARP VD INC X 3 ML + 1 SIST APLIC 80 UI PLAS
 100 UI/ML SOL INJ CT 1 FA VD TRANS X 10 ML
-
-<!-- p. 70 -->
-5
-
-234
-
-Insulina Glargina
-
 100 UI/ML SOL INJ CT 10 CAR VD TRANS X 3 ML
-
-3004.39.29
-
 100 UI/ML SOL INJ CT 10 CARP VD INC X 3 ML
 100 UI/ML SOL INJ CT 10 CARP VD INC X 3 ML + 10 SIST APLIC 60 UI PLAS
 100 UI/ML SOL INJ CT 10 CARP VD INC X 3 ML + 10 SIST APLIC 80 UI PLAS
@@ -7329,6 +7325,10 @@ Insulina Glargina
 100 UI/ML SOL INJ CT 3 CAR VD TRANS X 3 ML
 100 UI/ML SOL INJ CT 3 CAR VD TRANS X 3ML + 3 CAN APLIC
 100 UI/ML SOL INJ CT 3 FA VD INC X 3 ML
+
+<!-- p. 70 -->
+5
+
 100 UI/ML SOL INJ CT 4 CAR VD TRANS X 3 ML
 100 UI/ML SOL INJ CT 5 CAR VD TRANS 3 ML + 5 CAN APLIC
 100 UI/ML SOL INJ CT 5 CAR VD TRANS X 3 ML
@@ -7349,12 +7349,7 @@ Insulina Glargina
 300 U/ML SOL INJ CT 3 CAR VD TRANS X 1,5 ML + 3 CAN APLIC
 300 U/ML SOL INJ CT 4 CAR VD TRANS X 1,5 ML + 4 CAN APLIC
 300 U/ML SOL INJ CT 5 CAR VD TRANS X 1,5 ML + 5 CAN APLIC
-(NR – RA 39/22, com efeitos a partir de 1º de janeiro de 2023.
-
-<!-- p. 71 -->
-5
-
-~~235~~
+(NR – RA 39/22, com efeitos a partir de 1º de janeiro de 2023. ~~235~~
 
 ~~Insulina Detemir~~
 
@@ -7381,8 +7376,10 @@ Insulina Detemir
 (NR – RA 39/22, com efeitos a partir de 1º de janeiro de 2023)
 236 Ustequinumabe
 3002.13.00 Ustequinumabe 45 mg/0,5 mL
-
 3002.15.90
+
+<!-- p. 71 -->
+5
 
 237
 
@@ -7446,9 +7443,6 @@ Emicizumabe - 60 MG SOL INJ SC CT 1 FA VD TRANS X 0,4 ML - Solução Injetável 
 3003.90.89
 3004.90.79
 
-<!-- p. 72 -->
-5
-
 247 Dolutegravir
 2924.29.99 50 mg - comprimido revestido
 3003.90.59
@@ -7507,6 +7501,9 @@ Comprimido revestido
 
 3003.90.89
 3004.90.79
+
+<!-- p. 72 -->
+5
 
 256 Lopinavir + ritonavir
 
@@ -7591,10 +7588,18 @@ ampola 10 mg/ml Xarope – Frasco
 2922.19.99 300 mg/ml - Solução injetável
 3004.90.39
 
-267 Afibercepte
-3002.13.00 40 mg/ml - Solução inc ivit ct 1 fa vd trans x
+267
 
-0,2278 ml + AGU
+Afibercepte
+
+3002.13.00
+
+40 mg/ml - Solução inc ivit ct 1 fa vd trans x
+
+0,2278 ml + AGU 114,3 mg/ml – - Solução inc ivit ct 1 fa vd
+
+trans x 0,263 ml + AGU
+(AC – RA 29/26)
 
 3002.15.90
 
@@ -7607,9 +7612,6 @@ ampola 10 mg/ml Xarope – Frasco
 2933.59.99 1 mg/mL - solução oral (frasco com 30mL)
 3003.90.79
 3004.90.69 Itens 244 a 269 – AC pela RA 39/22, com efeitos a partir de 1º de janeiro de 2023.
-
-<!-- p. 73 -->
-5
 
 270 Imiglucerase
 
@@ -7640,6 +7642,10 @@ Heparina Sódica
 275 Cladribina
 2934.99.99 Cladribina - 10 mg – comprimido
 3004.90.79
+
+<!-- p. 73 -->
+5
+
 276 Beta-agalsidase
 3507.90.39 35 mg - pó liofilizado para solução injetável
 
@@ -7652,7 +7658,16 @@ Succinato de metoprolol
 
 Succinato de metoprolol - 25mg comprimido liberação prolongada
 
-3004.90.39 Succinato de metoprolol - 50mg comprimido liberação prolongada Succinato de metoprolol - 100mg comprimido liberação prolongada Item 277 AC – RA 30/25 (efeitos a partir de 01.01.26)
+3004.90.39 Succinato de metoprolol - 50mg comprimido liberação prolongada Succinato de metoprolol - 100mg comprimido liberação prolongada Item 277 AC – RA 30/25 (efeito a partir de 01.01.26)
+278
+
+Alfaeptacogue ativado (fator recombinante de coagulação VII ativado - rFVIIa)
+
+3002.12.39
+
+1 mg (50.000 UI) - pó para solução injetável
+
+3002.15.90 2 mg (100.000 UI) - pó para solução injetável 5 mg (250.000 UI) - pó para solução injetável Item 278 AC - RA 29/26 (efeito a partir de 21.10.26)
 
 XXIV - ficam isentas do ICMS as saídas internas e interestaduais de veículo automotor novo, realizadas até 31 de maio de 2007, nos termos do Convênio ICMS 77/04, de 24 de setembro de 2004, cujos pedidos tenham sido protocolizados até 31 de janeiro de 2007. (Conv. ICMS 07/07). AC Dec. 22.234/07
 
@@ -7670,12 +7685,14 @@ XXVI – até 31 de dezembro de 2026, a prestação de serviço de transporte in
 
 XXVII – no período de 1º de abril a 30 de junho de 2020, relativo à parcela da subvenção da tarifa de energia elétrica de consumo inferior ou igual a 220 (duzentos e vinte) KWh/mês de consumidores enquadrados na Subclasse Residencial de Baixa Renda, nos termos das Leis Federais nº 10.604, de 17 de dezembro de 2002 e nº 12.212, de 20 de janeiro de 2010. (Conv. ICMS 42/20).
 
+(AC – RA nº 07/20)
+
+~~Art. 4º Ficam isentas do ICMS, até 30 de setembro de 2.010 as operações com mercadorias, bem como as prestações de serviços de transporte a elas relativas, destinadas aos Programas de Fortalecimento e Modernização das Áreas de Gestão, de Planejamento e de Controle Externo, dos Estados e do Distrito Federal, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de~~
+
 <!-- p. 74 -->
 5
 
-(AC – RA nº 07/20)
-
-~~Art. 4º Ficam isentas do ICMS, até 30 de setembro de 2.010 as operações com mercadorias, bem como as prestações de serviços de transporte a elas relativas, destinadas aos Programas de Fortalecimento e Modernização das Áreas de Gestão, de Planejamento e de Controle Externo, dos Estados e do Distrito Federal, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de Desenvolvimento - BID.(Conv. ICMS 79/05).AC Dec. 21.406/05~~
+~~Desenvolvimento - BID.(Conv. ICMS 79/05).AC Dec. 21.406/05~~
 
 
 Art. 4º Ficam isentas do ICMS, até 31 de dezembro de 2026, as operações com mercadorias, bem como as prestações de serviços de transporte a elas relativas, destinadas a programas de fortalecimento e modernização das áreas fiscal, de gestão, de planejamento e de controle externo deste Estado, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de Desenvolvimento - BID e Banco Nacional de Desenvolvimento Econômico e Social - BNDES. (Conv. ICMS 79/05, 97/10, 67/11. 101/12, 191/13, 27/15, 49/17, 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
@@ -7702,15 +7719,16 @@ I - à integral desoneração dos impostos federais, em razão de suspensão, is
 
 II - à integração do bem ao ativo imobilizado de empresas beneficiadas pelo Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária – REPORTO e seu efetivo uso, na execução dos serviços de carga, descarga e movimentação de mercadorias, pelo prazo mínimo de 5 (cinco) anos.
 
-<!-- p. 75 -->
-5
-
 § 2° A inobservância das condições previstas no § 1°, inclusive a não conversão, por qualquer motivo, da suspensão do Imposto de Importação e do IPI em isenção, acarretará a obrigação do recolhimento do imposto acrescido de multa de mora e de juros moratórios.
 
 
 ANEXO ÚNICO
 
 Item Descrição Código NCM
+
+<!-- p. 75 -->
+5
+
 1
 
 Trilhos
@@ -7736,7 +7754,9 @@ Talhas, cadernais e moitões; Guinchos e cabrestantes
 8425.3190
 8425.3910
 8425.39.90
+
 4
+
 
 Cábreas, Guindastes, incluídos os de cabo; Pontes rolantes, pórticos de descarga ou de movimentação, pontes-guindastes, carros-pórticos e carros guindastes.
 
@@ -7759,7 +7779,6 @@ Empilhadeiras; Outros veículos para movimentação de carga e semelhantes, equi
 8427.20.10
 8427.20.90
 8427.90.00
-
 6
 
 Outras máquinas e aparelhos de elevação, de carga, de descarga ou de movimentação
@@ -7792,13 +7811,8 @@ Vagões para transporte de mercadorias sobre vias férreas
 8606.91.00
 8606.92.00
 8606.99.00
-
-<!-- p. 76 -->
-5
-
 9 Tratores rodoviários para semi-reboques
 8701.20.00
-
 
 
 10
@@ -7810,6 +7824,10 @@ Veículos automóveis para transporte de mercadorias
 8704.23.10
 8704.23.90
 8704.90.00
+
+<!-- p. 76 -->
+5
+
 11 Veículos automóveis sem dispositivo de elevação, dos tipos utilizados em fábricas, armazéns, portos ou aeroportos, para transporte de mercadorias a curtas distâncias
 
 8709.11.00
@@ -7858,7 +7876,6 @@ Item Descrição Código NCM Descrição do Código NCM
 
 
 turborreatores, turbopropulsores e outras turbinas a gásde potência superior à 5.000kw
-
 2 Turbina Saturno e Centauro
 
 
@@ -7866,10 +7883,6 @@ turborreatores, turbopropulsores e outras turbinas a gásde potência superior �
 
 
 turborreatores, turbopropulsores e outras turbinas a gás de potência não superior à 5.000kw
-
-<!-- p. 77 -->
-5
-
 3 Bundle do compressor MHI
 
 
@@ -7885,6 +7898,9 @@ bombas de ar ou de vácuo, compressores de ar ou de outros gases e ventiladores;
 máquinas e aparelhos mecânicos com função própria, não especificados nem compreendidos em outras posições deste capítulo.
 
 de entrega tipo I, II, III, IV, V e VI
+
+<!-- p. 77 -->
+5
 
 5 Geradores Waukesha
 
@@ -7992,12 +8008,12 @@ Outros tubos (por exemplo: soldados ou rebitados),de seção circular, de diâme
 
 Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço (Art. 7º e Anexo Único – AC pelo Decreto nº 22.199/06.
 
-<!-- p. 78 -->
-5
-
 Art. 8º Até 31 de dezembro de 2026, a operação de circulação de mercadorias caracterizada pela emissão e negociação do Certificado de Depósito Agropecuário - CDA e do Warrant Agropecuário - WA, nos mercados de bolsa e de balcão como ativos financeiros, instituídos pela Lei nº 11.076, de 30 de dezembro de 2004. (Conv. ICMS 30/06, 104/06, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
 
 (NR Dec. 22.843/06, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24)
+
+<!-- p. 78 -->
+5
 
 § 1º A isenção prevista no “caput” não se aplica à operação relativa à transferência de propriedade da mercadoria ao credor do CDA, quando houver a retirada da mesma do estabelecimento depositário.
 
@@ -8028,8 +8044,6 @@ a) base de cálculo que será o preço corrente da mercadoria, ou de seu similar
 
 b) no campo Informações Complementares a expressão: ‘ICMS recolhido nos termos do Convênio ICMS 30/06’.
 
-<!-- p. 79 -->
-5
 
 II - o depositante original, sem destaque do imposto e com as seguintes indicações:
 
@@ -8039,6 +8053,10 @@ a) valor da operação que será o valor que serviu de base de cálculo na emiss
 b) no campo INFORMAÇÕES COMPLEMENTARES a expressão ‘Nota fiscal emitida para efeito de baixa do estoque do depositante’. (Conv. ICMS nº 48/08)
 
 (NR Dec. 24.442/08)
+
+<!-- p. 79 -->
+5
+
 
 § 10. O depositário deverá anexar à via fixa da nota fiscal cópia do comprovante de arrecadação do ICMS que lhe foi entregue pelo endossatário do CDA para apresentação ao Fisco, quando solicitado.
 
@@ -8063,9 +8081,6 @@ II - trilho para estrada de ferro, 7302.10.10.
 
 § 2º O benefício previsto neste artigo: (Conv. ICMS 45/07)
 
-<!-- p. 80 -->
-5
-
 I - fica condicionado a que o produto seja desonerado do Imposto de Importação (II);
 
 II - aplica-se, também, na saída interestadual subseqüente;
@@ -8073,6 +8088,8 @@ II - aplica-se, também, na saída interestadual subseqüente;
 
 III - dispensa o recolhimento do ICMS relativo ao diferencial de alíquotas, na hipótese do inciso II;
 
+<!-- p. 80 -->
+5
 
 IV - aplica-se à importação de componentes, partes e peças, sem similar produzido no País, destinadas a estabelecimento industrial, exclusivamente para emprego na fabricação de locomotivas novas com potência máxima superior a 3.000 (três) mil HP.
 
@@ -8106,13 +8123,12 @@ ICMS 64/07).
 
 ~~III – cópia autenticada da Carteira Nacional de Habilitação, na qual conste as restrições referentes ao condutor e as adaptações necessárias ao veículo;~~
 
-<!-- p. 81 -->
-5
-
-
 ~~IV – cópia autenticada da autorização expedida pela Secretaria da Receita Federal para aquisição do veículo com isenção do IPI; V – comprovante de residência.~~
 
 ~~§ 4º Não será acolhido, para os efeitos deste artigo, o laudo previsto no inciso I do parágrafo anterior que não contiver detalhadamente todos os requisitos exigidos pelo mencionado dispositivo.~~
+
+<!-- p. 81 -->
+5
 
 ~~§ 5º Quando o interessado necessitar do veículo com característica específica para obter a Carteira Nacional de Habilitação, poderá adquiri-lo com isenção sem a apresentação da respectiva cópia autenticada.~~
 
@@ -8143,14 +8159,16 @@ ICMS 64/07).
 
 ~~(AC Dec. 23.274/07)~~
 
-<!-- p. 82 -->
-5
-
 ~~§ 10. A autorização de que trata o § 7º poderá ser disponibilizada em meio eletrônico no sítio da Secretaria de Estado de Fazenda, mediante fornecimento, ao interessado, de chave de acesso para a obtenção da autorização. (Convênio ICMS 74/09).~~
 
 ~~(AC Dec. 26.399/10)~~
 
-~~Art. 10. Ficam isentas do ICMS, até 31 de outubro de 2017, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas portadoras de deficiência física, visual, mental severa ou profunda, ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 27/15, 49/17). NR RA 72/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17.~~
+~~Art. 10. Ficam isentas do ICMS, até 31 de outubro de 2017, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas portadoras de~~
+
+<!-- p. 82 -->
+5
+
+~~deficiência física, visual, mental severa ou profunda, ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 27/15, 49/17). NR RA 72/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17.~~
 
 
 ~~Art. 10. Ficam isentas do ICMS, até 30 de abril de 2020, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas portadoras de deficiência física, visual, mental severa ou profunda, ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 38/12; 27/15, 49/17, 127/17, 28/19).~~
@@ -8175,8 +8193,6 @@ Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas
 
 § 2º O benefício previsto neste artigo somente se aplica a veículo automotor novo cujo preço de venda ao consumidor sugerido pelo fabricante, incluídos os tributos incidentes, não seja superior a R$ 70.000,00 (setenta mil reais).
 
-<!-- p. 83 -->
-5
 
 § 3º O benefício previsto neste artigo somente se aplica se o adquirente não tiver débitos para com a Fazenda Pública Estadual.
 
@@ -8185,6 +8201,9 @@ Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas
 
 
 § 5º O representante legal ou o assistente do deficiente responde solidariamente pelo imposto que deixar de ser pago em razão da isenção de que trata este artigo.
+
+<!-- p. 83 -->
+5
 
 (NR- RA 41/12)
 
@@ -8211,15 +8230,13 @@ Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas
 Art.10-A. Para os efeitos do art. 10 é considerada pessoa com:
 (NR – RA 45/21)
 
-~~I - deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentandose sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro,~~
-
-<!-- p. 84 -->
-5
-
-~~paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;~~
+~~I - deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentandose sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;~~
 
 
 I ~~- deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, nanismo, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções; NR Resolução Administrativa 03/2017.~~
+
+<!-- p. 84 -->
+5
 
 
 I – deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, alcançando, tão somente, as deficiências de grau moderado ou grave, assim entendidas aquelas que causem comprometimento parcial ou total das funções dos segmentos corpóreos que envolvam a segurança da direção veicular, acarretando o comprometimento da função física e a incapacidade total ou parcial para dirigir, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, nanismo, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.
@@ -8249,13 +8266,12 @@ a) Deficiência persistente e clinicamente significativa da comunicação e da i
 
 (AC – RA nº 14/19)
 
-<!-- p. 85 -->
-5
-
-
 b) Padrões restritivos e repetitivos de comportamentos, interesses e atividades, manifestados por comportamentos motores ou verbais estereotipados ou por comportamentos sensoriais incomuns; excessiva aderência a rotinas e padrões de comportamento ritualizados; interesses restritos e fixos.
 
 (AC – RA nº 14/19)
+
+<!-- p. 85 -->
+5
 
 V - deficiência: toda perda ou anormalidade de uma estrutura ou função psicológica, fisiológica ou anatômica que gere incapacidade para o desempenho de uma atividade, dentro do padrão considerado normal para o ser humano;
 
@@ -8281,12 +8297,13 @@ VII - incapacidade: uma redução efetiva e acentuada da capacidade de integraç
 
 ~~I – mediante laudo emitido por Junta Médica do Estado, do DETRAN/MA ou de clínica por este credenciada, ou por laudo emitido por prestador de serviço público de saúde ou prestador de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde –SUS; ou, alternativamente, por:~~
 
-<!-- p. 86 -->
-5
-
 ~~II - laudo apresentado à Secretaria da Receita Federal do Brasil para concessão da isenção do IPI, desde que o referido laudo tenha sido emitido por prestador de serviço público de saúde ou prestador de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde – SUS, servindo este para suprir, também, se for o caso, a comprovação da deficiência mental severa ou profunda, de que trata o inciso III do caput deste artigo, ou do autismo, de que trata o inciso IV. (Conv. ICMS 38/12)~~
 
 ~~(NR – RA nº 12/20)~~
+
+<!-- p. 86 -->
+5
+
 
 § 1° A comprovação de uma das deficiências descritas nos incisos I e II do caput deste artigo, bem como do comprometimento da função física e da incapacidade total ou parcial para dirigir, será feita por:
 
@@ -8312,14 +8329,12 @@ b) serviço privado de saúde, contratado ou conveniado, que integre o Sistema �
 
 (NR – RA 45/21)
 
-<!-- p. 87 -->
-5
-
-
 a) serviço público de saúde;
 
 b) serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde (SUS), conforme o Anexo V do Convênio ICMS 38/2012, modelo constante do Anexo 5.0 (Modelos de Documentos Fiscais) deste Regulamento.
 
+<!-- p. 87 -->
+5
 
 ~~§ 3º Caso a pessoa portadora de deficiência ou o autista, beneficiário da isenção, não seja o condutor do veículo, por qualquer motivo, o veículo deverá ser dirigido por condutor autorizado pelo requerente, conforme identificação constante do Anexo VI do Convênio ICMS 38/2012, modelo relacionado no Anexo 5.0 (Modelos de Documentos Fiscais) deste Regulamento.~~
 
@@ -8340,15 +8355,13 @@ b) serviço privado de saúde, contratado ou conveniado, que integre o Sistema �
 § 5° O benefício previsto no art. 10 somente poderá ser concedido se a deficiência atender cumulativamente aos critérios de deficiência, deficiência permanente e incapacidade, manifestando-se sob uma das formas de deficiência física moderada ou grave, visual, mental severa ou profunda, síndrome de Down ou autismo.
 
 (NR – RA 45/21)
-§ 6º Para a deficiência prevista no inciso I do caput deste artigo, a indicação de terceiro condutor somente será permitida se declarado no Laudo de Avaliação Deficiência Física ou Visual,
-
-<!-- p. 88 -->
-5
-
-conforme modelo constante no Anexo 5.0 (Modelos de Documentos Fiscais) do RICMS, que o beneficiário se encontra em incapacidade total para dirigir.
+§ 6º Para a deficiência prevista no inciso I do caput deste artigo, a indicação de terceiro condutor somente será permitida se declarado no Laudo de Avaliação Deficiência Física ou Visual, conforme modelo constante no Anexo 5.0 (Modelos de Documentos Fiscais) do RICMS, que o beneficiário se encontra em incapacidade total para dirigir.
 
 
 § 7º Responde solidariamente pelo pagamento do imposto devido o profissional da área de saúde, caso seja comprovado fraude em laudo pericial, sem prejuízo das sanções penais e civis cabíveis, e a apresentação de denúncia ao Conselho Regional de Medicina.
+
+<!-- p. 88 -->
+5
 
 (§§ 5º a 7º - AC pela RA 05/21)
 
@@ -8385,14 +8398,13 @@ b) (NR – RA 45/21)
 ~~b) dos condutores autorizados referidos no § 4º do art. 10-B, quando aplicável.~~
 ~~(NR – RA 05/21)~~
 
-<!-- p. 89 -->
-5
-
-
 b) dos condutores autorizados referidos no § 4º do art. 10- A, quando aplicável.
 (NR – RA 75/22)
 
 V - cópia da Carteira Nacional de Habilitação de todos os condutores autorizados de que trata os §§ 3º e 4º do art.10-A, caso seja feita a indicação na forma do § 4º;
+
+<!-- p. 89 -->
+5
 
 
 VI - declaração na forma do Anexo VI do Convênio ICMS 38/2012, modelo constante do Anexo 5.0 (Modelos de Documentos Fiscais) deste Regulamento, se for o caso;
@@ -19238,10 +19250,10 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7719
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e23ee6b6-6b21-4d86-937b-cfe84e0f93b2
-atualizado_na_fonte: "2026-08-03 17:43:49"
-extraido_em: "2026-10-15"
+atualizado_na_fonte: "2026-11-23 08:56:28"
+extraido_em: "2026-11-24"
 paginas: 21
-percentual_tachado: 37.9
+percentual_tachado: 37.8
 paginas_escaneadas: []
 ---
 
@@ -19543,7 +19555,8 @@ Art. 4º Constitui crédito presumido do imposto, nas operações internas com g
 
 Art. 5º Fica concedido crédito presumido do imposto, mediante opção do contribuinte, no percentual equivalente, de tal forma que a carga tributária seja de 2% (dois por cento) nas saídas internas e interestaduais das mercadorias produzidas pela indústria de laticínios estabelecida no território maranhense, que esteja em situação de regularidade fiscal e cadastral e sob controle do Serviço de Inspeção Federal, do Serviço de Inspeção Estadual, ou do Serviço de Inspeção Municipal.
 
-(NR Dec. 31.534/2016)
+(NR Dec. 31.534/2016) (Os produtos mencionados no art. 1° do Decreto n° 39.495/24, não estão alcançados pelo disposto no caput deste artigo)
+
 
 ~~§1º O crédito presumido a que se refere o caput deste artigo será registrado em ‘outros créditos’ no campo 32 da Declaração de Informações Econômico-Fiscais - DIEF.~~
 
@@ -19587,10 +19600,12 @@ c) 3103900 - Fabricação de Móveis com predominância de outros materiais.
 ~~Art. 7º Em substituição ao procedimento de estorno de débito previsto nos §§ 3º a 8º do art. 415 deste Regulamento, fica concedido, até 30 de abril de 2024, crédito presumido do imposto no percentual de 1% (um por cento) do valor dos débitos de ICMS relacionados à prestação de serviços de telecomunicação cujo documento fiscal seja emitido em via única. (Conv. 56/12; 106/12; 116/13; 143/14; 107/15; 49/17; 133/19, 101/20, 133/20, 28/21, 178/21)~~
 
 ~~(NR RA 09/2016, RA 18/19, RA 20/20, RA 41/20, 09/21, 46/21)~~
-Art. 7º Em substituição ao procedimento de estorno de débito previsto nos §§ 3º a 8º do art. 415 deste Regulamento, fica concedido, até 31 de dezembro de 2026, crédito presumido do imposto no percentual de 1% (um por cento) do valor dos débitos de ICMS relacionados à prestação de serviços de telecomunicação cujo documento fiscal seja emitido em via única.
+Art. 7º Em substituição ao procedimento de estorno de débito previsto nos §§ 3º a 8º do art. 415 deste Regulamento, fica concedido, até 31 de dezembro de 2026, crédito presumido
 
 <!-- p. 11 -->
 11
+
+do imposto no percentual de 1% (um por cento) do valor dos débitos de ICMS relacionados à prestação de serviços de telecomunicação cujo documento fiscal seja emitido em via única.
 
 (NR – RA 23/24)
 

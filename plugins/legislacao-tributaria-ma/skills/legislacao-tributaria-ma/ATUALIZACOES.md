@@ -1,5 +1,19 @@
 # Registro de atualizações da base
 
+## 2026-11-24 10:26
+
+- SEFAZ alterado: **LEI Nº 7.799, DE 19 DE DEZEMBRO DE 2002.pdf** (atualizado na fonte em 2026-11-20 09:47:49)
+- SEFAZ alterado: **Anexo 1.5.pdf** (atualizado na fonte em 2026-11-23 08:56:28)
+- SEFAZ alterado: **ANEXO 1.2 .pdf** (atualizado na fonte em 2026-11-23 08:55:33)
+- Pauta (valores de referência) NOVA: **PORTARIA Nº 40, DE 22 DE JANEIRO DE 2026**: Dispõe sobre inclusão de valores de produtos na tabela de Valores de Referência.
+- CONFAZ NOVO: protocolo 124/2026: "> PROTOCOLO ICMS Nº 124, DE 9 DE NOVEMBRO DE 2026 Publicado no DOU de 10.11.2026 Prorroga as disposições do Protocolo ICMS nº 85, de 26 de setembro de 2008, que dispõe sobre as op
+- CONFAZ NOVO: protocolo 125/2026: "> PROTOCOLO ICMS Nº 125, DE 23 DE NOVEMBRO DE 2026 Publicado no DOU de 24.11.2026 Prorroga e altera as disposições do Protocolo ICMS nº 87, de 14 de dezembro de 2022, que dispõe s
+- CONFAZ NOVO: protocolo 126/2026: "> PROTOCOLO ICMS Nº 126, DE 23 DE NOVEMBRO DE 2026 Publicado no DOU de 24.11.2026 Dispõe sobre a suspensão do ICMS nas operações com carne bovina, originadas do Estado de Alagoas 
+- CONFAZ NOVO: protocolo 127/2026: "> PROTOCOLO ICMS Nº 127, DE 23 DE NOVEMBRO DE 2026 Publicado no DOU de 24.11.2026 Dispõe sobre a exclusão do Estado do Espírito Santo e altera o Protocolo ICMS nº 20, de 1º de jul
+  - ↳ norma alterada rebaixada: convenio 142/2018
+  - ↳ norma alterada rebaixada: protocolo 20/2005
+- CONFAZ NOVO: protocolo 128/2026: "> PROTOCOLO ICMS Nº 128, DE 23 DE NOVEMBRO DE 2026 Publicado no DOU de 24.11.2026 Dispõe sobre a exclusão do Estado do Espírito Santo do Protocolo ICMS nº 45, de 5 de dezembro de 
+
 ## 2026-11-19 22:25
 
 - SEFAZ alterado: **DECRETO  Nº 19.714,  DE 10  DE  JULHO DE   2003.pdf** (atualizado na fonte em 2026-11-18 08:44:21)

@@ -6,7 +6,7 @@ numero: 105
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt105_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 105/08
@@ -251,7 +251,7 @@ numero: 105
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt105_14
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 105/14
@@ -281,7 +281,7 @@ numero: 105
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt105_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 105/26
@@ -311,7 +311,7 @@ numero: 106
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt106_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 106/08
@@ -702,7 +702,7 @@ numero: 106
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt106_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 106/13
@@ -801,7 +801,7 @@ numero: 106
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt106_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 106/26
@@ -831,7 +831,7 @@ numero: 107
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt107_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 107/26
@@ -861,7 +861,7 @@ numero: 108
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt108_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 108/13
@@ -1683,7 +1683,7 @@ numero: 108
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt108_14
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 108/14
@@ -1711,7 +1711,7 @@ numero: 108
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt108_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 108/26
@@ -1741,7 +1741,7 @@ numero: 109
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt109_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 109/09
@@ -2181,7 +2181,7 @@ numero: 109
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt109_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 109/12
@@ -2301,7 +2301,7 @@ numero: 109
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt109_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 109/26
@@ -2331,7 +2331,7 @@ numero: 110
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt110_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 110/09
@@ -2561,7 +2561,7 @@ numero: 110
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt110_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 110/26
@@ -2591,7 +2591,7 @@ numero: 111
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt111_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 111/08
@@ -2621,7 +2621,7 @@ numero: 111
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt111_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 111/09
@@ -2675,7 +2675,7 @@ numero: 111
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt111_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 111/26
@@ -2705,7 +2705,7 @@ numero: 112
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt112_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 112/08
@@ -2735,7 +2735,7 @@ numero: 112
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt112_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 112/09
@@ -2775,7 +2775,7 @@ numero: 112
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt112_11
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 112/11
@@ -2913,7 +2913,7 @@ numero: 112
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt112_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 112/26
@@ -2943,7 +2943,7 @@ numero: 113
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt113_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 113/08
@@ -3004,7 +3004,7 @@ numero: 113
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt113_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 113/26
@@ -3034,7 +3034,7 @@ numero: 114
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt114_11
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 114/11
@@ -3573,7 +3573,7 @@ numero: 114
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt114_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 114/26
@@ -3603,7 +3603,7 @@ numero: 115
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt115_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 115/26
@@ -3633,7 +3633,7 @@ numero: 116
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt116_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 116/09
@@ -3669,7 +3669,7 @@ numero: 116
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt116_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 116/26
@@ -3699,7 +3699,7 @@ numero: 117
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt117_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 117/26
@@ -3729,7 +3729,7 @@ numero: 118
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt118_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 118/26
@@ -3759,7 +3759,7 @@ numero: 119
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt119_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 119/08
@@ -3801,7 +3801,7 @@ numero: 119
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt119_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 119/12
@@ -4258,7 +4258,7 @@ numero: 119
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt119_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 119/26
@@ -4298,7 +4298,7 @@ numero: 120
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt120_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 120/09
@@ -4639,7 +4639,7 @@ numero: 120
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt120_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 120/26
@@ -4677,7 +4677,7 @@ numero: 121
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt121_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 121/09
@@ -4826,7 +4826,7 @@ numero: 121
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt121_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 121/26
@@ -4860,7 +4860,7 @@ numero: 122
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt122_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 122/09
@@ -4981,7 +4981,7 @@ numero: 122
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt122_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 122/26
@@ -5011,7 +5011,7 @@ numero: 123
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt123_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 123/09
@@ -5115,7 +5115,7 @@ numero: 123
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt123_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 123/13
@@ -5143,7 +5143,7 @@ numero: 123
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt123_26
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 123/26
@@ -5180,7 +5180,7 @@ numero: 124
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt124_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 124/09
@@ -5278,6 +5278,36 @@ ANEXO ÚNICO
 | 9404.10.00 | Suportes elásticos para cama | 65,86 | |
 | 9404.2 | Colchões, inclusive box | 65,86 | |
 | 9404.90.00 | Travesseiros e pillow | 65,86 | |
+<<<DOC confaz/protocolo/protocolo-124-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 124/26"
+tipo: protocolo
+numero: 124
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-124-26
+extraido_em: "2026-11-24"
+---
+
+# PROTOCOLO ICMS 124/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 124, DE 9 DE NOVEMBRO DE 2026
+
+Publicado no DOU de 10.11.2026
+
+Prorroga as disposições do Protocolo ICMS nº 85, de 26 de setembro de 2008, que dispõe sobre as operações realizadas por estabelecimentos industriais localizados na Zona Franca de Manaus por meio de armazém geral localizado no Município de Uberlândia - MG.
+
+Os Estados do Amazonas e Minas Gerais, neste ato representados por seus respectivos Secretários de Fazenda, tendo em vista o disposto no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira As disposições contidas no Protocolo ICMS nº 85, de 26 de setembro de 2008, publicado no Diário Oficial da União de 1º de outubro de 2008, ficam prorrogadas até 31 de dezembro de 2032.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Amazonas - Dario José Braga Paim, Minas Gerais - Luciana Mundim De Mattos Paixão.
 <<<DOC confaz/protocolo/protocolo-125-2009.md>>>
 ---
 documento: "PROTOCOLO ICMS 125/09"
@@ -5286,7 +5316,7 @@ numero: 125
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt125_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 125/09
@@ -5456,6 +5486,40 @@ ANEXO ÚNICO
 | 4818.40.90 | Absorventes higiênicos externos | 64,43 |
 | 5601.10.00 | Absorventes e tampões higiênicos e fraldas de fibras têxteis | 66,04 |
 | 9603.21.00 | Escovas de dentes, incluídas as escovas para dentaduras | 56,39 |
+<<<DOC confaz/protocolo/protocolo-125-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 125/26"
+tipo: protocolo
+numero: 125
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-125-26
+extraido_em: "2026-11-24"
+---
+
+# PROTOCOLO ICMS 125/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 125, DE 23 DE NOVEMBRO DE 2026
+
+Publicado no DOU de 24.11.2026
+
+Prorroga e altera as disposições do Protocolo ICMS nº 87, de 14 de dezembro de 2022, que dispõe sobre as operações com aves, rações e insumos, no sistema de integração, promovidas entre cooperativas e produtores estabelecidos nos Estados do Paraná e de Santa Catarina.
+
+Os Estados do Paraná e Santa Catarina, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando a necessidade de simplificar o cumprimento das obrigações fiscais por parte dos estabelecimentos abatedores e produtores que entre si mantêm contrato de integração e parceria para produção de aves, tendo em vista o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira As disposições contidas no Protocolo ICMS nº 87, de 14 de dezembro de 2022, publicado no Diário Oficial da União de 16 de dezembro de 2022, ficam prorrogadas até 31 de dezembro de 2031.
+
+Cláusula segunda A cláusula oitava do Protocolo ICMS nº 87/22 passa a vigorar com a seguinte redação:
+
+“Cláusula oitava Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de março de 2023 até 31 de dezembro de 2031.”.
+
+Cláusula terceira Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Paraná - Norberto Anacleto Ortigara, Santa Catarina - Cleverson Siewert.
 <<<DOC confaz/protocolo/protocolo-126-2009.md>>>
 ---
 documento: "PROTOCOLO ICMS 126/09"
@@ -5464,7 +5528,7 @@ numero: 126
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt126_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 126/09
@@ -5627,6 +5691,68 @@ ANEXO ÚNICO
 | 9019.10.00 | Aparelhos de massagem | 37,22 |
 | 9032.89.11 | Reguladores de voltagem eletrônicos | 36,89 |
 | 9504.10 | Jogos de vídeo dos tipos utilizáveis com receptor de televisão | 29,67 |
+<<<DOC confaz/protocolo/protocolo-126-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 126/26"
+tipo: protocolo
+numero: 126
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-126-26
+extraido_em: "2026-11-24"
+---
+
+# PROTOCOLO ICMS 126/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 126, DE 23 DE NOVEMBRO DE 2026
+
+Publicado no DOU de 24.11.2026
+
+Dispõe sobre a suspensão do ICMS nas operações com carne bovina, originadas do Estado de Alagoas com destino a industrialização no Estado de Pernambuco, e respectivo retorno dos produtos industrializados, promovidas entre os estabelecimentos que especifica.
+
+Os Estados de Alagoas e Pernambuco, neste ato representados pelos seus respectivos Secretários de Estado de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n° 5.172, de 25de outubro de 1966), resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira Os Estados de Alagoas e Pernambuco acordam em estabelecer que a suspensão do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS – prevista no Convênio AE 15, de 11 de dezembro de 1974, reconfirmado pelo Convênio ICMS nº 34, de 13 de setembro de 1990, será aplicada à saída de carne bovina, “in natura”, promovida pelo estabelecimento FMR ALIMENTOS LTDA, com sede em Maceíó - AL, inscrita no CNPJ n° 35.551.587/0001-01, CACEAL (IE) nº 24327256-1, para fins de industrialização que resulte no produto denominado charque, classificado no código 0210.20.00, da Nomenclatura Comum do Mercosul/Sistema Harmonizado – NCM/SH, na empresa CHARQUE SUPREMA LTDA, inscrita no CNPJ nº 48.186.898/0001-60, Inscrição Estadual (PE): 1068191-43, estabelecida na Cidade de Garanhuns, Estado de Pernambuco, os quais doravante passam a ser denominados, respectivamente, ENCOMENDANTE e INDUSTRIALIZADOR.
+
+§ 1º A suspensão prevista nesta cláusula fica condicionada:
+
+I - ao retorno para o estabelecimento ENCOMENDANTE dos produtos industrializados no prazo de 60 (sessenta) dias contados da data da respectiva saída dos produtos;
+
+II - à regularidade e à idoneidade fiscal da operação e ao cumprimento da legislação fiscal de regência.
+
+§ 2º A suspensão do imposto prevista nesta cláusula aplica-se, inclusive, à saída, real ou simbólica, dos produtos industrializados em retorno ao estabelecimento encomendante.
+
+Cláusula segunda Na remessa de carne bovina, “in natura” para industrialização, o estabelecimento encomendante emitirá Nota Fiscal Eletrônica - NF-e, modelo 55, sem destaque do valor do ICMS, contendo, além dos demais requisitos, no campo "INFORMAÇÕES COMPLEMENTARES" a expressão "Suspensão do ICMS - Protocolo ICMS 126/26".
+
+Cláusula terceira Na saída dos produtos industrializados em retorno ao estabelecimento encomendante, o industrializador emitirá NF-e, na qual deverão constar, além dos demais requisitos, a natureza da operação: "Retorno de Industrialização por Encomenda" e, ainda:
+
+I – o valor da mercadoria recebida para industrialização;
+
+II – o valor adicionado;
+
+III – o valor do imposto relativo ao valor adicionado devido ao Estado de Pernambuco;
+
+IV – no campo INFORMAÇÕES COMPLEMENTARES:
+
+a) o número, a série e a data da NF-e pela qual foram recebidas as mercadorias em seu estabelecimento para industrialização, bem como o nome, o endereço e os números de inscrição no CNPJ e no cadastro de contribuintesdo seu emitente;
+
+b) a expressão "Protocolo ICMS 126/26".
+
+Cláusula quarta Para o pagamento do imposto serão observados a forma, o prazo e as condições estabelecidas na legislação da unidade da Federação a que for devido.
+
+Cláusula quinta Para efeito dos procedimentos disciplinados nas cláusulas anteriores e, em especial, quanto à escrituração e emissão de documentos, bem como à imposição de penalidades, será observada, conforme a vinculação fiscal do estabelecimento, a legislação tributária da respectiva unidade da Federação.
+
+Cláusula sexta As Secretarias de Fazenda das unidades federadas signatárias prestarão assistência mútua para a fiscalização das operações abrangidas por este protocolo, podendo, também, mediante acordo prévio, designar funcionários para exercerem atividades de interesse da unidade da Federação junto às repartições da outra.
+
+Cláusula sétima Este protocolo poderá ser denunciado a qualquer momento, em conjunto ou isoladamente, pelos signatários.
+
+Cláusula oitava Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos até 31 de dezembro de 2027.
+
+Alagoas – Renata dos Santos, Pernambuco - Flávio Martins Sodré da Mota.
 <<<DOC confaz/protocolo/protocolo-127-2008.md>>>
 ---
 documento: "PROTOCOLO ICMS 127/08"
@@ -5635,7 +5761,7 @@ numero: 127
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt127_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 127/08
@@ -5684,7 +5810,7 @@ numero: 127
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt127_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 127/09
@@ -5786,6 +5912,40 @@ RETIFICAÇÃO
 No Protocolo ICMS 127 /09, de 25 de setembro de 2009, publicado no DOU de 09 de outubro de 2009, Seção 1, página 35, na Cláusula primeira, onde se lê : “... da Bahia...”, leia-se : “... do Maranhão,...”,
 
 M ANUEL DOS ANJOS MARQUES TEIXEIRA
+<<<DOC confaz/protocolo/protocolo-127-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 127/26"
+tipo: protocolo
+numero: 127
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-127-26
+extraido_em: "2026-11-24"
+---
+
+# PROTOCOLO ICMS 127/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 127, DE 23 DE NOVEMBRO DE 2026
+
+Publicado no DOU de 24.11.2026
+
+Dispõe sobre a exclusão do Estado do Espírito Santo e altera o Protocolo ICMS nº 20, de 1º de julho de 2005, que dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorvete em máquina.
+
+Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rondônia, Roraima, Santa Catarina, Sergipe e o Distrito Federal, neste ato representados por seus respectivos Secretários de Fazenda, Finanças, Economia ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, e no § 2º da cláusula segunda do Convênio ICMS nº 142, de 14 de dezembro de 2018, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira O Estado do Espírito Santo fica excluído das disposições do Protocolo ICMS nº 20, de 1º de julho de 2005, publicado no Diário Oficial da União de 11 de julho de 2005.
+
+Cláusula segunda O preâmbulo do Protocolo ICMS nº 20/05 passa a vigorar com a seguinte redação:
+
+“Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rondônia, Roraima, Santa Catarina, Sergipe e o Distrito Federal, neste ato representados por seus respectivos Secretários de Fazenda, Finanças, Economia ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, e no § 2º da cláusula segunda do Convênio ICMS nº 142, de 14 de dezembro de 2018, resolvem celebrar o seguinte”.
+
+Cláusula terceira Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de novembro de 2026.
+
+Acre - José Amarísio Freitas de Souza, Alagoas – Renata dos Santos, Amapá - Jesus de Nazaré Almeida Vidal, Amazonas - Dario José Braga Paim, Bahia - Manoel Vitório da Silva Filho, Distrito Federal – Valdivino José de Oliveira, Espírito Santo – Benicio Suzana Costa, Goiás - Renata Lacerda Noleto, Maranhão – Marcellus Ribeiro Alves, Mato Grosso - Fábio Fernandes Pimenta, Mato Grosso do Sul - Flávio César Mendes de Oliveira, Minas Gerais - Luciana Mundim de Mattos Paixão, Pará - René de Oliveira e Sousa Júnior, Paraíba - Marialvo Laureano dos Santos Filho, Paraná - Norberto Anacleto Ortigara, Pernambuco - Flávio Martins Sodré da Mota, Rio de Janeiro - Guilherme Macedo Reis Mercês, Rio Grande do Norte, Rondônia - Luis Fernando Pereira da Silva, Roraima - José Roberto Ferreira de Souza, Santa Catarina - Cleverson Siewert, Sergipe - Sarah Tarsila Araujo Andreozzi.
 <<<DOC confaz/protocolo/protocolo-128-2009.md>>>
 ---
 documento: "PROTOCOLO ICMS 128/09"
@@ -5794,7 +5954,7 @@ numero: 128
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt128_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 128/09
@@ -5908,7 +6068,7 @@ numero: 128
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt128_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 128/10
@@ -6243,7 +6403,7 @@ numero: 128
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/protocolo-icms-128-13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 128/13
@@ -6291,6 +6451,40 @@ IV – a cláusula décima primeira:
 “Cláusula décima primeira Os Estados signatários adotarão o regime de substituição tributária também nas operações internas com as mercadorias de que trata este protocolo, observando-se os percentuais previstos na cláusula quarta.”.
 
 Cláusula segunda Este protocolo entrará em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/protocolo/protocolo-128-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 128/26"
+tipo: protocolo
+numero: 128
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-128-26
+extraido_em: "2026-11-24"
+---
+
+# PROTOCOLO ICMS 128/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 128, DE 23 DE NOVEMBRO DE 2026
+
+Publicado no DOU de 24.11.2026
+
+Dispõe sobre a exclusão do Estado do Espírito Santo do Protocolo ICMS nº 45, de 5 de dezembro de 1991, que dispõe sobre a substituição tributária nas operações com sorvete.
+
+Os Estados do Amapá, Ceará, Espírito Santo, Pará, Pernambuco e Rio Grande do Norte, neste ato representados por seus respectivos Secretários de Fazenda, Finanças ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, e no § 2º da cláusula segunda do Convênio ICMS nº 142, de 14 de dezembro de 2018, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira O Estado do Espírito Santo fica excluído das disposições do Protocolo ICMS nº 45, de 5 de dezembro de 1991, publicado no Diário Oficial da União de 11 de dezembro de 1991.
+
+Cláusula segunda O preâmbulo do Protocolo ICMS nº 45/91 passa a vigorar com a seguinte redação:
+
+“Os Estados do Amapá, Ceará, Pará, Pernambuco e Rio Grande do Norte, neste ato representados pelos seus respectivos Secretários de Fazenda, tendo em vista o disposto no parágrafo único do artigo 25 do Anexo Único ao Convênio ICM 66/88, de 14 de dezembro de 1988, conjugado com as disposições do artigo 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte”.
+
+Cláusula terceira Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de novembro de 2026.
+
+Amapá - Jesus de Nazaré Almeida Vidal, Ceará - Fabrízio Gomes Santos, Espírito Santo - Benicio Suzana Costa, Pará - René de Oliveira e Sousa Júnior, Pernambuco - Flávio Martins Sodré da Mota, Rio Grande do Norte - Álvaro Luiz Bezerra.
 <<<DOC confaz/protocolo/protocolo-129-2008.md>>>
 ---
 documento: "PROTOCOLO ICMS 129/08"
@@ -6299,7 +6493,7 @@ numero: 129
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt129_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 129/08
@@ -6327,7 +6521,7 @@ numero: 129
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt129_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 129/09
@@ -6450,7 +6644,7 @@ numero: 129
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt129_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 129/10
@@ -6787,7 +6981,7 @@ numero: 129
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt129_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 129/13
@@ -6875,7 +7069,7 @@ numero: 130
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt130_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 130/08
@@ -6903,7 +7097,7 @@ numero: 130
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt130_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 130/09
@@ -7090,7 +7284,7 @@ numero: 130
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt130_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 130/13
@@ -7118,7 +7312,7 @@ numero: 131
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt131_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 131/08
@@ -7146,7 +7340,7 @@ numero: 131
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt131_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 131/09
@@ -7273,7 +7467,7 @@ numero: 132
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt132_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 132/09
@@ -7436,7 +7630,7 @@ numero: 132
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt132_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 132/10
@@ -7604,7 +7798,7 @@ numero: 132
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt132_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 132/13
@@ -7713,7 +7907,7 @@ numero: 133
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt133_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 133/09
@@ -7894,7 +8088,7 @@ numero: 133
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt133_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 133/10
@@ -8002,7 +8196,7 @@ numero: 134
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt134_08
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 134/08
@@ -8030,7 +8224,7 @@ numero: 135
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt135_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 135/13
@@ -8172,7 +8366,7 @@ numero: 136
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt136_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 136/13
@@ -8498,7 +8692,7 @@ numero: 141
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt141_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 141/12
@@ -8528,7 +8722,7 @@ numero: 145
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt145_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 145/12
@@ -8556,7 +8750,7 @@ numero: 146
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt146_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 146/12
@@ -8586,7 +8780,7 @@ numero: 150
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt150_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 150/09
@@ -8616,7 +8810,7 @@ numero: 150
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt150_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 150/10
@@ -8798,7 +8992,7 @@ numero: 159
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt159_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 159/09
@@ -9083,7 +9277,7 @@ numero: 160
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt160_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 160/13
@@ -9121,7 +9315,7 @@ numero: 161
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt161_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 161/13
@@ -9159,7 +9353,7 @@ numero: 162
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt162_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 162/13
@@ -9211,7 +9405,7 @@ numero: 164
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt164_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 164/10
@@ -9491,7 +9685,7 @@ numero: 164
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt164_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 164/13
@@ -9521,7 +9715,7 @@ numero: 165
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt165_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 165/12
@@ -9549,7 +9743,7 @@ numero: 166
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt166_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 166/10
@@ -9581,7 +9775,7 @@ numero: 166
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt166_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 166/12
@@ -9609,7 +9803,7 @@ numero: 167
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt167_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 167/12
@@ -9637,7 +9831,7 @@ numero: 170
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt170_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 170/12
@@ -9677,7 +9871,7 @@ numero: 171
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt171_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 171/13
@@ -9983,7 +10177,7 @@ numero: 172
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt172_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 172/13
@@ -10091,7 +10285,7 @@ numero: 173
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt173_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 173/12
@@ -10127,7 +10321,7 @@ numero: 173
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt173_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 173/13
@@ -10227,7 +10421,7 @@ numero: 174
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt174_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 174/13
@@ -10363,7 +10557,7 @@ numero: 175
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt175_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 175/13
@@ -10642,7 +10836,7 @@ numero: 176
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt176_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 176/10
@@ -10804,7 +10998,7 @@ numero: 176
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt176_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 176/12
@@ -10834,7 +11028,7 @@ numero: 177
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt177_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 177/12
@@ -10862,7 +11056,7 @@ numero: 179
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt179_12
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 179/12
@@ -10890,7 +11084,7 @@ numero: 180
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt180_13
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 180/13
@@ -10920,7 +11114,7 @@ numero: 182
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt182_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 182/09
@@ -10948,7 +11142,7 @@ numero: 183
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt183_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 183/09
@@ -10982,7 +11176,7 @@ numero: 184
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt184_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 184/09
@@ -11132,7 +11326,7 @@ numero: 188
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt188_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 188/09
@@ -12063,7 +12257,7 @@ numero: 191
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt191_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 191/10
@@ -12109,7 +12303,7 @@ numero: 192
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt192_09
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 192/09
@@ -12619,7 +12813,7 @@ numero: 192
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt192_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 192/10
@@ -12653,7 +12847,7 @@ numero: 193
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt193_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 193/10
@@ -12693,7 +12887,7 @@ numero: 194
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt194_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 194/10
@@ -12751,7 +12945,7 @@ numero: 195
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt195_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 195/10
@@ -12791,7 +12985,7 @@ numero: 196
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt196_10
-extraido_em: "2026-11-19"
+extraido_em: "2026-11-24"
 ---
 
 # PROTOCOLO ICMS 196/10
@@ -12813,606 +13007,3 @@ Cláusula primeira O § 2º da cláusula segunda do Protocolo ICMS 42/09 , de 03
 “§ 2º O disposto no inciso I do caput desta cláusula somente se aplica nas operações internas praticadas pelos Estados do Acre, Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Roraima, Santa Catarina, Sergipe, Tocantins e pelo Distrito Federal, a partir de 1º de abril de 2011.”.
 
 Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 1º de dezembro de 2010.
-<<<DOC confaz/protocolo/protocolo-197-2010.md>>>
----
-documento: "PROTOCOLO ICMS 197/10"
-tipo: protocolo
-numero: 197
-ano: 2010
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt197_10
-extraido_em: "2026-11-19"
----
-
-# PROTOCOLO ICMS 197/10
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 197, DE 10 DE DEZEMBRO DE 2010
-
-· Publicado no DOU de 14.12.10, pelo Despacho 517/10 .
-
-· Manual de Instrução de preenchimento dos relatórios: Atos COTEPE/ICMS 45/10 , 20/13 .
-
-· Alterado pelo Prot. ICMS 82/13 .
-
-· Vide cláusula terceira do Prot. ICMS 82/13 .
-
-· Adesão do ES pelo Prot. ICMS 85/13 , efeitos a partir da data prevista em decreto do Poder Executivo.
-
-· Adesão do PI, a partir de 01.12.13, pelo Prot. ICMS 90/13 .
-
-· Revogado, a partir de 01.01.15, pelo Prot. ICMS 04/14 .
-
-Estabelece procedimentos nas operações interestaduais com Gás Liquefeito derivado de Gás Natural - GLGN.
-
-Os Estados de Acre, Alagoas, Amazonas, Amapá, Bahia, Ceará, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, Sergipe e Tocantins, neste ato representados pelos seus respectivos Secretários de Fazenda, tendo em vista o disposto no art. 199 da Lei 5.172, de 25 de outubro de 1966, Código Tributário Nacional:
-
-Considerando que o Gás Liquefeito derivado de Gás Natural - GLGN pode ser comercializado em conjunto com o Gás Liquefeito derivado de Petróleo, não havendo distinção entre um e o outro produto
-
-Considerando a necessidade de se estabelecer procedimentos para identificar o valor do ICMS devido à unidade federada de origem do GLGN, resolvem celebrar o seguinte:
-
-P R O T O C O L O
-
-Cláusula primeira Nas operações interestaduais com Gás Liquefeito derivado de Gás Natural - GLGN, tributado na forma estabelecida pelo Convênio ICMS 110/07 , deverão ser observados os procedimentos previstos neste Protocolo para a apuração do valor do ICMS devido à unidade federada de origem.
-
-> Nova redação dada ao caput da cláusula segunda pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-Cláusula segunda Os estabelecimentos industriais e importadores deverão identificar a quantidade de saída de Gás Liquefeito derivado de Gás Natural - GLGNn de origem nacional, Gás Liquefeito derivado de Gás Natural - GLGNi originado de importação e de Gás Liquefeito de Petróleo - GLP, por operação;
-
-> Redação original, efeitos até 31.12.12.
-
-~~Cláusula segunda Os estabelecimentos industriais e importadores deverão identificar a quantidade de saída de Gás Liquefeito derivado de Gás Natural - GLGN e de Gás Liquefeito de Petróleo - GLP, por operação.~~
-
-§ 1º Para efeito do disposto no “caput” desta cláusula a quantidade deverá ser identificada, calculando-se o percentual de cada produto no total produzido ou importado, tendo como referência a média ponderada dos três meses que antecedem o mês imediatamente anterior ao da realização das operações.
-
-> Nova redação dada ao § 2º da cláusula segunda pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-§ 2º No corpo da nota fiscal de saída deverá constar os percentuais de GLGNn de origem nacional e GLGNi originado de importação na quantidade total de saída, obtido de acordo com o disposto no parágrafo anterior;
-
-> Redação original, efeitos até 31.12.12.
-
-~~§ 2º No corpo da nota fiscal de saída deverá constar o percentual de GLGN na quantidade total de saída, obtido de acordo com o disposto no parágrafo anterior.~~
-
-§ 3º Na operação de importação, o estabelecimento importador, por ocasião do desembaraço aduaneiro, deverá, quando da emissão da nota fiscal de entrada, discriminar o produto, identificando se é derivado de gás natural ou do petróleo;
-
-> Nova redação dada ao § 4º da cláusula segunda pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-§ 4º Relativamente à quantidade proporcional de GLGNn de origem nacional e GLGNi originado de importação, o estabelecimento deverá destacar a base de cálculo e o ICMS devido sobre a operação própria, bem como o devido por substituição tributária, incidente na operação;".
-
-> Redação original, efeitos até 31.12.12.
-
-~~§ 4º Relativamente à quantidade proporcional de GLGN, o estabelecimento deverá destacar a base de cálculo e o ICMS devido sobre a operação própria, bem como o devido por substituição tributária, incidente na operação.~~
-
-Cláusula terceira O contribuinte substituído que realizar operações interestaduais com os produtos a que se refere este protocolo deverá calcular o percentual de cada produto no total das operações de entradas, tendo como referência a média ponderada dos três meses que antecedem o mês imediatamente anterior ao da realização das operações.
-
-> Nova redação dada à cláusula quarta pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-Cláusula quarta Para efeito do cálculo do imposto devido à unidade federada de destino, deverão ser utilizados os percentuais de GLGN de origem nacional e GLGN originado de importação apurado na forma da cláusula terceira;
-
-Parágrafo único. No campo "informações complementares" da nota fiscal de saída, deverão constar o percentual a que se refere o "caput", os valores da base de cálculo, do ICMS normal e do devido por substituição tributária, incidentes na operação relativamente à quantidade proporcional de GLGNn de origem nacional e GLGNi originado de importação.
-
-> Redação original, efeitos até 31.12.12.
-
-~~Cláusula quarta Para efeito do cálculo do imposto devido à unidade federada de destino, deverá ser utilizado o percentual de GLGN apurado na forma da cláusula terceira.~~
-
-~~Parágrafo único. No campo "informações complementares" da nota fiscal de saída, deverão constar o percentual a que se refere o “caput”, os valores da base de cálculo, do ICMS normal e do devido por substituição tributária, incidentes na operação relativamente à quantidade proporcional de GLGN.~~
-
-Cláusula quinta Ficam instituídos os relatórios conforme modelos constantes nos Anexos I a IV deste Protocolo, destinados a:
-
-> Nova redação dada aos incisos I a IV da cláusula quinta pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-I - Anexo I: informar a movimentação com GLP , GLGNn de origem nacional e GLGNi originado de importação, por distribuidora;
-
-II - Anexo II: informar as operações interestaduais com GLGNn de origem nacional e GLGNi originado de importação, realizadas por distribuidora;
-
-III - Anexo III: informar o resumo das operações interestaduais com GLGNn de origem nacional e GLGNi originado de importação, realizadas por distribuidora;
-
-IV - Anexo IV: demonstrar o recolhimento do ICMS, por unidade federada de destino, referente às operações com GLGNn de origem nacional e GLGNi originado de importação a ser apresentado pela refinaria de petróleo ou suas bases.
-
-> Redação original, efeitos até 31.12.12.
-
-~~I - Anexo I: informar a movimentação com GLP e GLGN por distribuidora;~~
-
-~~II - Anexo II: informar as operações interestaduais com GLGN, realizadas por distribuidora;~~
-
-~~III - Anexo III: informar o resumo das operações interestaduais com GLGN, realizadas por distribuidora;~~
-
-~~IV - Anexo IV: demonstrar o recolhimento do ICMS, por unidade federada de destino, referente às operações com GLGN a ser apresentado pela refinaria de petróleo ou suas bases.~~
-
-Parágrafo único. Ato COTEPE aprovará o manual de instrução contendo as orientações para o preenchimento dos anexos previstos no caput desta cláusula.
-
-> Nova redação dada ao caput da cláusula sexta pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-Cláusula sexta O contribuinte substituído que tiver recebido GLGNn de origem nacional e GLGNi originado de importação diretamente do sujeito passivo por substituição ou de outro contribuinte substituído, em relação à operação interestadual que realizar, deverá:
-
-> Redação original, efeitos até 31.12.12.
-
-~~Cláusula sexta O contribuinte substituído que tiver recebido GLGN diretamente do sujeito passivo por substituição ou de outro contribuinte substituído, em relação à operação interestadual que realizar, deverá:~~
-
-> Nova redação dada ao inciso I da cláusula sexta pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-I - elaborar relatório da movimentação de GLP , GLGNn de origem nacional e GLGNi originado de importação realizada no mês, em 2 (duas) vias, de acordo com o modelo constante no Anexo I;
-
-> Redação original, efeitos até 31.12.12.
-
-~~I - elaborar relatório da movimentação de GLP e GLGN realizada no mês, em 2 (duas) vias, de acordo com o modelo constante no Anexo I;~~
-
-II - elaborar relatório das operações realizadas no mês, em 3 (três) vias, por unidade federada de destino, de acordo com o modelo constante no Anexo II;
-
-III - elaborar relatório do resumo das operações realizadas no mês, em 4 (quatro) vias, por unidade federada de destino, de acordo com o modelo constante no Anexo III
-
-IV - protocolar os referidos relatórios na unidade federada de sua localização, até o quinto dia de cada mês, referentes ao mês anterior, oportunidade em que será retida uma das vias, sendo as demais devolvidas ao contribuinte;
-
-V - entregar, mediante protocolo de recebimento, até o sexto dia de cada mês, uma das vias protocoladas nos termos do inciso IV, à refinaria de petróleo ou suas bases, do relatório identificado como Anexo III;
-
-> Nova redação dada ao inciso VI da cláusula sexta pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-VI - remeter, até o sexto dia de cada mês, uma das vias protocoladas nos termos do inciso IV, à unidade federada de destino do GLGNn de origem nacional e GLGNi originado de importação, dos relatórios identificados como Anexos II e III, bem como cópia da via protocolada do relatório identificado como Anexo I.
-
-> Redação original, efeitos até 31.12.12.
-
-~~VI - remeter, até o sexto dia de cada mês, uma das vias protocoladas nos termos do inciso IV, à unidade federada de destino do GLP de gás natural, dos relatórios identificados como Anexos II e III, bem como cópia da via protocolada do relatório identificado como Anexo I.~~
-
-Parágrafo único. Se o valor do imposto devido à unidade federada de destino for diverso do valor do imposto disponível para repasse na unidade federada de origem, serão adotados os seguintes procedimentos:
-
-I - se superior, o remetente da mercadoria será responsável pelo recolhimento complementar, na forma e prazo que dispuser a legislação da unidade federada de destino;
-
-II - se inferior, o remetente da mercadoria poderá pleitear o ressarcimento da diferença nos termos previstos na legislação da unidade federada de origem.
-
-Cláusula sétima A refinaria de petróleo ou suas bases, de posse dos relatórios mencionados nas cláusulas anteriores, devidamente protocolados pela unidade federada de localização do emitente, deverá:
-
-> Nova redação dada ao inciso I da cláusula sétima pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-I - elaborar os relatórios demonstrativos dos recolhimentos do ICMS devido, relativos aos GLGNn de origem nacional e GLGNi originado de importação, no mês, em 2 (duas) vias, por unidade federada de destino, de acordo com o modelo constante no Anexo IV;"
-
-> Redação original, efeitos até 31.12.12.
-
-~~I - elaborar o relatório demonstrativo do recolhimento do ICMS devido, relativo ao GLGN, no mês, em 2 (duas) vias, por unidade federada de destino, de acordo com o modelo constante no Anexo IV;~~
-
-II - remeter uma via do relatório referido no inciso I à unidade federada de destino, até o décimo quinto dia de cada mês, referente ao mês anterior, mantendo a outra em seu poder para exibição ao fisco.
-
-Parágrafo único. O disposto nesta cláusula não dispensa o contribuinte da entrega da guia nacional de informação e apuração do ICMS substituição tributária - GIA - ST, prevista no Ajuste SINIEF 04/93, de 9 de dezembro de 1993.
-
-> Nova redação dada ao caput da cláusula oitava pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-Cláusula oitava O contribuinte responderá pelo recolhimento dos acréscimos legais previstos na legislação da unidade federada de destino do GLGNn de origem nacional e GLGNi originado de importação, nas hipóteses:
-
-> Redação original, efeitos até 31.12.12.
-
-~~Cláusula oitava O contribuinte responderá pelo recolhimento dos acréscimos legais previstos na legislação da unidade federada de destino do GLGN, nas hipóteses:~~
-
-I - de entrega das informações previstas neste Protocolo fora do prazo estabelecido;
-
-II - de omissão ou apresentação de informações falsas ou inexatas.
-
-Parágrafo único. Na hipótese do inciso II desta cláusula, a unidade federada destinatária poderá exigir diretamente do estabelecimento responsável o imposto devido na operação.
-
-Cláusula nona Relativamente ao prazo de entrega dos relatórios, se o dia fixado ocorrer em dia não útil, a entrega será efetuada no dia útil imediatamente anterior.
-
-Cláusula décima A refinaria de petróleo ou suas bases, após a elaboração do Anexo IV, deverá:
-
-> Nova redação dada aos incisos I e II da cláusula décima pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-I - apurar o valor do imposto a ser repassado às unidades federadas de destino do GLGNn de origem nacional e GLGNi originado de importação;
-
-II - efetuar o repasse do valor do imposto devido às unidades federadas de destino do GLGNn de origem nacional e GLGNi originado de importação, até o 10° (décimo) dia do mês subseqüente àquele em que tenham ocorrido as operações interestaduais.
-
-> Redação original, efeitos até 31.12.12.
-
-~~I - apurar o valor do imposto a ser repassado às unidades federadas de destino do GLGN;~~
-
-~~II - efetuar o repasse do valor do imposto devido às unidades federadas de destino do GLGN, até o 10° (décimo) dia do mês subseqüente àquele em que tenham ocorrido as operações interestaduais.~~
-
-§ 1º A refinaria de petróleo ou suas bases deduzirá, até o limite da importância a ser repassada, o valor do imposto cobrado em favor da unidade federada de origem da mercadoria, abrangendo os valores do imposto incidente sobre a operação própria e do imposto retido, do recolhimento seguinte que tiver que efetuar em favor dessa unidade federada.
-
-§ 2º Caso a unidade federada adote período de apuração diferente do mensal, ou prazo de recolhimento do imposto devido pela operação própria, anterior ao 10 ° (décimo) dia de cada mês, a dedução prevista no § 1º será efetuada nos termos definidos na legislação de cada unidade federada.
-
-§ 3 ° Se o imposto retido for insuficiente para comportar a dedução do valor a ser repassado à unidade federada de destino, poderá a referida dedução ser efetuada por outro estabelecimento do sujeito passivo por substituição indicado no “caput”, ainda que localizado em outra unidade da Federação.
-
-§ 4º Na hipótese de dilação, a qualquer título, do prazo de pagamento do ICMS pela unidade federada de origem, a parcela do imposto cabível a unidade federada de destino das mercadorias, deverá ser recolhida no prazo fixado neste Protocolo.
-
-Cláusula décima primeira Para efeito deste Protocolo:
-
-I - as distribuidoras mencionadas são aquelas como tais definidas e autorizadas pela ANP;
-
-II - equiparam-se às refinarias de petróleo ou suas bases, as unidades de processamento de gás natural - UPGN e as centrais de matéria-prima petroquímica - CPQ.
-
-> Nova redação dada à cláusula décima segunda pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-Cláusula décima segunda As bases de cálculo da substituição tributária do GLP, GLGNn e do GLGNi serão idênticas na mesma operação, observada a legislação interna de cada unidade federada.
-
-> Redação original, efeitos até 31.12.12.
-
-~~Cláusula décima segunda A base de cálculo e respectiva alíquota do GLP e do GLGN, serão idênticas na mesma operação.~~
-
-Cláusula décima terceira Aplica-se a este protocolo, no que couber, as regras previstas no Convênio ICMS 81/93 .
-
-Cláusula décima quarta Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de fevereiro de 2011, ficando revogado, a partir dessa data, o Protocolo ICMS 33/03 , de 12 de dezembro de 2003.
-
-> Nova redação dada ao Anexo I pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-| ANEXO I |
-| RELATÓRIO DA MOVIMENTAÇÃO DE GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADA POR DISTRIBUIDORA |
-| PERÍODO: | | FLS | |
-| DADOS DO EMITENTE DO RELATÓRIO |
-| CNPJ | | INSCRIÇÃO ESTADUAL |
-| RAZÃO SOCIAL | |
-| ENDEREÇO | | UF |
-| QUADRO 1 - APURAÇÃO DA MÉDIA PONDERADA DO VALOR DA BASE DE CÁLCULO |
-| HISTÓRICO | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg) | VALOR UNIT MÉDIO AQUISIÇÃO - BC ST | BASE DE CALCULO ST |
-| ESTOQUE INICIAL | | | |
-| (+) RECEBIMENTOS (ENTRADAS) | | | |
-| (=) TOTAL DISPONÍVEL PERÍODO | | | |
-| MÉDIA PONDERADA UNIT. DA BC-ST | | | |
-| (-) SAÍDAS | | | |
-| (-) PERDAS | | | |
-| (+) GANHOS | | | |
-| (=) ESTOQUE FINAL | | | |
-| QUADRO 2a - APURAÇÃO DO PERCENTUAL DE GLGNn NO TOTAL DAS ENTRADAS |
-| MÊS DE REFERENCIA | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg) | PROPORÇÃO DE GLGNn (%) | QUANTIDADE GLGNn (Kg) |
-| SEGUNDO MÊS IMEDIATAMENTE ANTERIOR... | | | |
-| TERCEIRO MÊS IMEDIATAMENTE ANTERIOR... | | | |
-| QUARTO MÊS IMEDIATAMENTE ANTERIOR... | | | |
-| TOTAL DAS ENTRADAS | | | |
-| MÉDIA TRIMESTRAL - PROP.DE GLGNn (%) | | | |
-
-| QUADRO 2b - APURAÇÃO DO PERCENTUAL DE GLGNi NO TOTAL DAS ENTRADAS |
-| MÊS DE REFERENCIA | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg) | PROPORÇÃO DE GLGNi (%) | QUANTIDADE GLGNi (Kg) |
-| SEGUNDO MÊS IMEDIATAMENTE ANTERIOR... | | | |
-| TERCEIRO MÊS IMEDIATAMENTE ANTERIOR... | | | |
-| QUARTO MÊS IMEDIATAMENTE ANTERIOR... | | | |
-| TOTAL DAS ENTRADAS | | | |
-| MÉDIA TRIMESTRAL - PROP.DE GLGNi (%) | | | |
-
-| ANEXO I | | |
-| RELATÓRIO DA MOVIMENTAÇÃO DE GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADA POR DISTRIBUIDORA | | |
-| PERÍODO: | | FLS | / | | |
-| DADOS DO EMITENTE | | |
-| CNPJ | | INSCRIÇÃO ESTADUAL | | | |
-| RAZÃO SOCIAL | | | |
-| ENDEREÇO | | UF | | |
-| QUADRO 3 - RELAÇÃO DOS RECEBIMENTOS NO PERÍODO (ENTRADAS) | | |
-| CNPJ | | INSCRIÇÃO ESTADUAL | INSCRIÇÃO ESTADUAL ST | | |
-| RAZÃO SOCIAL | | |
-| ENDEREÇO | | | |
-| NOTA FISCAL | CFOP | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg) | QUANTIDADE GLGNn (Kg) | QUANTIDADE GLGNi (Kg) | VALOR DA OP. PRÓPRIA | ALÍQ. (%) | ICMS (R$) | BASE DE CALCULO - ST (R$) | ALÍQ. (%) | ICMS ST (R$) | | |
-| NÚMERO | DATA | | |
-| TOTAL DO REMETENTE | | | | | - | | | | - | | |
-| TOTAL DO PERÍODO | | | | | - | | | - | | | |
-| QUADRO 4 - RELAÇÃO DAS REMESSAS REALIZADAS NO PERÍODO (SAÍDAS) | | |
-| OPERAÇÕES DESTINADAS | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg) | PROPORÇÃO DE GLGNn (%) | QUANTIDADE DE GLGNn (Kg) | PROPOR-ÇÃO DE GLGNi (%) | QUANTIDADE DE GLGNi (Kg) | | |
-| AO PRÓPRIO ESTADO | | | | | | | |
-| AO EXTERIOR | | | | | | | |
-| A UNIDADE FEDERADA 1 | | | | | | | |
-| A UNIDADE FEDERADA 2 | | | | | | | |
-| A UNIDADE FEDERADA 3 | | | | | | | |
-| TOTAL DO PERÍODO | | | | | | | |
-| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente. | IDENTIFICAÇÃO DO SIGNATÁRIO | VISTO DA FISCALIZAÇÃO | | |
-| NOME | | | | |
-| CPF-MF | | | |
-| LOCAL E DATA | | CÉDULA (RG) | | UF | | |
-| ASSINATURA | | CARGO | | | |
-| RESPONSAVEL | TELEFONES | | | |
-
-> Nova redação dada ao Anexo II pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-| ANEXO II - DO PROTOCOLO ICMS 197/10 | |
-| RELATÓRIO DAS OPERAÇÕES INTERESTADUAIS COM GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADAS POR DISTRIBUIDORA | |
-| PERÍODO: | | UF DESTINATÁRIA DO PRODUTO: | FLS: _______/_______ | |
-| 1. DADOS DO EMITENTE DO RELATÓRIO | |
-| CNPJ: | INSCRIÇÃO ESTADUAL : | INSCRIÇÃO ESTADUAL - ST: | |
-| RAZÃO SOCIAL: | |
-| ENDEREÇO: | UF: | | |
-| 2. RELAÇÃO DAS OPERAÇÕES REALIZADAS NO PERÍODO (EXCETO PARA NÃO CONTRIBUINTES) | |
-| CNPJ: | | INSCRIÇÃO ESTADUAL: | | |
-| RAZÃO SOCIAL: | |
-| ENDEREÇO: | UF: | | |
-| NOTA FISCAL | CFOP | FRETE | DEST | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg)) | PROPORÇÃO DE GLGNn (%) | QTDE DE GLGNn (KG) | PROPORÇÃO DE GLGNi (%) | QTDE DE GLGNi (KG) | VALOR OPERAÇÃO PRÓPRIA | ALÍQ. INTEREST | BCST DESTINO (R$) | ALÍQ. DESTINO | ICMS DEVIDO | |
-| NÚMERO | DATA | PRÓPRIO NA ORIGEM | ICMS ST DO DESTINO | |
-| TOTAL DO DESTINATÁRIO | | | | | | | | | | | | |
-| CNPJ: | | INSCRIÇÃO ESTADUAL: | | |
-| RAZÃO SOCIAL: | |
-| ENDEREÇO: | UF: | | |
-| NOTA FISCAL | CFOP | FRETE | DEST | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg)) | PROPOR-ÇÃO DE GLGNn (%) | QTDE DE GLGNn (KG) | PROPOR-ÇÃO DE GLGNi (%) | QTDE DE GLGNi (KG) | VALOR OPERAÇÃO PRÓPRIA | ALÍQ. INTEREST | BCST DESTINO (R$) | ALÍQ. DESTINO | ICMS DEVIDO | |
-| NÚMERO | DATA | NÚMERO | ICMS ST DO DESTINO | |
-| TOTAL DO DESTINATÁRIO | | | | | | | | | | | | |
-| TOTAL DAS OPERAÇÕES REALIZADAS NO PERÍODO | | | | | | | | | | |
-| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente. | IDENTIFICAÇÃO DO SIGNATÁRIO | VISTO DA FISCALIZAÇÃO | |
-| NOME: | | |
-
-> Nova redação dada ao Anexo III pelo Prot. ICMS 82/13, efeitos a partir de 01.01.13.
-
-| ANEXO III - DO PROTOCOLO ICMS 197/10 RESUMO DAS OPERAÇÕES INTERESTADUAIS COM GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADAS POR DISTRIBUIDORA |
-| PERÍODO: | UF DESTINATÁRIA DO PRODUTO: | FLS. / |
-| 1. DADOS DO EMITENTE DO RELATÓRIO |
-| CNPJ: | INSCRIÇÃO ESTADUAL: |
-| RAZÃO SOCIAL: |
-| ENDEREÇO: | UF: |
-| 2. DADOS DO DESTINATÁRIO DO RELATÓRIO |
-| CNPJ: | INSCRIÇÃO ESTADUAL: |
-| RAZÃO SOCIAL: |
-| ENDEREÇO: | UF: |
-| 3. APURAÇÃO DO IMPOSTO DAS OPERAÇÕES REALIZADAS NO PERÍODO |
-| CNPJ | QUANTIDADE DE GLP + GLGNn + GLGNi (Kg) | QTDE DE GLGNn (KG) | QTDE DE GLGNi(KG) | VALOR OPERAÇÃO PRÓPRIA(n) | VALOR OPERAÇÃO PRÓPRIA(i) | ALÍQUOTA INTE(n) | ALÍQUOTA INTE(i) | BCST DESTINO (R$) | ALÍQ. DESTINO | ICMS DEVIDO |
-| PRÓPRIO NA ORIGEM | ICMS DO DESTINO |
-| TOTAL DO PERÍODO | | | | | | | | | | | |
-| 4. RESULTADO DA APURAÇÃO |
-| 4.1 CARGA TRIBUTÁRIA TOTAL COBRADA NA ENTRADA DO PRODUTO | |
-| 4.2 IMPOSTO NORMAL DEVIDO EM FAVOR DA UNIDADE FEDERADA DE ORIGEM | |
-| 4.3 PARCELA DO IMPOSTO DISPONÍVEL PARA REPASSE (4.1 - 4.2) | |
-| 4.4 ICMS DEVIDO A UNIDADE FEDERADA DE DESTINO | |
-| 4.5 IMPOSTO A SER REPASSADO PARA A UNIDADE FEDERADA DE DESTINO | |
-| 4.6 IMPOSTO A SER RESSARCIDO (4.3 - 4.4) | |
-| 4.7 VALOR A SER COMPLEMENTADO (4.4 - 4.5) | |
-| 4.8 COMPLEMENTO RECOLHIDO ATRAVÉS DE GNRE A FAVOR DA UF DE DESTINO | |
-| 4.9 VALOR A SER COMPLEMENTADO (4.7 - 4.8) | |
-| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente. | IDENTIFICAÇÃO DO SIGNATÁRIO |
-| NOME: |
-| CPF-MF: |
-| LOCAL E DATA: | CÉDULA DE IDENTIDADE: | UF: |
-| ASSINATURA DO RESPONSÁVEL | CARGO: |
-| TELEFONES: |
-| VISTO DA FISCALIZAÇÃO | |
-
-> Redação original dos Anexos I, II e III, efeitos até 31.12.12.
-
-~~| ANEXO I |~~
-~~| RELATÓRIO DA MOVIMENTAÇÃO DE GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADA POR DISTRIBUIDORA |~~
-~~| PERÍODO: | | FLS | |~~
-~~| DADOS DO EMITENTE DO RELATÓRIO |~~
-~~| CNPJ | | INSCRIÇÃO ESTADUAL |~~
-~~| RAZÃO SOCIAL | |~~
-~~| ENDEREÇO | | UF |~~
-~~| QUADRO 1 - APURAÇÃO DA MÉDIA PONDERADA DO VALOR DA BASE DE CÁLCULO |~~
-~~| HISTÓRICO | QUANTIDADE DE GLP + GLGN (Kg) | VALOR UNIT MÉDIO AQUISIÇÃO - BC ST | BASE DE CALCULO ST |~~
-~~| ESTOQUE INICIAL | | | |~~
-~~| (+) RECEBIMENTOS (ENTRADAS) | | | |~~
-~~| (=) TOTAL DISPONÍVEL PERÍODO | | | |~~
-~~| MÉDIA PONDERADA UNIT. DA BC-ST | | | |~~
-~~| (-) SAÍDAS | | | |~~
-~~| (-) PERDAS | | | |~~
-~~| (+) GANHOS | | | |~~
-~~| (=) ESTOQUE FINAL | | | |~~
-~~| QUADRO 2 - APURAÇÃO DO PERCENTUAL DE GLGN NO TOTAL DAS ENTRADAS |~~
-~~| MÊS DE REFERENCIA | QUANTIDADE GLP+ GLGN (Kg) | PROPORÇÃO DE GLGN (%) | QUANTIDADE GLGN (Kg) |~~
-~~| SEGUNDO MÊS IMEDIATAMENTE ANTERIOR... | | | |~~
-~~| TERCEIRO MÊS IMEDIATAMENTE ANTERIOR... | | | |~~
-~~| QUARTO MÊS IMEDIATAMENTE ANTERIOR... | | | |~~
-~~| TOTAL DAS ENTRADAS | | | |~~
-~~| MÉDIA TRIMESTRAL - PROP.DE GLGN (%) | | | |~~
-
-~~| ANEXO I |~~
-~~| RELATÓRIO DA MOVIMENTAÇÃO DE GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADA POR DISTRIBUIDORA |~~
-~~| PERÍODO: | | FLS | / |~~
-~~| DADOS DO EMITENTE |~~
-~~| CNPJ | | INSCRIÇÃO ESTADUAL | |~~
-~~| RAZÃO SOCIAL | |~~
-~~| ENDEREÇO | | UF |~~
-~~| QUADRO 3 - RELAÇÃO DOS RECEBIMENTOS NO PERÍODO (ENTRADAS) |~~
-~~| CNPJ | | INSCRIÇÃO ESTADUAL | INSCRIÇÃO ESTADUAL ST |~~
-~~| RAZÃO SOCIAL |~~
-~~| ENDEREÇO | |~~
-~~| NOTA FISCAL | CFOP | QUANTIDADE GLP+ GLGN (Kg) | PROPOR-ÇÃO DE GLGN (%) | QUANTIDADE GLGN (Kg) | VALOR DA OP. PRÓRPIA | ALÍQ. (%) | ICMS (R$) | BASE DE CALCULO - ST (R$) | ALÍQ. (%) | ICMS ST (R$) |~~
-~~| NÚMERO | DATA |~~
-~~| TOTAL DO REMETENTE | | | | | - | | | | - |~~
-~~| TOTAL DO PERÍODO | | | | | - | | | - | |~~
-~~| QUADRO 4 - RELAÇÃO DAS REMESSAS REALIZADAS NO PERÍODO (SAÍDAS) |~~
-~~| OPERAÇÕES DESTINADAS | QUANTIDADE DE GLP + GLGN (Kg) | PROPOR-ÇÃO DE GLGN (%) | QUANTIDADE DE GLGN (Kg) |~~
-~~| AO PRÓPRIO ESTADO | | | |~~
-~~| AO EXTERIOR | | | |~~
-~~| A UNIDADE FEDERADA 1 | | | |~~
-~~| A UNIDADE FEDERADA 2 | | | |~~
-~~| A UNIDADE FEDERADA 3 | | | |~~
-~~| TOTAL DO PERÍODO | | | |~~
-~~| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente. | IDENTIFICAÇÃO DO SIGNATÁRIO | VISTO DA FISCALIZAÇÃO |~~
-~~| NOME | | |~~
-~~| CPF-MF | |~~
-~~| LOCAL E DATA | | CÉDULA (RG) | | UF |~~
-~~| ASSINATURA | | CARGO | |~~
-~~| RESPONSAVEL | TELEFONES | |~~
-
-~~| ANEXO II - DO PROTOCOLO ICMS 197/10 | |~~
-~~| RELATÓRIO DAS OPERAÇÕES INTERESTADUAIS COM GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADAS POR DISTRIBUIDORA | |~~
-~~| PERÍODO: | | UF DESTINATÁRIA DO PRODUTO: | FLS: _______/_______ | |~~
-~~| 1. DADOS DO EMITENTE DO RELATÓRIO | |~~
-~~| CNPJ: | INSCRIÇÃO ESTADUAL : | INSCRIÇÃO ESTADUAL - ST: | |~~
-~~| RAZÃO SOCIAL: | |~~
-~~| ENDEREÇO: | UF: | | |~~
-~~| 2. RELAÇÃO DAS OPERAÇÕES REALIZADAS NO PERÍODO (EXCETO PARA NÃO CONTRIBUINTES) | |~~
-~~| CNPJ: | | INSCRIÇÃO ESTADUAL: | | |~~
-~~| RAZÃO SOCIAL: | |~~
-~~| ENDEREÇO: | UF: | | |~~
-~~| NOTA FISCAL | CFOP | FRETE | DESTINAÇÃO | QTDE DE GLP + GLGN (KG) | PROPOR-ÇÃO DE GLGN (%) | QTDE DE GLGN (KG) | VALOR OPERAÇÃO PRÓPRIA | ALÍQ. INTEREST | BCST DESTINO (R$) | ALÍQ. DESTINO | ICMS DEVIDO | |~~
-~~| NÚMERO | DATA | PRÓPRIO NA ORIGEM | ICMS ST DO DESTINO | |~~
-~~| TOTAL DO DESTINATÁRIO | | | | | | | | | | |~~
-~~| CNPJ: | | INSCRIÇÃO ESTADUAL: | | |~~
-~~| RAZÃO SOCIAL: | |~~
-~~| ENDEREÇO: | UF: | | |~~
-~~| NOTA FISCAL | CFOP | FRETE | DESTINAÇÃO | QTDE DE GLP + GLGN (KG) | PROPOR-ÇÃO DE GLGN (%) | QTDE DE GLGN (KG) | VALOR OPERAÇÃO PRÓPRIA | ALÍQ. INTEREST | BCST DESTINO (R$) | ALÍQ. DESTINO | ICMS DEVIDO | |~~
-~~| NÚMERO | DATA | PRÓPRIO NA ORIGEM | ICMS ST DO DESTINO | |~~
-~~| TOTAL DO DESTINATÁRIO | | | | | | | | | | |~~
-~~| TOTAL DAS OPERAÇÕES REALIZADAS NO PERÍODO | | | | | | | | | | |~~
-~~| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente. | IDENTIFICAÇÃO DO SIGNATÁRIO | VISTO DA FISCALIZAÇÃO | |~~
-~~| NOME: | | |~~
-
-~~| ANEXO III - DO PROTOCOLO ICMS 197/10 |~~
-~~| RESUMO DAS OPERAÇÕES INTERESTADUAIS COM GÁS LIQUEFEITO DERIVADO DE GÁS NATURAL REALIZADAS POR DISTRIBUIDORA |~~
-~~| PERÍODO: | UF DESTINATÁRIA DO PRODUTO: | FLS. / |~~
-~~| 1. DADOS DO EMITENTE DO RELATÓRIO |~~
-~~| CNPJ: | INSCRIÇÃO ESTADUAL: |~~
-~~| RAZÃO SOCIAL: |~~
-~~| ENDEREÇO: | UF: |~~
-~~| 2. DADOS DO DESTINATÁRIO DO RELATÓRIO |~~
-~~| CNPJ: | INSCRIÇÃO ESTADUAL: |~~
-~~| RAZÃO SOCIAL: |~~
-~~| ENDEREÇO: | UF: |~~
-~~| 3. APURAÇÃO DO IMPOSTO DAS OPERAÇÕES REALIZADAS NO PERÍODO |~~
-~~| CNPJ | QTDE DE GLP + GLGN (KG) | QTDE DE GLGN (KG) | VALOR OPERAÇÃO PRÓPRIA | ALÍQUOTA INTEREST | BCST DESTINO (R$) | ALÍQ. DESTINO | ICMS DEVIDO |~~
-~~| PRÓPRIO NA ORIGEM | ICMS DO DESTINO |~~
-~~| TOTAL DO PERÍODO | | | | | | | | |~~
-~~| 4. RESULTADO DA APURAÇÃO |~~
-~~| 4.1 CARGA TRIBUTÁRIA TOTAL COBRADA NA ENTRADA DO PRODUTO | |~~
-~~| 4.2 IMPOSTO NORMAL DEVIDO EM FAVOR DA UNIDADE FEDERADA DE ORIGEM | |~~
-~~| 4.3 PARCELA DO IMPOSTO DISPONÍVEL PARA REPASSE (4.1 - 4.2) | |~~
-~~| 4.4 ICMS DEVIDO A UNIDADE FEDERADA DE DESTINO | |~~
-~~| 4.5 IMPOSTO A SER REPASSADO PARA A UNIDADE FEDERADA DE DESTINO | |~~
-~~| 4.6 IMPOSTO A SER RESSARCIDO (4.3 - 4.4) | |~~
-~~| 4.7 VALOR A SER COMPLEMENTADO (4.4 - 4.5) | |~~
-~~| 4.8 COMPLEMENTO RECOLHIDO ATRAVÉS DE GNRE A FAVOR DA UF DE DESTINO | |~~
-~~| 4.9 VALOR A SER COMPLEMENTADO (4.7 - 4.8) | |~~
-~~| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente. | IDENTIFICAÇÃO DO SIGNATÁRIO |~~
-~~| NOME: |~~
-~~| CPF-MF: |~~
-~~| LOCAL E DATA: | CÉDULA DE IDENTIDADE: | UF: |~~
-~~| ASSINATURA DO RESPONSÁVEL | CARGO: |~~
-~~| TELEFONES: |~~
-~~| VISTO DA FISCALIZAÇÃO | |~~
-
-| ANEXO IV |
-| DEMOSTRATIVO DO RECOLHIMENTO DE ICMS INCIDENTE SOBRE O GLGN |
-| PERÍODO: | UF DESTINATÁRIA DO RELATÓRIO: | FLS. / |
-| DADOS DO EMITENTE DO RELATÓRIO |
-| | INSCRIÇÃO ESTADUAL: |
-| RAZÃO SOCIAL: |
-| ENDEREÇO: | UF: |
-| QUADRO 1 - OPERAÇÕES REALIZADAS PELO EMITENTE DO RELATÓRIO |
-| QUANTIDADE | VL. DA OPERAÇÃO | ICMS PRÓPRIO | BASE DE CÁLCULO DA ST | ICMS - ST | TOTAL DO ICMS |
-| TOTAL | | | | | |
-| QUADRO 2 - REPASSE POR OPERAÇÕES INTERESTADUAIS REALIZADAS POR DISTRIBUIDORAS |
-| UNIDADE FEDERADA DE ORIGEM: |
-| CNPJ | RAZÃO SOCIAL | ICMS A REPASSAR |
-| TOTAL | |
-| QUADRO 3 - DEDUÇÃO POR OPERAÇÕES INTERESTADUAIS REALIZADAS POR DISTRIBUIDORAS |
-| UNIDADE FEDERADA DE ORIGEM: |
-| CNPJ | RAZÃO SOCIAL | ICMS A DEDUZIR |
-| TOTAL | |
-| QUADRO 4 - DEDUÇÃO POR RESSARCIMENTO EFETUADO A DISTRIBUIDORA |
-| CNPJ | RAZÃO SOCIAL | ICMS RESSARCIDO |
-| TOTAL | |
-| QUADRO 5 - DEDUÇÃO TRANFERIDA DE OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO POR SUBSTITUIÇÃO (§ 3º da Cláusula décima) |
-| UF | CNPJ | INSCRIÇÃO ESTADUAL | VALOR |
-| TOTAL | |
-| QUADRO 6 - DEDUÇÃO TRANFERIDA PARA OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO POR SUBSTITUIÇÃO (§ 3º da Cláusula décima) |
-| UF | CNPJ | INSCRIÇÃO ESTADUAL | VALOR |
-| TOTAL | |
-
-| ANEXO IV |
-| DEMOSTRATIVO DO RECOLHIMENTO DE ICMS INCIDENTE SOBRE O GLGN |
-| PERÍODO: | UF DESTINATÁRIA DO RELATÓRIO: | FLS. / |
-| DADOS DO EMITENTE DO RELATÓRIO |
-| CNPJ: | INSCRIÇÃO ESTADUAL: |
-| RAZÃO SOCIAL: |
-| ENDEREÇO: | UF: |
-| QUADRO 7 - APURAÇÃO DO ICMS DEVIDO |
-| 7.1 - VALOR DO ICMS DEVIDO PELO EMITENTE | R$ |
-| 7.1.1 - ICMS SOBRE OPERAÇÕES PRÓPRIAS (TOTAL QUADRO 1) | |
-| 7.1.2 - ICMS ST (TOTAL QUADRO 1) | |
-| 7.1.3 - SUB-TOTAL (5.1.1 + 5.1.2) | |
-| 7.2 - REPASSE POR OPERAÇÕES REALIZADAS POR DISTRIBUIDORA (TOTAL QUADRO 2) | |
-| 7.3 - DEDUÇÃO POR OPERAÇÕES REALIZADAS POR DISTRIBUIDORA (TOTAL QUADRO 3) | |
-| 7.4 - DEDUÇÃO POR RESSARCIMENTO EFETUADO A DISTRIBUIDORA (TOTAL QUADRO 4) | |
-| 7.5 - ICMS DEVIDO (7.1.3 + 7.2 - 7.3 - 7.4) | |
-| 7.5.1 DEDUÇÃO TRANSFERIDA DE OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO (TOTAL QUADRO 5) | |
-| 7.5.2 DEDUÇÃO TRANSFERIDA PARA OUTRO ESTABELECIMENTO DO SUJEITO PASSIVO (TOTAL QUADRO 6) | |
-| 7.5.3 - ICMS A RECOLHER (7.5 - 7.5.1 ) ou (7.5 + 7.5.2) | |
-| Declaro, na forma e sob as penas da lei, que as informações contidas neste relatório são a expressão da verdade e que as mesmas foram extraídas dos livros e documentos fiscais do contribuinte emitente | IDENTIFICAÇÃO DO SIGNATÁRIO | VISTO DA FISCALIZAÇÃO |
-| NOME: | |
-| CPF-MF: | | |
-| CÉLULA-RG: | | UF: |
-| LOCAL E DATA: | | CARGO: | |
-| ASSINATURA | | TELEFONE: | |
-<<<DOC confaz/protocolo/protocolo-199-2010.md>>>
----
-documento: "PROTOCOLO ICMS 199/10"
-tipo: protocolo
-numero: 199
-ano: 2010
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt199_10
-extraido_em: "2026-11-19"
----
-
-# PROTOCOLO ICMS 199/10
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 199, DE 10 DE DEZEMBRO DE 2010
-
-· Publicado no DOU de 14.12.10, pelo Despacho 517/10 .
-
-Altera o Protocolo ICMS 41/06 que dispõe sobre a análise de equipamento Emissor de Cupom Fiscal (ECF) e sobre a apuração de irregularidade no funcionamento de ECF.
-
-Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e Tocantins e o Distrito Federal , neste ato representados pelos seus respectivos Secretários de Estado da Fazenda, e de Receita e Controle, reunidos em Vitória, ES, no dia 10 de dezembro de 2010, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1966, considerando ainda o disposto no Convênio ICMS 137/06, de 15 de dezembro de 2006, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira O Anexo XII do Protocolo ICMS 41/06 , de 15 de dezembro de 2006, passa a vigorar com a seguinte redação:
-
-ANEXO XII
-
-INDICAÇÃO DO COORDENADOR GERAL E DO COORDENADOR GERAL ADJUNTO
-
-COORDENAÇÃO GERAL: Felipe Letsch - (SEFAZ/SC)
-
-COORDENAÇÃO GERAL ADJUNTA: Inácio José Oliveira Sousa – (SET-RN).
-
-Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 01 de janeiro de 2011.
-<<<DOC confaz/protocolo/protocolo-200-2009.md>>>
----
-documento: "PROTOCOLO ICMS 200/09"
-tipo: protocolo
-numero: 200
-ano: 2009
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt200_09
-extraido_em: "2026-11-19"
----
-
-# PROTOCOLO ICMS 200/09
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 200, DE 11 DE DEZEMBRO DE 2009
-
-· Publicado no DOU de 21.12.09, pelo Despacho 663/09 .
-
-· Ver Despacho 116/10 , quanto à aplicação no Estado do ES.
-
-Dispõe sobe a adesão do Estado do Espírito Santo às disposições do Protocolo ICMS 14/06, que dispõe sobre a Substituição Tributária nas operações com Bebidas Quentes.
-
-Os Estados de Alagoas, Bahia, Ceará, Espírito Santo , Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Sergipe e Tocantins, neste ato representados pelos respectivos Secretários de Estado da Fazenda, Finanças ou Tributação, considerando o disposto nos Artigos 102 e 199 do Código Tributário Nacional, Lei nº 5.172 de 25 de outubro de 1966 e no Artigo 9º da Lei Complementar nº 87/96 de 13 de setembro de 1996 ; resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula Primeira Ficam estendidas ao Estado do Espírito Santo as disposições do Protocolo ICMS 14/2006 , de 07 de julho de 2006.
-
-Cláusula Segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
-<<<DOC confaz/protocolo/protocolo-205-2010.md>>>
----
-documento: "PROTOCOLO ICMS 205/10"
-tipo: protocolo
-numero: 205
-ano: 2010
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt205_10
-extraido_em: "2026-11-19"
----
-
-# PROTOCOLO ICMS 205/10
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 205 , DE 17 DE DEZEMBRO DE 2010
-
-· Publicado no DOU de 20.12.10, pelo Despacho 523/10 .
-
-Dispõe sobre a adesão de Santa Catarina ao Protocolo ICMS 97/10, que dispõe sobre a substituição tributária nas operações interestaduais com autopeças.
-
-Os Estados do Acre, Alagoas, Amapá, Bahia, Maranhão, Mato Grosso, Paraíba, Paraná, Pernambuco, Piauí, Rio Grande do Norte, Roraima, Santa Catarina, Sergipe e Tocantins, neste ato representados pelos Secretários de Fazenda, Finanças ou Tributação e Gerente de Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no art. 9 ° da Lei Complementar n ° 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira Fica o Estado de Santa Catarina incluído nas disposições do Protocolo ICMS 97/10 , de 9 de julho de 2010.
-
-Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de março de 2011.

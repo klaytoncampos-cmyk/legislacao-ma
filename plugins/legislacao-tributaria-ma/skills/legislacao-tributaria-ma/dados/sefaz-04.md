@@ -6,11 +6,11 @@ orgao: SEFAZ-MA
 categoria_id: 342
 arquivo_id: 14436
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2e774d84-6990-4fd3-bdfb-863829fd3c08
-atualizado_na_fonte: "2026-10-22 08:59:10"
-extraido_em: "2026-10-24"
-paginas: 254
-percentual_tachado: 28.8
-paginas_escaneadas: [154]
+atualizado_na_fonte: "2026-11-20 09:47:49"
+extraido_em: "2026-11-24"
+paginas: 252
+percentual_tachado: 28.9
+paginas_escaneadas: [153]
 ---
 
 # LEI Nº 7.799, DE 19 DE DEZEMBRO DE 2002
@@ -28,9 +28,8 @@ Dispõe sobre o Sistema Tributário do Estado do Maranhão.
 
 
 ALTERAÇÕES:
-Lei nº 7.907/03, Lei nº 7.918/03, Lei nº 8.088/04, Lei nº 8.107/04, Lei nº 8.147/04, Lei nº 8.276/05, Lei nº 8.290/05, Lei nº 8.314/05, Lei nº 8.413/06, Lei nº 8.438/06, Lei nº 8.439/06, Lei nº 8.511/06, Lei nº 8.512/06, Lei nº 8.513/06, Lei nº 8.760/08, Lei nº 8.871/08, Lei nº 8.878/08, Lei nº 8.908/08, Lei nº 9.127/10, Lei nº 9.379/11, Lei nº 9.562/12, Lei nº 10.201/15, Lei nº 10.250/15, Lei nº 10.283/15, Lei nº 10.308/15, Lei nº 10.318/15, Lei nº 10.326/15, Lei nº 10.329/15, Lei nº 10.356/15; Lei nº 10.388/15; Lei 10.390/15, Lei nº 10.488/16; Lei 10.522/16;
-Lei nº 10.542/16, Lei nº 10.573/17; 10.633/17;10.956/18; 11.011/19; Lei 11.184/19; 11.222/20;
-Lei 11.237/20; Lei 11.251/20; Lei 11.387/20, Lei 11.764/22, 11.867/22; 12.120/23, 12.426/24; 12.611/25; 12.577/25; 12.768/26, 12.863/26.
+Lei nº 7.907/03, Lei nº 7.918/03, Lei nº 8.088/04, Lei nº 8.107/04, Lei nº 8.147/04, Lei nº 8.276/05, Lei nº 8.290/05, Lei nº 8.314/05, Lei nº 8.413/06, Lei nº 8.438/06, Lei nº 8.439/06, Lei nº 8.511/06, Lei nº 8.512/06, Lei nº 8.513/06, Lei nº 8.760/08, Lei nº 8.871/08, Lei nº 8.878/08, Lei nº 8.908/08, Lei nº 9.127/10, Lei nº 9.379/11, Lei nº 9.562/12, Lei nº 10.201/15, Lei nº 10.250/15, Lei nº 10.283/15, Lei nº 10.308/15, Lei nº 10.318/15, Lei nº 10.326/15, Lei nº 10.329/15, Lei nº 10.356/15;
+Lei nº 10.388/15; Lei 10.390/15, Lei nº 10.488/16; Lei 10.522/16; Lei nº 10.542/16, Lei nº 10.573/17; 10.633/17;10.956/18; 11.011/19; Lei 11.184/19; 11.222/20; Lei 11.237/20; Lei 11.251/20; Lei 11.387/20, Lei 11.764/22, 11.867/22; 12.120/23, 12.426/24; 12.611/25; 12.577/25; 12.768/26, 12.863/26.
 Medida Provisória nº 069/09; 091/11; 115/11; 216/16; 304/19; 309/20; 332/20; 342/21; 358/21; 359/21; 446/24;475/25; 561/26
 
 O GOVERNADOR DO ESTADO DO MARANHÃO,
@@ -110,9 +109,9 @@ V - a entrada no estabelecimento de contribuinte, de mercadoria ou bem oriundo d
 
 VI – operações e prestações iniciadas em outra unidade da Federação que destinem bens e serviços a consumidor final não contribuinte do imposto, localizado neste Estado, inclusive quando realizadas diretamente no estabelecimento comercial do remetente.
 
-<!-- p. 4 -->
 (AC – Lei nº 10.326/15)
 
+<!-- p. 4 -->
 § 2º A caracterização do fato gerador independe da natureza jurídica da operação que o constitua.
 
 Art. 6º Para os efeitos desta Lei considera-se:
@@ -340,11 +339,9 @@ I - no momento da saída da mercadoria do armazém geral ou do depósito fechado
 
 II - no momento de transmissão da propriedade da mercadoria depositada em armazém geral ou em depósito fechado.
 
-§ 6º- Na hipótese de entrega de mercadoria ou bem importados do exterior antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a
+§ 6º- Na hipótese de entrega de mercadoria ou bem importados do exterior antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável, salvo disposição em contrário, exigir a comprovação do pagamento do imposto.
 
 <!-- p. 12 -->
-autoridade responsável, salvo disposição em contrário, exigir a comprovação do pagamento do imposto.
-
 (Incluído pela LC nº 114, de 16.12.2002)
 (AC Lei nº 8.107/04)
 
@@ -372,9 +369,9 @@ III - nas operações de saídas interestaduais com gado em pé, couros e peles 
 
 § 10. O Regime de Antecipação previsto nos parágrafos anteriores não se aplica nas operações de venda a varejo ao consumidor final, realizadas por estabelecimentos obrigados à escrituração fiscal.
 
-<!-- p. 13 -->
 (AC pela Lei º 11.387/20, com efeitos a partir de 21.03.21)
 
+<!-- p. 13 -->
 Art. 12-A. Presume-se a ocorrência de fato gerador do ICMS, por omissão de receita, sempre que ação fiscal indicar:
 
 (AC – Lei nº 10.390/2015)
@@ -439,9 +436,9 @@ a) o valor da mercadoria ou bem constante dos documentos de importação, observ
 
 b) imposto de importação;
 
-<!-- p. 15 -->
 c) imposto sobre produtos industrializados;
 
+<!-- p. 15 -->
 d) imposto sobre operações de câmbio;
 
 e) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras.
@@ -474,9 +471,9 @@ XI ~~- na hipótese do inciso XVI do art. 12, o valor da operação sobre o qual
 
 ~~( NR Lei nº 11.387/20, com efeitos a partir de 21.03.21)~~
 
-<!-- p. 16 -->
 ~~XI – na hipótese do inciso XVI do art. 12, o valor da operação sobre o qual foi cobrado no Estado de origem;~~
 
+<!-- p. 16 -->
 ~~(NR – MP 342/21 – Lei 11.427/21)~~
 (Revogado – Lei 11.867/22) XII - o valor do custo das mercadorias que compõem o estoque final, acrescido de 20% (vinte por cento), na hipótese a que se refere o inciso II do art. 6º;
 
@@ -506,10 +503,11 @@ XVIII - nas operações realizadas no território maranhense, sem destinatário 
 
 ~~(NR - Lei nº 8.107/04)~~
 
-<!-- p. 17 -->
 § 1º Integra a base de cálculo do imposto, inclusive nas hipóteses dos incisos V, IX e XVI do caput deste artigo:
 
 (NR – Lei 11.867/22, com efeitos a partir de 01.04.23)
+
+<!-- p. 17 -->
 I - o montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle;
 
 II - o valor correspondente a:
@@ -535,9 +533,9 @@ II - o custo da mercadoria produzida, assim entendida a soma do custo da matéri
 
 III - tratando-se de mercadorias não industrializadas, o seu preço corrente no mercado atacadista do estabelecimento remetente.
 
-<!-- p. 18 -->
 § 6º Nas operações e prestações interestaduais entre estabelecimentos de contribuintes diferentes, caso haja reajuste do valor depois da remessa ou da prestação, a diferença fica sujeita ao imposto no estabelecimento do remetente ou do prestador.
 
+<!-- p. 18 -->
 § 7° Consideram-se despesas aduaneiras aquelas necessárias e compulsórias ao controle e desembaraço da mercadoria ou bem.
 
 § 8º- O valor mínimo das operações tributáveis, fixado em Portaria expedida pelo titular da Receita Estadual, será obtido através de procedimento administrativo, garantindo-se a ampla defesa e o contraditório, no qual far-se-á levantamento, ainda que por amostragem ou através de informações e outros elementos fornecidos por entidades representativas, dos respectivos setores, adotando-se a média ponderada dos valores coletados.
@@ -561,11 +559,11 @@ Art. 15. Na falta do valor a que se referem os incisos I e VIII do art. 13, a ba
 
 I - o preço corrente da mercadoria, ou de sua similar, no mercado atacadista do local da operação ou, na sua falta, no mercado atacadista regional, caso o remetente seja produtor, extrator ou gerador, inclusive de energia;
 
-<!-- p. 19 -->
 II - o preço FOB estabelecimento industrial à vista, caso o remetente seja industrial;
 
 III - o preço FOB estabelecimento comercial à vista, na venda a outros comerciantes ou industriais, caso o remetente seja comerciante.
 
+<!-- p. 19 -->
 § 1º Para aplicação dos incisos II e III do caput, adotar-se-á sucessivamente:
 
 I - o preço efetivamente cobrado pelo estabelecimento remetente na operação mais recente;
@@ -586,11 +584,11 @@ I - uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges ou fi
 
 II - uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio com funções de gerência, ainda que exercidas sob outra denominação;
 
-<!-- p. 20 -->
 III - uma delas locar ou transferir a outra, a qualquer título, veículo destinado ao transporte de mercadorias.
 
 Art. 18. Quando o cálculo do tributo tenha por base, ou tome em consideração, o valor ou o preço de mercadorias, bens, serviços ou direitos, a autoridade lançadora, mediante processo regular, arbitrará aquele valor ou preço, sempre que sejam omissos ou não mereçam fé as declarações ou os esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado, ressalvada, em caso de contestação, avaliação contraditória, administrativa ou judicial.
 
+<!-- p. 20 -->
 Parágrafo único. Nos seguintes casos o valor das operações poderá ser arbitrado pela autoridade fiscal, observado o preço das mercadorias vigentes na praça, sem prejuízo da aplicação das penalidades cabíveis:
 
 I - não exibição ao Fisco dos elementos necessários à comprovação do valor da operação, inclusive nos casos de perda ou extravio de livro ou documento fiscal;
@@ -615,13 +613,14 @@ IV - apurando-se omissão pelas saídas:
 
 a) ao valor apurado acrescido da MVA de 30% (trinta por cento), no caso de comercialização de mercadorias adquiridas de terceiros;
 
-<!-- p. 21 -->
+
 b) ao valor apurado acrescido da MVA de 50% (cinquenta por cento), no caso de comercialização de produção própria.
 
 c) o valor de referência da mercadoria ou produto publicado pela SEFAZ ou o preço corrente deste praticado no local da operação, o que for maior, na hipótese prevista do inciso VII do art. 12-A.
 
 (AC - Lei nº 11.387/20, com efeitos a partir de 21.03.21)
 
+<!-- p. 21 -->
 V - apurando-se omissão pelas entradas:
 
 a) ao valor apurado acrescido da MVA de 30% (trinta por cento), no caso de mercadorias adquiridas de terceiros para comercialização;
@@ -638,7 +637,6 @@ VI - na hipótese de movimentações financeiras sem a comprovação da origem d
 
 Art.19. Quando não for possível determinar o valor da base de cálculo, o imposto a recolher será calculado sobre o preço corrente da mercadoria, na praça e na época em que ocorrer o fato gerador.
 
-<!-- p. 22 -->
 Art. 20. Uma vez apurado que, existindo valor da operação, o contribuinte se utilizou de base de cálculo diversa e sendo aquele superior, sobre a diferença será exigido o imposto, sem prejuízo da aplicação das penalidades cabíveis.
 
 Art. 21. O Poder Executivo, conforme normas fixadas em Convênio celebrado pelos Estados, poderá estabelecer redução na base de cálculo ou valores específicos para cada produto.
@@ -647,6 +645,7 @@ Art. 22. Para os efeitos desta Lei, considera-se:
 
 I - operação interna:
 
+<!-- p. 22 -->
 a) aquela em que o remetente e o destinatário da mercadoria estejam situados neste Estado;
 
 <!-- p. 23 -->
@@ -731,10 +730,11 @@ g) nas operações internas de saídas promovidas pelas indústrias de manufatur
 
 h) nas prestações internas de serviços de transporte aéreo; (Convênio ICMS 20/96)
 
-<!-- p. 25 -->
 i) ~~nas prestações interestaduais de serviço de transporte aéreo de pessoa carga e mala postal, quando tomada por não contribuintes de ICMS ou a este destinadas;~~
 
 (Revogada – Lei 10.419/16 - MP 216/2016.
+
+<!-- p. 25 -->
 j) nas operações internas de saída de pedra granítica britada;
 
 k) nas operações internas de aquisições de bens e mercadorias destinadas a órgãos da Administração Pública Estadual Direta, inclusive suas fundações e autarquias;
@@ -773,9 +773,10 @@ p) operações internas com caminhões-tratores comuns, compreendidos na posiç�
 ~~III - de 18% (dezoito por cento):~~
 ~~(NR Lei nº 10.329/2015)~~
 
-<!-- p. 26 -->
 ~~III - 20% (vinte por cento):~~
 ~~(NR – Lei 11.867/22, com efeitos a partir de 01.04.23)~~
+
+<!-- p. 26 -->
 ~~III - 22% (vinte e dois por cento):~~
 (NR – Lei 12.120/23, com efeito a partir de 19.02.24)
 III - 23 % (vinte e três por cento):
@@ -799,9 +800,7 @@ e ) nas operações de importações de mercadorias ou bens do exterior e sobre 
 
 (NR – Lei 8.107/04)
 
-f) nas operações internas com óleo combustível OCB1 de baixo teor de
-
-enxofre.
+f) nas operações internas com óleo combustível OCB1 de baixo teor de enxofre.
 (AC - Lei 10.542/2016)
 g) nas operações internas com refrigerantes.
 (AC – Lei 11.224/20 - MP nº 304/19)
@@ -821,16 +820,13 @@ a) nas operações internas e de importação do exterior realizadas com os segu
 
 (NR – Lei 10.419/16 - MP 216/2016)
 
-<!-- p. 27 -->
 ~~1-~~ ~~armas e munições;~~
 
-(Revogado - Lei 10.956/18)
-2 ~~- bebidas alcoólicas;~~
+(Revogado - Lei 10.956/18) ~~2 - bebidas alcoólicas;~~
 
-(Revogado - Lei 10.956/18)
-3 ~~- embarcações de esporte e de recreação;~~
-(Revogado - Lei 10.956/18)
-4 ~~- fumo e seus derivados.~~
+<!-- p. 27 -->
+(Revogado - Lei 10.956/18) ~~3 - embarcações de esporte e de recreação;~~
+(Revogado - Lei 10.956/18) ~~4 - fumo e seus derivados.~~
 (Revogado - Lei 10.542/16)
 5 ~~– refrigerantes.~~
 
@@ -869,14 +865,12 @@ V ~~- de 26% (vinte e seis por cento), nas operações internas e de importaçã
 
 VI ~~- de 27% (vinte e sete por cento):~~
 (Revogado pela Lei 12.120/23, com efeitos a partir de 19.02.24)
-
-<!-- p. 28 -->
 a) ~~nas operações internas de fornecimento de energia elétrica para consumidores residenciais com consumo mensal acima de 500 quilowatts/hora; (alíquota em vigor: 18 % - Vide Lei 11.792/22)~~
 
 (Revogado – Lei 11.867/22, com efeitos a partir de 01.04.23)
 
+<!-- p. 28 -->
 b) ~~nas operações internas e de importação do exterior de fumo e seus derivados;~~
-
 (Revogado pela Lei 12.120/23, com efeitos a partir de 19.02.24)
 
 c) ~~nas prestações internas e nas importações de prestações iniciadas no exterior de serviços de comunicação. (alíquota em vigor: 18 % - Vide Lei 11.792/22)~~
@@ -897,9 +891,9 @@ c) bebidas isotônicas;
 
 d) bebidas energéticas;
 
-e) ~~embarcações de esporte e de recreação, inclusive esquis aquáticos,~~
+e) ~~embarcações de esporte e de recreação, inclusive esquis aquáticos, kites~~
 
-~~kites e jets skis;~~
+~~e jets skis;~~
 (Revogada - Lei 12.426/24, com efeitos a partir de 23.02.25 )
 
 f) rodas esportivas para automóveis;
@@ -923,10 +917,10 @@ k) ~~fumo e seus derivados.~~
 (Revogado - Lei 12.426/24 , com efeitos a partir de 23.02.25 )
 VIII - de 30,5% (trinta e meio por cento), nas operações internas e de importação do exterior realizadas com os seguintes produtos:
 
-<!-- p. 29 -->
 (AC – Lei 12.426/24, com efeitos a partir de 23.02.25)
 a) armas e munições, exceto as destinadas às Polícias Civil e Militar e às Forças Armadas;
 
+<!-- p. 29 -->
 b) pólvoras propulsivas, estopins ou rastilhos, cordéis detonantes, escorvas (cápsulas fulminantes), espoletas, bombas, petardos, busca-pés, estalos de salão e outros fogos semelhantes, foguetes, cartuchos, dinamites e explosivos para emprego na extração ou construção, foguetes de sinalização, foguetes e cartuchos contra granizo e semelhantes, e fogos de artifício;
 
 c) joias, não incluídos os artigos de bijuteria, de metais preciosos ou de metais folheados ou chapeados de metais preciosos e de pérolas naturais ou cultivadas, de pedras preciosas ou semipreciosas, pedras sintéticas ou reconstituídas;
@@ -953,13 +947,15 @@ Art. 24. Na hipótese do inciso V do §1° do art. 5º, a alíquota do imposto s
 
 ~~(AC – Lei nº 10.390/2015).~~
 
-<!-- p. 30 -->
 Art. 24-A. No caso de presunção da ocorrência de fato gerador do imposto, por omissão de receita, a alíquota aplicável será a prevista no inciso III do art. 23, ainda que o contribuinte ou a operação/prestação estejam acobertados por benefício fiscal.
 
 (NR - Lei nº 11.387/20, com efeitos a partir de 21.03.21)
 
 
-SEÇÃO VII DO LOCAL DA OPERAÇÃO E DA PRESTAÇÃO
+SEÇÃO VII
+
+<!-- p. 30 -->
+DO LOCAL DA OPERAÇÃO E DA PRESTAÇÃO
 
 Art. 25. O local da operação ou da prestação, para os efeitos da cobrança do imposto e definição do estabelecimento responsável, é:
 
@@ -991,13 +987,14 @@ b) onde se encontre o transportador, quando em situação irregular pela falta d
 c) ~~o do estabelecimento destinatário do serviço, na hipótese do inciso XIII do art. 12 e para os efeitos do § 4º do art. 13.~~
 
 (Revogado – Lei 11.867/22)
-
-<!-- p. 31 -->
 III - tratando-se de prestação onerosa de serviço de comunicação:
 
 a) o da prestação do serviço de radiodifusão sonora e de som e imagem, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção;
 
-b) o do estabelecimento da concessionária ou da permissionária que forneça ficha, cartão, ou assemelhados com que o serviço é pago;
+b) o do estabelecimento da concessionária ou da permissionária que forneça
+
+<!-- p. 31 -->
+ficha, cartão, ou assemelhados com que o serviço é pago;
 
 c) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso XIII do art. 12;
 
@@ -1024,13 +1021,12 @@ b) o do estabelecimento do remetente ou onde tiver início a prestação, quando
 
 § 4º Na hipótese da alínea “b” do inciso V do caput deste artigo, quando o destino final da mercadoria, bem ou serviço ocorrer em Estado diferente daquele em que estiver domiciliado ou estabelecido o adquirente ou o tomador, o imposto correspondente à diferença entre a alíquota interna e a interestadual será devido ao Estado no qual efetivamente ocorrer a entrada física da mercadoria ou bem ou o fim da prestação do serviço.
 
-<!-- p. 32 -->
 § 5º Na hipótese de serviço de transporte interestadual de passageiros cujo tomador não seja contribuinte do imposto:
 
 (AC – Lei 11.867/22)
-I - o passageiro será considerado o consumidor final do serviço, e o fato gerador considerar-se-á ocorrido no Estado referido nas alíneas “a” ou “b” do inciso II do caput deste artigo, conforme o caso, não se aplicando o disposto no inciso V do caput e no
-§ 4º deste artigo; e
+I - o passageiro será considerado o consumidor final do serviço, e o fato gerador considerar-se-á ocorrido no Estado referido nas alíneas “a” ou “b” do inciso II do caput deste artigo, conforme o caso, não se aplicando o disposto no inciso V do caput e no § 4º deste artigo; e
 
+<!-- p. 32 -->
 II - o destinatário do serviço considerar-se-á localizado no Estado da ocorrência do fato gerador, e a prestação ficará sujeita à tributação pela sua alíquota interna.
 
 
@@ -1043,9 +1039,9 @@ Art. 26. Contribuinte é qualquer pessoa, física ou jurídica, que realize, com
 
 (Redação dada pela LC nº 114, de 16.12.2002)
 
-I - importe mercadorias ou bens do exterior, qualquer que seja a sua
+I - importe mercadorias ou bens do exterior, qualquer que seja a sua finalidade;
 
-finalidade; (Redação dada pela LC nº 114, de 16.12.2002) ( NR Lei nº 8.107/04)
+(Redação dada pela LC nº 114, de 16.12.2002) ( NR Lei nº 8.107/04)
 
 II - seja destinatária de serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
 
@@ -1063,15 +1059,13 @@ VI - forneça alimentação, bebidas e outras mercadorias.
 1º-A É ainda contribuinte do imposto nas operações ou prestações interestaduais que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido neste Estado, em relação à diferença entre a alíquota interna e a alíquota interestadual:
 
 (AC – Lei 11.867/22)
-
-<!-- p. 33 -->
 I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte do imposto;
 
 II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto.
 
 § 2° Considera-se contribuinte autônomo cada estabelecimento produtor, extrator, gerador de energia, industrial, comercial, e importador ou prestador de serviços de transporte e de comunicação do mesmo contribuinte.
 
-
+<!-- p. 33 -->
 SEÇÃO IX DOS RESPONSÁVEIS
 Art. 27. Fica atribuída a responsabilidade pelo pagamento do imposto e acréscimos legais devidos pelo sujeito passivo, quanto aos atos e omissões que praticarem e que concorrerem para o não-cumprimento da obrigação tributária:
 
@@ -1095,7 +1089,6 @@ c) nos recebimentos para depósito ou nas saídas de mercadorias sem documentaç
 
 d) provenientes de qualquer unidade da Federação para entrega a destinatário não designado no território deste Estado;
 
-<!-- p. 34 -->
 e) que forem negociadas no território deste Estado durante o transporte;
 
 f) que aceitarem para despacho ou transporte sem documentação fiscal ou acompanhadas de documento fiscal inidôneo ou falsa;
@@ -1104,6 +1097,7 @@ g) que entregarem a destinatário ou em local diverso do indicado na documentaç
 
 h) que entregarem ao destinatário sem a comprovação do pagamento do imposto devido, relativo à diferença de alíquotas, nas operações interestaduais oriundas de outras unidades da Federação, destinadas a consumidor final não contribuinte do imposto, quando o remetente não for inscrito no cadastro de contribuintes deste Estado.
 
+<!-- p. 34 -->
 (AC – Lei nº 10.326/15)
 VII - qualquer pessoa, em relação a mercadoria que detiver para comercialização, industrialização ou simples entrega, desacompanhada de documentação fiscal idônea ou conforme o caso da prova de pagamento do imposto;
 
@@ -1131,7 +1125,6 @@ I - omita as indicações determinadas na legislação;
 
 II - não seja o legalmente exigido para a respectiva operação ou prestação;
 
-<!-- p. 35 -->
 III - não guarde as exigências ou requisitos previstos na legislação;
 
 IV - contenha declarações inexatas, esteja preenchido de forma ilegível ou apresente emendas ou rasuras que lhe prejudiquem a clareza;
@@ -1142,6 +1135,7 @@ VI - não esteja autenticado, na forma estabelecida na legislação tributária 
 
 VII - seja emitido por contribuinte cuja inscrição tenha sido baixada, suspensa ou cancelada;
 
+<!-- p. 35 -->
 VIII - tenha sido objeto de furto, roubo, desaparecimento ou extravio.
 
 § 2º Considera-se documento falso:
@@ -1165,7 +1159,6 @@ SEÇÃO X DO LANÇAMENTO
 
 Art. 30. O lançamento do imposto será feito nos documentos e livros fiscais com a descrição das operações e prestações realizadas, na forma disciplinada pelo Poder Executivo.
 
-<!-- p. 36 -->
 Art. 31. O lançamento, de exclusiva responsabilidade do contribuinte, está sujeito a posterior homologação pela autoridade administrativa.
 
 Art. 32. O Poder Executivo poderá dispor que o lançamento e o pagamento do imposto incidente sobre a saída de determinada mercadoria sejam diferidos para etapas posteriores de sua comercialização.
@@ -1175,6 +1168,7 @@ Art. 33. Todos os dados relativos ao lançamento serão fornecidos ao Fisco, med
 
 SEÇÃO XI DA COMPENSAÇÃO
 
+<!-- p. 36 -->
 Art. 34. O imposto é não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação com o montante cobrado nas anteriores por este ou outro Estado.
 
 Art. 35. Para a compensação a que se refere o artigo anterior, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria, real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação.
@@ -1203,7 +1197,6 @@ d) ~~a partir de 1~~o ~~de janeiro de 2020, nas demais hipóteses.~~
 d) a partir de 1o de janeiro de 2033, nas demais hipóteses.
 (NR - Lei nº 11.222/20)
 
-<!-- p. 37 -->
 III - somente darão direito a crédito as mercadorias destinadas ao ativo permanente do estabelecimento, nele entradas a partir de 1º de novembro de 1996;
 
 IV - somente dará direito a crédito o recebimento de serviços de comunicação utilizados pelo estabelecimento:
@@ -1216,6 +1209,8 @@ c) ~~a partir de 1~~o ~~de janeiro de 2020, nas demais hipóteses.~~
 ~~(NR Lei nº 7.918/03, Lei nº 8.513/06, Lei nº 9.379/11)~~
 
 c) a partir de 1o de janeiro de 2033, nas demais hipóteses.
+
+<!-- p. 37 -->
 (NR - Lei nº 11.222/20)
 
 § 2° Darão direito a crédito, que não será objeto de estorno, as mercadorias entradas no estabelecimento para integração ou consumo em processo de produção de mercadorias industrializadas, inclusive semielaboradas, destinadas ao exterior.
@@ -1240,7 +1235,6 @@ b) o retorno se verifique dentro de 45 dias contados da data da saída da mercad
 (AC – Lei 12.863/26)
 Art. 36. O imposto devido resulta da diferença a maior entre os débitos e os créditos escriturais referentes ao período de apuração fixado pelo Poder Executivo.
 
-<!-- p. 38 -->
 § 1º Os débitos são constituídos pelos valores resultantes da aplicação das alíquotas cabíveis sobre as bases de cálculo das operações ou prestações tributadas.
 
 § 2º Do valor do imposto devido, apurado na forma do caput, são dedutíveis os recolhimentos antecipados e outros valores expressamente previstos na legislação tributária, transferindo-se para o período subsequente o eventual saldo credor.
@@ -1249,6 +1243,7 @@ Art. 36. O imposto devido resulta da diferença a maior entre os débitos e os c
 
 Art. 37. Não dão direito a crédito as entradas de mercadorias ou utilização de serviços resultantes de operações ou prestações isentas ou não tributadas, ou que se refiram a mercadorias ou serviços alheios à atividade do estabelecimento.
 
+<!-- p. 38 -->
 Parágrafo único. Salvo prova em contrário, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal.
 
 Art. 38. É vedado o crédito relativo a mercadoria entrada no estabelecimento ou a prestação de serviços a ele feita:
@@ -1269,7 +1264,6 @@ V - quando o imposto devido ao Estado de origem tenha sido reduzido, no todo ou 
 
 § 2° Operações tributadas, posteriores a saídas de que tratam os incisos I e II deste artigo, dão ao estabelecimento que as praticar direito a creditar-se do imposto cobrado nas operações anteriores às isentas ou não tributadas sempre que a saída isenta ou não tributada seja relativa a:
 
-<!-- p. 39 -->
 I - produtos agropecuários;
 
 II - quando autorizado em lei estadual, outras mercadorias.
@@ -1281,6 +1275,7 @@ Art. 39. Para efeito de compensação, relativamente aos créditos decorrentes d
 
 I - a apropriação será feita à razão de um quarenta e oito avos por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento;
 
+<!-- p. 39 -->
 II - em cada período de apuração do imposto, não será admitido o creditamento de que trata o inciso I, em relação à proporção das operações de saídas ou prestações isentas ou não tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período;
 
 III - para aplicação do disposto nos incisos I e II, o montante do crédito a ser apropriado será o obtido multiplicando-se o valor total do respectivo crédito pelo fator igual a um quarenta e oito avos da relação entre o valor das operações de saídas e prestações tributadas e o total das operações de saídas e prestações do período, equiparando-se às tributadas, para fins deste inciso, as saídas e prestações com destino ao exterior;
@@ -1297,7 +1292,6 @@ Art. 40. O sujeito passivo deverá efetuar o estorno do imposto de que se tiver 
 
 I - for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço;
 
-<!-- p. 40 -->
 II - for integrada ou consumida em processo de industrialização, quando a saída do produto resultante não for tributada ou estiver isenta do imposto;
 
 III - vier a ser utilizada em fim alheio à atividade do estabelecimento;
@@ -1310,6 +1304,7 @@ VI - tenham propiciado, na saída do estabelecimento remetente devolução do im
 
 VII - ocorrer, por qualquer motivo, alienação da mercadoria por importância inferior ao valor que serviu de base de cálculo na operação de que decorreu sua entrada, será obrigatória a anulação do crédito correspondente à diferença entre o valor citado e o que serviu de base de cálculo na saída respectiva.
 
+<!-- p. 40 -->
 § 1º Não se estornam créditos referentes a mercadorias e serviços que venham a ser objeto de operações ou prestações destinadas ao exterior.
 
 § 2° Havendo mais de uma aquisição e sendo impossível determinar a qual delas corresponde a mercadoria, o imposto a estornar será calculado sobre o preço da aquisição mais recente, mediante a aplicação da alíquota vigente à época dessa aquisição.
@@ -1328,7 +1323,6 @@ I - as obrigações consideram-se liquidadas por compensação até o montante d
 
 II - se o montante dos débitos do período superar o dos créditos, a diferença será liquidada dentro do prazo fixado pelo regulamento;
 
-<!-- p. 41 -->
 III - se o montante dos créditos superar os dos débitos, a diferença será transportada para o período seguinte.
 
 Art. 44. Para efeito de aplicação do disposto no artigo anterior, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo, localizados neste Estado.
@@ -1339,6 +1333,7 @@ I - para qualquer estabelecimento da mesma empresa situado neste Estado;
 
 II - se ainda não compensados ou transferidos até 1° de agosto de 2000, para outros contribuintes estabelecidos neste Estado, a requerimento do sujeito passivo, caso haja saldo remanescente após a dedução prevista no inciso anterior, para compensação parcelada dos saldos credores existentes em 31 de dezembro de 1999, mediante a emissão de documento, pela autoridade competente que reconheça o crédito.
 
+<!-- p. 41 -->
 Parágrafo único. O Poder Executivo determinará hipóteses de transferência de saldo credor decorrente da realização de demais operações.
 
 Art. 46. É vedada a restituição ou transferência, para outro estabelecimento, do saldo de crédito existente na data do encerramento das atividades de qualquer estabelecimento.
@@ -1359,24 +1354,21 @@ Seção XII-A Do Pagamento do Imposto Fora dos Prazos
 
 Art. 48-A Os débitos de ICMS não pagos nos prazos previstos na legislação específica serão acrescidos de multa de mora, calculada no percentual de trinta e três centésimos por cento por dia de atraso.
 
-<!-- p. 42 -->
+
 § 1º A multa de que trata este artigo será calculada a partir do primeiro dia subsequente ao do vencimento do prazo previsto para o pagamento do imposto até o dia em que ocorrer o seu pagamento.
 
 
-§ 2º O percentual de multa a ser aplicado fica limitado a vinte por
-
-cento.
+§ 2º O percentual de multa a ser aplicado fica limitado a vinte por cento.
 
 § 3º A multa de mora prevista neste artigo não será aplicada quando o valor do imposto já tenha servido de base para a aplicação da multa prevista no art. 80, inciso I.
 
-§ 4º Não se aplica a multa prevista neste artigo o disposto no art. 83 desta
-
-Lei.
+§ 4º Não se aplica a multa prevista neste artigo o disposto no art. 83 desta Lei.
 
 SEÇÃO XIII DO REGIME DE ESTIMATIVA
 
 Art. 49. Em substituição ao regime de apuração previsto no art. 36, o Poder Executivo poderá estabelecer que em função do porte ou da atividade do estabelecimento, o imposto seja pago em parcelas periódicas e calculado por estimativa, para um determinado período, assegurado ao sujeito passivo o direito de impugná-la e instaurar processo contraditório.
 
+<!-- p. 42 -->
 § 1º Para enquadramento no regime e fixação do valor a ser pago em determinado período observar-se-á os critérios:
 
 I - estabelecimento de funcionamento provisório;
@@ -1397,7 +1389,6 @@ IV - contribuinte cuja espécie, modalidade ou volume de negócios ou atividades
 
 § 6° O estabelecimento de funcionamento provisório recolherá o imposto antecipadamente.
 
-<!-- p. 43 -->
 § 7° Os contribuintes sujeitos ao pagamento do imposto por estimativa poderão ser dispensados de emitir documentos fiscais e de possuir e escriturar livros desta natureza.
 
 § 8° A revisão dos valores que serviram de base para o recolhimento do imposto, bem como a suspensão do regime de estimativa, poderão ser processadas a qualquer tempo pelo Fisco.
@@ -1411,6 +1402,7 @@ Art. 51. As quantias relativas ao tributo indevidamente pago serão restituídas
 
 § 1º O terceiro que faça prova de haver recebido o encargo financeiro do ICMS sub-roga-se ao direito à devolução do imposto indevidamente pago em relação ao contribuinte ou responsável.
 
+<!-- p. 43 -->
 § 2º O contribuinte ou responsável expressamente autorizado pelo terceiro, a quem o encargo relativo ao ICMS tenha sido transferido, poderá pleitear a restituição do tributo indevidamente pago.
 
 § 3º A restituição total ou parcial do tributo dá lugar à devolução de penalidade tributável, acréscimo, juros e correção monetária pagos e correspondentes, salvo as penas de caráter formal que se não devem considerar prejudicadas pela causa asseguratória da restituição.
@@ -1429,8 +1421,6 @@ Art. 52. Na saída das mercadorias relacionadas no Anexo I desta lei, fica atrib
 Parágrafo único. As referências feitas ao regime da substituição tributária também se aplicam ao regime da antecipação do recolhimento do ICMS com encerramento de tributação.
 
 (AC – Lei nº 11.387/20, com efeitos a partir de 21.03.21)
-
-<!-- p. 44 -->
 Art. 53. Fica atribuída a qualidade de contribuinte substituto, nas seguintes hipóteses:
 
 I - ao industrial, comerciante ou outra categoria de contribuinte, pelo pagamento do imposto devido na operação ou operações anteriores;
@@ -1445,6 +1435,7 @@ V - ao contribuinte que realizar operação interestadual com petróleo, inclusi
 
 VI - às empresas geradoras ou distribuidoras de energia elétrica, nas operações internas e interestaduais, na condição de contribuinte ou de substituto tributário, pelo pagamento do imposto, desde a produção ou importação até a última operação, sendo seu cálculo efetuado sobre o preço praticado na operação final, assegurado seu recolhimento a este Estado;
 
+<!-- p. 44 -->
 VII - as operações interestaduais com as mercadorias de que tratam os incisos V e VI deste artigo, que tenham como destinatário consumidor final, o imposto incidente na operação será devido a este Estado e será pago pelo remetente.
 
 Parágrafo único. A responsabilidade pelo recolhimento do imposto pode ser atribuída também ao adquirente da mercadoria, em substituição ao alienante.
@@ -1465,7 +1456,6 @@ c) a margem de valor agregado, inclusive lucro, relativa às operações ou pres
 
 ( NR - Lei nº 11.387/20 , com efeitos a partir de 21.03.21)
 
-<!-- p. 45 -->
 § 1º Na hipótese de responsabilidade tributária em relação às operações ou prestações antecedentes, o imposto devido pelas referidas operações ou prestações será pago pelo responsável, quando:
 
 I - da entrada ou recebimento da mercadoria, do bem ou do serviço;
@@ -1483,7 +1473,7 @@ III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato 
 
 § 4º A margem a que se refere a alínea “c” do inciso II do caput será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados.
 
-
+<!-- p. 45 -->
 § 5º O imposto a ser pago por substituição tributária, na hipótese do inciso II do caput, corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas deste Estado sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
 
 ~~§ 6º O valor inicial para o cálculo mencionado no inciso II do caput é o preço praticado pelo distribuidor ou atacadista nas hipóteses:~~
@@ -1497,10 +1487,7 @@ II ~~- nos casos de cerveja, chope, refrigerante, água mineral e produtos corre
 § 7º Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subsequentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se para sua apuração as regras estabelecidas no § 4º deste artigo.
 
 (AC – Lei 11.387/20, com efeitos a partir de 21.03.21)
-§ 8º O valor da operação ou prestação própria do contribuinte substituto não poderá ser superior ao resultado da aplicação de percentual definido em ato do Poder
-
-<!-- p. 46 -->
-Executivo sobre a base de cálculo da substituição tributária prevista nos §§ 2º, 3º e 7 º deste artigo.
+§ 8º O valor da operação ou prestação própria do contribuinte substituto não poderá ser superior ao resultado da aplicação de percentual definido em ato do Poder Executivo sobre a base de cálculo da substituição tributária prevista nos §§ 2º, 3º e 7 º deste artigo.
 
 (AC – Lei 11.387/20, com efeitos a partir de 21.03.21)
 § 9º O Poder Executivo poderá estabelecer que a aferição do percentual previsto no parágrafo anterior, em casos específicos, também seja feita por período de apuração, conforme definido em regulamento ou outro ato regulador.
@@ -1515,7 +1502,10 @@ Art. 56. O contribuinte que receber, de dentro ou de fora do Estado, mercadoria 
 
 Parágrafo único. O disposto neste artigo também se aplica em relação à mercadoria sujeita à substituição tributária apenas nas operações internas.
 
-Art. 57. A base de cálculo do imposto devido por empresa distribuidora de energia elétrica, responsável pelo pagamento do imposto relativamente às operações anteriores e posteriores, na qualidade de contribuinte substituto, é o valor da operação da qual decorra o fornecimento do produto a consumidor.
+Art. 57. A base de cálculo do imposto devido por empresa distribuidora de energia elétrica, responsável pelo pagamento do imposto relativamente às operações
+
+<!-- p. 46 -->
+anteriores e posteriores, na qualidade de contribuinte substituto, é o valor da operação da qual decorra o fornecimento do produto a consumidor.
 
 Art. 58. No interesse da arrecadação e da administração fazendária, o Poder Executivo pode determinar que, em relação a qualquer das mercadorias listadas no anexo I:
 
@@ -1529,7 +1519,6 @@ Art. 59. É assegurado ao contribuinte substituído o direito à restituição d
 
 § 1º Formulado o pedido de restituição e não havendo deliberação no prazo de noventa dias, o contribuinte substituído poderá se creditar, em sua escrita fiscal, do valor objeto do pedido, devidamente atualizado segundo os mesmos critérios aplicáveis ao tributo.
 
-<!-- p. 47 -->
 § 2º Na hipótese do parágrafo anterior, sobrevindo decisão contrária irrecorrível, o contribuinte substituído, no prazo de quinze dias da respectiva notificação, procederá ao estorno dos créditos lançados, também devidamente atualizados, com o pagamento dos acréscimos legais cabíveis.
 
 Art. 59-A. É assegurado ao contribuinte substituído o direito à restituição do valor do ICMS retido por substituição tributária pago a maior, quando a base de cálculo efetiva da operação for inferior à base de cálculo presumida utilizada para o recolhimento antecipado do imposto.
@@ -1546,7 +1535,10 @@ Parágrafo único. A complementação do ICMS-ST pago a menor deverá ser efetua
 
 (AC – Lei 12.426/24)
 
-SEÇÃO XVI DO ESTABELECIMENTO
+SEÇÃO XVI
+
+<!-- p. 47 -->
+DO ESTABELECIMENTO
 
 Art. 60. Para efeito desta Lei estabelecimento é o local, privado ou público, edificado ou não, próprio ou de terceiro, onde pessoas físicas ou jurídicas exerçam suas atividades em caráter temporário ou permanente, bem como onde se encontrem armazenadas mercadorias, observado, ainda, o seguinte:
 
@@ -1562,7 +1554,6 @@ IV - respondem pelo crédito tributário todos os estabelecimentos do mesmo titu
 
 § 2° As obrigações tributárias que a legislação atribuir ao estabelecimento são de responsabilidade do respectivo titular.
 
-<!-- p. 48 -->
 § 3º Cada estabelecimento do mesmo titular, ainda que simples depósito é considerado autônomo para efeito de manutenção e escrituração de livros e documentos fiscais e de recolhimento do imposto relativo às operações nele realizadas.
 
 Art. 61. Quando o imóvel estiver situado em território de mais de um Município deste Estado, considera-se o contribuinte circunscricionado no Município em que se encontra localizada a sede de propriedade ou, na ausência desta, naquele onde se situa a maior área da propriedade.
@@ -1582,6 +1573,8 @@ Art. 62. Os contribuintes definidos nesta Lei, os armazéns gerais e estabelecim
 Redação Anterior
 
 § 1º A solicitação de inscrição e sua concessão dar-se-ão na forma estabelecida pelo Secretário de Estado da Fazenda.
+
+<!-- p. 48 -->
 § 2º O contribuinte deverá manter os seguintes documentos para apresentação ao fisco, quando solicitados:
 
 I - em se tratando de pessoa jurídica:
@@ -1596,7 +1589,6 @@ a) Certificado de Cadastro de Imóvel Rural no INCRA;
 
 b) CIC e RG;
 
-<!-- p. 49 -->
 c) escritura do imóvel ou comprovante de compra e venda registrados em Cartório de Registro de Imóveis ou comprovante de arrendamento ou contrato de locação registrados em Cartório de Registro de Títulos e Documentos.
 
 IV - em se tratando de produtor rural pessoa física, regido pela Lei nº 11.326, de 24 de julho de 2006:
@@ -1618,6 +1610,7 @@ Redação Anterior
 
 § 3º A Secretaria de Estado da Fazenda, para conceder a inscrição, poderá exigir:
 
+<!-- p. 49 -->
 I - o preenchimento de requisitos específicos, segundo a categoria, grupo ou setor de atividade em que se enquadrar o contribuinte;
 
 II - a apresentação de qualquer outro documento, na forma estabelecida em ato expedido pelo Secretário de Estado da Fazenda;
@@ -1634,7 +1627,6 @@ V – outras informações e solicitações que considerar pertinentes.
 
 § 5º O estabelecimento que exerça atividades de natureza correlata, e situadas no mesmo local, poderá ter inscrição única abrangendo todas as atividades, considerando como principal a atividade preponderante.
 
-<!-- p. 50 -->
 § 6º Se o estabelecimento for imóvel rural situado no território de mais de um Município, a inscrição será concedida em função da localidade da sede ou, na falta desta, do Município onde se localize a maior parte de sua área.
 
 § 7º Ao contribuinte substituto definido em protocolos e convênios específicos poderá ser concedida inscrição no CAD/ICMS, quando o destinatário das suas operações comerciais for localizado neste Estado.
@@ -1654,6 +1646,8 @@ Anterior
 § 8º É vedada a inscrição no CAD/ICMS nos seguintes casos:
 I - quando o titular ou sócio estiver com CPF cancelado pela Secretaria da Receita Federal;
 II - quando, no endereço pleiteado já se encontrar um outro contribuinte em situação cadastral ativa.
+
+<!-- p. 50 -->
 § 9º O Secretário da Fazenda, no interesse da administração tributária, poderá autorizar a inscrição de pessoa física ou jurídica que não esteja obrigada a se inscrever no CAD/ICMS, para fins de tratamento tributário específico previsto em lei, ou quando se tratar de órgão ou entidade estadual.
 
 (NR - MP nº 115/11, Lei n° 9.562/12)
@@ -1670,7 +1664,6 @@ inscrição, autorizar inscrição que não seja obrigatória, bem como determin
 § 10. Nas hipóteses do V, tratando-se de pescador artesanal, exige-se, além dos documentos elencado na alínea "b", será exigido o Registro Geral de Pesca (RGP), fornecido pelo Ministério da Pesca e Aquicultura.
 (NR Lei nº 10.201/2015)
 
-<!-- p. 51 -->
 § 11. No ato da concessão ou na análise da manutenção do cadastro deverá ser verificado se o capital social é compatível ao porte e volume de operações da pessoa jurídica.
 
 § 12. As instalações físicas do estabelecimento deverão ser compatíveis com o ramo de atividade e com o porte da pessoa jurídica, sendo que a aferição de compatibilidade será regulamentada em Ato do Secretário de Estado da Fazenda.
@@ -1687,6 +1680,7 @@ Art. 64. A falta de inscrição não dispensa a responsabilidade pelo pagamento 
 SUBSEÇÃO II Da alteração e atualização cadastral
 Art. 65. O contribuinte é obrigado a comunicar as alterações dos seus dados cadastrais, bem como a cessação da atividade, dentro do prazo de trinta dias, contado da ocorrência.
 
+<!-- p. 51 -->
 § 1º Uma vez constatada junto à JUCEMA qualquer alteração ou divergência de dados cadastrais sem que o contribuinte tenha informado à repartição fiscal, no prazo estabelecido no “caput” deste artigo, fica esta autorizada a efetuar a atualização de ofício, sem prejuízo das penalidades previstas em Lei pela desatualização dos dados cadastrais por parte do contribuinte.
 
 § 2º Sempre que notificado, o contribuinte, obrigatoriamente, deverá proceder à atualização de seus dados junto ao CAD/ICMS.
@@ -1704,7 +1698,6 @@ II - cancelada;
 
 III - suspensa de ofício;
 
-<!-- p. 52 -->
 IV - suspensa a pedido;
 
 V - processo de suspensão a pedido;
@@ -1729,6 +1722,7 @@ I - constatada a cessação da atividade;
 
 II - comprovada a inexistência do estabelecimento no local para o qual foi obtida a inscrição;
 
+<!-- p. 52 -->
 III - constatada que as instalações físicas do estabelecimento do contribuinte forem incompatíveis com a atividade econômica pretendida, salvo se, pela tipicidade da natureza da operação, não devam as mercadorias por ali transitar, conforme previsto em contrato social ou requerimento do empresário;
 
 IV - não comprovada a capacidade econômica e financeira do titular ou sócios em relação ao capital declarado ou à atividade pretendida;
@@ -1747,7 +1741,6 @@ II - atrasar o pagamento do ICMS por período superior a quarenta dias, ressalva
 
 III - for declarado remisso;
 
-<!-- p. 53 -->
 IV - ficar comprovada simulação de realização de operações ou prestações;
 
 
@@ -1767,6 +1760,8 @@ VII - a não utilização do Emissor de Cupom Fiscal nos casos obrigatórios.
 I - constatada a simulação da existência legal do estabelecimento;
 II - comprovada a falsidade dos dados cadastrais declarados ao fisco;
 III - o quadro societário for composto por interpostas pessoas;
+
+<!-- p. 53 -->
 IV - permanecer por cento e oitenta dias consecutivos nas situações previstas nos §§ 3º e 4º deste artigo.
 
 § 8º Os contribuintes nas situações cadastrais previstas nos§§ 3º, 4º e 6º ficam sujeitos ao recolhimento do ICMS por ocasião das operações e prestações, quando da passagem pela primeira repartição fiscal do Estado.
@@ -1782,7 +1777,7 @@ IV - permanecer por cento e oitenta dias consecutivos nas situações previstas 
 
 (AC – Lei 12.426/24)
 
-<!-- p. 54 -->
+
 SUBSEÇÃO III Do pedido de suspensão ou baixa de inscrição pelo
 
 contribuinte
@@ -1805,7 +1800,7 @@ Art. 67. O contribuinte poderá solicitar a suspensão ou baixa de sua inscriç�
 
 (NR Art. 62 a 67 pela Lei nº 8.290/05)
 
-
+<!-- p. 54 -->
 SEÇÃO XVIII DOS DOCUMENTOS E LIVROS FISCAIS
 
 Art. 68. Os contribuintes e as demais pessoas obrigadas à inscrição deverão, de acordo com a respectiva atividade e em relação a cada um de seus estabelecimentos:
@@ -1818,7 +1813,6 @@ Parágrafo único. O Poder Executivo estabelecerá os modelos dos documentos e l
 
 SEÇÃO XIX DA FISCALIZAÇÃO
 
-<!-- p. 55 -->
 Art. 69. A fiscalização do imposto sobre circulação de mercadorias compete à Receita Estadual.
 
 ~~Art. 70. O Poder Executivo poderá submeter o contribuinte do imposto a sistema especial de controle e fiscalização conforme estabelecer, sempre que julgar insatisfatórios os elementos constantes dos documentos, livros fiscais e comerciais.~~
@@ -1838,6 +1832,7 @@ I - a remuneração de cada sócio ou empregado não poderá ser inferior ao sal
 
 II - o valor do estoque final não poderá ser igual ou superior à soma dos valores que representem as compras com o estoque inicial;
 
+<!-- p. 55 -->
 III - o lucro líquido arbitrado não poderá ser inferior a 15% (quinze por cento) do total das vendas registradas;
 
 IV - o valor dos fretes pagos deverá ser comprovado pelo contribuinte. Não sendo possível essa comprovação, os agentes do Fisco poderão arbitrá-lo tendo em vista as tarifas normais das empresas transportadoras.
@@ -1855,7 +1850,6 @@ II - acobertadas por documentação fiscal falsa.
 
 Parágrafo único. Poderão ser retidos os documentos, objetos, papéis e livros fiscais que constituam provas de infração à legislação tributária.
 
-<!-- p. 56 -->
 Art. 73. No caso de irregularidade de situação das mercadorias que devam ser expedidas por empresas de transporte ferroviário, rodoviário, aéreo ou fluvial, serão tomadas as medidas necessárias à retenção dos volumes, até que se proceda à verificação.
 
 Art. 74. Havendo prova ou fundada suspeita de que as mercadorias, objetos e livros fiscais se encontram em residência particular ou dependência de estabelecimento comercial, industrial, produtor, profissional, ou qualquer outro também utilizado como moradia, será promovida judicialmente a respectiva busca e apreensão, se o morador ou detentor, pessoalmente intimado, recusar-se a fazer sua entrega.
@@ -1877,6 +1871,7 @@ a) mediante depósito administrativo da importância equivalente ao valor exigid
 
 b) a requerimento do proprietário das mercadorias, seu transportador, remetente ou destinatário, que comprove possuir estabelecimento fixo neste Estado, hipóteses em que ficará automaticamente responsável pelo pagamento do imposto, multas e demais acréscimos a que for condenado o infrator.
 
+<!-- p. 56 -->
 Art. 78. As mercadorias ou outros objetos que depois de definitivamente julgado o processo, não forem retirados dentro de trinta dias, contados da data da intimação do último despacho, considerar-se-ão abandonadas e serão vendidas em hasta pública, recolhendo-se o valor apurado aos cofres públicos, em pagamento da dívida, se for o caso, ou à disposição do interessado, após deduzidas as despesas de leilão.
 
 § 1º As mercadorias retidas para verificação e abandonadas por mais de cinco anos, destinar-se-ão a hasta pública, na forma desta seção, com respaldo no artigo 1.261 do Código Civil (Lei no 10.406, de 10 de janeiro de 2002), independentemente de instauração de processo administrativo fiscal.
@@ -1887,7 +1882,7 @@ Art. 78. As mercadorias ou outros objetos que depois de definitivamente julgado 
 
 Art. 79. As mercadorias e objetos retidos que estiverem depositados em poder de negociante que vier a falir, não serão arrecadados na massa, mas removidos para o local que for indicado pelo chefe da repartição fiscal competente.
 
-<!-- p. 57 -->
+
 SEÇÃO XXI DAS MULTAS
 
 Art. 80. O descumprimento das obrigações principal e acessória previstas na legislação tributária, apurado mediante procedimento fiscal cabível, sem prejuízo do pagamento do valor do imposto, quando devido, sujeitará o infrator às seguintes multas:
@@ -1908,9 +1903,10 @@ c) transferir, sem prévia autorização do fisco, crédito do imposto não prev
 
 d) omitir ou sonegar documento necessário à fixação de estimativa do imposto;
 
-e) deixar de recolher o imposto, no todo ou em parte, nas demais hipóteses
+<!-- p. 57 -->
+e) deixar de recolher o imposto, no todo ou em parte, nas demais hipóteses não
 
-não contidas nas alíneas anteriores, inclusive quando apurado em levantamento fiscal;
+contidas nas alíneas anteriores, inclusive quando apurado em levantamento fiscal;
 
 III - de 60% (sessenta por cento) do valor do imposto, quando:
 
@@ -1924,7 +1920,6 @@ V - de 80% (oitenta por cento) do valor do imposto, quando:
 
 a) deixar de recolher o imposto proveniente da saída de mercadoria e/ou prestação de serviço, dissimulada por suprimento indevido de caixa ou passivo fictício, apurado através de levantamento fiscal;
 
-<!-- p. 58 -->
 b) utilizar crédito indevido ou inexistente, desde que resulte na falta de recolhimento do imposto, sem prejuízo do estorno do crédito.
 
 ~~VI - de 100% (cem por cento) do valor do imposto, quando:~~
@@ -1944,8 +1939,9 @@ b) utilizar crédito indevido ou inexistente, desde que resulte na falta de reco
 
 ~~h) consignar no documento fiscal importância diversa do valor da operação e/ou prestação;~~
 
-i) ~~forjar, adulterar ou falsificar livros e documentos fiscais ou contábeis, com a finalidade de eximir-se do pagamento do imposto ou proporcionar a outrem a mesma vantagem.~~
+~~i) forjar, adulterar ou falsificar livros e documentos fiscais ou contábeis, com a finalidade de eximir-se do pagamento do imposto ou proporcionar a outrem a mesma vantagem.~~
 
+<!-- p. 58 -->
 VI - de 100% (cem por cento) do valor do imposto, aplicável ao contribuinte e ao transportador, cumulativamente, se couber, quando:
 
 (NR – Lei nº 10.388/2015)
@@ -1960,7 +1956,6 @@ d) deixar de recolher, na qualidade de contribuinte substituto, o imposto retido
 
 e) acobertar o trânsito de mercadorias e/ou prestação de serviços, com o mesmo documento fiscal, por mais de uma vez;
 
-<!-- p. 59 -->
 f) emitir documento fiscal com numeração e/ou seriação em duplicidade;
 
 g) emitir documento fiscal contendo indicações diferentes nas respectivas vias;
@@ -1982,6 +1977,7 @@ VII – (REVOGADO pelo art. 3º da Lei nº 10.388/2015);
 
 ~~VIII - de R$ 21,00 (vinte e um reais), quando:~~
 
+<!-- p. 59 -->
 VIII - de R$ 150,00 (cento e cinquenta reais), quando:
 NR – Lei 10.388/2015.
 a) (REVOGADO pelo art. 3º da Lei nº 10.388/2015);
@@ -1995,7 +1991,6 @@ e) utilizar documento fiscal sem autenticação, quando exigido, por documento.
 IX ~~- de R$ 74,00 (setenta e quatro reais), quando:~~
 ~~a) exercer atividade comercial, industrial, produtora, geradora, inclusive de energia elétrica, extratora de substâncias minerais ou prestadora de serviço de transporte ou de comunicação, sem que esteja inscrito no CAD/ICMS;~~
 
-<!-- p. 60 -->
 ~~b) deixar de comunicar qualquer alteração nos dados cadastrais, ressalvadas as hipóteses da alínea “b” do inciso X;~~
 
 ~~c) deixar de exibir ao Fisco, quando solicitado, livro ou documento fiscal ou comercial;~~
@@ -2017,6 +2012,7 @@ d) não afixar, ou afixar em local não visível ao público, cartaz indicativo 
 
 e) embaraçar ou dificultar a ação fiscalizadora, por qualquer meio ou forma;
 
+<!-- p. 60 -->
 f) deixar de apresentar demonstrativo de controle de estoque de produtos agropecuários, de produtos simplesmente beneficiados ou de produtos transformados, bem como quaisquer demonstrativos ou declarações de movimento econômico exigidos;
 
 g) escriturar livros de forma diversa da legislação tributária, sem prejuízo, se for o caso, do imposto devido;
@@ -2029,7 +2025,6 @@ j) iniciar transporte desacompanhado do Documento Auxiliar do MDF-e (DAMDFE), te
 
 k) emitir DAMDFE em desacordo com a legislação;
 
-<!-- p. 61 -->
 l) não efetuar o encerramento do MDF-e, após o final do percurso descrito no documento ou nos casos de transbordo, redespacho, subcontratação ou substituição do veículo, do motorista, de contêiner, bem como na hipótese de retenção imprevista de parte da carga transportada, por evento não realizado;
 
 m) deixar de efetuar a manifestação do destinatário no prazo regulamentar;
@@ -2050,6 +2045,7 @@ p) utilizar Carta de Correção ou Carta de Correção Eletrônica, em desconfor
 
 ~~c) o valor do imposto for inferior a R$ 106,00 (cento e seis reais), nos casos de aquisição, entrega, remessa, transporte, estoque ou depósito de mercadoria desacompanhada de documento fiscal hábil;~~
 
+<!-- p. 61 -->
 X - de R$ 625,00 (seiscentos e vinte e cinco reais), por infração, quando:
 (NR – Lei nº 10.388/2015)
 
@@ -2061,7 +2057,6 @@ XI – (REVOGADO pelo art. 3º da Lei nº 10.388/2015);
 
 XII ~~- de R$ 532,00 (quinhentos e trinta e dois reais), quando adquirir mercadoria e/ou serviço em nome de terceiro ou usar dados cadastrais deste, sem prejuízo do pagamento do imposto, quando devido;~~
 
-<!-- p. 62 -->
 XII - de R$ 2.500,00 (dois mil e quinhentos reais), quando adquirir mercadoria e/ou serviço em nome de terceiro ou usar dados cadastrais deste, sem prejuízo do pagamento do imposto, quando devido; NR – Lei nº 10.388/2015.
 
 XIII ~~- R$ 234,00 (duzentos e trinta e quatro reais), quando não entregar, no local, na forma e no prazo previstos na legislação tributária estadual, a comunicação de entrega de equipamento destinado a venda de combustível (bomba de combustível);~~
@@ -2084,6 +2079,7 @@ d) fornecer, para terceiros, dispositivo de segurança (lacre) de equipamento de
 
 e) utilizar equipamento destinado à venda de combustíveis (bomba de combustível), sem o dispositivo de segurança (lacre) previsto na legislação tributária estadual;
 
+<!-- p. 62 -->
 f) violar o dispositivo de segurança (lacre) de equipamento destinado à venda de combustíveis (bomba de combustível);
 
 XV ~~- de R$ 712,00 (setecentos e doze reais), quando utilizar equipamento destinado à venda de combustíveis (bomba de combustível), não autorizado pelo fisco, sem prejuízo do arbitramento das saídas de mercadorias;~~
@@ -2092,7 +2088,6 @@ XV - de R$ 2.500,00 (dois mil e quinhentos reais), quando utilizar equipamento d
 
 (NR – Lei nº 10.388/2015) XVI ~~- de 1% (um por cento) do valor da operação ou prestação, quando se tratar de mercadorias ou serviços não tributados, desacompanhados de documentação hábil;~~
 
-<!-- p. 63 -->
 XVI - de 1% (um por cento), quando deixar de emitir documento fiscal, sobre o valor das operações ou prestações não tributadas ou tributadas em operações anteriores;
 
 (NR – Lei nº 10.388/2015)
@@ -2117,6 +2112,7 @@ b) deixar de comunicar a cessação de uso de equipamento de controle fiscal;
 
 c) extraviar, destruir, ou retirar do estabelecimento ou transferir para outro estabelecimento, ainda que do mesmo titular, sem autorização do fisco de equipamento de controle fiscal;
 
+<!-- p. 63 -->
 d) utilizar ou manter, no estabelecimento, equipamento fiscal deslacrado, ou com lacre violado ou reutilizado, ou cuja forma de lacração não atenda às exigências da legislação;
 
 
@@ -2126,7 +2122,6 @@ f) utilizar ECF com clichê não pertencente ao respectivo estabelecimento;
 
 g) utilizar ECF que contenha jumper desconectado ou não, ou qualquer outro dispositivo, eletrônico ou eletromecânico, que possibilite fraudar, total ou parcialmente, os registros relativos à apuração do ICMS;
 
-<!-- p. 64 -->
 h) fornecer lacre em desacordo com a legislação tributária ou sem autorização do fisco, aplicável ao fabricante ou a qualquer pessoa que os detenha para quaisquer fins;
 
 i) deixar de apresentar ao fisco, quando exigido, cópias do programa executável em versões idênticas às que foram autorizadas ou que estiverem sendo utilizadas pelo usuário, bem como do manual do software aplicativo indicando as rotinas existentes com seus respectivos algoritmos e registros, passagem de parâmetros de entrada e saída, linguagem de programação, compiladores e outras ferramentas utilizadas para sua elaboração;
@@ -2150,6 +2145,7 @@ h) utilizar totalizadores parciais de ECF, em desacordo com a legislação vigen
 
 i) utilizar ECF que contenha dispositivos ou software capazes de anular ou reduzir valores já registrados ou totalizados;
 
+<!-- p. 64 -->
 j) emitir e cupom fiscal relativo a operação ou prestação sujeitas ao imposto, com a indicação “sem valor fiscal” operação não sujeita ao ICMS” ou equivalente;
 
 k) reduzir a zero, alterar ou inibir o totalizador geral-GT ou os totalizadores parciais de ECF, em desacordo com a legislação;
@@ -2162,7 +2158,6 @@ n) realizar intervenção em ECF sem a emissão, imediatamente, antes e após da
 
 o) deixar de emitir o Atestado de Intervenção Técnica;
 
-<!-- p. 65 -->
 p) interligar ECF-MR a computador, sem o parecer permissivo de homologação e sem a devida autorização do fisco;
 
 q) produzir, fornecer, introduzir ou instalar cópia de software em ECF, com a capacidade de interferir, alterar ou interagir com software básico, sem autorização do fisco;
@@ -2187,6 +2182,7 @@ h) deixar de apresentar ao fisco, nos termos da legislação, os documentos refe
 
 i) fornecer software aplicativo em versão diferente da que foi cadastrada, sem comunicar previamente ao fisco a alteração realizada, por cópia instalada;
 
+<!-- p. 65 -->
 j) infração não qualificada relativa a fornecimento, introdução ou instalação de software aplicativo para ECF;
 
 k) deixar de solicitar a inutilização de numeração em série de documento fiscal eletrônico;
@@ -2195,7 +2191,6 @@ l) deixar de manter registros atualizados referentes à emissão de documento fi
 
 m) deixar de remeter ou disponibilizar ao destinatário o arquivo de documento fiscal eletrônico;
 
-<!-- p. 66 -->
 n) o destinatário deixar de efetuar a confirmação de recebimento de mercadoria acobertada por documento fiscal eletrônico, na forma e prazo previstos da legislação tributária;
 
 o) o destinatário deixar de guardar os arquivos eletrônicos de documentos fiscais eletrônicos, na forma e prazo previstos na legislação tributária;
@@ -2222,13 +2217,13 @@ b) realizar a saída de equipamento fiscal, com destino a usuário final, sem a 
 
 c) deixar de comunicar ao fisco a entrega de ECF ao respectivo destinatário, por equipamento;
 
+<!-- p. 66 -->
 d) deixar de emitir, ou emitir sem as indicações previstas na legislação, o cupom de leitura das operações ou prestações do dia ou o de leitura da Memória Fiscal do período de apuração do imposto;
 
 e) fixar novo dispositivo de armazenamento da memória Fiscal sem atender a legislação tributária, por equipamento;
 
 f) apresentar declaração conjunta inidônea de contribuinte usuário e do produtor de programa aplicativo, aplicável também ao responsável técnico pelo programa, por documento;
 
-<!-- p. 67 -->
 g) deixar de comunicar ao fisco a perda dos totais acumulados ou danos na memória fiscal de ECF, sem prejuízo do arbitramento das operações e/ou prestações realizadas;
 
 h) mensalmente, deixar de implementar, nos prazos previstos na legislação, a impressão do comprovante de pagamento com uso de Transferência Eletrônica de Fundos (TEF) no Emissor de Cupom Fiscal (ECF);
@@ -2257,14 +2252,14 @@ XXX ~~- de R$ 50.000,00 (cinquenta mil reais), quando as administradoras de cart
 
 ~~(AC Lei nº 8.760/08-AC Lei nº 8.908/08)~~
 
-XXX - de R$ 100.000,00 (cem mil reais), quando as administradoras de cartões de crédito ou de débito em conta corrente, as instituições e intermediadores financeiros e de pagamento, integrantes ou não do Sistema de Pagamentos Brasileiro – SPB, intermediadores de serviços e negócios e demais estabelecimentos similares deixarem de prestar informações ao fisco no local, na forma e no prazo previstos na legislação;
+XXX - de R$ 100.000,00 (cem mil reais), quando as administradoras de cartões de crédito ou de débito em conta corrente, as instituições e intermediadores financeiros e
+
+<!-- p. 67 -->
+de pagamento, integrantes ou não do Sistema de Pagamentos Brasileiro – SPB, intermediadores de serviços e negócios e demais estabelecimentos similares deixarem de prestar informações ao fisco no local, na forma e no prazo previstos na legislação;
 
 (NR Lei nº 11.387/20, com efeitos a partir de 21.03.21)
 
-XXXI ~~- de R$ 5.000,00 (cinco mil reais), quando as administradoras de cartão de crédito de que trata o inciso XXX enviarem as informações quanto às operações e prestações realizadas pelos estabelecimentos de contribuintes cujos pagamentos sejam feitos mediante sistema de crédito, débito ou similares, relativamente ao período anterior,~~
-
-<!-- p. 68 -->
-~~mas omitirem operações e/ou prestações relativas a seus contribuintes específicos; AC Lei nº 8.760/08-AC Lei nº 8.908/08~~
+XXXI ~~- de R$ 5.000,00 (cinco mil reais), quando as administradoras de cartão de crédito de que trata o inciso XXX enviarem as informações quanto às operações e prestações realizadas pelos estabelecimentos de contribuintes cujos pagamentos sejam feitos mediante sistema de crédito, débito ou similares, relativamente ao período anterior, mas omitirem operações e/ou prestações relativas a seus contribuintes específicos; AC Lei nº 8.760/08-AC Lei nº 8.908/08~~
 
 XXXI - de R$ 10.000,00 (dez mil reais), quando as administradoras de cartões de crédito ou de débito em conta corrente, as instituições e intermediadores financeiros e de pagamento, os intermediadores de serviços e negócios e demais estabelecimentos similares de que trata o inciso XXX enviarem as informações, mas omitirem operações e/ou prestações realizadas por contribuintes do imposto;
 
@@ -2301,11 +2296,11 @@ d) iniciar transporte, acompanhado de DAMDFE, antes de obter a autorização de 
 
 ~~(AC – Lei nº 10.388/2015)~~
 
+<!-- p. 68 -->
 XXXVI - de 2% (dois por cento) do valor total da operação de saída e/ou da prestação do serviço do período objeto da auditoria, quando, no curso da fiscalização e devidamente notificado, não enviar os documentos ou livros fiscais digitais, ou enviá-los em desacordo com a legislação, no prazo máximo de 15 (quinze) dias contados da notificação.
 
 (NR – Lei nº 11.184/19)
 
-<!-- p. 69 -->
 § 1º As penalidades previstas nos incisos XXII, XXIII, alíneas “a”, “c”, “d”, “e”, “g”; XXIV, XXV, XXVI, e XXIX não prejudicam, quando cabíveis as seguintes medidas :
 
 I - arbitramento do valor das operações ou das prestações, para fins de cobrança do imposto;
@@ -2342,13 +2337,13 @@ IV - arquivo no formato estabelecido pelo Convênio ICMS 115/2003; e
 
 V - demais arquivos digitais previstos em legislação tributária.
 
+<!-- p. 69 -->
 ~~§ 4º As penalidades previstas nos incisos de que trata o parágrafo anterior não serão inferior a R$ 532,00 (quinhentos e trinta e dois reais).~~
 
 §4º A penalidade prevista no inciso XXXVI não será inferior a R§ 1.000,00 (mil reais).
 
 (NR – Lei nº 10.388/2015)
 
-<!-- p. 70 -->
 § 5º- O disposto no caput do inciso XXV deste artigo aplica-se, também, aos estabelecimentos credenciados que estejam autorizados a proceder intervenção técnica em ECF, quando suspensos do CAD/ICMS.
 
 (AC - Lei nº 8.107/04)
@@ -2382,11 +2377,11 @@ Art. 83. As multas oriundas de Termo de Verificação, Auto de Infração e Noti
 
 I - de 60% (sessenta por cento), quando o crédito tributário exigido for pago no prazo de até 30 (trinta) dias, a contar da data da intimação;
 
+<!-- p. 70 -->
 II - de 40% (quarenta por cento), no caso de pagamento parcelado do crédito tributário, cuja parcela inicial, não inferior a 20% (vinte por cento) do crédito tributário, seja resgatada dentro de 30 (trinta) dias contados da data da intimação.
 
 § 1º A redução de que trata este artigo, não se aplica quando o Auto de Infração tiver sido lavrado em decorrência do não pagamento de crédito tributário oriundo de Termo de Verificação, no prazo de 30 (trinta) dias a contar da data de sua expedição.
 
-<!-- p. 71 -->
 § 2º A partir do prazo de que trata o inciso I deste artigo, o percentual nele previsto será reduzido em 5% (cinco por cento), a cada trinta dias subsequentes.
 
 § 3º A redução de que trata o caput deste artigo aplica-se também às multas oriundas do descumprimento de obrigação acessória.
@@ -2420,6 +2415,7 @@ III - em se tratando de veículo de procedência estrangeira, para efeito da pri
 
 a) na data do desembaraço aduaneiro, quando importado por consumidor final;
 
+<!-- p. 71 -->
 b) na data da aquisição por consumidor final, quando importado por empresa revendedora;
 
 c) no momento da incorporação ao ativo imobilizado da empresa importadora.
@@ -2427,7 +2423,6 @@ c) no momento da incorporação ao ativo imobilizado da empresa importadora.
 IV - na data do arremate em leilão de veículo automotor, novo ou usado.
 (AC – MP 359/21)
 
-<!-- p. 72 -->
 ~~§ 2º Em se tratando de veículo novo, considera-se ocorrido o fato gerador na data da sua aquisição por consumidor final ou quando da incorporação ao ativo imobilizado pela empresa, inclusive fabricante ou revendedora.~~
 
 § 2º Ocorre também o fato gerador:
@@ -2449,19 +2444,18 @@ c) relativamente a veículo de propriedade de empresa locadora: 1. no dia 1º de
 
 ~~§ 4º Em se tratando de veículo de procedência estrangeira, para efeito da primeira tributação, considera-se ocorrido o fato gerador:~~
 
-~~a) na data do desembaraço aduaneiro, quando importado por consumidor final;~~
+~~a)~~ ~~na data do desembaraço aduaneiro, quando importado por consumidor final;~~
 
 ~~b) na data da aquisição por consumidor final, quando importado por empresa revendedora;~~
 
 ~~c)~~ ~~no momento da incorporação ao ativo imobilizado da empresa importadora.~~
 (Revogado pela Lei nº 10.488/2016)
 
+<!-- p. 72 -->
 ~~§ 5º Ocorre também o fato gerador, no momento da perda da condição que fundamentava a isenção, não incidência ou imunidade.~~
 
 (Revogado pela Lei nº 10.488/2016)
-~~Art. 86. O imposto será devido no local do domicílio do proprietário do veículo.~~
-
-<!-- p. 73 -->
+~~Art. 86.~~ ~~O imposto será devido no local do domicílio do proprietário do veículo.~~
 Art. 86. O imposto será devido no local do domicílio ou da residência do proprietário do veículo neste Estado.
 
 (NR - Lei nº 10.488/2016)
@@ -2492,9 +2486,10 @@ II - caso possua residência e exerça profissão em mais de um local, o endere�
 
 § 5º Presume-se domiciliado no Estado do Maranhão o proprietário cujo veículo estiver registrado no órgão competente deste Estado.
 
+<!-- p. 73 -->
 § 6º Em se tratando de veículo de propriedade de empresa de arrendamento mercantil (leasing), o imposto será devido no local do domicílio ou residência do arrendatário, nos termos deste artigo.
 
-<!-- p. 74 -->
+
 § 7º Para os efeitos da alínea "b" do inciso II do § 1º deste artigo, equipara-se a estabelecimento da empresa locadora neste Estado, o lugar de situação dos veículos mantidos ou colocados à disposição para locação.
 
 
@@ -2522,9 +2517,10 @@ V ~~- O disposto no inciso anterior também se estende às hipóteses em que oco
 
 § 2º Em se tratando de veículo estrangeiro, novo ou usado, adquirido por empresa revendedora, a base de cálculo, para efeito da primeira operação, será o valor constante da nota fiscal de venda a consumidor final ou em outro documento que represente a transmissão de propriedade, não podendo em hipótese alguma ser inferior ao do documento de desembaraço aduaneiro, acrescido dos tributos e demais obrigações devidos pela importação.
 
+<!-- p. 74 -->
 § 3º Poderá o órgão da Receita Estadual, adotar os valores venais constantes de tabela aprovada pelo titular da Receita Estadual.
 
-<!-- p. 75 -->
+
 § 4º Nas hipóteses dos §§ 2º a 5º do art. 85, o imposto será devido proporcionalmente ao número de meses restantes do exercício, calculado a partir do mês de ocorrência do fato gerador, inclusive.
 
 ~~§ 5º Ocorrendo perda total do veículo, por sinistro, roubo, furto ou outro motivo que descaracterize sua propriedade, seu domínio ou sua posse, o imposto será calculado por duodécimo ou fração considerada a data da comunicação pelo contribuinte ao órgão da Receita Estadual, Departamento Estadual de Trânsito ou ao Renavam instruída com certidão do registro da ocorrência do fato, na Delegacia de Polícia Especializada.~~
@@ -2558,10 +2554,8 @@ c) veículos automotores adquiridos por estabelecimentos exclusivamente locadore
 
 II - de 2,0% (dois por cento) para motocicletas, com valor venal acima de R$ 10 mil (dez mil reais), triciclos, quadriciclos e similares;
 
-III - de 2,5% (dois e meio por cento) para qualquer outro veículo automotor
-
-<!-- p. 76 -->
-não incluído nos incisos anteriores com valor venal de até R$ 150 mil (cento e cinquenta mil reais).
+<!-- p. 75 -->
+III - de 2,5% (dois e meio por cento) para qualquer outro veículo automotor não incluído nos incisos anteriores com valor venal de até R$ 150 mil (cento e cinquenta mil reais).
 
 IV – de 3% (três por cento) para:
 a) qualquer veículo automotor não incluído nos incisos I e II com valor venal acima de R$ 150 mil (cento e cinquenta mil reais);
@@ -2580,9 +2574,10 @@ I - de 1,0% (um por cento) para ônibus, micro-ônibus,
 
 caminhões e cavalo mecânico;
 II - de 1,5% (um e meio por cento) para aeronaves;
-III - de 2,0% (dois por cento) para motocicletas e similares; IV - de 2,5% ( dois e meio por cento) para qualquer outro veículo automotor não incluído nos incisos anteriores.
-Parágrafo único. Para os efeitos do inciso I deste artigo, entende-se por caminhão, o veículo rodoviário com capacidade de carga igual ou superior a 3.500 Kg.
-~~§ 3º A hipótese prevista na alínea “c” do inciso I do caput deste artigo aplica se apenas ao veículo de passageiros do tipo automóvel, exceto os de uso misto, assim definido no Código de Trânsito Brasileiro, e desde que adquirido em concessionária ou revendedora localizada neste Estado, ou através de faturamento direto ao consumidor pela montadora ou pelo importador, com a interveniência de uma concessionária local.~~
+III - de 2,0% (dois por cento) para motocicletas e similares;
+IV - de 2,5% ( dois e meio por cento) para qualquer outro veículo automotor não incluído nos incisos anteriores.
+Parágrafo único. Para os efeitos do inciso I deste artigo, entendese por caminhão, o veículo rodoviário com capacidade de carga igual ou superior a 3.500 Kg.
+~~§ 3º A hipótese prevista na alínea “c” do inciso I do caput deste artigo aplica-se apenas ao veículo de passageiros do tipo automóvel, exceto os de uso misto, assim definido no Código de Trânsito Brasileiro, e desde que adquirido em concessionária ou revendedora localizada neste Estado, ou através de faturamento direto ao consumidor pela montadora ou pelo importador, com a interveniência de uma concessionária local.~~
 
 ~~(AC – Lei 11.184/19)~~
 
@@ -2596,7 +2591,7 @@ II - possuir, no mínimo, 10 (dez) veículos de sua propriedade para locação.
 
 (AC – Lei 12.768/26)
 
-<!-- p. 77 -->
+<!-- p. 76 -->
 § 5° A redução de alíquota prevista no § 4° deste artigo será concedida, desde que:
 
 ( AC – Lei 12.768/26)
@@ -2634,7 +2629,7 @@ III - o servidor que autorizar ou efetuar o registro e licenciamento, inscriçã
 
 IV - o leiloeiro, em relação ao veículo adquirido ou arrematado em leilão e entregue sem comprovação do pagamento do IPVA e acréscimos legais pendentes sobre o mesmo, correspondente ao exercício ou exercícios anteriores;
 
-<!-- p. 78 -->
+<!-- p. 77 -->
 V - o inventariante, pelos débitos devidos pelo espólio;
 VI - o tutor ou o curador, pelos débitos de seu tutelado ou curatelado;
 VII - a pessoa jurídica que resultar da fusão, incorporação ou cisão de outra ou em outra pessoa jurídica;
@@ -2665,7 +2660,7 @@ Art. 90-A. Os débitos do imposto de veículos usados, apreendidos e levados a h
 
 (AC Lei nº 10.488/2016)
 
-<!-- p. 79 -->
+<!-- p. 78 -->
 SEÇÃO V DAS IMUNIDADES E DAS ISENÇÕES
 
 Art. 91. São imunes ao imposto, os veículos de propriedade:
@@ -2702,7 +2697,7 @@ IV - os veículos dos tipos automóveis e camionetas utilizados na categoria de 
 
 (NR – MP 359/21) V ~~- o veículo com potência inferior a 50 cilindradas;~~
 
-<!-- p. 80 -->
+<!-- p. 79 -->
 V ~~- o veículo com potência de até 110 (cento e dez) cilindradas, inclusive motocicletas;~~
 
 ~~(NR - Lei nº 10.956/18)~~
@@ -2745,7 +2740,7 @@ XII ~~- os veículos usados, apreendidos e levados a hasta pública pelo Departa
 
 XIII – veículos automotores de duas rodas, com potência de até 200 cilindradas, utilizados, exclusivamente, por profissionais credenciados para o exercício da atividade de moto táxi.
 
-<!-- p. 81 -->
+<!-- p. 80 -->
 (AC – Lei 11.184/19)
 § 1º O benefício previsto no inciso VII aplica-se também ao veículo com câmbio automático ou automatizado produzido em série, se este equipamento for necessário ou suficiente para permitir a sua condução pela pessoa beneficiária.
 
@@ -2776,7 +2771,7 @@ II – não retroagirá a exercício anterior ao da solicitação.
 
 (AC Lei nº 10.488/2016)
 
-<!-- p. 82 -->
+<!-- p. 81 -->
 ~~§ 7º o benefício previsto no inciso VI deste artigo, exceto embarcações, fica condicionado à aquisição do veículo, através de concessionária devidamente estabelecida neste Estado.~~
 
 ~~(AC Lei nº 10.488/2016)~~
@@ -2812,7 +2807,7 @@ Art. 93. As imunidades de que trata esta Lei terão eficácia imediata e o recon
 
 Parágrafo único. Verificado pela fiscalização ou autoridade responsável pelo registro e licenciamento, inscrição ou matrícula do veículo, que o requerente não preenchia ou deixou de preencher as condições exigidas para o gozo da imunidade ou isenção, e desde que não tenha havido dolo, fraude ou simulação, o interessado será notificado a recolher o imposto devido, na forma do art. 96, no prazo de 30 (trinta) dias, a contar do recebimento da notificação, sob pena de sujeitar-se a lavratura de Auto de Infração.
 
-<!-- p. 83 -->
+<!-- p. 82 -->
 SEÇÃO VI DA APURAÇÃO E DO PAGAMENTO
 
 ~~Art. 94. O lançamento do imposto será efetuado mediante notificação fiscal emitida pelo órgão da Receita Estadual, podendo o documento que a represente ser expedido conjuntamente com o do licenciamento, registro, inscrição ou matrícula nos órgãos competentes.~~
@@ -2830,21 +2825,25 @@ Art. 94. O lançamento do imposto será feito de ofício pela Secretaria de Esta
 (NR e renumeração – MP 561/26)
 § 2° Para veículo usado, considera-se constituído o crédito tributário e notificado o sujeito passivo do imposto no dia da publicação, no Diário Oficial do Estado, do calendário anual de pagamento, acompanhada da disponibilização do documento de arrecadação no sítio eletrônico da Secretaria de Estado da Fazenda e das informações necessárias à identificação do valor do imposto.
 
+(AC – MP 561/26)
 § 3° Considera-se realizada a cientificação do lançamento:
+(AC – MP 561/26)
 I- na hipótese do §1º, na data da efetivação do registro no cadastro de contribuintes do IPVA;
 
 II - na hipótese do § 2°, na data da publicação do calendário anual de pagamento no Diário Oficial do Estado.
 
 § 4° O sujeito passivo poderá apresentar impugnação no prazo de 30 (trinta) dias, contado da ciência do lançamento.
 
+(AC – MP 561/26)
 § 5° A impugnação apresentada no prazo do §4°suspende a exigibilidade do crédito tributário e será processada na forma do processo administrativo tributário disciplinado nesta Lei.
 
+(AC – MP 561/26)
 § 6° Não apresentada a impugnação no prazo do § 4º, ou sendo ela definitivamente rejeitada, e decorrido o prazo para pagamento sem a quitação do débito tributário, este será inscrito em Dívida Ativa.
 
-(§§ 2° a 6° AC – MP 561/26)
+(AC – MP 561/26)
 Art. 95. O IPVA resultará da aplicação da alíquota correspondente sobre a respectiva base de cálculo.
 
-<!-- p. 84 -->
+<!-- p. 83 -->
 Parágrafo único. O órgão da Receita Estadual divulgará no mês de dezembro, tabela com valores do imposto.
 
 Art. 96. Fica o Poder Executivo autorizado a disciplinar a forma e condição para pagamento parcelado do IPVA, bem como estabelecer percentual de redução do imposto para pagamento antecipado em cota única e prazo para pagamento do imposto.
@@ -2875,7 +2874,7 @@ II ~~- 5% (cinco por cento) do valor venal do veículo, quando ocorrer:~~
 
 ~~b) deixar, a locadora de veículos, de cumprir as obrigações acessórias, bem como a transferência do licenciamento, em se tratando de veículos registrados em outra unidade da federação, observado o disposto em Regulamento.~~
 
-<!-- p. 85 -->
+<!-- p. 84 -->
 II - seja devido proporcionalmente a este Estado por empresa locadora, nos termos desta lei.
 
 (NR - Lei nº 10.488/2016)
@@ -2905,10 +2904,9 @@ c) estiver registrado no órgão de trânsito competente deste Estado.
 I - cuja atividade de locação de veículos represente no mínimo 50% (cinquenta por cento) de sua receita bruta;
 
 II - que obtenha reconhecimento dessa condição, segundo disciplina.
-
-<!-- p. 86 -->
 § 4º O disposto neste artigo não se aplica à locação de veículo com o respectivo condutor, situação que será considerada como prestação de serviço de transporte.
 
+<!-- p. 85 -->
 § 5º A dispensa do pagamento fica condicionada à regularidade fiscal da empresa locadora.
 
 § 6º As disposições deste artigo relativas às empresas locadoras serão aplicáveis aos veículos de propriedade de empresas de arrendamento mercantil ("leasing"), quando o arrendatário for empresa locadora.
@@ -2937,11 +2935,11 @@ III - as empresas locadoras, informações sobre os veículos locados ou colocad
 
 IV - os leiloeiros que realizarem leilões de veículo automotor, relação dos veículos objetos do leilão, bem como valores das transferências e o nome e endereço dos alienantes e dos adquirentes;
 
-<!-- p. 87 -->
 V - os despachantes que auxiliarem no registro ou transferência de veículos, relação desses veículos, bem como os valores das transferências e o nome e endereço alienante e do adquirente;
 
 VI - os notários, informações sobre as transações com veículos perante eles realizadas, sem ônus para as partes do negócio;
 
+<!-- p. 86 -->
 VII - as seguradoras de veículos, informações sobre os veículos segurados ou indenizados;
 
 VIII - as empresas de arrendamento mercantil, informações sobre os veículos arrendados e seus respectivos arrendatários;
@@ -2971,9 +2969,9 @@ II - 5% (cinco por cento) do valor venal do veículo, quando ocorrer:
 
 a) fraude, dolo ou simulação no preenchimento de documento de arrecadação e de requerimento de imunidade ou isenção;
 
-<!-- p. 88 -->
 b) deixar, a locadora de veículos, de cumprir as obrigações acessórias, bem como a transferência do licenciamento, em se tratando de veículos registrados em outra unidade da federação, observado o disposto em Regulamento.
 
+<!-- p. 87 -->
 Parágrafo único. As multas previstas neste artigo são impostas por exercício, cumulativamente e serão calculadas sobre o valor do IPVA ou sobre o valor venal do veículo no mês do lançamento de ofício.
 
 Art. 100. Os débitos do imposto sobre a propriedade de veículos automotores - IPVA não recolhidos tempestivamente, sofrerão atualização monetária e acréscimos moratórios.
@@ -2981,9 +2979,7 @@ Art. 100. Os débitos do imposto sobre a propriedade de veículos automotores - 
 § 1º A atualização monetária será devida a partir do mês calendário seguinte à data em que o débito deveria ter sido pago, de acordo com os índices fixados pelo Governo Federal.
 
 
-~~§ 2º~~ ~~Os acréscimos moratórios serão devidos nos seguintes~~
-
-~~percentuais:~~
+~~§ 2º~~ ~~Os acréscimos moratórios serão devidos nos seguintes percentuais:~~
 
 ~~I - de 2% (dois por cento), para atraso de até 30 (trinta) dias;~~
 ~~(NR MP nº 069/09, Lei nº 9.127/10 )~~
@@ -3012,12 +3008,11 @@ III - de 10% (dez por cento), se for pago no prazo de 30 (trinta) dias contados 
 
 IV - de 5% (cinco por cento), se for pago antes do ajuizamento da execução do crédito tributário.
 
-<!-- p. 89 -->
 § 1º Condiciona-se o benefício ao pagamento integral do imposto devido.
 
 § 2º O pagamento efetuado nos termos deste artigo implica renúncia à defesa e desistência dos recursos interpostos.
 
-
+<!-- p. 88 -->
 SEÇÃO VIII DA FISCALIZAÇÃO E DO CONTROLE
 
 Art. 102. A fiscalização e arrecadação do IPVA compete ao órgão da Receita Estadual, em articulação com o Departamento Estadual de Trânsito e Polícia Militar do Estado.
@@ -3043,12 +3038,11 @@ II - erro na identificação do sujeito passivo, na determinação da alíquota 
 
 III - reforma, anulação, revogação ou rescisão de decisão condenatória; e,
 IV - quando ocorrer erro de fato.
-
-<!-- p. 90 -->
 § 1º A restituição total ou parcial do imposto deve ser acompanhada da devolução, na mesma proporção, dos valores das multas, juros e atualização monetária, conforme couber, pagos a maior ou indevidamente.
 
 § 2º A restituição poderá ser solicitada ou de ofício, nos termos do regulamento do imposto.
 
+<!-- p. 89 -->
 § 3º O direito de pleitear a restituição extingue-se com o decurso do prazo de 5 (cinco) anos, contados:
 
 I - da data do recolhimento da quantia paga indevidamente; e,
@@ -3079,13 +3073,13 @@ III - direitos relativos às transmissões referidas nos incisos anteriores;
 IV - bens móveis, semoventes, direitos, títulos e créditos.
 (NR - MP nº069/09, Lei nº 9.127/10)
 
-<!-- p. 91 -->
 § 1º O imposto é devido quando o imóvel transmitido, ou sobre que versam os direitos transmitidos seja situado em território deste Estado, mesmo que a mutação patrimonial decorra de sucessão aberta fora dele.
 
 § 2º Nas transmissões “Causa Mortis” e Doação ocorrem tantos fatos geradores distintos quantos forem os herdeiros, legatários ou donatários.
 
 Art. 106. A incidência do imposto alcança:
 
+<!-- p. 90 -->
 I - as transmissões ou doações que se referirem a imóveis situados no território maranhense, inclusive os direitos a eles relativos;
 
 II - as doações, cujo doador tenha domicílio neste Estado ou quando nele se processar o arrolamento relativamente a bens móveis, direitos, títulos e créditos;
@@ -3112,7 +3106,7 @@ IX - o recebimento de quantias depositadas em contas bancárias de poupança ou 
 
 ~~§ 1º Para os efeitos deste artigo, equipara-se à doação qualquer ato ou fato não oneroso que importe ou resolva a transmissão de quaisquer bens ou direitos, tais como renúncia, desistência e cessão.~~ 4
 
-<!-- p. 92 -->
+
 § 1º Para efeitos deste artigo, equipara-se à doação qualquer ato ou fato não oneroso que importe ou resolva a transmissão de quaisquer bens ou direitos, tais como renúncia translativa, desistência, cessão e perdão de dívida.
 
 (NR - Lei 11.387/20, com efeitos a partir de 21.03.21)
@@ -3122,6 +3116,7 @@ IX - o recebimento de quantias depositadas em contas bancárias de poupança ou 
 I - o doador tiver domicílio no Estado, no caso de bens móveis;
 II - o doador não tiver residência ou domicílio no País, e o donatário for domiciliado no Estado.
 
+<!-- p. 91 -->
 § 3º Quando o doador tiver mais de um domicílio, será considerado domiciliado neste Estado, para os efeitos deste artigo:
 
 I - a pessoa natural que tiver no território maranhense o centro habitual de suas ocupações;
@@ -3147,7 +3142,6 @@ I - à União, aos Estados, ao Distrito Federal, Municípios, suas autarquias, e
 
 II - aos templos de qualquer culto;
 
-<!-- p. 93 -->
 III - aos partidos políticos, inclusive suas fundações, às entidades sindicais dos trabalhadores, às instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei.
 
 IV - quando houver renúncia pura e simples à herança ou ao legado, sem ressalva ou condição, desde que o renunciante não indique beneficiário ou tenha praticado ato que demonstre aceitação;
@@ -3156,6 +3150,7 @@ V - no recebimento de capital estipulado de seguro de vida contratado com cláus
 
 VI - na extinção de usufruto ou de qualquer outro direito real;
 
+<!-- p. 92 -->
 VII - sobre o fruto e rendimento do bem do espólio havidos após o falecimento do autor da herança ou legado;
 
 VIII - na transmissão dos bens ao cônjuge, em virtude da comunicação decorrente do regime de bens do casamento, assim como ao companheiro, em decorrência de união estável.
@@ -3182,13 +3177,13 @@ Art. 107- A. Fica isenta do imposto a transmissão:
 
 I - de bem imóvel urbano, desde que constitua o único bem a ser partilhado e que a sua avaliação seja igual ou inferior a trinta e duas vezes o valor do salário-mínimo vigente no Estado à época da transmissão;
 
-<!-- p. 94 -->
 II - de bem imóvel rural, desde que constitua o único bem a ser partilhado e que a sua avaliação seja igual ou inferior a vinte e uma vezes o valor do salário-mínimo vigente no Estado à época da transmissão;
 
 III - de bens e/ou direitos, transmitidos por doação, cujo valor recebido por donatário não ultrapasse o equivalente a vinte e uma vezes o valor do salário-mínimo vigente no Estado à época da transmissão;
 
 IV - de bens de herança ou do montemor, cujo valor total não ultrapasse a trinta e duas vezes o valor do salário-mínimo vigente no Estado, na sucessão causa mortis.
 
+<!-- p. 93 -->
 V – de bem imóvel vinculado a programa de habitação de interesse social, transmitidos por doação, cujo valor total não ultrapasse a cento e vinte vezes o valor do salário mínimo vigente.
 
 (AC – Lei 11.184/19)
@@ -3219,11 +3214,8 @@ IV - 50% (cinquenta por cento) do valor do bem na instituição de usufruto e di
 
 § 1º O valor de que trata o inciso I será determinado pela Secretaria de Estado da Fazenda, mediante avaliação feita com base nos elementos de que dispuser e ainda nos declarados pelo sujeito passivo, quando comprovados ou feita por instituição especializada credenciada pelo Poder Executivo.
 
-§ 2º Entende-se por valor venal o valor corrente de mercado do bem ou
+§ 2º Entende-se por valor venal o valor corrente de mercado do bem ou direito.
 
-direito.
-
-<!-- p. 95 -->
 ~~§ 3º A Agência da Secretaria de Estado da Fazenda procederá à avaliação dos bens localizados em sua área de circunscrição, sendo que a homologação da avaliação será realizada pela unidade central de administração do ITCD.~~
 
 § 3º Compete à Unidade Central de Administração do ITCD da Secretaria de Estado da Fazenda proceder à avaliação e homologação dos bens localizados em todo território do Estado, podendo o Secretário de Estado da Fazenda, no interesse da melhor prestação dos serviços, designar outras unidades para a realização de tais atividades, observada a legislação específica.
@@ -3232,6 +3224,7 @@ direito.
 
 ~~§ 4º Discordando da avaliação, o contribuinte poderá, no prazo de 10 (dez) dias, contado da respectiva ciência, requerer avaliação contraditória.~~
 
+<!-- p. 94 -->
 § 4º Discordando da avaliação, o sujeito passivo da obrigação tributária poderá, no prazo de 30 (trinta) dias, contado da respectiva ciência, requerer avaliação contraditória.
 
 (NR Lei nº 11.387/20, com efeitos a partir de 21.03.21)
@@ -3259,7 +3252,6 @@ II - relativamente a bem móvel e respectivos direitos, quando domiciliado neste
 
 § 10. Na transmissão causa mortis, para obtenção da base de cálculo do imposto antes da partilha, presume-se como valor do quinhão:
 
-<!-- p. 96 -->
 I - do herdeiro legítimo, o que lhe cabe no monte partilhável, segundo a legislação civil;
 
 II - do herdeiro testamentário, o valor do legado ou da herança atribuída, segundo a legislação civil.
@@ -3270,6 +3262,8 @@ II - do herdeiro testamentário, o valor do legado ou da herança atribuída, se
 
 (AC – Lei nº 11.387/20, com efeitos a partir de 21.03.21)
 § 12. Exclui-se da base de cálculo do imposto:
+
+<!-- p. 95 -->
 I - a área de reserva legal constituída, íntegra e com Cadastro Ambiental Rural aprovado;
 
 II - a área de reserva particular do patrimônio natural aprovada. (§ 12 - AC pela Lei 12.120/23, com efeitos de 21.11.23)
@@ -3296,7 +3290,6 @@ a) 3% (três por cento), caso a soma dos valores venais se estenda até R$ 300.0
 
 b) 4% (quatro por cento), caso a soma dos valores venais seja superior a R$ 300.000,00 e se estenda até R$ 600.000,00;
 
-<!-- p. 97 -->
 c) 5% (cinco por cento), caso a soma dos valores venais seja superior a R$ 600.000,00 e se estenda até R$ 900.000,00;
 
 
@@ -3310,6 +3303,7 @@ Parágrafo único. Para os efeitos do disposto neste artigo:
 
 I – Incluem-se na soma dos valores venais a que se refere o caput deste artigo aqueles relativos aos bens, títulos, créditos e direitos neles referidos, transmitidos no mesmo exercício fiscal entre o mesmo doador e donatário;
 
+<!-- p. 96 -->
 II – excetuam-se da soma dos valores venais a que se refere o caput deste artigo aqueles relativos aos bens relacionados no art. 107-A;
 
 III – O Secretário da Fazenda, a cada dia 2 de janeiro dos anos subsequentes à data da vigência desta Lei divulgará, mediante Resolução Administrativa, os valores que servirão de base de cálculo do imposto, baseado nos índices que servirem de parâmetros para atualização monetária aplicável aos impostos instituídos neste Estado.”
@@ -3333,9 +3327,7 @@ Art. 111. Contribuinte do imposto é:
 
 I ~~- nas transmissões “Causa Mortis”, o herdeiro ou o legatário;~~
 
-I - nas transmissões “Causa Mortis”, o herdeiro ou o legatário, ou o
-
-beneficiário;
+I - nas transmissões “Causa Mortis”, o herdeiro ou o legatário, ou o beneficiário;
 (NR – Lei 11.184/19)
 
 II - nas doações, o donatário;
@@ -3344,10 +3336,7 @@ III - na cessão não onerosa, o cessionário;
 IV - na instituição de usufruto, o usufrutuário. (Incisos III e IV AC - MP nº 069/09, Lei nº 9.127/10)
 
 
-SEÇÃO VI
-
-<!-- p. 98 -->
-DOS RESPONSÁVEIS
+SEÇÃO VI DOS RESPONSÁVEIS
 
 Art. 112. Nas transmissões ou doações que se efetuarem sem pagamento do imposto devido, ficam solidariamente por ele responsáveis:
 
@@ -3357,6 +3346,7 @@ II - a empresa, instituição financeira ou bancária e todo aquele a quem caiba
 
 III - o doador;
 
+<!-- p. 97 -->
 IV - qualquer pessoa física ou jurídica que detenha a posse do bem transmitido na forma desta Lei.
 
 Art. 112-A. As entidades de previdência complementar, seguradoras e instituições financeiras são responsáveis pela retenção e pelo recolhimento do ITCD devido a este Estado, na hipótese de transmissão causa mortis ou doação de bem ou direito sob sua administração ou custódia, inclusive aquele relativo aos planos de previdência privada e seguro de pessoas nas modalidades de Plano Gerador de Benefício Livre – PGBL, Vida Gerador de Benefício Livre – VGBL ou semelhante, observados a forma, os prazos e as condições previstos em regulamento.
@@ -3380,7 +3370,6 @@ I - antes do formal de partilha ou de carta de adjudicação judicial expedidos 
 
 (NR Lei nº 11.387/20, com efeitos a partir de 21.03.21)
 
-<!-- p. 99 -->
 II - antes da lavratura da escritura pública e do registro de qualquer instrumento.
 
 ~~Parágrafo único. Os juros de mora sobre débitos em atraso serão calculados e pagos em conformidade com o art. 231 desta Lei.~~
@@ -3395,6 +3384,7 @@ II - antes da lavratura da escritura pública e do registro de qualquer instrume
 
 (AC - Lei nº 11.387/20, com efeitos a partir de 21.03.21)
 
+<!-- p. 98 -->
 § 3º Para fins de pagamento do imposto, o contribuinte deverá no prazo de até dois meses da abertura da sucessão:
 
 (AC - Lei nº 11.387/20, com efeitos a partir de 21.03.21)
@@ -3414,7 +3404,6 @@ Art. 114-A. A Junta Comercial do Maranhão (JUCEMA) somente fará o registro da 
 
 Art. 115. Os escrivães, tabeliães, oficiais de notas, de registro de imóveis e de registro de títulos e documentos ficam obrigados a facilitar à fiscalização do órgão da Receita Estadual o exame em Cartório, dos livros, registros e outros documentos e a lhe fornecer, gratuitamente, quando solicitada, oficialmente, certidão de atos que forem lavrados, transcritos, averbados ou inscritos e concernentes a imóveis ou direitos a eles relativos.
 
-<!-- p. 100 -->
 Art. 115-A. A Junta Comercial do Estado do Maranhão (JUCEMA) comunicará à autoridade fazendária a entrada de qualquer instrumento que altere a participação societária de titulares de empresas, seja na transferência por cessão, doação, renúncia ou falecimento, na forma disciplinada pela Secretaria de Estado da Fazenda.
 
 (AC - MP 069/09, Lei nº 9.127/10)
@@ -3427,7 +3416,7 @@ Art. 115-C. As comunicações de que tratam os arts. 115-A e 115-B deverão ser 
 
 (AC - MP 069/09, Lei nº 9.127/10)
 
-
+<!-- p. 99 -->
 SEÇÃO IX DAS MULTAS
 
 Art. 116. A falta de pagamento do imposto, no todo ou em parte, na forma e nos prazos previstos em regulamento, apurada mediante procedimento fiscal, sujeitará os contribuintes ou responsáveis a multa de 50% (cinquenta por cento) do valor do imposto devido.
@@ -3452,7 +3441,6 @@ Art. 118-A. As multas previstas neste Capítulo serão reduzidas de acordo com o
 
 (AC - MP 069/09, Lei nº 9.127/10)
 
-<!-- p. 101 -->
 Art. 119. O pagamento espontâneo do imposto, fora dos prazos estabelecidos, sujeitará o contribuinte à multa de 2% (dois por cento) do valor do imposto.
 
 (NR - MP 069/09, Lei nº 9.127/10)
@@ -3469,6 +3457,7 @@ I - não se completar o ato ou contrato sobre que se tiver pago;
 
 II - for declarada, por decisão judicial transitada em julgado, a nulidade do ato ou contrato pelo qual tiver sido pago;
 
+<!-- p. 100 -->
 III - for posteriormente reconhecida a não incidência;
 
 IV - houver sido pago a maior ou indevidamente;
@@ -3488,7 +3477,7 @@ Parágrafo único. Considera-se poder de polícia a atividade da Administração
 
 (AC - MP 115/11, Lei nº 9.562/12)
 
-<!-- p. 102 -->
+
 SEÇÃO II DAS ISENÇÕES
 Art. 122. São isentos da Taxa de Fiscalização e Serviços Diversos os atos e documentos relativos:
 
@@ -3506,8 +3495,7 @@ VI - aos interesses de cooperativas;
 
 VII - aos interesses de sociedade de economia mista, em que o Estado do Maranhão seja acionista majoritário.
 
-
-
+<!-- p. 101 -->
 SEÇÃO III DAS ALÍQUOTAS E DA BASE DE CÁLCULO
 
 Art. 123. A Taxa de Fiscalização e Serviços Diversos e emolumentos serão cobrados de acordo com os valores constantes do anexo II desta Lei.
@@ -3529,7 +3517,6 @@ Art. 124. O pagamento da taxa será exigido antes da prática do ato, ou da assi
 
 Art. 125. A taxa será paga em estabelecimento bancário autorizado, ou em repartição arrecadadora, na forma disciplinada pela Receita Estadual.
 
-<!-- p. 103 -->
 Art. 126. A taxa paga não será restituível, salvo se as autoridades se negarem a praticar o ato solicitado ou a prestar o serviço relacionado com o pagamento.
 
 
@@ -3543,6 +3530,7 @@ SEÇÃO VI DA FISCALIZAÇÃO
 
 Art. 128. A fiscalização da Taxa de Fiscalização e Serviços Diversos compete ao órgão da Receita Estadual, e, em especial, aos órgãos previstos no anexo II desta Lei.
 
+<!-- p. 102 -->
 Art. 129. Sempre que seja exercida atividade sujeita à prévia expedição de alvará ou vistoria sem a sua obtenção, as autoridades competentes para a sua expedição, seja por conhecimento direto, ou mediante representação da fiscalização poderão determinar o fechamento do estabelecimento ou a cessação da atividade.
 
 Art. 130. A medida a que se refere o artigo anterior só será suspensa após o fornecimento de respectivo alvará ou prova da vistoria, o que se dará mediante o pagamento da taxa acrescida da multa cabível.
@@ -3559,7 +3547,6 @@ Art. 132. A Taxa Judiciária incide sobre a ação ou processo judicial, contenc
 
 SEÇÃO II DAS ISENÇÕES
 
-<!-- p. 104 -->
 Art. 133. São isentos da Taxa Judiciária:
 
 I - as ações de alimentos;
@@ -3581,6 +3568,7 @@ VIII - os protestos de títulos e contas comerciais.
 
 SEÇÃO III DAS ALÍQUOTAS E DA BASE DE CÁLCULO
 
+<!-- p. 103 -->
 Art. 134. Observado o limite mínimo de R$ 3,00 (três reais) e o máximo de R$ 690,00 (seiscentos e noventa reais) a Taxa Judiciária será:
 
 I - no ingresso em juízo, ou na propositura de reconvenção, 2% (dois por cento) sobre o valor da causa;
@@ -3602,7 +3590,7 @@ SEÇÃO V DOS CONTRIBUINTES
 
 Art. 138. Contribuinte da Taxa Judiciária é a pessoa física ou jurídica que propuser, em qualquer juízo ou Tribunal, ação ou processo judicial, contencioso ou administrativo, ordinário, especial ou acessório.
 
-<!-- p. 105 -->
+
 SEÇÃO VI DA FISCALIZAÇÃO
 
 Art. 139. A fiscalização da Taxa Judiciária compete ao órgão da Receita Estadual.
@@ -3614,7 +3602,10 @@ Art. 141. Nenhum serventuário da Justiça poderá distribuir papéis, tirar man
 Art. 142. O relator do feito, em Segunda Instância, quando lhe for presente algum processo em que a taxa devida não tenha sido paga, providenciará, antes de qualquer outra diligência e da revisão para julgamento, no sentido de fazer efetivo o pagamento.
 
 
-SEÇÃO VII DAS MULTAS
+SEÇÃO VII
+
+<!-- p. 104 -->
+DAS MULTAS
 
 Art. 143. A falta de pagamento, total ou parcial, da Taxa Judiciária, nos prazos legais, sujeitará o contribuinte à multa de 50% (cinquenta por cento), do valor da taxa devida.
 
@@ -3634,7 +3625,6 @@ I - da União, Estados, Municípios e demais pessoas jurídicas de Direito Públ
 
 II - de partidos políticos e de templos de qualquer culto;
 
-<!-- p. 106 -->
 III - de instituições de educação e assistência social devidamente reconhecidas, observados os dispositivos fixados em legislação específica.
 
 
@@ -3649,10 +3639,9 @@ CAPÍTULO IV DOS CONTRIBUINTES E RESPONSÁVEIS
 
 Art. 147. A Contribuição de Melhoria será arrecadada do proprietário do imóvel beneficiado por obra pública ao tempo de seu lançamento.
 
-§ 1º Nos casos de enfiteuse, a Contribuição de Melhoria será cobrada do
+§ 1º Nos casos de enfiteuse, a Contribuição de Melhoria será cobrada do enfiteuta. 2º Os bens indivisos serão considerados como pertencentes a um só proprietário e aquele que for lançado terá direito de exigir dos condôminos as parcelas que lhes couberem.
 
-enfiteuta. 2º Os bens indivisos serão considerados como pertencentes a um só proprietário e aquele que for lançado terá direito de exigir dos condôminos as parcelas que lhes couberem.
-
+<!-- p. 105 -->
 Art. 148. São solidariamente responsáveis pelo pagamento da Contribuição de Melhoria os adquirentes e sucessores, a qualquer título do domínio do imóvel.
 
 
@@ -3672,8 +3661,6 @@ Art. 150. O atraso no pagamento da Contribuição de Melhoria sujeitará o contr
 LIVRO II DA ADMINISTRAÇÃO TRIBUTÁRIA
 
 TÍTULO I
-
-<!-- p. 107 -->
 CAPÍTULO I DA FISCALIZAÇÃO DOS TRIBUTOS
 
 Art. 151. A fiscalização dos tributos estaduais será exercida sobre todas as pessoas naturais ou jurídicas, contribuintes ou não, que forem sujeitos passivos de obrigações tributárias, inclusive sobre as que gozarem de imunidade ou isenção.
@@ -3688,6 +3675,7 @@ I - os contribuintes e todos os que tomarem parte em operações tributáveis;
 
 II - os tabeliães, escrivães, e demais serventuários de ofício;
 
+<!-- p. 106 -->
 III - as empresas de transporte e os condutores de veículos em geral, empregados no transporte de mercadorias;
 
 IV - os bancos, casas bancárias, caixas econômicas e demais instituições financeiras;
@@ -3712,7 +3700,6 @@ X - intermediadores de serviços e de negócios, inclusive na internet;
 
 XI - quaisquer outras entidades ou pessoa em razão de seu cargo, ofício, função, ministério, atividade ou profissão.
 
-<!-- p. 108 -->
 (AC – Lei 11.387/20, com efeitos a partir de 21.03.21)
 
 ~~Parágrafo único. A obrigação prevista neste artigo não abrange a prestação de informações quanto a fatos sobre os quais o informante esteja legalmente obrigado a observar segredo em razão do cargo, ofício, função, ministério, atividade ou profissão.~~
@@ -3730,6 +3717,7 @@ Art. 155. A isenção e a imunidade não desobrigam o cumprimento das obrigaçõ
 
 Art. 156. Os livros e documentos que envolvam direta e indiretamente, matéria de interesse tributário, são de exibição obrigatória ao Fisco.
 
+<!-- p. 107 -->
 Art. 157. No caso de recusa de apresentação de livro ou documento, o agente do fisco poderá lacrar os móveis em que, possivelmente, eles estejam, e solicitará de imediato, diretamente ou por intermédio da repartição fiscal, providências para que se faça exibição judicial.
 
 
@@ -3749,7 +3737,6 @@ Art. 159. O direito de impor penalidade extingue-se em 5 (cinco) anos, contados 
 
 Art. 160. Os infratores serão punidos com as seguintes penas:
 
-<!-- p. 109 -->
 I - multa;
 
 II - proibição de transacionar com as repartições públicas ou autarquias estaduais e com os estabelecimentos bancários controlados pelo Estado;
@@ -3771,6 +3758,7 @@ I - da ocorrência do fato gerador da obrigação tributária principal, sua nat
 
 II - das condições pessoais do contribuinte, suscetíveis de afetar a obrigação tributária principal ou o crédito tributário correspondente.
 
+<!-- p. 108 -->
 § 2º Fraude é toda ação ou omissão dolosa tendente a impedir ou retardar, total ou parcialmente, a ocorrência do fato gerador da obrigação tributária principal, ou a excluir ou modificar as suas características essenciais, de modo a reduzir o montante do tributo devido, ou a evitar ou diferir o seu pagamento.
 
 § 3º Conluio é o ajuste doloso entre duas ou mais pessoas naturais ou jurídicas visando a qualquer dos efeitos referidos nos parágrafos anteriores.
@@ -3780,12 +3768,12 @@ II - das condições pessoais do contribuinte, suscetíveis de afetar a obrigaç
 § 5º Ocorrendo as circunstâncias agravantes referidas nos incisos I e III deste artigo, a multa será aplicada em dobro. No caso de reincidência, será aplicado, na primeira repetição da infração, 50% (cinquenta por cento) da multa e nas repetições subsequentes, mais 10% (dez por cento).
 
 Art.162.
-As multas serão cumulativas, quandoresultarem concomitantemen
+As multas serão cumulativas, quando resultarem concomitantemente do não cumprimento de obrigações tributárias principal e acessória.
+
 Art. 163. O pagamento da multa não dispensa a exigência do tributo, quando devido, e a imposição de outras penalidades.
 
 Art. 164. Se do processo se apurar a responsabilidade de duas ou mais pessoas, será imposta a cada uma delas a pena relativa à infração que houver cometido.
 
-<!-- p. 110 -->
 Art. 165. As infrações continuadas estão sujeitas a uma pena única, com aumento de 10% (dez por cento) para cada repetição da falta, não podendo o valor total exceder o dobro da pena básica.
 
 Parágrafo único. Considerar-se-ão infrações continuadas, quando se tratar de repetição de infração ainda não apurada ou que já seja objeto de processo, de cuja instauração o infrator não tenha conhecimento.
@@ -3800,6 +3788,7 @@ a) de acordo com a interpretação fiscal constante de decisão irrecorrível de
 
 b) de acordo com interpretação fiscal constante de decisão de primeira instância, proferida em processo fiscal, inclusive de consulta, em que for parte o interessado;
 
+<!-- p. 109 -->
 c) de acordo com a interpretação fiscal, constante de circulares, instruções, portarias, ordens de serviços e outros atos interpretativos, baixados por autoridade competente.
 
 Art. 167. Os devedores de tributos estaduais, inclusive os fiadores, declarados remissos, são proibidos de transacionar, a qualquer título, com as repartições públicas ou autárquicas estaduais e com os estabelecimentos bancários controlados pelo Estado, na forma disciplinada em regulamento.
@@ -3813,7 +3802,6 @@ Art. 167-A. A partir de 1º de julho de 2005, o Estado divulgará o nome dos con
 
 § 2º As informações divulgadas nos termos do caput deste artigo poderão ser utilizadas ou consideradas, no exercício de suas atividades, por entidades de proteção ao crédito ou por centrais de risco de crédito, entidades de registros públicos, cartórios e tabelionatos, entidades do sistema financeiro, bem como por qualquer outra entidade pública ou privada.
 
-<!-- p. 111 -->
 ~~§ 3º Na hipótese do § 2o, poderá, se necessário, ser celebrado convênio entre a Secretaria de Estado da Fazenda e as respectivas entidades.~~
 
 ~~(Art. 167A AC pela Lei nº 8.438/06)~~
@@ -3832,6 +3820,7 @@ Art. 168. O contribuinte que repetidamente incidir em infração à legislação
 
 (NR – Lei 11.184/19)
 
+<!-- p. 110 -->
 Art. 168-A. É devedor contumaz o contribuinte que:
 
 ~~I – deixar de recolher, no todo ou em parte, o ICMS devido nos prazos legais, declarado em arquivo digital de entrega obrigatória, relativo a oito períodos de apuração do imposto, nos doze meses anteriores ao corrente, considerados todos os estabelecimentos da empresa; ou~~
@@ -3848,7 +3837,6 @@ II - tiver créditos tributários inscritos em dívida ativa em valor superior a
 
 III – tiver créditos tributários inscritos em dívida ativa que ultrapasse a 30% (trinta por cento) do seu patrimônio conhecido ou 25% (vinte e cinco por cento) do faturamento anual declarado.
 
-<!-- p. 112 -->
 § 1º A quantidade de períodos de apuração do imposto, para fins do disposto neste artigo, poderá ser alterada por ato administrativo de competência do Secretário de Estado da Fazenda.
 
 § 2º Não serão computados, para efeitos deste artigo, os créditos tributários cuja exigibilidade esteja suspensa nos termos do Código tributário Nacional.
@@ -3863,6 +3851,7 @@ Art. 168-B. O Regime Especial de Fiscalização – REF, aplicado ao contribuint
 
 I – impedimento à utilização de benefícios ou incentivos fiscais relativamente ao ICMS;
 
+<!-- p. 111 -->
 II – perda dos sistemas especiais de pagamento do ICMS, eventualmente previstos em regulamento;
 
 III – pagamento do ICMS na ocorrência do fato gerador ou anteriormente à emissão do documento fiscal, a cada operação ou prestação, exceto nas saídas de estabelecimento varejista, do débito próprio e, quando for o caso, de responsabilidade por substituição tributária, observando-se ao final do período de apuração o sistema de compensação do imposto;
@@ -3877,7 +3866,6 @@ V – exigência de apresentação periódica de informações econômicas, patr
 
 I – arrolamento administrativo de bens e direitos do sujeito passivo;
 
-<!-- p. 113 -->
 II – proposição de Ações Cautelares Fiscais, com indicação de bens a serem penhorados;
 
 III – representação ao Ministério Público, observada a disciplina pertinente, sempre que constatada a prática de ações que possam configurar, em tese, crime contra a ordem tributária, econômica ou delito de outra natureza;
@@ -3890,6 +3878,7 @@ IV – cancelamento da inscrição no CAD/ICMS.
 
 § 5º O contribuinte será notificado, em seu domicílio eletrônico, do seu enquadramento como devedor contumaz e de que estará sujeito à inclusão no REF se, em até 15 (quinze) dias contados da ciência, não sanar as causas que originaram o enquadramento.
 
+<!-- p. 112 -->
 § 6º A inclusão do contribuinte no REF será formalizada em processo administrativo, o qual conterá a notificação prevista no § 5º, a relação dos débitos e demais elementos necessários à caracterização do contribuinte como devedor contumaz.
 
 § 7º A qualquer tempo o Secretário de Estado da Fazenda poderá determinar medidas adicionais ou a suspensão de medidas consideradas desnecessárias, inclusive a exclusão do REF, notificando o contribuinte.
@@ -3904,7 +3893,6 @@ SEÇÃO I DOS ATOS E TERMOS PROCESSUAIS
 
 Art. 169. Os atos e termos processuais, quando a lei não prescrever forma, conterão somente o indispensável à sua finalidade, sem espaço em branco, e sem entrelinhas, rasuras ou emendas não ressalvadas.
 
-<!-- p. 114 -->
 Parágrafo único. Quando a norma prescrever determinada forma, a autoridade julgadora considerará válido o ato se, realizado de outra maneira, alcançar a sua finalidade e não resultar prejuízo ao contraditório e à ampla defesa.
 
 Art. 170. O processo será desdobrado no caso de impugnação parcial, não cumprida a exigência relativa à parte não litigiosa do crédito, resultante de confissão ou desistência do sujeito passivo.
@@ -3921,25 +3909,20 @@ Art. 174. Todos os meios legais, bem como os moralmente legítimos, são hábeis
 
 Parágrafo único. A autoridade julgadora poderá solicitar que o sujeito passivo apresente documentos comprobatórios de suas alegações.
 
-
+<!-- p. 113 -->
 SEÇÃO II DO PROCEDIMENTO
 
 Art. 175. O procedimento fiscal terá início com:
 I - o primeiro ato de ofício, escrito, praticado por funcionário competente, cientificando o sujeito passivo da obrigação tributária ou seu preposto;
 
-II - a retenção de mercadorias, documentos ou
-
-livros.
+II - a retenção de mercadorias, documentos ou livros.
 
 § 1º O início do procedimento exclui a espontaneidade do sujeito passivo em relação aos atos anteriores e, independentemente de intimação, a dos demais envolvidos nas infrações verificadas.
 
 § 2º Para os efeitos do disposto no § 1º, os atos referidos nos incisos I e II valerão pelo prazo de sessenta dias, prorrogável por igual período com qualquer outro ato escrito que indique o prosseguimento dos trabalhos.
 
 
-Art. 175-A. A Administração Tributária, ao exame das informações contidas em sua base de dados e de outras fontes, e uma vez identificada suposta irregularidade fiscal do sujeito passivo, poderá realizar procedimento prévio, antes do início do procedimento fiscal propriamente dito, com o objetivo de oportunizar ao sujeito passivo
-
-<!-- p. 115 -->
-sua regularização ou, eventualmente, para que este possa prestar esclarecimentos sobre o objeto da suposta ilicitude.
+Art. 175-A. A Administração Tributária, ao exame das informações contidas em sua base de dados e de outras fontes, e uma vez identificada suposta irregularidade fiscal do sujeito passivo, poderá realizar procedimento prévio, antes do início do procedimento fiscal propriamente dito, com o objetivo de oportunizar ao sujeito passivo sua regularização ou, eventualmente, para que este possa prestar esclarecimentos sobre o objeto da suposta ilicitude.
 
 § 1º O procedimento prévio previsto no caput terá inicio por meio de intimação fiscal eletrônica – INFISC.
 
@@ -3955,7 +3938,10 @@ I – determinar o arquivamento do procedimento, acaso acatados os argumentos da
 
 II – fixar o prazo de 10 (dez) dias para que o sujeito passivo efetue o recolhimento do tributo devido e respectivos acréscimos moratórios, acaso rejeitados os argumentos da contestação.
 
-§ 6º Vencido o prazo a que se refere o inciso II do § 5º e não tendo o sujeito passivo efetuado o recolhimento, exclui-se a espontaneidade desse, devendo a Administração Tributária proceder à lavratura do auto de infração, exigindo o pagamento do tributo devido, acrescido de multa, juros e demais acréscimos legais.
+§ 6º Vencido o prazo a que se refere o inciso II do § 5º e não tendo o sujeito passivo efetuado o recolhimento, exclui-se a espontaneidade desse, devendo a
+
+<!-- p. 114 -->
+Administração Tributária proceder à lavratura do auto de infração, exigindo o pagamento do tributo devido, acrescido de multa, juros e demais acréscimos legais.
 
 § 7º Lavrado o auto de infração e cientificado o sujeito passivo, restabelece-se os procedimentos do Processo Administrativo Fiscal regular, relativamente aos prazos para pagar, impugnar, recorrer e praticar todos os demais atos processuais.
 
@@ -3972,12 +3958,13 @@ Parágrafo Único. Sempre que imprescindível para prevenir os efeitos da decad�
 (NR - Lei nº 8.511/06)
 Art. 177. A lavratura do auto de infração é de competência do Auditor Fiscal da Receita Estadual.
 
-<!-- p. 116 -->
 Parágrafo único. Poderá lavrar Auto de Infração, a critério e sob as condições estabelecidas pelo titular do órgão da Receita Estadual, observado o interesse da atividade de fiscalização de mercadorias em trânsito neste Estado, o Técnico da Receita Estadual, no âmbito de suas atribuições.
 
 Art. 178. A notificação de lançamento será expedida, quando o crédito tributário for relativo a:
 
 ~~I - inadimplência de:~~
+(Revogado – MP 475/25 – Lei 12.577/25)
+I- inadimplência do: (Redação dada pela MP 561/26)
 
 a) ~~imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação - ICMS, declarado pelo sujeito passivo;~~
 
@@ -3988,13 +3975,23 @@ b) ~~imposto sobre a propriedade de veículos automotores - IPVA;~~
 
 c) ~~imposto sobre a transmissão causa mortis e doação, de quaisquer bens ou direitos - ITCD;~~
 
+~~(Revogado – MP 475/25 - Lei 12.577/25)~~
+
+c) imposto sobre a transmissão causa mortis e doação, de quaisquer bens ou direitos ITCD;
+
+(Redação dada pela MP 561/26)
+
+<!-- p. 115 -->
 d) ~~qualquer receita estadual, em razão de recolhimento por meio de cheque, recebido por unidade administrativa integrante da rede própria de arrecadação estadual, sem suficiente provisão de fundos ou cujo pagamento tenha sido frustrado por circunstância diversa.~~
 
 ~~(NR - MP nº 069/09, Lei nº 9.127/10)~~
-~~(Revogado pela Lei nº 11.184/19)~~ (Inciso I Revogado – MP 475/25 – Lei 12.577/25)
+~~(Revogado pela Lei nº 11.184/19)~~
 ~~II - não apresentação de declaração de informações fiscais, no prazo regulamentar.~~
 
 (Revogado – (MP 475/25 – Lei 12.577/25)
+II- não apresentação de declaração de informação fiscais, no prazo regulamentar.
+
+(Redação dada pela MP 561/26)
 ~~III - imposto sobre a transmissão causa mortis e doação, de quaisquer bens ou direitos - ITCD;~~
 
 ~~(AC – MP 475/25 – Lei 12.577/25)~~
@@ -4005,17 +4002,22 @@ d) ~~qualquer receita estadual, em razão de recolhimento por meio de cheque, re
 
 ~~§ 1º O sujeito passivo terá prazo de 30 (trinta) dias, contado da ciência por aviso de recebimento da notificação de lançamento, para efetuar o pagamento do imposto e acréscimos legais ou apresentar defesa que, não ocorrendo, implicará na inscrição do crédito tributário em Dívida Ativa.~~
 
-§ 1º O sujeito passivo terá prazo de 30 (trinta) dias, contado da ciência da notificação de lançamento, para:
+~~§ 1º O sujeito passivo terá prazo de 30 (trinta) dias, contado da ciência da notificação de lançamento, para:~~
 
-<!-- p. 117 -->
-I - relativamente ao inciso III do caput, efetuar o pagamento do imposto e acréscimos legais ou apresentar impugnação que, não ocorrendo, implicará na inscrição do crédito tributário em Dívida Ativa;
+~~(NR – MP 475/25 – Lei 12.577/25)~~
+~~I - relativamente ao inciso III do caput, efetuar o pagamento do imposto e acréscimos legais ou apresentar impugnação que, não ocorrendo, implicará na inscrição do crédito tributário em Dívida Ativa;~~
 
-II - relativamente ao inciso IV do caput, apresentar impugnação do valor do crédito tributário constituído na forma do art. 94 desta Lei.
+~~(NR – MP 475/25 – Lei 12.577/25)~~
+~~II - relativamente ao inciso IV do caput, apresentar impugnação do valor do crédito tributário constituído na forma do art. 94 desta Lei.~~
 
-(§ 1° NR – MP 475/25 – Lei 12.577/25)
+~~(NR – MP 475/25 – Lei 12.577/25)~~
+§ 1° sujeito passivo terá prazo de 30 (trinta) dias, contado da ciência por aviso de recebimento da notificação de lançamento, para efetuar o pagamento do imposto e acréscimos legais ou apresentar defesa que, não ocorrendo, implicará na inscrição do crédito tributário em Dívida Ativa.
+
+(NR - MP 561/26)
 
 § 2º A defesa deverá ser apresentada em qualquer agência de atendimento da Secretaria de Estado da Fazenda, acompanhada de cópia da respectiva notificação de lançamento, quando for o caso, e remetida para órgão julgador competente.
 
+<!-- p. 116 -->
 § 3º A notificação de lançamento será descaracterizada, no todo u em parte, caso o sujeito passivo, no prazo previsto no § 1o, comprove de forma inequívoca:
 
 I - erro de cálculo;
@@ -4025,9 +4027,12 @@ III - pagamento do crédito tributário reclamado ou cumprimento da obrigação 
 IV - lançamento do crédito tributário por au-4to de infração.
 ~~§ 4º Aplicam-se à notificação de lançamento, no que couber, as disposições da legislação processual relativas ao auto de infração.~~
 
-§ 4º Aplicam-se à notificação de lançamento, no que couber, as disposições da legislação processual relativas ao auto de infração, inclusive quanto à competência para lavratura e propositura da revisão de ofício.
+~~§ 4º Aplicam-se à notificação de lançamento, no que couber, as disposições da legislação processual relativas ao auto de infração, inclusive quanto à competência para lavratura e propositura da revisão de ofício.~~
 
-(NR – MP 475/25 – Lei 12.577/25)
+~~(NR – MP 475/25 – Lei 12.577/25)~~
+§ 4° Aplicam-se à notificação de lançamento, no que couber, as disposições da legislação processual relativas ao auto de infração.
+
+(NR – MP 561/26)
 ~~§ 5º Prescinde de assinatura a notificação de lançamento emitida por processo eletrônico.~~
 
 ~~(NR - Lei nº 8.438/06)~~
@@ -4044,11 +4049,11 @@ Parágrafo único. Na falta de recolhimento no prazo regulamentar, o crédito tr
 
 Art. 179. O servidor que verificar a ocorrência de infração à legislação tributária estadual e não for competente para formalizar a exigência, comunicará o fato, em representação circunstanciada, a seu chefe imediato, que adotará as providências necessárias.
 
-<!-- p. 118 -->
 Art. 180. A fase litigiosa do processo inicia-se com a apresentação tempestiva da impugnação ao auto de infração.
 
 Parágrafo único. O sujeito passivo tem capacidade postulatória, em causa própria, para estar no Processo Administrativo Tributário.
 
+<!-- p. 117 -->
 Art. 181. Não localizado representante legal do sujeito passivo, pessoa jurídica em inatividade, far-se-á a intimação na pessoa dos sócios ou corresponsáveis.
 
 
@@ -4065,7 +4070,8 @@ II - requerer por escrito cópia parcial ou total do processo.
 
 Redação Anterior:
 
-Parágrafo único. Ao sujeito passivo, dentro do prazo de 30 (trinta) dias da ciência da intimação, é facultada vista do processo nos expedientes normais do órgão preparador.
+Parágrafo único. Ao sujeito passivo, dentro do prazo de
+30 (trinta) dias da ciência da intimação, é facultada vista do processo nos expedientes normais do órgão preparador.
 Art. 182. A impugnação, formalizada por escrito e instruída com os documentos em que se fundamentar, será apresentada a órgão preparador, no prazo de 30 (trinta) dias, contado da data em que se considerar feita a intimação da exigência e mencionará:
 
 I - a autoridade julgadora a quem é dirigida;
@@ -4082,11 +4088,11 @@ Art. 184. Se da realização de diligência resultar agravada a situação do co
 
 Art. 185. Não sendo cumprida nem impugnada a exigência, o crédito tributário será imediatamente inscrito em Dívida Ativa.
 
-<!-- p. 119 -->
 (NR - MP nº 069/09, Lei nº 9.127/10)
 
 ~~Parágrafo único. A autoridade preparadora, antes da inscrição em Dívida Ativa e sempre que constatar erro ou omissão que agrave a situação do sujeito passivo, poderá propor ao julgador de primeira instância a revisão de ofício, do lançamento, com efeito suspensivo.~~
 
+<!-- p. 118 -->
 Parágrafo único. A autoridade preparadora, sempre que constar erro ou omissão que agrave a situação do sujeito passivo, poderá propor ao julgador de primeira instância a revisão de ofício do lançamento, com efeito suspensivo.
 
 (NR – Lei 11.184/19)
@@ -4118,13 +4124,13 @@ III - por edital, publicado no Diário Eletrônico da SEFAZ ou, excepcionalmente
 
 § 1º Considera-se feita a intimação:
 
-<!-- p. 120 -->
 I – na data em que o intimado efetivar a consulta eletrônica ao teor da intimação, certificando-se nos autos a sua realização;
 
 II – na data da ciência do intimado, ou da declaração de quem fizer a intimação ou lavrar o termo de recusa, se pessoal;
 
 III – na data do aviso de recebimento (AR), se por via postal; se a data do aviso de recebimento for omitida, 05 (cinco) dias após a entrega da intimação à agência postal;
 
+<!-- p. 119 -->
 IV – 15 (quinze) dias após a data de publicação do edital.
 
 ~~§ 2º Considera-se feita a intimação:~~
@@ -4156,13 +4162,14 @@ III ~~- na hipótese do inciso anterior, se a data for omitida, 05 (cinco) dias 
 
 (§§ 1º a 5º NR - Lei 11.184/19)
 
-<!-- p. 121 -->
+
 SEÇÃO IV DA COMPETÊNCIA
 
 Art.188. O preparo do processo compete ao órgão da Receita Estadual a que estiver circunscricionado o sujeito passivo e, excepcionalmente, ao órgão julgador, nos casos previstos na lei específica.
 
 Art. 189. O julgamento do processo oriundo de auto de infração, em primeira e segunda instância, compete ao Tribunal Administrativo de Recursos Fiscais.
 
+<!-- p. 120 -->
 Art. 190. À Autoridade Julgadora de Primeira Instância compete o julgamento singular e às Câmaras Julgadoras do Tribunal o julgamento dos recursos de decisão de primeira instância.
 
 Parágrafo único. Compete ao Tribunal Pleno:
@@ -4187,16 +4194,15 @@ Art. 193. O julgamento resolverá todas as questões suscitadas no processo e co
 
 Art. 194. Os processos que contiverem indício de crime contra a ordem tributária terão preferência no julgamento.
 
-Art. 195. O prazo para a conclusão do julgamento de primeira instância é de
-30 (trinta) dias, contado da data da distribuição do processo.
+Art. 195. O prazo para a conclusão do julgamento de primeira instância é de 30 (trinta) dias, contado da data da distribuição do processo.
 
-<!-- p. 122 -->
 Parágrafo único. A distribuição de que trata este artigo, será no mínimo de 10 (dez) e no máximo de 20 (vinte), em função da complexidade do processo.
 
 Art. 196. A área responsável do órgão julgador de primeira instância distribuirá os processos para julgamento, na ordem de data que os tenha recebido, ou por matéria, conforme prioridade preestabelecida.
 
 Art. 197. Na apreciação da prova, a autoridade julgadora formará livremente sua convicção, podendo determinar as diligências que entender necessárias.
 
+<!-- p. 121 -->
 § 1º Na decisão em que for julgada questão preliminar ou prejudicial será também julgado o mérito, salvo quando incompatíveis.
 
 § 2º A inicial será indeferida sem exame de mérito quando:
@@ -4216,9 +4222,7 @@ IV - o sujeito passivo desistir da impugnação administrativa ou propuser açã
 
 V - a impugnação questionar a constitucionalidade ou a validade da legislação tributária.
 
-§ 3º O disposto no § 3o do art. 178 também se aplica ao § 2º deste
-
-artigo.
+§ 3º O disposto no § 3o do art. 178 também se aplica ao § 2º deste artigo.
 (AC - Lei 8.438/06)
 Art. 198. A decisão de primeira instância conterá relatório resumido do processo, fundamentos legais, conclusão e ordem de intimação.
 
@@ -4228,8 +4232,8 @@ Art. 199. O órgão preparador e o órgão julgador, quando for o caso, dará ci
 
 Art. 200. As inexatidões materiais, devidas a lapso manifesto, e os erros de escrita e de cálculo existentes na decisão poderão ser corrigidos pela autoridade julgadora que a tenha proferido, de ofício ou a requerimento do sujeito passivo.
 
-<!-- p. 123 -->
-Art. 201. Da decisão de primeira instância caberá recurso voluntário ao Tribunal Administrativo de Recursos Fiscais, total ou parcial, com efeito suspensivo, no prazo de 20 (vinte) dias, contado da data em que se considerar feita a intimação.
+Art. 201. Da decisão de primeira instância caberá recurso voluntário ao Tribunal Administrativo de Recursos Fiscais, total ou parcial, com efeito suspensivo, no prazo de
+20 (vinte) dias, contado da data em que se considerar feita a intimação.
 
 Art. 202. A autoridade julgadora de primeira instância recorrerá de ofício sempre que a decisão exonerar o sujeito passivo do pagamento de tributo e/ou multa, de valor superior a 100 (cem) vezes o valor do salário-mínimo vigente no Estado na data em que proferida a decisão.
 
@@ -4237,6 +4241,7 @@ Art. 202. A autoridade julgadora de primeira instância recorrerá de ofício se
 
 § 1° O recurso será interposto mediante declaração na própria decisão.
 
+<!-- p. 122 -->
 § 2º Não sendo interposto o recurso, o servidor que verificar o fato representará ao órgão julgador, por intermédio de seu chefe imediato, para que se efetive o recurso.
 
 
@@ -4272,7 +4277,6 @@ III - recurso de revista interposto pelo contribuinte e/ou procurador do Estado 
 § 1o Os recursos previstos nos incisos I e II serão apreciados pelas câmaras julgadoras e o recurso previsto no inciso III será apreciado pelo Tribunal Pleno somente após o juízo positivo de admissibilidade realizado pela Presidência do tribunal.
 (NR – Lei 11.184/19)
 
-<!-- p. 124 -->
 § 2o O acórdão será assinado pelo Presidente da Câmara ou do Tribunal Pleno, Relator e Procurador do Estado, se presente à sessão de julgamento.
 
 Art. 206. No processo, a questão preliminar ou prejudicial será julgada antes do exame do mérito.
@@ -4281,6 +4285,7 @@ Parágrafo único. Rejeitada a questão preliminar ou prejudicial, o conselheiro
 
 Art. 207. O julgamento no Tribunal Administrativo de Recursos Fiscais far-seá conforme dispuser seu regimento interno.
 
+<!-- p. 123 -->
 Art. 208. O acórdão proferido substituirá no que tiver sido objeto de recurso, a decisão recorrida.
 
 Art. 209. O órgão preparador e o Tribunal Administrativo de Recursos Fiscais, quando for o caso, darão ciência da decisão ao sujeito passivo, intimando-o a cumpri-la no prazo de 30 (trinta) dias, contado da data em que se considerar feita a intimação.
@@ -4297,9 +4302,9 @@ II - de Segunda Instância de que não caiba recurso, ou se cabível, quando dec
 
 Parágrafo único. Serão também definitivas as decisões de Primeira Instância na parte que não for objeto de recurso voluntário ou não estiver sujeita a recurso de ofício.
 
-Art. 212. A decisão definitiva contrária ao sujeito passivo será
+Art. 212. A decisão definitiva contrária ao sujeito passivo será cumprida
 
-cumprida no prazo de 30 (trinta) dias.
+no prazo de 30 (trinta) dias.
 
 Parágrafo único. Esgotado o prazo a que se refere este artigo sem que tenha sido pago o crédito tributário, nem interposto recurso, o órgão competente providenciará a imediata inscrição do crédito tributário em Dívida Ativa e encaminhará a respectiva certidão à Procuradoria Geral do Estado, para promover a cobrança judicial.
 
@@ -4307,14 +4312,16 @@ Art. 213. A quantia depositada para evitar a correção monetária do crédito t
 
 Parágrafo único. Se o valor depositado não for suficiente para cobrir o crédito tributário, aplicar-se-á à cobrança do restante o disposto no parágrafo único do artigo anterior; se exceder o exigido a autoridade promoverá a restituição da quantia excedente.
 
-<!-- p. 125 -->
 Art. 214. No caso de decisão definitiva favorável ao sujeito passivo, cumpre à autoridade preparadora exonerá-lo de ofício dos gravames decorrentes do litígio.
 
 Art. 214-A. Sem prejuízo da utilização das medidas judiciais para recuperação e acautelamento dos créditos inscritos, se houver indícios da prática de ato ilícito previsto na legislação tributária como causa de responsabilidade de terceiros por parte do contribuinte, sócios, administradores, pessoas relacionadas e demais responsáveis, a Secretaria de Estado da Fazenda ou Procuradoria Geral do Estado poderão:
 
 I – notificar as pessoas de que trata o caput deste artigo ou terceiros para prestar depoimentos ou esclarecimentos;
 
-II – requisitar informações, exames periciais e documentos de autoridades federais, estaduais e municipais, bem como dos órgãos e entidades da Administração Pública direta, indireta ou fundacional, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos municípios;
+II – requisitar informações, exames periciais e documentos de autoridades federais, estaduais e municipais, bem como dos órgãos e entidades da Administração
+
+<!-- p. 124 -->
+Pública direta, indireta ou fundacional, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos municípios;
 
 III – instaurar procedimento administrativo para apuração de responsabilidade por débito inscrito em dívida ativa, ajuizado ou não.
 
@@ -4335,7 +4342,6 @@ Art. 214-C. Consideram-se realizados os atos processuais por meio eletrônico no
 
 § 1º A petição eletrônica, a impugnação, os recursos e demais peças processuais serão considerados tempestivos se transmitidos até às 23h59min (vinte e três horas e cinquenta e nove minutos) do último dia do prazo.
 
-<!-- p. 126 -->
 § 2º No caso do § 1º deste artigo, se o sistema da SEFAZ ficar indisponível, por motivo técnico, o prazo fica automaticamente prorrogado para o primeiro dia útil seguinte ao da resolução do problema.
 
 Art. 214-D. Os documentos produzidos e juntados ao processo eletrônico, com garantia da origem e de seu signatário serão considerados originais para todos os efeitos legais, desde que, cumulativamente:
@@ -4344,6 +4350,7 @@ I – seu conteúdo reflita com exatidão os dados ou informações que constitu
 
 II – o interessado tenha executado procedimento de digitalização de forma a assegurar a integridade, autenticidade e legalidade do documento digital.
 
+<!-- p. 125 -->
 § 1º os documentos digitalizados juntados em processo eletrônico somente estarão disponíveis para acesso, por meio da rede externa, para as partes processuais, respeitado o disposto em lei para as situações de sigilo.
 
 § 2º Os originais dos documentos digitalizados deverão ser preservados pela parte interessada até a data em que for proferida decisão definitiva, podendo, a qualquer tempo, ser requerida a sua exibição para esclarecimento.
@@ -4367,7 +4374,6 @@ Seção II Do Diário Eletrônico e da Comunicação Eletrônica dos Atos
 
 Processuais
 
-<!-- p. 127 -->
 Art. 214-F. A Secretaria de Estado da Fazenda disponibilizará Diário Eletrônico, em sítio da rede mundial de computadores, no qual serão publicados os atos processuais administrativos e comunicações em geral.
 
 § 1º As publicações a que se refere o caput deste artigo deverão ser assinadas digitalmente com base em certificado emitido por autoridade certificadora credenciada na forma da lei específica.
@@ -4376,6 +4382,7 @@ Art. 214-F. A Secretaria de Estado da Fazenda disponibilizará Diário Eletrôni
 
 § 3º No processo fiscal eletrônico, os prazos terão início no primeiro dia útil que seguir ao considerado como data da publicação.
 
+<!-- p. 126 -->
 § 4º Considera-se como data da publicação o dia da disponibilização dos atos processuais, dos atos administrativos e das comunicações no Diário Eletrônico.
 
 Art. 214-G No processo fiscal eletrônico, todas as comunicações serão feitas por meio eletrônico.
@@ -4402,7 +4409,6 @@ Art. 215. O sujeito passivo poderá formular consulta sobre dispositivos da legi
 
 Art. 216. A consulta deverá ser protocolada, por escrito, em unidade de atendimento da SEFAZ, ou por meio eletrônico, observados os requisitos de admissibilidade.
 
-<!-- p. 128 -->
 ( NR – Lei 11.184/19)
 
 Art.217. Salvo o disposto no artigo seguinte, nenhum procedimento fiscal será instaurado contra o sujeito passivo, relativamente à espécie consultada, a partir da apresentação da consulta, até o trigésimo dia subsequente à data da ciência.
@@ -4412,6 +4418,7 @@ Art. 218. A consulta não suspende o prazo para recolhimento de tributo, retido 
 
 Art. 219. Não produzirá efeito a consulta formulada:
 
+<!-- p. 127 -->
 I - em desacordo com os artigos 215 e 216;
 
 II - por quem tiver sido intimado a cumprir obrigação relativa ao fato objeto da consulta;
@@ -4444,7 +4451,6 @@ Art. 225. Não cabe pedido de reconsideração de decisão proferida em processo
 
 CAPÍTULO III DA RESOLUÇÃO INTERPRETATIVA
 
-<!-- p. 129 -->
 Art. 226. A Resolução Interpretativa, de adoção obrigatória, tem por finalidade dirimir conflitos de entendimentos entre Autoridades Julgadoras de Primeira Instância ou entre Câmaras Julgadoras e uniformizar a jurisprudência do Tribunal.
 
 § 1º Têm legitimidade para propor a formulação, revisão ou cancelamento da Resolução Interpretativa o Presidente do Tribunal, a Autoridade Julgadora, o Conselheiro Efetivo, o Procurador do Estado e os Gestores Chefes da Célula para Gestão da Administração Tributária da Gerência de Estado da Receita Estadual.
@@ -4453,6 +4459,7 @@ Art. 226. A Resolução Interpretativa, de adoção obrigatória, tem por finali
 
 § 3º A aplicação de resolução interpretativa, em qualquer fase de julgamento administrativo de processos fiscais, dispensa maiores considerações sobre a matéria.
 
+<!-- p. 128 -->
 § 4º A revogação de resolução interpretativa obedecerá ao mesmo rito da sua
 
 expedição.
@@ -4481,7 +4488,6 @@ I - os atos e termos lavrados por pessoas incompetentes ou impedidas;
 
 II - os despachos e decisões proferidas por autoridade incompetente ou com preterição do direito de defesa.
 
-<!-- p. 130 -->
 § 1º A nulidade será declarada pela autoridade competente para praticar o ato ou julgar a sua legitimidade.
 
 § 2º Na declaração de nulidade, a autoridade dirá os atos alcançados e determinará as providências necessárias ao prosseguimento ou solução do processo.
@@ -4490,6 +4496,7 @@ II - os despachos e decisões proferidas por autoridade incompetente ou com pret
 
 Art. 229. As irregularidades, incorreções e omissões diferentes das referidas no artigo anterior não importarão em nulidade e serão sanadas quando resultarem em prejuízo para o sujeito passivo, salvo se este lhes houver dado causa, ou quando não influírem na solução do litígio.
 
+<!-- p. 129 -->
 Art. 230. As incorreções ou omissões do Auto de Infração, inclusive aquelas decorrentes de cálculo ou de capitulação de infração ou de multa, não acarretarão a sua nulidade, se do processo constarem elementos suficientes para determinar com segurança a infração e o infrator.
 
 
@@ -4513,10 +4520,7 @@ vencimento.
 
 § 5º O disposto neste artigo não se aplica na pendência de consulta formulada pelo sujeito passivo dentro do prazo legal para o pagamento de tributo.
 
-§ 6º A falta de pagamento do tributo, apurada em levantamento fiscal de exercício completo, em que não se possa definir o período de apuração, os juros de mora
-
-<!-- p. 131 -->
-serão calculados a partir do 1º dia do mês de janeiro do exercício seguinte ao que se referir o levantamento.
+§ 6º A falta de pagamento do tributo, apurada em levantamento fiscal de exercício completo, em que não se possa definir o período de apuração, os juros de mora serão calculados a partir do 1º dia do mês de janeiro do exercício seguinte ao que se referir o levantamento.
 
 § 7º O pagamento do crédito tributário obedecerá à seguinte ordem de
 
@@ -4529,7 +4533,7 @@ III - imposto vencido.
 
 § 8º O cancelamento do parcelamento de autos de infração consolidados obedecerá à seguinte ordem imputação:
 
-
+<!-- p. 130 -->
 I - data mais antiga da lavratura;
 
 II - menor valor;
@@ -4554,7 +4558,8 @@ Art. 234. Poderá o sujeito passivo, em qualquer fase do processo administrativo
 
 § 2º O depósito, quando em dinheiro, será efetuado em instituição financeira oficial, em conta especial vinculada, na forma disciplinada em regulamento.
 
-<!-- p. 132 -->
+
+
 SEÇÃO IV DAS FORMAS ESPECIAIS DO PAGAMENTO
 
 Art. 235. O crédito tributário relativo aos impostos poderá ser pago em parcelas mensais, iguais e consecutivas, na forma estabelecida em regulamento e obedecidas as condições definidas em convênios celebrados pelos Estados.
@@ -4563,6 +4568,7 @@ Art. 235. O crédito tributário relativo aos impostos poderá ser pago em parce
 
 § 2º O pedido de parcelamento importa em confissão irretratável do crédito tributário e renúncia à impugnação ou recurso administrativo ou judicial, bem como em desistência dos já interpostos.
 
+<!-- p. 131 -->
 Art. 236. Os créditos poderão ser pagos mediante dação de bens imóveis, na forma disciplinada em regulamento.
 
 Art. 237. A dação em pagamento importa em confissão irretratável da dívida, com renúncia a qualquer revisão ou recurso, administrativo ou judicial.
@@ -4586,7 +4592,6 @@ Art. 239. A autoridade fiscal competente procederá ao arrolamento de bens e dir
 
 § 1° Se o crédito tributário for formalizado contra pessoa física, no arrolamento vem ser identificados, inclusive, os bens e direitos em nome do cônjuge, não gravados com a cláusula de incomunicabilidade.
 
-<!-- p. 133 -->
 § 2° Na falta de outros elementos indicativos, considera-se patrimônio conhecido, o valor constante da última declaração de rendimentos apresentada à Receita Federal.
 
 § 3° A partir da data da notificação do ato de arrolamento, mediante entrega de cópia do respectivo termo, o proprietário dos bens e direitos arrolados e a autoridade cartorial, ao transferi-los, aliená-los ou onerá-los, devem comunicar o fato à unidade do órgão fazendário que circunscricionar o domicílio tributário do sujeito passivo.
@@ -4595,6 +4600,7 @@ Art. 239. A autoridade fiscal competente procederá ao arrolamento de bens e dir
 
 § 5° O termo de arrolamento, de que trata este artigo, será registrado independentemente de pagamento de custas ou emolumentos:
 
+<!-- p. 132 -->
 I - no competente registro imobiliário, relativamente aos bens imóveis;
 
 II - nos órgãos ou entidades, onde, por força de lei, os bens móveis ou direitos sejam registrados ou controlados;
@@ -4619,7 +4625,6 @@ Art. 239-B. O devedor poderá apresentar, para fins de oferta antecipada de gara
 
 ~~I - depósito em dinheiro para fins de caução;~~
 
-<!-- p. 134 -->
 I - depósito integral em dinheiro;
 (NR – Lei 11.222/20)
 II - apólice de seguro-garantia ou carta de fiança bancária que estejam em conformidade com a regulamentação da Procuradoria Geral do Estado;
@@ -4630,6 +4635,7 @@ Parágrafo único. A indicação poderá recair sobre bens ou direitos de tercei
 
 Art. 239-C. A oferta antecipada de garantia em execução fiscal deverá ser instruída:
 
+<!-- p. 133 -->
 ~~I - no caso de depósito em dinheiro para fins de caução, com cópia do respectivo comprovante;~~
 
 I - no caso de depósito integral em dinheiro, com cópia do respectivo comprovante;
@@ -4655,7 +4661,6 @@ Art. 239-D. A oferta antecipada de garantia em execução fiscal será apreciada
 
 Parágrafo único. A SEFAZ e a PGE não sendo o caso de indeferimento imediato do pedido, poderão intimar o devedor para apresentar informações complementares.
 
-<!-- p. 135 -->
 Art. 239-E. A Secretaria de Estado da Fazenda e a Procuradoria Geral do Estado poderão recusar a oferta antecipada de garantia em execução fiscal quando:
 
 I - os bens ou direitos forem inúteis ou inservíveis;
@@ -4668,6 +4673,7 @@ IV - os bens ou direitos forem objeto de constrição judicial em processo movid
 
 ~~Art. 239-F. A aceitação da oferta antecipada de garantia em execução fiscal não suspende a exigibilidade dos créditos inscritos em dívida ativa, mas viabiliza a emissão da certidão de regularidade fiscal, desde que em valor suficiente para garantia integral dos débitos garantidos, acrescidos de juros, multas e demais encargos exigidos ao tempo da propositura da ação de execução fiscal.~~
 
+<!-- p. 134 -->
 ~~Art. 239-F. Com exceção do depósito integral em dinheiro, a aceitação da oferta antecipada de garantia em execução fiscal não suspende a exigibilidade dos créditos inscritos em dívida ativa, mas viabiliza a emissão da certidão de regularidade fiscal, desde que em valor suficiente para garantia integral dos débitos garantidos, acrescidos de juros, multas e demais encargos exigidos ao tempo da propositura da ação de execução fiscal.~~
 
 ~~(NR – Lei 11.222/20)~~
@@ -4690,11 +4696,11 @@ I ~~- pedido de restituição de tributo pago indevidamente;~~
 (Revogado – MP 358/21)
 
 II - inscrição como contribuinte;
+
 III - baixa de inscrição como contribuinte;
 
 IV - baixa de registro na Junta comercial;
 
-<!-- p. 136 -->
 V - transmissão de bens imóveis e direitos a eles relativos;
 
 VI - participação em concorrência, coleta ou tomada de preços, inclusive para prestação de serviços ou obtenção de concessão de serviços públicos.
@@ -4708,6 +4714,7 @@ Art. 242. O prazo de validade da certidão negativa é de 90 (noventa) dias a co
 
 (NR – MP 358/21)
 
+<!-- p. 135 -->
 Art. 243. A certidão negativa, expedida com dolo, fraude ou por pessoa não competente, responsabiliza pessoalmente o funcionário que a expedir, por crédito tributário devido pelo interessado.
 
 Parágrafo único. O disposto neste artigo não exclui a responsabilidade criminal e funcional que no caso couber.
@@ -4732,7 +4739,6 @@ Parágrafo único. Ato do Secretário de Estado da Fazenda poderá dispor sobre 
 
 (Vide Portaria nº 449/21)
 
-<!-- p. 137 -->
 Art. 243-C. A restituição de tributo será efetuada depois de verificada a ausência de débito tributário vencido em nome do sujeito passivo perante a Fazenda Pública Estadual.
 
 § 1º Na hipótese de existência de débito tributário vencido, o valor da restituição poderá ser utilizado para quitá-lo, mediante compensação de ofício.
@@ -4743,7 +4749,9 @@ Art. 243-C. A restituição de tributo será efetuada depois de verificada a aus
 
 § 3º Na hipótese de o sujeito passivo discordar da compensação de ofício disposta no § 2º deste artigo, o valor da restituição ficará retido até que o débito tributário pendente seja liquidado ou tenha sua exigibilidade suspensa.
 
-§ 4º O crédito tributário que remanescer do procedimento de ofício disposto no § 1º será restituído ao sujeito passivo na forma de crédito fiscal ou crédito em conta bancária.
+<!-- p. 136 -->
+§ 4º O crédito tributário que remanescer do procedimento de ofício disposto no
+§ 1º será restituído ao sujeito passivo na forma de crédito fiscal ou crédito em conta bancária.
 
 § 5º Na hipótese de indeferimento do requerimento, o sujeito passivo poderá apresentar recurso no prazo de 20 (vinte) dias, contado da data da ciência da decisão.
 
@@ -4767,7 +4775,6 @@ Art. 243-D. O disposto neste Capítulo não se aplica aos casos de pedido de res
 
 LIVRO III DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-<!-- p. 138 -->
 Art. 244. São incorporadas à legislação tributária estadual as normas gerais de Direito Tributário, constantes do Código Tributário Nacional, bem como todas aquelas editadas, ou que venham a ser pela União, nos limites de sua competência.
 
 Parágrafo único. Ficam, também, incorporados à legislação tributária estadual os convênios, protocolos e ajustes celebrados entre os Estados, ou que vierem a ser celebrados, estabelecendo uma política comum em matéria de isenções, reduções ou outros favores fiscais, relativamente ao Imposto sobre Circulação de Mercadorias e Sobre Prestação de Serviço de Transporte Interestadual e Intermunicipal e de Comunicação.
@@ -4779,6 +4786,7 @@ Art. 245-A. O recolhimento a este Estado do valor correspondente à diferença e
 
 (AC – Lei nº 10.326/15)
 
+<!-- p. 137 -->
 I – 40% (quarenta por cento) no ano de 2016;
 
 II – 60% (sessenta por cento) no ano de 2017;
@@ -4804,11 +4812,9 @@ Art. 246. O disposto nesta lei não prejudicará a validade dos atos praticados 
 
 Art. 247. O preparo dos processos em curso, até a decisão de primeira instância, continuará regido pela legislação precedente.
 
-Art. 248. Não se modificarão os prazos iniciados antes da entrada em vigor
+Art. 248. Não se modificarão os prazos iniciados antes da entrada em vigor desta
 
-desta lei.
-
-<!-- p. 139 -->
+lei.
 Art. 249. Os prazos processuais são contínuos e não se interrompem.
 § 1º Computar-se-ão os prazos excluindo o dia do início e incluindo o do
 
@@ -4825,6 +4831,7 @@ vencimento.
 
 Art. 250. Durante a vigência de medida judicial que determinar a suspensão da cobrança do tributo não será instaurado procedimento fiscal contra o sujeito passivo favorecido pela decisão, relativamente à matéria sobre que versa a ordem de suspensão.
 
+<!-- p. 138 -->
 Parágrafo único. Se a medida referir-se à matéria objeto de processo fiscal, o curso deste não será suspenso, exceto quanto aos atos executórios.
 
 Art. 251. O produto de arrecadação da Taxa de Fiscalização e Serviços Diversos, prevista na Tabela Emolumentos da Gerência de Estado de Planejamento e Gestão, bem como a prevista na Tabela Emolumentos da Gerência de Estado de Justiça, Segurança e Cidadania - Atos Relativos ao Trânsito destinar-se-á respectivamente, à Junta Comercial do Maranhão (JUCEMA) e ao Departamento Estadual de Trânsito (DETRAN).
@@ -4843,7 +4850,6 @@ PALÁCIO DO GOVERNO DO ESTADO DO MARANHÃO, EM SÃO LUÍS, DE DEZEMBRO DE 2002, 
 
 ANEXO I REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA
 
-<!-- p. 140 -->
 MERCADORIAS SUJEITAS AO REGIME DE SUBSTITUIÇÃO TRIBUTÁRIA I Açúcar de qualquer tipo;
 II Água mineral ou potável e gelo.
 III Álcool hidratado e anidro;
@@ -4859,7 +4865,10 @@ XIII Gado bovino e bufalino;
 XIV Gasolina automotiva;
 XV Lâminas de barbear, aparelho de barbear descartável, isqueiro;
 XVI Lâmpada elétrica e eletrônica, reatores e “starter”;
-XVII Combustíveis e lubrificantes derivados ou não de petróleo e demais produtos, exceto querosene de aviação e óleo combustível; NR Lei nº 8.314/05 XVIII Mercadoria adquirida por supermercados, mercadinhos e atacadista XIX Mercadorias destinadas a revendedores não-inscritos, estabelecidos em seus Territórios, que efetuem venda porta-a-porta exclusivamente a consumidor final, promovidas por empresas que se utilizem do sistema de marketing direto para comercialização dos seus produtos;
+XVII Combustíveis e lubrificantes derivados ou não de petróleo e demais produtos, exceto querosene de aviação e óleo combustível; NR Lei nº 8.314/05
+
+<!-- p. 139 -->
+XVIII Mercadoria adquirida por supermercados, mercadinhos e atacadista XIX Mercadorias destinadas a revendedores não-inscritos, estabelecidos em seus Territórios, que efetuem venda porta-a-porta exclusivamente a consumidor final, promovidas por empresas que se utilizem do sistema de marketing direto para comercialização dos seus produtos;
 XX Mercadorias, nas saídas interestaduais, destinadas a contribuinte do imposto regularmente inscrito, localizado em seu território, que distribua os produtos exclusivamente a revendedores não-inscritos para venda porta-a-porta, bem como nos casos em que o revendedor não-inscrito, em lugar de efetuar a venda porta-aporta, o faça em banca de jornal e revista;
 XXI Óleo diesel;
 XXII Pilhas e baterias elétricas;
@@ -4886,7 +4895,6 @@ NCM/SH
 
 3 Medicamentos, exceto para uso veterinário 30.04
 
-<!-- p. 141 -->
 4 Pastas (“ouates”), algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, bem como para higiene ou limpeza.
 
 30.05 56.01
@@ -4911,6 +4919,8 @@ NCM/SH
 
 
 4014.90.90 7013.3 39.24.10.00
+
+<!-- p. 140 -->
 11 Chupetas e bicos para mamadeiras e chupetas
 
 4014.90.90
@@ -4945,13 +4955,13 @@ NCM/SH
 19 Escovas dentifrícias
 9603.21.00
 
-<!-- p. 142 -->
 20 Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente
 
 3006.30
 
 Redação Anterior - efeitos até 20.12.2011
 
+<!-- p. 141 -->
 XXIV Produtos farmacêuticos - NBM:
 I - Soros e vacinas, exceto para uso veterinário 3002 II – Medicamentos, exceto para uso veterinário 3003 e 3004 III – Algodão, atadura, esparadrapo, haste flexível ou não, com uma ou ambas extremidades de algodão, gazes, pensos, sinapismos, e outros, impregnados ou recobertos de substâncias farmacêuticas ou acondicionados para a venda a retalho para usos medicinais, cirúrgicos ou dentários 3005 IV - Mamadeiras de borracha vulcanizada, vidro e plástico 4014.90.90 7013.3
 
@@ -4978,7 +4988,7 @@ Preparados para fabricação de sorvete em máquina, classificados na posição
 2106.90 da NCM;
 Acessórios ou componentes, casquinhas, coberturas, copos ou copinhos, palitos, pazinhas, taças, recipientes, xaropes e outros produtos destinados a integrar ou acondicionar o sorvete; (NR Lei nº 8.512/06)
 
-<!-- p. 143 -->
+<!-- p. 142 -->
 XXVIII Tintas, vernizes e outros da indústria química:
 
 Tintas à base de polímero acrílico dispersa em meio aquoso: 3209.10.0000 Tinta e vernizes à base de polímero sintético ou de polímeros naturais modificados, dispersos ou dissolvidos em meio aquoso: - à base de polímero acrílico ou vinílicos
@@ -5025,7 +5035,7 @@ Piche (pez) 2706.00.0000, 2715.00.0301, 2715.00.0399, 2715.00.9900 Impermeabiliz
 3212.90.0000.
 Outros definidos em atos do Poder Executivo
 
-<!-- p. 144 -->
+<!-- p. 143 -->
 XXIX Veículos automotores, NBM
 
 8702.90.0000
@@ -5071,7 +5081,7 @@ XXIX Veículos automotores, NBM
 8704.21.0200
 8704.31.0200 XXX Veículos motorizados de duas rodas, NBM: 87.11 XXXI Xarope e extrato concentrado;
 
-<!-- p. 145 -->
+<!-- p. 144 -->
 XXXII Peças, componentes, acessórios e demais produtos classificados nos respectivos
 
 códigos da NBM/SH:
@@ -5084,7 +5094,7 @@ Item PRODUTOS/DESCRIÇÃO NBM/SH 1-Monofilamentos de Polímeros de Cloreto de Vi
 14 - Vidros temperados de dimensões e formatos que permitam a sua aplicação em automóveis ou outros veículos - 7007.11.00
 15 -Vidros formados de folhas contra coladas de dimensões e formatos que permitam a sua aplicação em automóveis ou outros veículos - 7007.21.00
 
-<!-- p. 146 -->
+<!-- p. 145 -->
 16 Espelhos retrovisores para veículos automotores 7009.10.00
 17 Lentes de faróis, lanternas e outros utensílios 7014.00.0
 18 Reservatório de ar comprimido para veículos automotores 7311.00.00
@@ -5107,7 +5117,7 @@ Item PRODUTOS/DESCRIÇÃO NBM/SH 1-Monofilamentos de Polímeros de Cloreto de Vi
 34 Aparelho para filtrar óleos minerais nos motores de ignição por centelha (faísca) ou por compressão - 8421.23.00
 35 Outros (exclusivamente filtros a vácuo) 8421.29.90
 
-<!-- p. 147 -->
+<!-- p. 146 -->
 36 Filtros de entrada de ar para motores de ignição por centelha (faísca) ou por compressão 8421.31.00
 37 Depuradores por conversão catalítica de gases de escape de veículos
 8421.39.20
@@ -5123,7 +5133,7 @@ Item PRODUTOS/DESCRIÇÃO NBM/SH 1-Monofilamentos de Polímeros de Cloreto de Vi
 47 Partes (Aparelhos elétricos de iluminação ou de sinalização (exceto os da posição 8539),limpadores de párabrisas, degeladores e desembaçadores elétricos, dos tipos utilizados em ciclos e automóveis) 8512.90
 48 Microfones e seus suportes; autofalantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone; amplificadores elétricos de áudio frequencia, aparelhos elétricos de amplificação de som (de uso em veículos automotores) 8518
 
-<!-- p. 148 -->
+<!-- p. 147 -->
 49 Toca-discos, eletrofones, toca-fitas (leitores de cassete) e outros aparelhos de reprodução de som, sem dispositivo de gravação de som (de uso em veículos automotores) - 8519
 50 Aparelhos transmissores (emissores) de radiotelefonia ou radiotelegrafia (rádio receptor/transmissor) - 8525.10.10
 51 Aparelhos receptores de radio difusão que só funcionam com fonte externa de energia, dos tipos utilizados nos veículos automotores - 8527.2
@@ -5144,7 +5154,7 @@ Item PRODUTOS/DESCRIÇÃO NBM/SH 1-Monofilamentos de Polímeros de Cloreto de Vi
 64 Contadores (por exemplo: contadores de voltas, contadores de produção, taxímetros, totalizadores de caminho percorrido, podômetros); indicadores de velocidade e tacômetros, exceto os das posições 9014 ou 9015 - 9029
 65 Relógios para painéis de instrumentos e relógios semelhantes, para uso automotivo (exceto veículos aéreos, embarcações ou outros veículos)
 
-<!-- p. 149 -->
+<!-- p. 148 -->
 9104.00.00
 66 Assentos dos tipos utilizados em veículos automóveis - 9401.20.00
 67 Partes e peças para assentos dos tipos utilizados em veículos automotores
@@ -5176,15 +5186,15 @@ Item Produtos / Descrição Código NCM/SH
 
 8517.12.19
 
-
+<!-- p. 149 -->
 XXXIV
+
 
 
 PRODUTOS ALIMENTÍCIOS.
 
 Chocolates
 
-<!-- p. 150 -->
 Item Produtos / Descrição Código NCM/SH
 
 1 Chocolate branco em embalagens de conteúdo inferior ou igual a 1 kg
@@ -5258,19 +5268,17 @@ Item Produtos / Descrição Código NCM/SH
 
 2202.90.00
 
-19 Bebidas alimentares prontas à base de soja, leite ou cacau
-
-2202.90.00
+<!-- p. 150 -->
+19 Bebidas alimentares prontas à base de soja, leite ou cacau 2202.90.00
 
 Laticínios e matinais
 
-<!-- p. 151 -->
 Item Produtos / Descrição Código NCM/SH
 20 Leite em pó, blocos ou grânulos, exceto creme de leite 0402.1
 
 0402.2
 
-<!-- p. 152 -->
+<!-- p. 151 -->
 XXXV
 
 ARTEFATOS DE USO DOMÉSTICO
@@ -5342,9 +5350,10 @@ Facas de lâmina cortante ou serrilhada, incluídas as podadeiras de lâmina mó
 
 9617.00
 
+
 XXXVI BICICLETAS
 
-<!-- p. 153 -->
+<!-- p. 152 -->
 Item Produtos / Descrição Código NCM/SH
 1 Bicicletas e outros ciclos (incluídos os triciclos) sem motor.
 
@@ -5355,10 +5364,10 @@ Item Produtos / Descrição Código NCM/SH
 4011.50.00
 4013.20.00
 
-<!-- p. 154 -->
-> **[PÁGINA 154 ESCANEADA: conteúdo em imagem, sem texto extraível. Consultar o PDF original.]**
+<!-- p. 153 -->
+> **[PÁGINA 153 ESCANEADA: conteúdo em imagem, sem texto extraível. Consultar o PDF original.]**
 
-<!-- p. 155 -->
+<!-- p. 154 -->
 NR MP nº 115/11, Lei nº 9.562/12
 
 XLIV
@@ -5431,10 +5440,9 @@ NCM/SH
 
 21 Obras de marcenaria ou de carpintaria, incluídos os 44.18
 
-<!-- p. 156 -->
 painéis celulares, os painéis montados para revestimento de pavimentos (pisos) e as fasquias para telhados “shingles e shakes”, de madeira
 
-
+<!-- p. 155 -->
 22 Papel de parede e revestimentos de parede semelhantes; papel para vitrais.
 
 48.14
@@ -5504,11 +5512,13 @@ painéis celulares, os painéis montados para revestimento de pavimentos (pisos)
 
 artefatos, de vidro prensado ou moldado, mesmo armado; cubos, pastilhas e outros artigos semelhantes
 
-<!-- p. 157 -->
+
 43 Banheira de hidromassagem 70.19 90.19
 
 44 Vergalhões 72.13 7214.20.00
 7308.90.10
+
+<!-- p. 156 -->
 45 Barras próprias para construções, exceto os vergalhões
 7214.20.00,
 7308.90.10
@@ -5581,7 +5591,6 @@ artefatos, de vidro prensado ou moldado, mesmo armado; cubos, pastilhas e outros
 
 74.15
 
-<!-- p. 158 -->
 67 Artefatos de higiene/toucador de cobre
 7418.20.00
 68 Manta de subcobertura aluminizada
@@ -5590,6 +5599,7 @@ artefatos, de vidro prensado ou moldado, mesmo armado; cubos, pastilhas e outros
 
 7609.00.00
 
+<!-- p. 157 -->
 70 Construções e suas partes (inclusive pontes e elementos de pontes, torres, pórticos, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas, e estruturas de box), de alumínio, exceto as construções, pré-fabricadas da posição 94.06; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construção civil
 
 76.10
@@ -5634,7 +5644,7 @@ artefatos, de vidro prensado ou moldado, mesmo armado; cubos, pastilhas e outros
 
 8515.90.00 8515.1 8515.2
 
-<!-- p. 159 -->
+<!-- p. 158 -->
 Redação Anterior – efeitos até 20.12.2011 XLIV MATERIAIS DE CONSTRUÇÃO, ACABAMENTO, BRICOLAGEM OU ADORNO.
 
 Item Produtos / Descrição Código NCM/SH
@@ -5666,8 +5676,6 @@ Item Produtos / Descrição Código NCM/SH
 3
 9 .
 2
-
-<!-- p. 160 -->
 1
 9 Banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários 39.22 e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos
 10 Telhas, cumeeiras e caixas d’água de polietileno e outros plásticos
@@ -5677,6 +5685,7 @@ Item Produtos / Descrição Código NCM/SH
 
 11 Portas, janelas e afins, de plástico 3925.20.00
 
+<!-- p. 159 -->
 12 Postigos, estores (incluídas as venezianas) e artefatos 3925.30.00 semelhantes e suas partes
 
 13 Outras obras de plástico, para uso na construção civil
@@ -5713,8 +5722,6 @@ flanges, uniões) para uso na construção civil
 2828.90.11
 2828.90.19
 3206.41.00
-
-<!-- p. 161 -->
 2 Odorizantes / desodorizantes de ambiente e
 3307.41.00 superfície
 3307.49.00
@@ -5723,6 +5730,8 @@ flanges, uniões) para uso na construção civil
 3
 0 7.
 9 0.
+
+<!-- p. 160 -->
 0
 0
 3
@@ -5763,13 +5772,31 @@ flanges, uniões) para uso na construção civil
 9 Esponjas para limpeza
 3924.10.00
 
-<!-- p. 162 -->
 3
 9
 2 4.
 9 0.
 0
 0
+
+sódio,
+
+
+todos
+
+
+utilizados
+
+
+em
+
+
+piscinas
+
+
+2836.50.00
+
+<!-- p. 161 -->
 6
 8
 0 5.
@@ -5806,33 +5833,15 @@ outros artigos de madeira
 2827.20.90
 
 17 Floculantes clarificantes, decantadores à base de
-2827.32.00 cloretos, oxicloretos, hidrocloretos; sulfatos de 2827.49.21 alumínio e outros sais de
-
-sódio,
-
-
-todos
-
-
-utilizados
-
-
-em
-
-
-piscinas
-
-
-2836.50.00
-
-<!-- p. 163 -->
-alumínio; todos na forma 2833.22.00
+2827.32.00 cloretos, oxicloretos, hidrocloretos; sulfatos de 2827.49.21 alumínio e outros sais de alumínio; todos na forma 2833.22.00
 
 líquida, granulada, em pó, pastilhas, tabletes, 2924.1 todos utilizados em piscinas
 18 Tira-manchas e produtos para pré-lavagem de
 2832.20.00 roupas 2901.10.00
 19 Barrilha carbonatos de sódio, carbonato de cálcio,
 2836.20.10 hidrogeno carbonato de sódio ou bicarbonato de 2836.30.00
+
+<!-- p. 162 -->
 NR MP nº 115/11, Lei nº 9.562/12
 
 XLVI
@@ -5848,7 +5857,8 @@ NCM/SH
 
 8413.70.10
 
-2 Transformadores, conversores, retificadores, bobinas de reatância e de auto indução, exceto os transformadores de potência superior a 16 KVA, classificados nos códigos 8504.33.00 e 8504.34.00, os da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados no código 8504.10.00, os carregadores de acumuladores do código 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), no código 8504.40.40 e os de uso automotivo
+2 Transformadores, conversores, retificadores, bobinas de reatância e de auto indução, exceto os transformadores de potência superior a 16 KVA, classificados nos códigos
+8504.33.00 e 8504.34.00, os da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados no código 8504.10.00, os carregadores de acumuladores do código 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), no código 8504.40.40 e os de uso automotivo
 
 85.04
 
@@ -5884,7 +5894,6 @@ NCM/SH
 
 85.31
 
-<!-- p. 164 -->
 12 Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes, exceto os de uso automotivo
 
 8531.10
@@ -5900,6 +5909,8 @@ NCM/SH
 
 15 Circuitos impressos, exceto os de uso automotivo
 8534.00.00
+
+<!-- p. 163 -->
 16 Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, corta-circuitos, para-raios, limitadores de tensão, eliminadores de onda, tomadas de corrente e outros conectores, caixas de junção), para tensão superior a 1.000V, exceto os de uso automotivo
 
 85.35
@@ -5940,7 +5951,6 @@ NCM/SH
 
 85.47
 
-<!-- p. 165 -->
 27 Instrumentos e aparelhos para regulação ou controle, automáticos, suas partes e acessórios – exceto os reguladores de voltagem eletrônicos classificados no código 9032.89.11 e os controladores eletrônicos da
 
 90.32
@@ -5952,6 +5962,7 @@ subposição 9032.89.2
 
 9030.3
 
+<!-- p. 164 -->
 29 Analisadores lógicos de circuitos digitais, de espectro de frequência, frequencímetros, fasímetros, e outros instrumentos e aparelhos de controle de grandezas elétricas e detecção
 
 9030.89
@@ -5974,16 +5985,14 @@ subposição 9032.89.2
 34 Outros aparelhos elétricos de iluminação e suas partes
 9405.40 9405.9
 
-<!-- p. 166 -->
 Redação Anterior- efeitos até 20.12.2011
 
-<!-- p. 167 -->
+<!-- p. 165 -->
 XLVI MATERIAIS ELÉTRICOS
 
 Item Produtos / Descrição Código NCM/SH
 
-1 Transformadores, conversores, retificadores, bobinas de reatância e de auto indução, exceto os transformadores de potência superior a
-16 KVA, classificados nas subposições 8504.33.00 e 8504.34.00, os da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados na 85.04 subposição 8504.10.00, os carregadores de acumuladores NCM 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), subposição 8504.40.40 e os produtos de uso automotivo.
+1 Transformadores, conversores, retificadores, bobinas de reatância e de auto indução, exceto os transformadores de potência superior a 16 KVA, classificados nas subposições 8504.33.00 e 8504.34.00, os da subposição 8504.3, os reatores para lâmpadas elétricas de descarga classificados na 85.04 subposição 8504.10.00, os carregadores de acumuladores NCM 8504.40.10, os equipamentos de alimentação ininterrupta de energia (UPS ou “no break”), subposição 8504.40.40 e os produtos de uso automotivo.
 2 Lanternas elétricas portáteis destinadas a funcionar por meio de sua própria fonte de energia (por exemplo: de pilhas, de acumuladores, de 85.13 magnetos)
 3 Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, 94.05 contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições
 4 Aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, 85.16 inclusive as de duchas e chuveiros elétricos e suas partes
@@ -6012,7 +6021,7 @@ ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comut
 
 8 5.38 aparelhos das posições 85.35, 85.36 ou 85.37
 
-<!-- p. 168 -->
+<!-- p. 166 -->
 14 Fios, cabos (incluídos os cabos coaxiais) e outros condutores, isolados ou 85.44 não, para usos elétricos (incluídos os de cobre ou alumínio, envernizados
 7413.00.00 76.05 ou oxidados anodicamente), mesmo com peças de conexão; fios e cabos 76.14 telefônicos e para transmissão de dados; cabos de fibras ópticas, 74.08 constituídos de fibras embainhadas individualmente, mesmo com condutores elétricos ou munidos de peças de conexão; cordas, cabos, tranças e semelhantes, de alumínio e de cobre, não isolados para uso elétricos
 15 Isoladores de qualquer matéria, para usos elétricos 85.46
@@ -6026,7 +6035,7 @@ massa, para máquinas, aparelhos e instalações elétricas; tubos isoladores e 
 18 Circuitos impressos, exceto os de uso automotivo
 8534.00.00
 
-<!-- p. 169 -->
+<!-- p. 167 -->
 XLVII ARTIGOS DE PAPELARIA
 
 Item Produtos / Descrição Código NCM/SH
@@ -6073,8 +6082,8 @@ Item Produtos / Descrição Código NCM/SH
 10 Pincéis de escrever e desenhar
 9603.30.00
 
-<!-- p. 170 -->
-11 Canetas esferográficas, canetas e marcadores, com 96.08 ponta de feltro ou com outras pontas porosas, canetastinteiro e outras canetas, estiletes para duplicadores, lapiseiras, canetas porta-penas, porta-lápis e artigos semelhantes, suas partes (incluídas as tampas e prendedores)
+<!-- p. 168 -->
+11 Canetas esferográficas, canetas e marcadores, com 96.08 ponta de feltro ou com outras pontas porosas, canetas-tinteiro e outras canetas, estiletes para duplicadores, lapiseiras, canetas porta-penas, porta-lápis e artigos semelhantes, suas partes (incluídas as tampas e prendedores)
 12 Lápis, minas, pastéis, carvões, gizes para escrever ou 96.09 desenhar e gizes de alfaiate
 13 Massas ou pastas para modelar, próprias para recreação
 3407.00.10 de crianças
@@ -6105,7 +6114,8 @@ Item Produtos / Descrição Código NCM/SH
 99
 4816.20.00
 21 Cartolina escolar e papel cartão, brancos e coloridos;
-4802.56.9 recados auto adesivos (LP note); papéis de presente 4802.57.9 4802.58.9
+4802.56.9 recados auto adesivos (LP note); papéis de presente
+4802.57.9 4802.58.9
 AC produtos ao “Anexo I – Regime de Substituição Tributária” pela MP nº 069/09, Lei nº 9.127/10
 
 ANEXO II
@@ -6130,10 +6140,10 @@ Papel
 
 impermeável
 
-<!-- p. 171 -->
+<!-- p. 169 -->
 Código Incidência Valor em URF-MA 01.01 Arquivamento de Contrato; Alteração ou Distrato Social 35,96 01.02 Arquivamento de Atas de Constituição 88,26 01.03 Arquivamento de Atas de Aumento de Capital 75,19 01.04 Arquivamento de Atas dos demais casos 32,69 01.05 Arquivamento de outros documentos não especificados 6,54 02.01 Registro, anotação ou cancelamento de firma individual 22,88 02.02 Registro, Proteção de nome comercial 32,69 03.00 Matrícula, Nomeação ou cancelamento de agentes auxiliares do comércio 13,08
 
-<!-- p. 172 -->
+<!-- p. 170 -->
 04.00 Fiscalização ou Inspeção - Armazéns gerais (Matriz ou Filial, Leiloeiros, Tradutores Públicos ou outros agentes auxiliares do comércio) 19,61
 
 05.01 Cadastro - Constituição da Sociedade ou Firma Individual (pago uma só vez) 13,08 05.02 Cadastro Alteração 6,54 06.00 Publicação - Obrigação para todo e qualquer ato 6,54 07.01 Autenticação de livros fiscais 6,54 07.02 Autenticação de Blocos ou Notas 6,54 07.03 Autenticação por via de documento 3,27 08.00 Buscas ou consultas de documentos (por firma) 6,54 09.01 Pedido (requerimento) de Certidão 6,54 09.02 Certidão 6,54 09.03 Lauda – Certidão 6,54 09.04 Busca por mais de 5 anos, por ano – Certidão 3,27 09.05 Por folha fotocopiada – Certidão 3,27 10.00 Reconsideração de despacho ou julgamento - Pedido de reconsideração as Turmas 19,61 11.00 Recursos ou oposição 32,69
@@ -6160,9 +6170,7 @@ Código Incidência Valor em URF-MA
 
 18.00 Fotocópias de documentos fornecidos por qualquer repartição estadual, ou empresas administradas pelo Estado, para cada folha exemplar:
 
-18.01 Medindo 33 X 32 cm 3,27
-
-18.02 Medindo 45 X 35 cm 3,27 18.03 De dimensões diferentes 3,27
+18.01 Medindo 33 X 32 cm 3,27 18.02 Medindo 45 X 35 cm 3,27 18.03 De dimensões diferentes 3,27
 
 19.00 Inscrição em concursos ou prova para cargo ou função do serviço civil do Estado, ou por ele Subvencionado 16,34
 
@@ -6190,7 +6198,7 @@ Código Incidência Valor em URF-MA
 
 26.00 Termos não especificados, lavrados em repartições públicas do Estado 6,54
 
-<!-- p. 173 -->
+<!-- p. 171 -->
 TABELA C - EMOLUMENTOS DA SECRETARIA DE ESTADO DA FAZENDA
 
 Código Incidência Valor em URF-MA 27.00 Inscrição no Cadastro de contribuintes do ICMS 13,08 28.00 Informações em meio magnético, por 10 KB 3,27 29.00 Informações em papel, por contribuinte, por ano 9,81
@@ -6234,10 +6242,10 @@ executadas por servidores da AGED/MA 47.01 Para quem possuir até 50 (cinquenta)
 
 47.02 Para quem possuir entre 51(cinquenta e um) e 300 (trezentos) animais cadastrados, por animal vacinado. 1,50
 
-<!-- p. 174 -->
+<!-- p. 172 -->
 47.03 Para quem possuir acima de 300 (trezentos) animais cadastrados, por animal vacinado. 2,00
 
-<!-- p. 175 -->
+<!-- p. 173 -->
 48.00 Emissão de laudo de inspeção e contagem de rebanho a pedido do produtor 48.01 Para aqueles que possuam até 100 cabeças de animais 100,00 48.02 Para aqueles que possuam entre 101 e 500 cabeças de animais 210,00 48.03 Para aqueles que possuam acima de 500 cabeças de animais 310,00 49.00 Emissão de laudo de inspeção e contagem de rebanho por determinação do Serviço Veterinário Oficial 49.01 Para aqueles que possuam até 100 cabeças de animais 80,00 49.02 Para aqueles que possuam entre 101 e 500 cabeças de animais 190,00 49.03 Para aqueles que possuam acima de 500 cabeças de animais 290,00 50.00 Afixação do Lacre Sanitário 15,00
 
 51.00 Desinfecção de veículos transportadores de animais vivos, desprovidos de qualquer tipo de cama orgânica ou inorgânica 55,00
@@ -6316,7 +6324,7 @@ Emissão de GTA ou e-GTA, para as demais espécies de animais domésticos, ornam
 
 19,00
 
-<!-- p. 176 -->
+<!-- p. 174 -->
 66.00 Emissão da GTA ou e-GTA realizada pelo Médico Veterinário Privado Habilitado Responsáveis Técnicos pelo manejo e
 
 controle sanitário
@@ -6328,7 +6336,9 @@ controle sanitário
 
 TABELA E – EMOLUMENTOS DE COMPETÊNCIA DA SECRETARIA DE SEGURANÇA PÚBLICA
 
-Código HIPÓTESES DE INCIDÊNCIA RELATIVOS À POLÍCIA CIENTÍFICA Valor em URF-MA INSTITUTO MÉDICO LEGAL INSTITUTO DE CRIMINALÍSTICA 67.01 Laudo de exame de acidente de tráfego sem vítima 107,35
+Código HIPÓTESES DE INCIDÊNCIA RELATIVOS À POLÍCIA CIENTÍFICA Valor em URF-MA INSTITUTO MÉDICO LEGAL INSTITUTO DE CRIMINALÍSTICA
+
+67.01 Laudo de exame de acidente de tráfego sem vítima 107,35
 
 67.02 Laudo de exame de revelação de vestígios de latentes de cunhagem a frio e metal, para fins particulares 175,84
 
@@ -6382,7 +6392,7 @@ ANUAL 347,82
 80.00 Empresas de fabricação, comércio e conserto de joias, pedras ou metais preciosos e semipreciosos.
 ANUAL 605,84
 
-<!-- p. 177 -->
+<!-- p. 175 -->
 81.00 Empresas fornecedoras ou instaladoras de alarmes residenciais ANUAL 208,12 82.00 Empresas fornecedoras ou instaladoras de alarmes para veículos ANUAL 208,12 83.00 Empresas especializadas em confecção de chaves e em conserto de fechaduras ANUAL 124,02 84.00 HOTÉIS 84.01 Até 20 quartos ANUAL 275,12 84.02 De 21 a 50 quartos ANUAL 685,67 84.03 Mais de 50 quartos ANUAL 989,30 85.00 MOTÉIS 85.01 Até 10 quartos ANUAL 128,30 85.02 De 11 a 20 quartos ANUAL 171,06 85.03 De 21 a 50 quartos ANUAL 427,65 85.04 Mais de 50 quartos ANUAL 684,24 86.00 PENSÕES E POUSADAS ANUAL 394,86 86.01 Empresas que ministrem aulas de dança ANUAL 349,80 86.02 Barraquinhas, por dia e por barraca POR VEZ 5,13
 
 Código HIPÓTESES DE INCIDÊNCIA RELATIVAS AO DETRAN Valor em URF-MA 87.01 2ª VIA PD/CNH 75,00 87.02 Segunda via CNH 90,00 87.03 Consulta ao RENACH 55,53
@@ -6396,7 +6406,7 @@ Código HIPÓTESES DE INCIDÊNCIA RELATIVAS AO DETRAN Valor em URF-MA 87.01 2ª 
 96 MUDANÇA DE DADOS DO CONDUTOR 96.01 Consulta ao RENACH 55,53 96.02 Recadastramento no RENACH 59,23
 97 PERMISSÃO PARA DIRIGIR CATEGORIA A e B 97.01 Habilitação A e B 48,12 97.02 Licença de aprendizagem 24,06 97.03 EPDV categoria duas rodas 83,29
 
-<!-- p. 178 -->
+<!-- p. 176 -->
 97.04 EPDV categoria quatro rodas 83,29 97.05 Cadastramento no RENACH 59,23
 98 PERMISSÃO PARA DIRIGIR CATEGORIA A 98.01 Habilitação categoria duas rodas 48,12 98.02 Licença de aprendizagem 24,06 98.03 EPDV categoria duas rodas 83,29 98.04 Cadastramento no RENACH 59,23
 99 PERMISSÃO PARA DIRIGIR CATEGORIA B 99.01 Habilitação categoria quatro rodas 48,12 99.02 Licença de aprendizagem 24,06 99.03 EPDV categoria quatro rodas 83,29 99.04 Cadastramento no RENACH 59,23
@@ -6405,7 +6415,9 @@ Código HIPÓTESES DE INCIDÊNCIA RELATIVAS AO DETRAN Valor em URF-MA 87.01 2ª 
 102 REABILITAÇÃO DE CONDUTOR CATEGORIA DUAS E QUATRO RODAS 102.01 Reabilitação de Condutor A e B 48,12 102.02 Licença de aprendizagem 24,06 102.03 EPDV categoria duas rodas 83,29 102.04 EPDV categoria quatro rodas 83,29 102.05 Consulta ao RENACH 55,53
 103 EXAME PRÁTICO DE DIREÇÃO VEICULAR DE DEFICIENTE FÍSICO 103.01 EPDV categoria quatro rodas 83,29 103.02 Exame médico 46,27 103.03 Consulta ao RENACH 55,53
 104 RENOVAÇÃO DA CNH 104.01 Renovação da CNH 83,29 104.02 Consulta ao RENACH 55,53 104.03 Registro de livros de oficinas/desmanches 277,64 104.04 Cadastramento de oficinas mecânicas e desmanches 1.249,39 104.05 Registro e Licença de Centros de Formação de Condutores 249,88 104.06 Registro e Licença de Clínicas Médicas 231,37 104.07 Exame de Aptidão Física e Mental 126,09 104.08 Exame psicológico 126,09 104.09 Exame teórico e técnico 64,78
-105 CREDENCIAMENTO - PESSOA FÍSICA 105.01 Credenciamento - Pessoa Física - Instrutores e Diretores de CFC 277,64
+105 CREDENCIAMENTO - PESSOA FÍSICA
+
+105.01 Credenciamento - Pessoa Física - Instrutores e Diretores de CFC 277,64
 
 105.02 Credenciamento - Pessoa Física – Despachantes 222,11
 
@@ -6433,7 +6445,7 @@ Código HIPÓTESES DE INCIDÊNCIA RELATIVAS AO DETRAN Valor em URF-MA 87.01 2ª 
 
 106.06 Credenciamento - Pessoa Jurídica - Outras PJ Não Especificadas Anteriormente 925,47
 
-<!-- p. 179 -->
+<!-- p. 177 -->
 106.07 Alteração de Credenciamento e/ou Descredenciamento 277,64
 
 106.08 Emissão especial de Certificado de Registro de Veículos – CRV 149,93
@@ -6443,7 +6455,9 @@ Código HIPÓTESES DE INCIDÊNCIA RELATIVAS AO DETRAN Valor em URF-MA 87.01 2ª 
 CRLV 149,93
 
 106.10 Emissão especial de Carteira Nacional de Habilitação – CNH 149,93
-107 CURSOS 107.01 Curso de Reciclagem 270,00
+107 CURSOS
+
+107.01 Curso de Reciclagem 270,00
 
 107.02 Curso de Atualização em Transporte Coletivo de Passageiros 180,00
 
@@ -6514,7 +6528,9 @@ CRLV 149,93
 108.08 Mototáxista 64,00
 
 108.09 Atualização para renovação de CNH 64,00
-109 Vistoria especial (com deslocamento) 109.01 Revistoria 152,00
+109 Vistoria especial (com deslocamento)
+
+109.01 Revistoria 152,00
 
 109.02 Homologação de laudo de vistoria 18,00
 110 REGISTRO DE VEÍCULO SEM GRAVAME
@@ -6527,11 +6543,13 @@ CRLV 149,93
 
 110.04 Vistoria para registro de Formulário RENAVAM 152,00
 
-<!-- p. 180 -->
+<!-- p. 178 -->
 110.05 Consulta ao RENAVAM 55,53
 
 110.06 Cadastramento no RENAVAM 59,23
-111 REGISTRO DE VEÍCULO COM GRAVAME 111.01 Primeiro emplacamento 48,12
+111 REGISTRO DE VEÍCULO COM GRAVAME
+
+111.01 Primeiro emplacamento 48,12
 
 111.02 Lacração de placas 25,91
 
@@ -6544,30 +6562,42 @@ CRLV 149,93
 111.06 Cadastramento ao RENAVAM 59,23
 
 111.07 Cadastramento no SNG (Sistema Nacional de Gravame) 59,23
-112 BAIXA DE VEÍCULO 112.01 Certidão 40,72
+112 BAIXA DE VEÍCULO
+
+112.01 Certidão 40,72
 
 112.02 Consulta ao RENAVAM 55,53
 
 112.03 Descadastramento no RENAVAM 59,23
 
 113 Certidões 40,72
-114 COMUNICAÇÃO DE VENDA DO VEÍCULO 114.01 Cadastramento no Sistema Local 59,23
-115 INFORMAÇÃO DE VENDA DE VEÍCULO 115.01 Cadastramento no Sistema Local 59,23
+114 COMUNICAÇÃO DE VENDA DO VEÍCULO
+
+114.01 Cadastramento no Sistema Local 59,23
+115 INFORMAÇÃO DE VENDA DE VEÍCULO
+
+115.01 Cadastramento no Sistema Local 59,23
 
 116 Depósito de Veículo (diária) 5,55
-117 2ª VIA DO CRV 117.01 Vistoria para registro no Formulário RENAVAM 152,00
+117 2ª VIA DO CRV
+
+117.01 Vistoria para registro no Formulário RENAVAM 152,00
 
 118 INTENÇÃO DE VENDA 55,53
 
 119 CANCELAMENTO DE INTENÇÃO DE VENDA 59,23
-120 MUDANÇA DE CARACTERÍSTICA 120.01 Alteração de características/dados do veículo 48,12
+120 MUDANÇA DE CARACTERÍSTICA
+
+120.01 Alteração de características/dados do veículo 48,12
 
 120.02 Vistoria para registro no Formulário RENAVAM ( 2) 152,00
 
 120.03 Consulta ao RENAVAM 55,53
 
 120.04 Recadastramento no RENAVAM 59,23
-121 MUDANÇA DE CATEGORIA 121.01 Mudança de categoria 48,12
+121 MUDANÇA DE CATEGORIA
+
+121.01 Mudança de categoria 48,12
 
 121.02 Relacração de placa 25,91
 
@@ -6578,7 +6608,9 @@ CRLV 149,93
 121.05 Consulta ao RENAVAM 55,53
 
 121.06 Recadastramento no RENAVAM 59,23
-122 MUDANÇA DE DADOS DE VEÍCULO 122.01 Alteração de dados do veículo 48,12
+122 MUDANÇA DE DADOS DE VEÍCULO
+
+122.01 Alteração de dados do veículo 48,12
 
 122.02 Vistoria para registro no Formulário RENAVAM 152,00
 
@@ -6601,22 +6633,28 @@ CRLV 149,93
 123.05 Consulta ao RENAVAM 55,53
 
 124 Recadastramento no RENAVAM 59,23
-125 MUDANÇA DE PROPRIEDADE 125.01 Mudança de propriedade 48,12
+125 MUDANÇA DE PROPRIEDADE
 
-<!-- p. 181 -->
+125.01 Mudança de propriedade 48,12
+
+<!-- p. 179 -->
 125.02 Vistoria para registro no Formulário RENAVAM 152,00
 
 125.03 Consulta ao RENAVAM 55,53
 
 125.04 Recadastramento no RENAVAM 59,23
-126 MUDANÇA DE UNIDADE DA FEDERAÇÃO DE VEÍCULO 126.01 Mudança de veículo de outro estado 48,12
+126 MUDANÇA DE UNIDADE DA FEDERAÇÃO DE VEÍCULO
+
+126.01 Mudança de veículo de outro estado 48,12
 
 126.03 Vistoria para registro no Formulário RENAVAM 152,00
 
 126.04 Consulta ao RENAVAM 55,53
 
 126.05 Recadastramento no RENAVAM 59,23
-127 REGRAVAÇÃO DE CHASSI 127.01 Alteração de dados do veículo 48,12
+127 REGRAVAÇÃO DE CHASSI
+
+127.01 Alteração de dados do veículo 48,12
 
 127.02 Vistoria para registro no formulário RENAVAM 152,00
 
@@ -6625,18 +6663,26 @@ CRLV 149,93
 127.04 Autorização para regravação do chassi 49,98
 
 127.05 Recadastramento no RENAVAM 59,23
-128 SUBSTITUIÇÃO DE PLACA TRASEIRA 128.01 Lacração de placas 25,91
+128 SUBSTITUIÇÃO DE PLACA TRASEIRA
+
+128.01 Lacração de placas 25,91
 
 128.02 Autorização para confecção de placas 16,66
 
 128.03 Vistoria para registro no formulário RENAVAM 152,00
-129 SUBSTITUIÇÃO DE PLACA DIANTEIRA 129.01 Autorização para confecção de placas 16,66
+129 SUBSTITUIÇÃO DE PLACA DIANTEIRA
+
+129.01 Autorização para confecção de placas 16,66
 
 129.02 Vistoria para registro no formulário RENAVAM 152,00
-130 SUBSTITUIÇÃO DE LACRE 130.01 Relacração da placa 25,91
+130 SUBSTITUIÇÃO DE LACRE
+
+130.01 Relacração da placa 25,91
 
 130.02 Vistoria para registro no formulário RENAVAM 152,00
-131 UTILIZAÇÃO DE PLACA DE EXPERIÊNCIA 131.01 Utilização de placa de experiência 462,74
+131 UTILIZAÇÃO DE PLACA DE EXPERIÊNCIA
+
+131.01 Utilização de placa de experiência 462,74
 
 131.02 Autorização para confecção de placas 16,66
 
@@ -6661,7 +6707,9 @@ CRLV 149,93
 133.06 Credenciamento de fabricante de placa - AC Lei nº 8.088/04 249,88
 
 133.07 Credenciamento de inspetor de trânsito - AC Lei nº 8.088/04 231,37
-134 Outras Taxas Detran 134.01 Permissão Internacional para dirigir – PID 400,00
+134 Outras Taxas Detran
+
+134.01 Permissão Internacional para dirigir – PID 400,00
 
 134.02 Taxa complementar para processo de primeira habilitação 83,29
 
@@ -6685,7 +6733,7 @@ CRLV 149,93
 
 135.02 Consulta RENAVAM 55,53
 
-<!-- p. 182 -->
+<!-- p. 180 -->
 TABELA F - EMOLUMENTOS DA SECTI E ÓRGÃOS VINCULADOS
 
 Código Incidência Valor em URF-MA
@@ -6698,11 +6746,15 @@ reconhecidas pelo Governo Federal 150,37
 TABELA G - EMOLUMENTOS DA SECRETARIA DE SAÚDE E ÓRGÃOS VINCULADOS
 
 Código Incidência Valor em URF-MA
-137 REQUERIMENTO LICENÇA SANITÁRIA INICIAL DE VIGILÂNCIA SANITARIA - SUVISA 137.01 Para Serviços de saúde e de Interesse a saúde 134,32
+137 REQUERIMENTO LICENÇA SANITÁRIA INICIAL DE VIGILÂNCIA SANITARIA - SUVISA
+
+137.01 Para Serviços de saúde e de Interesse a saúde 134,32
 
 137.02 Para Produtos e Serviços de Interesse Sanitário 134,32
 
-138 REQUERIMENTO DE RENOVAÇÃO DE LICENÇA SANITÁRIA 138.01 Para Serviços de saúde e de Interesse a saúde 67,16
+138 REQUERIMENTO DE RENOVAÇÃO DE LICENÇA SANITÁRIA
+
+138.01 Para Serviços de saúde e de Interesse a saúde 67,16
 
 138.02 Para Produtos e Serviços de Interesse Sanitário 67,16
 139 TAXA DE INSPEÇÃO DE VIGILÂNCIA SANITARIA - SUVISA MÉDIO RISCO
@@ -6779,7 +6831,7 @@ especificados anteriormente 512,09
 
 Alimentícios 512,09
 
-<!-- p. 183 -->
+<!-- p. 181 -->
 139.33 Comércio varejista de mercadorias em geral, com predominância de produtos
 
 alimentícios – hipermercado 1.019,99
@@ -6886,7 +6938,7 @@ Urgências 512,09
 
 139.77 Atividades de profissionais da nutrição 512,09
 
-<!-- p. 184 -->
+<!-- p. 182 -->
 139.78 Atividades de psicologia e psicanálise 512,09
 
 139.79 Atividades de terapia ocupacional 512,09
@@ -6985,7 +7037,7 @@ Urgências 512,09
 
 140.28 Fabricação de produtos farmoquímicos 1.291,94
 
-<!-- p. 185 -->
+<!-- p. 183 -->
 140.29 Fabricação de medicamentos alopáticos para uso humano 1.291,94
 
 140.30 Fabricação de medicamentos homeopáticos para uso humano 1.291,94
@@ -7094,7 +7146,7 @@ Complementares 1.019,99
 
 140.69 Serviços de tomografia ate um equipamento 763,94
 
-<!-- p. 186 -->
+<!-- p. 184 -->
 140.70 Obs: Serviços de tomografia (OBS: Mais de um equipamento ) cobrar por
 
 Equipamento 151,11
@@ -7209,7 +7261,7 @@ Artesanal 612,83
 
 141.12 Fabricação de biscoitos e bolachas diferente de produtos artesanal 612,83
 
-<!-- p. 187 -->
+<!-- p. 185 -->
 141.13 Fabricação de produtos derivados do cacau e de chocolates diferente de produtos
 
 Artesanal 612,83
@@ -7333,7 +7385,7 @@ cosméticos, produtos para saúde
 
 256,05
 
-<!-- p. 188 -->
+<!-- p. 186 -->
 141.47
 
 Transporte rodoviário de carga, exceto produtos perigosos e mudanças, intermunicipal, interestadual e internacional (por veículo), com transporte de
@@ -7428,15 +7480,23 @@ assistência ao idoso e/ou serviço de enfermagem 512,09
 
 procedimentos invasivos 763,14
 
-142 ANÁLISE DE PROJETOS 142.01 Para Serviços de saúde e de Interesse a saúde (por m²) 0,63
+142 ANÁLISE DE PROJETOS
 
-142.02 Para Produtos e Serviços de Interesse Sanitário (por m²) 0,63 REANÁLISE DE PROJETOS 142.03 Para Serviços de saúde e de Interesse a saúde (por m²) 0,63
+142.01 Para Serviços de saúde e de Interesse a saúde (por m²) 0,63
+
+142.02 Para Produtos e Serviços de Interesse Sanitário (por m²) 0,63 REANÁLISE DE PROJETOS
+
+142.03 Para Serviços de saúde e de Interesse a saúde (por m²) 0,63
 
 142.04 Para Produtos e Serviços de Interesse Sanitário (por m²) 0,63
-143 ATOS RELATIVOS À COLETA POR INTERESSE DO REGULADO (Licença inicial e renovações) 143.01 Para Serviços de saúde e de Interesse a saúde por coleta 180,49
+143 ATOS RELATIVOS À COLETA POR INTERESSE DO REGULADO (Licença inicial e renovações)
+
+143.01 Para Serviços de saúde e de Interesse a saúde por coleta 180,49
 
 143.03 Para Produtos e Serviços de Interesse Sanitário por coleta 180,49
-144 LICENCIAMENTO SANITÁRIO POR GRAU DE RISCO 144.01 Atividades Médio Risco 0,00
+144 LICENCIAMENTO SANITÁRIO POR GRAU DE RISCO
+
+144.01 Atividades Médio Risco 0,00
 
 144.02 Para Serviços de saúde e de Interesse a saúde (por m²) 1,05
 
@@ -7450,8 +7510,10 @@ embarcações) por veículos 256,05
 
 embarcações) por veículos 256,05
 
-<!-- p. 189 -->
-145 Atividades Alto Risco 145.01 Para Serviços de saúde e de Interesse a saúde (por m²) 1,64
+<!-- p. 187 -->
+145 Atividades Alto Risco
+
+145.01 Para Serviços de saúde e de Interesse a saúde (por m²) 1,64
 
 145.02 Para Produtos e Serviços de Interesse Sanitário (por m²) 1,64
 
@@ -7463,8 +7525,12 @@ embarcações) por veículos 256,05
 
 embarcações) por veículos 256,05
 
-146 SERVIÇOS DIVERSOS 146.01 2ª via do Licenciamento Sanitário 100,74
-147 Reinspeção 147.01 Para Serviços de saúde e de Interesse a saúde de médio risco 333,09
+146 SERVIÇOS DIVERSOS
+
+146.01 2ª via do Licenciamento Sanitário 100,74
+147 Reinspeção
+
+147.01 Para Serviços de saúde e de Interesse a saúde de médio risco 333,09
 
 147.02 Para Serviços de saúde e de Interesse a saúde de alto risco 663,44
 
@@ -7477,12 +7543,16 @@ embarcações) por veículos 256,05
 147.06 Fornecimento de notificação de receita, por bloco, tipo B, B2 e C2 8,39
 
 147.08 Notificação de receitas Amarelas, Bloco tipo A INSENTO
-148 Autenticação 148.01 Mapas (por folha) 2,52
+148 Autenticação
+
+148.01 Mapas (por folha) 2,52
 
 148.02 Livros (por livro) 2,52
 
 148.03 Sistema para controle de medicamentos da portaria nº 344/98 256,05
-149 Registros 149.01 Certidões de qualquer natureza 256,05
+149 Registros
+
+149.01 Certidões de qualquer natureza 256,05
 
 149.02 Baixa Licenciamento sanitário 50,37
 
@@ -7497,7 +7567,9 @@ embarcações) por veículos 256,05
 149.7 Estabelecimento com mais de uma atividade o valor em da taxa será a soma das
 
 atividades exercidas
-150 ATOS RELATIVOS À HEMOTERAPIA 150.01 Custos operacionais do Sangue Total* 285,00
+150 ATOS RELATIVOS À HEMOTERAPIA
+
+150.01 Custos operacionais do Sangue Total* 285,00
 
 150.02 Custos operacionais do Concentrado de Hemácias* 150,00
 
@@ -7539,7 +7611,7 @@ atividades exercidas
 
 150.21 Serviço de hemoterapia 1019,99
 
-<!-- p. 190 -->
+<!-- p. 188 -->
 150.22 Banco de sangue 763,94
 
 150.23 Posto de coleta de sangue 512,09
@@ -7548,7 +7620,9 @@ atividades exercidas
 
 150.25 Serviço industrial derivados de sangue 1019,99
 158 ATOS RELATIVOS À FISCALIZAÇÃO DE ANÁLISE LABORATORIAIS
-159 ÁGUA 159.01 Análise química de potabilidade 205,68
+159 ÁGUA
+
+159.01 Análise química de potabilidade 205,68
 
 159.02 Análise bacteriológica de potabilidade 180,49
 
@@ -7566,7 +7640,9 @@ e clostidio sulfito redutor (iniciativa) 205,68
 
 159.08 Eficiência de filtros para água (químico) 205,68
 
-159.09 Água de piscina 205,68 160.00 ATOS RELATIVOS À FISCALIZAÇÃO DE ADITIVOS PARA ALIMENTOS 160.01 Aditivos quimicamente definidos 256,05
+159.09 Água de piscina 205,68 160.00 ATOS RELATIVOS À FISCALIZAÇÃO DE ADITIVOS PARA ALIMENTOS
+
+160.01 Aditivos quimicamente definidos 256,05
 
 160.02 Aditivos em alimentos, exame qualitativo, cada um 205,68
 
@@ -7637,7 +7713,7 @@ Uma 0,84
 
 161.20 Análise microbiológica 256,05
 
-<!-- p. 191 -->
+<!-- p. 189 -->
 161.21 Pesquisa de toxinas botulínica 306,42
 
 161.22 Pesquisa de bacteriófagos fecais 256,05
@@ -7663,7 +7739,9 @@ microscópico e microbiológico) 256,05
 para exame microscópico 151,11
 
 164.04 Embalagens para medicamentos, segundo farmacopéia Americana USP XX edição 256,05 164.05 Embalagens para óleos (índice de iodo, espectrofotometria UV-VIS e teste de Schall) 256,05 164.06 Embalagens para medicamentos, seg. Portaria 23/64 125,92
-165 ATOS RELATIVOS À FISCALIZAÇÃO DE NUTRIENTES E CONTAMINANTES 165.01 Vitamina A 125,92 165.02 Vitamina B1 125,92 165.03 Vitamina B2 125,92 165.07 Vitamina E 180,49
+165 ATOS RELATIVOS À FISCALIZAÇÃO DE NUTRIENTES E CONTAMINANTES 165.01 Vitamina A 125,92 165.02 Vitamina B1 125,92 165.03 Vitamina B2 125,92
+
+165.07 Vitamina E 180,49
 
 165.08 Vitamina B12 (em medicamentos) 180,49 165.09 Vitamina C (adicionados em alimentos e medicamentos) 180,49 165.10 Vitamina C (natural) 205,68 165.11 Vitamina D2 e D3, cada uma 180,49 165.12 Vitamina PP (nicotinamina ou niacina) 180,49 165.13 Vitamina K (menadiona) em matéria prima 180,49 165.15 Aminograma (somente consulta prévia junto à seção competente) 180,49 165.16 Carotenos adicionados em alimentos 125,92 165.17 Caroteno naturais 230,86 165.18 Enzimas, cada uma 230,86 165.19 Minerais (sódio, potássio, cálcio, magnésio, ferro, fósforo e outros) cada uma 125,92
 
@@ -7671,9 +7749,11 @@ para exame microscópico 151,11
 
 espectrofotometria de absorção atômica ou por palografia, cada uma 256,05
 
-165.21 Absorção atômica ou por palografia, cada uma 180,49 165.22 Micotoxinas (aflotoxinas, acrotoxina, zearalenoma) 180,49 165.27 Esterilidade 151,11 165.28 Pirogênio 356,79 165.29 Poder bactericida de desinfetantes (sem fornecimentos da diluição de uso) por bactéria 457,52 165.30 Poder bactericida de desinfetantes (com fornecimentos da diluição de uso) por bactéria 125,92 165.31 Poder esporicida, por microorganismos 125,92 165.32 Poder fungicida, por microorganismos 125,92 165.33 Poder fungistático, por microorganismos 125,92 165.34 Poder tuberculicida, por microorganismos 125,92 165.35 Poder bacteriostático, por microorganismos 125,92
+165.21 Absorção atômica ou por palografia, cada uma 180,49 165.22 Micotoxinas (aflotoxinas, acrotoxina, zearalenoma) 180,49 165.27 Esterilidade 151,11 165.28 Pirogênio 356,79
 
-<!-- p. 192 -->
+165.29 Poder bactericida de desinfetantes (sem fornecimentos da diluição de uso) por bactéria 457,52 165.30 Poder bactericida de desinfetantes (com fornecimentos da diluição de uso) por bactéria 125,92 165.31 Poder esporicida, por microorganismos 125,92 165.32 Poder fungicida, por microorganismos 125,92 165.33 Poder fungistático, por microorganismos 125,92 165.34 Poder tuberculicida, por microorganismos 125,92 165.35 Poder bacteriostático, por microorganismos 125,92
+
+<!-- p. 190 -->
 165.36 Ação residual, por dia e microorganismos 100,74
 
 165.37 Antigernicidade 512,09
@@ -7758,7 +7838,7 @@ ou formulários 256,05
 
 169.06 Análise de detergentes e desinfetantes, por componente 151,11
 
-<!-- p. 193 -->
+<!-- p. 191 -->
 169.07 Análise de arsênio (Gutzeit) 125,92
 
 169.08 Análise de arsênio (calorimetria com dietilditiocarbonato AG) 151,11
@@ -7789,7 +7869,7 @@ ou formulários 256,05
 
 ~~8,51 05.02 Cadastro Alteração 4,25 06.00 Publicação - Obrigação para todo e qualquer ato 4,25 07.01 Autenticação de livros fiscais 4,25 07.02 Autenticação de Blocos ou Notas 4,25 07.03 Autenticação por via de documento 2,13 08.00 Buscas ou consultas de documentos (por firma) 4,25 09.01 Pedido (requerimento) de Certidão 4,25 09.02 Certidão 4,25 09.03 Lauda – Certidão 4,25 09.04 Busca por mais de 5 anos, por ano - Certidão 2,13 09.05 Por folha fotocopiada – Certidão 2,13~~
 
-<!-- p. 194 -->
+<!-- p. 192 -->
 ~~10.00 Reconsideração de despacho ou julgamento - Pedido de reconsideração as~~
 
 ~~Turmas~~
@@ -7820,9 +7900,9 @@ ou formulários 256,05
 
 ~~2,13~~
 
-~~15.00 Certidão em relatório “Verbum Adverbum” além da taxa por linha de~~
+~~15.00 Certidão em relatório “Verbum Adverbum” além da taxa por linha de busca~~
 
-~~busca por ano, mais:~~
+~~por ano, mais:~~
 
 
 ~~2,13~~
@@ -7862,9 +7942,9 @@ ou formulários 256,05
 
 ~~4,25~~
 
-~~21.01 Petições ou representações solicitando privilégio, concessão ou~~
+~~21.01 Petições ou representações solicitando privilégio, concessão ou prorrogação~~
 
-~~prorrogação de prazo para o início de concessão~~
+~~de prazo para o início de concessão~~
 
 
 ~~4,25 21.02 Petição de subvenção 4,25~~
@@ -7884,7 +7964,7 @@ ou formulários 256,05
 
 ~~4,25~~
 
-<!-- p. 195 -->
+<!-- p. 193 -->
 ~~23.01~~
 
 ~~Registro de documentos ou títulos, requerimento da parte, em repartições públicas do Estado, cujos empregados não recebem custas ou emolumentos por estes atos, por linha~~
@@ -7932,7 +8012,7 @@ ou formulários 256,05
 
 ~~5.000,00 39.00 Revogado pela MP nº 069/09, Lei nº 9.127/10 39.00 TABELA D - EMOLUMENTOS DA SAGRIMA, SAF E ÓRGÃOS VINCULADOS~~
 
-<!-- p. 196 -->
+<!-- p. 194 -->
 ~~Código Incidência Valor R$ 39.01 Títulos de legitimação de posse e outras concessões: de área até 50~~
 
 ~~hectares~~
@@ -7945,9 +8025,9 @@ ou formulários 256,05
 
 ~~4,25~~
 
-~~39.03 Títulos de legitimação de posse e outras concessões: de mais de 100 até~~
+~~39.03 Títulos de legitimação de posse e outras concessões: de mais de 100 até 500~~
 
-~~500 hectares~~
+~~hectares~~
 
 
 ~~4,25~~
@@ -8016,7 +8096,7 @@ ou formulários 256,05
 
 ~~2,13~~
 
-<!-- p. 197 -->
+<!-- p. 195 -->
 ~~50.04 Para Suínos, destinados a quaisquer finalidades por lote de 05 (cinco)~~
 
 ~~cabeças, ou fração~~
@@ -8049,7 +8129,7 @@ ou formulários 256,05
 
 ~~114,37 1.13 Exame documentoscópio e de laboratório, para fins particulares 154,10 1.14 Laudo de vistoria em imóveis e semoventes, para fins particulares 93,91 INSTITUTO DE IDENTIFICAÇÃO 1.15 Cédulas de identidade 1.16 1ª via 2,41 1.17 2ª via 2,41 1.18 Atestado de antecedentes criminais 7,22 1.19 Atos relativos a serviços diversos – xérox 2,41 1.20 Atestado de residência 7,22 1.21 Atestado de antecedentes políticos ou sociais 7,22 1.22 Atestado para outros fins 7,22~~
 
-<!-- p. 198 -->
+<!-- p. 196 -->
 ~~1.23 Certidão (por folha) 6,02~~
 
 ~~CÓDIGO~~ ~~HIPÓTESES DE INCIDÊNCIA RELATIVAS À VISTORIA E DOCUMENTAÇÃO~~
@@ -8059,7 +8139,6 @@ ou formulários 256,05
 ~~2.02~~
 
 ~~Bar, Boate, Drive-in, Casas Noturnas, Restaurantes, Lanchonetes, Lojas de Conveniências e Similares em que sejam comercializadas ou consumidas bebidas alcoólicas.~~
-
 
 ~~2.02.1 Com Show e Com Dança ANUAL 989,63 2.02.2 Com Show e Sem Dança ANUAL 869,24~~
 
@@ -8110,7 +8189,7 @@ ou formulários 256,05
 
 ~~ANUAL 503,24~~
 
-<!-- p. 199 -->
+<!-- p. 197 -->
 ~~2.16~~
 
 ~~Empresas de desmanche, recuperação ou revenda de peças de veículos usadas, ferros-velhos e empresas de reciclagem de metais.~~
@@ -8140,7 +8219,7 @@ ou formulários 256,05
 
 ~~76.01 Adição e Mudança de categoria 31,30 76.02 Licença de aprendizagem 15,65~~
 
-<!-- p. 200 -->
+<!-- p. 198 -->
 ~~76.03 EPDV categoria duas rodas 54,18 76.04 EPDV categoria quatro rodas 54,18 76.05 Consulta ao RENACH 30,00 77 AUTORIZAÇÃO PARA ESTRANGEIRO DIRIGIR VEÍCULO~~
 
 ~~77.01 Autorização para conduzir veículo 31,30 77.02 Cadastramento no RENACH 38,53 78 AVERBAÇÃO DE REGISTRO DE CANDIDATO / CONDUTOR~~
@@ -8155,12 +8234,12 @@ ou formulários 256,05
 
 ~~83.02 Licença de aprendizagem 15,65 83.03 EPDV categoria quatro rodas 54,18 83.04 Consulta ao RENACH 30,00 84 MUDANÇA DE DADOS DO CONDUTOR 84.01 Consulta ao RENACH 30,00 84.02 Recadastramento no RENACH 38,53 85 PERMISSÃO PARA DIRIGIR CATEGORIA A e B 85.01 Habilitação A e B 31,30 85.02 Licença de aprendizagem 15,65 85.03 EPDV categoria duas rodas 54,18 85.04 EPDV categoria quatro rodas 54,18 85.05 Cadastramento no RENACH 38,53 86 PERMISSÃO PARA DIRIGIR CATEGORIA A 86.01 Habilitação categoria duas rodas 31,30 86.02 Licença de aprendizagem 15,65 86.03 EPDV categoria duas rodas 54,18 86.04 Cadastramento no RENACH 38,53 87 PERMISSÃO PARA DIRIGIR CATEGORIA B 87.01 Habilitação categoria quatro rodas 31,30~~
 
-<!-- p. 201 -->
+<!-- p. 199 -->
 ~~87.02 Licença de aprendizagem 15,65 87.03 EPDV categoria quatro rodas 54,18 87.04 Cadastramento no RENACH 38,53 88 REABILITAÇÃO DE CONDUTOR CATEGORIA DUAS RODAS 88.01 Habilitação categoria duas rodas 31,30 88.02 Licença de aprendizagem 15,65 88.03 EPDV categoria duas rodas 54,18 88.04 Consulta ao RENACH 30,00 89 REABILITAÇÃO DE CONDUTOR CATEGORIA QUATRO RODAS 89.01 Habilitação categoria duas rodas 31,30 89.02 Licença de aprendizagem 15,65 89.03 EPDV categoria quatro rodas 54,18 89.04 Consulta ao RENACH 30,00 90 REABILITAÇÃO DE CONDUTOR CATEGORIA DUAS E QUATRO RODAS 90.01 Reabilitação de Condutor A e B 31,30 90.02 Licença de aprendizagem 15,65 90.03 EPDV categoria duas rodas 54,18 90.04 EPDV categoria quatro rodas 54,18 90.05 Consulta ao RENACH 30,00 91 EXAME PRÁTICO DE DIREÇÃO VEICULAR DE DEFICIENTE FÍSICO 91.01 EPDV categoria quatro rodas 54,18 91.02 Exame médico 30,10 91.03 Consulta ao RENACH 30,00 92 RENOVAÇÃO DA CNH 92.01 Renovação da CNH 45,00~~
 
 ~~92.02 Consulta ao RENACH 30,00 93 Registro de livros de oficinas/desmanches 150,00 94 Cadastramento de oficinas mecânicas e desmanches 675,00 95 Registro e Licença de Centro de Formação de Condutores 162,53 96 Registro e Licença de Clínicas Médicas 150,49 97 Exame de Aptidão Física e Mental 68,12 98 Exame psicológico 68,12 99 Exame teórico técnico 35,00 100 CREDENCIAMENTO - PESSOA FÍSICA 100.01 Credenciamento - Pessoa Física - Instrutores e Diretores de CFC 150,00 100.02 Credenciamento - Pessoa Física – Despachantes 120,00 100.03 Credenciamento - Pessoa Física - Médicos e Psicólogos 150,00 100.04 Credenciamento - Pessoa Física - Inspetor de Trânsito 150,00 100.05 Credenciamento - Pessoa Física - Outras PF Não Especificadas Anteriormente 120,00 100.06 Alteração de Credenciamento e/ou Descredenciamento - Pessoas Físicas 150,00~~
 
-<!-- p. 202 -->
+<!-- p. 200 -->
 ~~100.07 Alteração de Credenciamento e/ou Descredenciamento - Pessoas Jurídicas 150,00 101 CREDENCIAMENTO - PESSOA JURÍDICA 101.01 Credenciamento - Pessoa Jurídica - Centro de Formação de Condutores - CFC 675,00 101.02 Credenciamento - Pessoa Jurídica - Clínicas Médicas e Psicológicas 625,00 101.03 Credenciamento - Pessoa Jurídica - Empresas Despachantes 500,00 101.04 Credenciamento - Pessoa Jurídica - Concessionárias de Veículos 900,00 101.05 Credenciamento - Pessoa Jurídica - Estampadora de Placas 675,00 101.06 Credenciamento - Pessoa Jurídica - Agentes Financeiros 2.700,00 101.07 Credenciamento - Pessoa Jurídica - Outras PJ Não Especificadas Anteriormente 500,00 102 Alteração de Credenciamento e/ou Descredenciamento 150,00 103 Emissão especial de Certificado de Registro de Veículos - CRV 97,52~~
 
 ~~104 Emissão especial de Certificado de Registro de Licenciamento de Veículos – CRLV~~
@@ -8170,17 +8249,17 @@ ou formulários 256,05
 
 ~~107.01 Vistoria Eletrônica 115,00 107.02 Vistoria Domiciliar 190,00 108 REGISTRO DE VEÍCULO SEM GRAVAME 108.01 Primeiro emplacamento 31,30 108.02 Lacração de placas 16,86 108.03 Autorização para confecção de placas 10,84 108.04 Vistoria para registro no Formulário RENAVAM 30,00 108.05 Consulta ao RENAVAM 30,00 108.06 Cadastramento no RENAVAM 38,53 109 REGISTRO DE VEÍCULO COM GRAVAME 109.01 Primeiro emplacamento 31,30 109.02 Lacração de placas 16,86~~
 
-<!-- p. 203 -->
+<!-- p. 201 -->
 ~~109.03 Autorização para confecção de placas 10,84 109.04 Vistoria para registro no Formulário RENAVAM 30,00 109.05 Consulta ao RENAVAM 30,00 109.06 Cadastramento no RENAVAM 38,53 109.07 Cadastramento no SNG (Sistema Nacional de Gravame) 120,00 110 Renovação de Licenciamento de Veículo 54,18 111 BAIXA DE GRAVAME DE VEÍCULO 111.01 Baixa de Alienação Fiduciária, Reserva de Domínio e Arrendamento Mercantil 31,30 111.02 Vistoria para registro no Formulário RENAVAM 30,00 111.03 Consulta ao RENAVAM 30,00 112 BAIXA DE VEÍCULO 112.01 Certidão 26,49 112.02 Consulta ao RENAVAM 30,00 112.03 Descadastramento no RENAVAM 38,53 113 Certidões 26,49 114 COMUNICAÇÃO DE VENDA DO VEÍCULO 114.01 Cadastramento no Sistema Local 38,53 115 INFORMAÇÃO DE VENDA DE VEÍCULO 115.01 Cadastramento no Sistema Local 38,53 116 Depósito de Veículo (diária) 3,61 117 2ª VIA DO CRV 117.01 2ª via do CRV 31,30 117.02 Vistoria para registro no Formulário RENAVAM 30,00 117.03 Consulta ao RENAVAM 30,00 117.04 Recadastramento no RENAVAM 38,53 118 2ª VIA DO CRLV 118.01 2ª via do CRLV 31,30 118.02 Vistoria para registro no Formulário RENAVAM 30,00 118.03 Consulta ao RENAVAM 30,00 119 Registro de cópia fotostática 3,61 120 MUDANÇA DE CARACTERÍSTICA 120.01 Alteração de características/dados do veículo 31,30~~
 
 ~~120.02 Vistoria para registro no Formulário RENAVAM ( 2) 60,00 120.03 Consulta ao RENAVAM 30,00 120.04 Recadastramento no RENAVAM 38,53 121 MUDANÇA DE CATEGORIA 121.01 Mudança de Categoria 31,30 121.02 Relacração de placa 16,86 121.03 Autorização e confecção de placas 10,84 121.04 Vistoria para registro no Formulário RENAVAM 30,00 121.05 Consulta ao RENAVAM 30,00~~
 
-<!-- p. 204 -->
+<!-- p. 202 -->
 ~~121.06 Recadastramento no RENAVAM 38,53 122 MUDANÇA DE DADOS DE VEÍCULO 122.01 Alteração de dados do veículo 31,30 122.02 Vistoria para registro no Formulário RENAVAM 30,00 122.03 Consulta ao RENAVAM 30,00 122.04 Recadastramento no RENAVAM 38,53 123 MUDANÇA DE MUNICÍPIO (MARANHÃO) 123.01 Alteração de características/dados do veículo 31,30 123.02 Relacração de placas 16,86 123.03 Autorização para confecção de tarjeta 10,84 123.04 Vistoria para registro no Formulário RENAVAM 30,00 123.05 Consulta ao RENAVAM 30,00 123.06 Recadastramento no RENAVAM 38,53 124 MUDANÇA DE PLACA DE 2 PARA 3 LETRAS 124.01 Mudança de placa 31,30 124.02 Relacração de placa 16,86 124.03 Autorização para confecção de placas 10,84 124.04 Vistoria para registro no Formulário RENAVAM 30,00 124.05 Consulta ao RENAVAM 30,00 124.06 Recadastramento no RENAVAM 38,53 125 MUDANÇA DE PROPRIEDADE 125.01 Mudança de propriedade 31,30 125.02 Vistoria para registro no Formulário RENAVAM 30,00 125.03 Consulta ao RENAVAM 30,00 125.04 Recadastramento no RENAVAM 38,53 126 MUDANÇA DE UNIDADE DA FEDERAÇÃO DE VEÍCULO 126.01 Mudança de veículo de outro estado 31,30 126.02 Relacração de placas / tarjeta 16,86 126.03 Vistoria para registro no Formulário RENAVAM 30,00 126.04 Consulta ao RENAVAM 30,00 126.05 Recadastramento no RENAVAM 38,53 127 GRAVAÇÃO DE CHASSI (FABRICAÇÃO PRÓPRIA) 127.01 Gravação de chassi 31,30 127.02 Vistoria para registro no Formulário RENAVAM (antes e depois) 36,12 128 GRAVAÇÃO DE CHASSI VEÍCULO USADO~~
 
 ~~128.01 Gravação de chassi 31,30 128.02 Vistoria para registro no Formulário RENAVAM (antes e depois) 36,12 128.03 Consulta ao RENAVAM 30,00 129 REGRAVAÇÃO DE CHASSI 129.01 Alteração de dados do veículo 31,30~~
 
-<!-- p. 205 -->
+<!-- p. 203 -->
 ~~129.02 Vistoria para registro no formulário RENAVAM 30,00 129.03 Consulta ao RENAVAM 30,00 129.04 Autorização para regravação do chassi 32,51 129.05 Recadastramento no RENAVAM 38,53 130 SUBSTITUIÇÃO DE TARJETA 130.01 Autorização para confecção de tarjeta 7,22 130.02 Vistoria para registro no formulário RENAVAM 18,06 131 SUBSTITUIÇÃO DE PLACA TRASEIRA 131.01 Lacração de placas 16,86 131.02 Autorização para confecção de placas 10,84 131.03 Vistoria para registro no formulário RENAVAM 30,00 132 SUBSTITUIÇÃO DE PLACA DIANTEIRA 132.01 Autorização para confecção de placas 10,84 132.02 Vistoria para registro no formulário RENAVAM 30,00 133 SUBSTITUIÇÃO DE LACRE 133.01 Relacração de placas 16,86 133.02 Vistoria para registro no formulário RENAVAM 30,00 134 BLOQUEIO DE GRANDE, MÉDIA E PEQUENA MONTA 134.01 Bloqueio 38,53 134.02 Certidão 26,49 135 UTILIZAÇÃO DE PLACA DE EXPERIÊNCIA 135.01 Utilização de placa de experiência 250,00 135.02 Autorização para confecção de placas 10,84 136 Vistoria com emissão de Laudo 45,00 137 Reboque por KM rodado 6,02 137.01 Habilitação de terceiros à base de dados – AC Lei nº 8.088/04 108,48 137.02 Reabilitação de terceiros à base de dados - AC Lei nº 8.088/04 162,71 137.03 Controle de carga horário eletrônico de prática de direção veicular – AC~~
 
 ~~Lei nº 8.088/04 16,27~~
@@ -8191,7 +8270,7 @@ ou formulários 256,05
 
 ~~137.05 Laudo vistoria técnica de segurança veicular - AC Lei nº 8.088/04 144,64 137.06 Credenciamento de fabricante de placa - AC Lei nº 8.088/04 244,07 137.07 Credenciamento de inspetor de trânsito - AC Lei nº 8.088/04 225,99 138 Outras Taxas Detran 138.01 Telex 6,02 138.02 Permissão Internacional para dirigir – PID 152,00 138.03 Taxa complementar para processo de primeira habilitação 112,00 138.04 Utilização de viatura do Detran em exame prático de categoria A/B 30,00 138.05 Utilização de viatura do Detran em exame prático de categoria C/D/E 60,00 138.06 Reinício de processo 409,00~~
 
-<!-- p. 206 -->
+<!-- p. 204 -->
 ~~138.07 Conversão de habilitação estrangeira 52,00 138.08 Cópia do processo de habilitação 25,00 139 Atos relativos a serviços diversos – xérox 2,41 140 RENOVAÇÃO DO LICENCIAMENTO DO VEÍCULO 140.01 Renovação do licenciamento 55,00 140.02 Consulta RENAVAM 30,00 141 CÓPIA ORIGINAL CRLV – PRIMEIRA SOLICITAÇÃO 141.01 Segunda via do CRLV 60,00 142 CÓPIA ORIGINAL CRLV – PRIMEIRA SOLICITAÇÃO 142.01 Segunda via do CRLV 60,00 142.02 Vistoria 115,00 142.03 Consulta RENAVAM 30,00 TABELA F - EMOLUMENTOS DA SECTI E ÓRGÃOS VINCULADOS Código Incidência Valor~~
 
 ~~149 Registro de diploma de curso de nível superior de formados por escolas do País ou reconhecidas pelo Governo Federal~~
@@ -8226,7 +8305,7 @@ ou formulários 256,05
 
 ~~49,14~~
 
-<!-- p. 207 -->
+<!-- p. 205 -->
 ~~159.01 Licença para venda de medicamentos por pessoas idôneas, nas localidades onde~~
 
 ~~não houver farmácia ou drogaria - Renovação anual~~
@@ -8287,7 +8366,7 @@ ou formulários 256,05
 
 ~~174 MAIOR RISCO EPIDEMIOLÓGICO 174.01 Conservas de produtos de origem vegetal 496,90 174.02 Doces / produtos confeitaria (com creme) 496,90 174.03 Massas frescas 496,90~~
 
-<!-- p. 208 -->
+<!-- p. 206 -->
 ~~174.04 Panificação (fab/distribuição) 496,90 174.05 Produtos alimentícios infantis 496,90 174.06 Produtos congelados 496,90~~
 
 ~~174.07 Produtos dietéticos 496,90 174.08 Refeições industriais 496,90 174.09 Sorvetes e similares 496,90 174.10 Congêneres (acima) grupo 496,90 175 MENOR RISCO EPIDEMIOLÓGICO 175.01 Aditivos 398,61 175.02 Água mineral 398,61 175.03 Amidos e derivados 398,61 175.04 Bebidas analcóolicas, sucos e outros 398,61 175.05 Biscoitos e bolachas 398,61 175.06 Cacau, chocolates e sucedâneos 398,61 175.07 Cerealista, depósito e beneficiamento de grãos 398,61 175.08 Condimentos, molhos especiarias 398,61 175.09 Confeitos, caramelos, bombons e similares 398,61 175.10 Desidratora de frutas (uva, passas, banana, maçã, etc) 398,61 175.11 Desidratora de vegetais 398,61 175.12 Farinhas (moinhos) e similares 398,61 175.13 Gelatinas, pudins, pós para sobremesas e sorvetes 398,61 175.14 Gelo 398,61 176 GORDURAS, ÓLEOS, AZEITES, CREMES (FAB/REF/ENVASADORA) 398,61 176.01 Massas secas 398,61 176.02 Refinadora e envasadora de açúcar 398,61 176.03 Refinadora e envasadora de sal 398,61 176.04 Salgadinhos / batata frita (empacotados) 398,61 176.05 Salgadinhos e frituras 398,61 176.06 Suplementos alimentares enriquecidos 398,61 176.07 Tempero à base de sal 398,61 176.08 Torrefada de café 398,61 176.09 Congêneres 398,61~~
@@ -8297,7 +8376,7 @@ ou formulários 256,05
 
 ~~177.01 Açougue 232,07 177.02 Assadoras de aves e outros tipos de carne 133,78 177.03 Cantina escolar 98,29 177.04 Casa de carnes 166,54 177.05 Casa de frios (lacticínios embutidos) 133,78 177.06 Casa de sucos / caldo de cana e similares 98,29~~
 
-<!-- p. 209 -->
+<!-- p. 207 -->
 ~~177.07 Comércio atacadista / dep. de produtos perecíveis 264,83 177.08 Confeitaria 199,31 177.09 Cozinhas de escolas 166,54 177.10 Cozinha clube / hotel / motel / creche / boite e similares 166,54 177.11 Cozinha de lactários / hospital / maternidade / casa de saúde 166,54 177.12 Feira livre / ambulante / ambulante (c/ venda de carne, pescados e outros) 98,29 177.13 Lanchonetes e petiscarias 166,54~~
 
 ~~177.14 Supermercado / mini box (somatório das atividades) 333,09 177.15 Mercearia / armazém (única atividade) 166,54 177.16 Padaria / panificadoras 199,31 177.17 Pastelaria 264,83 177.18 Peixaria (pescados e frutos do mar) 199,31 177.19 Pizzaria 264,83 177.20 Produtos congelados 264,83 177.21 Restaurante / buffet / churrascaria 264,83 177.22 Rotisserie 264,83 177.23 Serv-carro / drive-in / quiosque / trailler e similares 264,83 177.24 Sorveteria e/ou posto de venda 199,31 177.25 Congêneres (acima) 199,31~~
@@ -8309,7 +8388,7 @@ ou formulários 256,05
 
 ~~177.27 Supermercados 663,44 177.28 Restaurante 663,44 177.29 Casas de doce 264,83 177.30 Casa de chocolates 264,83 177.31 Casa de caldos 199,31 177.32 Trailler 199,31 177.33 Posto de pão 133,78 178 MENOR RISCO EPIDEMIOLÓGICO 178.01 Boite / wiskeria 333,09 178.02 Bomboniere 133,78 178.03 Café 133,78 178.04 Depósito de bebidas 333,09 178.05 Depósito de frutas e verduras 166,54 178.06 Bar 166,54 178.07 Depósito de produtos não perecíveis 166,54 178.08 Envasadora de chás / cafés / condimentos / especiarias 166,54 178.09 Feira livre / comércio ambulante de alimentos não perecíveis 133,78 178.10 Quitanda, frutas e verduras 133,78 178.11 Venda ambulante (carrinho pipoca / milho / sanduíche, etc) 98,29~~
 
-<!-- p. 210 -->
+<!-- p. 208 -->
 ~~178.12 Comércio atacadista produtos não perecíveis 333,09 178.13 Congêneres 166,54~~
 
 ~~178.14 Estabelecimento com mais de uma atividade (acima), o valor da taxa será a soma~~
@@ -8343,7 +8422,7 @@ ou formulários 256,05
 
 ~~182 MAIOR RISCO EPIDEMIOLÓGICO 182.01 Agrotóxicos 496,90 182.02 Com. Distrib. de medicamentos 496,90 182.03 Com. Distrib. de produtos laboratorial 496,90 182.04 Com. Distrib. de produtos médico / hospitalar 496,90 182.05 Com. Distrib. de produtos odontológicos 496,90 182.06 Com. Distrib. de produtos veterinários 496,90 182.07 Com. Distrib. de saneantes domissanitários 496,90 182.08 Com. Distrib. de alimentos 496,90 182.09 Produtos químicos 663,44 182.10 Congêneres 663,44~~
 
-<!-- p. 211 -->
+<!-- p. 209 -->
 ~~182.11 Estab com mais de uma atividade (acima), o valor da taxa será a soma das~~
 
 ~~atividades exercidas~~
@@ -8355,7 +8434,7 @@ ou formulários 256,05
 
 ~~185 MAIOR RISCO EPIDEMIOLÓGICO / AMBULATÓRIOS / CLÍNICAS 185.01 Ambulatório médico 166,54 185.02 Ambulatório veterinário 133,78 185.03 Banco de leite humano 98,29 185.04 Banco de órgãos (olhos, rins, fígado, etc) 98,29 185.05 Clínica médica 663,44 185.06 Clínica veterinária 333,09 185.07 Hemodiálise 166,54 185.08 Policlínica 663,44 185.09 Pronto socorro 166,54 186 FONTES DE RADIAÇÕES IONIZANTES 186.01 Medicina nuclear 663,44 186.02 Radioimunoensaio 333,09 186.03 Radioterapia 333,09 186.04 Radiologia médica 333,09 186.05 Radiologia odontológica 199,31 187 ESTABELECIMENTOS FARMACÊUTICOS 187.01 Farmácia (alopática) 496,90 187.02 Farmácia (homeopática) 496,90 187.03 Drogaria 496,90 187.04 Posto de medicamentos 333,09 187.05 Dispensário de medicamentos 333,09 187.06 Ervanaria 333,09 187.07 Unidade volante 333,09~~
 
-<!-- p. 212 -->
+<!-- p. 210 -->
 ~~187.08 Farmácia privativa (hosp. / clínica / assoc. etc) 333,09~~
 
 ~~188 ATOS RELATIVOS À FISCALIZAÇÃO DE ESTABELECIMENTOS HOSPITALARES~~
@@ -8390,7 +8469,7 @@ ou formulários 256,05
 
 ~~190.04 Agência transfusional de sangue 333,09 190.05 Serviço industrial derivados de sangue 663,44 191 MENOR RISCO EPIDEMIOLÓGICO 191.01 Clínica de psicoterapia / desintoxicação 496,90 191.02 Clínica de psicanálise 496,90 191.03 Clínica de odontologia 496,90 191.04 Clínica de tratamento e repouso 496,90 191.05 Clínica de ortopedia 333,09 191.06 Consultório médico 333,09 191.07 Consultório nutricional 333,09 191.08 Consultório odontológico 333,09 191.09 Consultório de psicanálise 333,09 191.10 Consultório veterinário 333,09 191.11 Estabelecimento de massagem 333,09 191.12 Laboratório de prótese dentária 333,09 191.13 Laboratório de prótese auditiva 333,09 191.14 Laboratório de prótese ortopédica 333,09 191.15 Laboratório de ótica 333,09 191.16 Ótica 333,09 191.17 Serviços eventuais (arterial, coleta e tipo de sangue) 166,54 191.18 Congêneres 166,54~~
 
-<!-- p. 213 -->
+<!-- p. 211 -->
 ~~191.19 Estabelecimento com mais de uma atividade o valor da taxa será a soma das~~
 
 ~~atividades exercidas~~
@@ -8405,7 +8484,7 @@ ou formulários 256,05
 
 ~~194.02 Academia de ginástica 264,83 194.03 Agência bancária e similares 166,54 194.04 Barbearia 166,54 194.05 Camping 166,54 194.06 Cárcere 166,54 194.07 Casa de espetáculo (discoteca / bailes / similares) 166,54 194.08 Cemitério / necrotério 333,09 194.09 Cinema / auditório / teatro 166,54 194.10 Circo / rodeio 166,54 194.11 Comércio geral (eletrodoméstico, calçados, disco, vestuário, etc) 166,54 194.12 Dormitório (por cômodo) 166,54 194.13 Escritório em geral 166,54 194.14 Estação de tratamento de água para abastecimento 166,54 194.15 Estação de tratamento de esgoto 166,54 194.16 Estética facial 166,54 194.17 Floricultura / mudas 166,54 194.18 Garagem / estacionamento coberto 166,54~~
 
-<!-- p. 214 -->
+<!-- p. 212 -->
 ~~194.19 Hotel (hospedagem por cômodo) 16,38 194.20 Igrejas e similares 98,29 194.21 Lavanderia 166,54 194.22 Motel (hospedagem por cômodo) 16,38 194.23 Oficina / consertos 98,29 194.24 Orfanato / patronato 166,54 194.25 Parque 166,54 194.26 Pensão (cômodo) 10,92 194.27 Piscina coletiva 166,54 194.28 Posto combustível / lubrificante 166,54 194.29 Quartel 166,54 194.30 Salão de beleza / manicure / cabeleireiro 166,54 194.31 Serviço e veículo de transporte de alimentos 166,54 194.32 Serviço de coleta, transporte e destino do lixo 166,54 194.33 Serviço de lavagem de veículo 166,54 194.34 Serviço de limpeza de fossas 166,54 194.35 Serviço de limpeza / desinf. de caixa / poço d'agua 166,54 194.36 Transportadora produtos perecíveis (por veículo) 166,54 194.37 Transporte coletivo (terrestre, aéreo e marítimo) 166,54 194.38 Congêneres 166,54~~
 
 ~~194.39 Estabelecimento com mais de uma atividade o valor da taxa será a soma das~~
@@ -8417,7 +8496,7 @@ ou formulários 256,05
 
 ~~196.02 Residência (por m²) 1,64 197 MENOR RISCO EPIDEMIOLÓGICO 197.01 Ampliação (por m²) 1,64 197.02 Habitação popular até 40 m² (por m²) ISENTO 197.03 Sala comercial (por m²) 0,68 197.04 Ginásio / estádio e similares (por m²) 0,68 197.05 Galpão depósito e similares (por m²) 0,68 197.06 Garagem / estacionamento coberto (por m²) 0,68 197.07 Estabelecimento de saúde (por m²) 1,64 197.08 Estabelecimento de ensino (por m²) 1,64 197.09 Estabelecimento de ginástica e lazer (por m²) 1,64 197.10 Maternal / creche / jardim de infância / asilo (por m²) 1,64 197.11 Habitação coletiva - internatos e similares (por m²) 1,64~~
 
-<!-- p. 215 -->
+<!-- p. 213 -->
 ~~197.12 Cemitério e afins (por m²) 1,64 197.13 Congêneres (por m²) 1,64 197.14 Análise de projetos 197.14.1 Apartamento / residência e similares (por m²) 1,64 197.14.2 Estabelecimento de saúde (por m²) 0,41 197.14.3 Estabelecimento de ensino (por m²) 1,64 197.14.4 Estabelecimento de ginástica / lazer e similares (por m²) 1,64 197.14.5 Estabelecimento e locais de trabalho (por m²) 1,64 197.14.6 Maternal / creche / jardim de infância / asilo (por m²) 0,41 197.14.7 Cemitérios e afins (por m²) 1,64 197.14.8 Congêneres (acima-por m²) 1,64 198 ATOS RELATIVOS À FISCALIZAÇÃO DE ANÁLISE LABORATORIAL 199 ÁGUA 199.01 Análise química de potabilidade 133,78 199.02 Análise bacteriológica de potabilidade 117,40 199.03 Análise de potabilidade (química + bacteriológica) 232,07 199.04 Análise de potabilidade com exame detalhado do resíduo 232,07 199.05 Para cada elemento do resíduo (acréscimo de) 30,03~~
 
 ~~199.06 Análise microbiológica de água mineral incluindo pseudomonas, enterecocus e~~
@@ -8436,14 +8515,14 @@ ou formulários 256,05
 
 ~~200.05.2 Teor de cafeína 166,54 200.05.3 Teor de lactose 166,54 200.05.4 Álcool para uso alimentar ou farmacêutico 166,54 201.00 ATOS RELATIVOS À FISCALIZAÇÃO DE ALIMENTOS~~
 
-~~201.01 Alimentos em geral, naturais ou industrializados, exame bromatológico (voláteis~~
+~~201.01 Alimentos em geral, naturais ou industrializados, exame bromatológico (voláteis a~~
 
-~~a 105 de resíduo fino, lipídeos, glicídeos)~~
+~~105 de resíduo fino, lipídeos, glicídeos)~~
 
 
 ~~166,54 201.02 Exame microscópico e microbiológico 166,54 201.03 Determinação de glúten 98,29 201.04 Determinação de fibras 98,29~~
 
-<!-- p. 216 -->
+<!-- p. 214 -->
 ~~201.05 Determinação de colesterol, em alimentos com ovos 98,29~~
 
 ~~201.06 Determinação de cafeína em alimentos (com prévia consulta junto a seção~~
@@ -8466,9 +8545,9 @@ ou formulários 256,05
 
 ~~232,07 201.09.2 Óleos e gorduras comestíveis (determinação dos índices físicos) 166,54 201.09.3 Óleos e gorduras (cromatografia em fase gasosa) 166,54 201.09.4 Açúcares (umidade, resíduo mineral fixo, sacarose, cor e microscópico) 166,54 201.09.5 Cromatografia em açúcares 166,54 201.09.6 Leite "in natura" pasteurizado ou longa vida 199,31 201.09.7 Pesquisa de resíduos de inibidores bacterianos 199,31 201.09.8 Testes de deterioração (reação de Ever, para amoníaco e gás sulfídrico) 30,03~~
 
-~~201.09.9 Determinação de cloretos e outras determinações volumétricas em alimentos,~~
+~~201.09.9 Determinação de cloretos e outras determinações volumétricas em alimentos, cada~~
 
-~~cada uma~~
+~~uma~~
 
 
 ~~0,55 201.09.10 Análise microscópia 166,54 201.09.11 Análise microbiológica 166,54 201.09.12 Pesquisa de toxinas botulínica 199,31 201.09.13 Pesquisa de bacteriófagos fecais 166,54 201.09.14 Colesterol 166,54~~
@@ -8489,7 +8568,7 @@ ou formulários 256,05
 
 ~~203.01 Condimentos industrializados 166,54 203.02 Condimentos naturais 166,54 203.03 Vinagres 166,54 203.04 Coadjuvantes para alimentos 199,31 203.05 Fermentos biológicos 166,54~~
 
-<!-- p. 217 -->
+<!-- p. 215 -->
 ~~203.06 Fermentos químicos 166,54 203.07 Preparação enzimática, por enzima analisada 166,54~~
 
 ~~204.00 ATOS RELATIVOS À FISCALIZAÇÃO DE EMBALAGENS PARA~~
@@ -8506,10 +8585,7 @@ ou formulários 256,05
 
 ~~98,29~~
 
-~~204.04 Embalagens para medicamentos, segundo farmacopeia Americana USP XX~~
-
-~~edição~~
-
+~~204.04 Embalagens para medicamentos, segundo farmacopeia Americana USP XX edição~~
 
 ~~166,54~~
 
@@ -8536,7 +8612,7 @@ ou formulários 256,05
 
 ~~205.23.2 Outras toxinas ARBITRAR~~
 
-<!-- p. 218 -->
+<!-- p. 216 -->
 ~~205.23.3 Análise por cromatografia líquida em alta resolução (CLAR) ARBITRAR 205.24 Disenfetantes e outros 205.24.1 Esterilidade 98,29 205.24.2 Pirogênio 232,07~~
 
 ~~205.24.3 Poder bactericida de desinfetantes (sem fornecimentos da diluição de uso) por~~
@@ -8557,7 +8633,6 @@ ou formulários 256,05
 
 ~~Teste de irritação dérmica (em cobaias), para domissanitários e inseticidas em geral~~
 
-
 ~~150,16 205.26.3 Teste de irritação ocular (em coelhos) 150,16 205.26.4 Toxicidade aguda por via oral (em cobaias ou camundongos) 150,16 205.26.5 Toxicidade aguda por inalação (em cobaias) 150,16 205.26.6 Análise microbiológica de cosméticos 150,16 205.26.7 Poder conservador de cosméticos 264,83 205.26.8 Ph 0,41 205.26.9 Alcalinidade livre 81,91 206 ATOS RELATIVOS À FISCALIZAÇÃO DE MEDICAMENTOS~~
 
 ~~207 Testes físicos em medicamentos e matérias - primas (densidade, viscosidade, ponto de fusão, pH, umidade, teste de desintegração, de comprimido) cada um~~
@@ -8565,14 +8640,14 @@ ou formulários 256,05
 
 ~~0,00 207.01 Desintegração química 166,54 207.02 Medicamento composto (análise quantitativa), por componente 98,29 207.03 Medicamento composto (análise qualitativa), por componente 98,29 207.04 Produtos oficinais (análise quantitativa) 98,29 207.05 Esteróides, corticosteróides, (análise quantitativa ou qualitativa) 117,40~~
 
-~~207.06 Produtos a base de plantas ou extratos de plantas, não inscritos em farmacopéia~~
+~~207.06 Produtos a base de plantas ou extratos de plantas, não inscritos em farmacopéia ou~~
 
-~~ou formulários~~
+~~formulários~~
 
 
 ~~166,54 207.07 Antibiótico (análise química) 117,40~~
 
-<!-- p. 219 -->
+<!-- p. 217 -->
 ~~207.08 Antibiótico (análise microbiológica) 117,40 208 Pesticidade e outros~~
 
 ~~208.01 Resíduos de pesticidas organoclorados e posclorado, cada um 333,09 208.02 Resíduos de fosfina, carbonato, deltametrina, cada uma 333,09 208.03 Resíduos de óxido de etileno, etilenocloridina, etiniloglicol, cada um 166,54 208.04 Benzeno em solventes para tintas 133,78 208.05 Formulação de pesticidas (cada princípio ativo) 208.06 Bifeniles oliclorados (PCB'S) 333,09 209 Outras análises 209.01 Titulação potenciometria 98,29 209.02 Determinação de cianeto 98,29 209.03 Espectro na região UV - VIS 98,29 209.04 Espectro na região infravermelho com interpretação 98,29 209.05 Unidade, segundo Karl Fischer 98,29 209.06 Análise de detergentes e desinfetantes, por componente 98,29 209.07 Análise de arsênio (Gutzeit) 81,91 209.08 Análise de arsênio (calorimetria com dietilditiocarbonato AG) 98,29 209.09 Análise de flúor (eletrodo seletivo) 98,29 209.10 Análise de metais pesados (sem chumbo) com gás sulfúrico 81,91 209.11 Consulta técnica ARBITRAR 210 REGISTRO DE PRODUTOS 210.01 Processo para registro de produtos (por produto)~~
@@ -8584,7 +8659,7 @@ ou formulários 256,05
 
 ~~210.03 2ª via certificado de registro de produto 65,53 210.04 Desarquivamento de processos de registro de produtos (por processo) 32,76 211 SERVIÇOS DIVERSOS 211.01 2ª via do alvará sanitário 65,53 212 VISTORIA (A PEDIDO DO INTERESSADO) 212.01 De natureza simples 166,54 212.02 De natureza complexa 264,83 212.03 Vistos 212.04 Em receitas de notificação de receitas ISENTO 212.05 Fornecimento de notificação de receita (por bloco), branco e azul 5,46 213 GUIAS 213.01 Livre trânsito produto sujeito à fiscalização sanitária (por guia) 32,76 213.02 Requisição de entorpecentes 32,76 214 LICENÇAS 214.01 Importação de produtos sujeitos à fiscalização sanitária 232,07 214.02 Comércio de entorpecentes (por guia) 166,54~~
 
-<!-- p. 220 -->
+<!-- p. 218 -->
 ~~215 LIBERAÇÃO DE PRODUTOS DE INTERESSE À SAÚDE 215.01 Liberação petit parquet (por volume) 10,92 215.02 Liberação colix posteaux (por volume) 10,92 215.03 Liberação de produtos (paciente em estados terminal) ISENTO 216 AUTENTICAÇÃO 216.01 Livros farmácia / drogaria / laboratório / prótese / ótica e similares, por folha 0,27 217 REGISTROS 32,76 217.01 Diploma e certidões 32,76 217.02 Certificado (aux. Farmac. / protético / ótico / outros) 32,76 217.03 Baixa alvará sanitário estabelecimento sujeito à fiscalização sanitária 32,76 217.04 Baixa de responsabilidade técnica 32,76~~
 
 ~~217.05 Mudança de responsabilidade técnica (estabelecimento sujeito à fiscalização~~
@@ -8626,7 +8701,7 @@ ou formulários 256,05
 
 ~~05.01 Cadastro - Constituição da Sociedade ou Firma Individual (pago uma só vez) 4,00~~
 
-<!-- p. 221 -->
+<!-- p. 219 -->
 ~~05.02 Cadastro Alteração 2,00~~
 
 ~~06.00 Publicação - Obrigação para todo e qualquer ato 2,00~~
@@ -8664,7 +8739,6 @@ ou formulários 256,05
 
 
 ~~TABELA B - EMOLUMENTOS COMUNS A TODAS AS SECRETARIAS DE ESTADO~~
-
 
 ~~Código Incidência Valor~~
 
@@ -8714,7 +8788,7 @@ ou formulários 256,05
 
 ~~2,00~~
 
-<!-- p. 222 -->
+<!-- p. 220 -->
 ~~21.01~~
 
 ~~Petições ou representações solicitando privilégio, concessão ou prorrogação de prazo para o início de concessão 2,00~~
@@ -8792,7 +8866,7 @@ ou formulários 256,05
 
 ~~Código Incidência Valor~~
 
-<!-- p. 223 -->
+<!-- p. 221 -->
 ~~39.01 Títulos de legitimação de posse e outras concessões: de área até 50 hectares 2,00~~
 
 ~~39.02 Títulos de legitimação de posse e outras concessões: de mais de 50 até 100 hectares 2,00~~
@@ -8887,7 +8961,7 @@ ou formulários 256,05
 
 ~~50.09 Para Peixes Ornamentais por centena ou fração 1,00~~
 
-<!-- p. 224 -->
+<!-- p. 222 -->
 ~~50.10~~
 
 ~~Para as demais espécies de Animais Domésticos, Ornamentais, Exóticos e Silvestres, destinados a quaisquer finalidades~~
@@ -8966,7 +9040,7 @@ ou formulários 256,05
 
 ~~Bar, Boate, Drive-in, Casas Noturnas, Restaurantes, Lanchonetes, Lojas de Conveniências e Similares em que sejam comercializadas ou consumidas bebidas alcoólicas.~~
 
-<!-- p. 225 -->
+<!-- p. 223 -->
 ~~2.02.1 Com Show e Com Dança ANUAL 822,00~~
 
 ~~2.02.2 Com Show e Sem Dança ANUAL 722,00~~
@@ -9053,7 +9127,7 @@ ou formulários 256,05
 
 ~~2.25.3 De 21 a 50 quartos ANUAL 300,00~~
 
-<!-- p. 226 -->
+<!-- p. 224 -->
 ~~2.25.4 Mais de 50 quartos ANUAL 480,00~~
 
 ~~2.26 PENSÕES E POUSADAS ANUAL 277,00~~
@@ -9128,7 +9202,7 @@ ou formulários 256,05
 
 ~~83.02 Licença de aprendizagem 13,00~~
 
-<!-- p. 227 -->
+<!-- p. 225 -->
 ~~83.03 EPDV categoria quatro rodas 45,00~~
 
 ~~83.04 Consulta ao RENACH 22,00~~
@@ -9207,7 +9281,7 @@ ou formulários 256,05
 
 ~~91.01 EPDV categoria quatro rodas 45,00~~
 
-<!-- p. 228 -->
+<!-- p. 226 -->
 ~~91.02 Exame médico 25,00~~
 
 ~~91.03 Consulta ao RENACH 22,00~~
@@ -9290,7 +9364,7 @@ ou formulários 256,05
 
 ~~112.01 Certidão 22,00~~
 
-<!-- p. 229 -->
+<!-- p. 227 -->
 ~~112.02 Consulta ao RENAVAM 22,00~~
 
 ~~112.03 Descadastramento no RENAVAM 32,00~~
@@ -9363,7 +9437,7 @@ ou formulários 256,05
 
 ~~123.06 Recadastramento no RENAVAM 32,00~~
 
-<!-- p. 230 -->
+<!-- p. 228 -->
 ~~124.00~~ ~~MUDANÇA DE PLACA DE 2 PARA 3 LETRAS~~
 
 ~~124.01 Mudança de placa 26,00~~
@@ -9442,7 +9516,7 @@ ou formulários 256,05
 
 ~~133.01 Relacração de placas 14,00~~
 
-<!-- p. 231 -->
+<!-- p. 229 -->
 ~~133.02 Vistoria para registro no formulário RENAVAM 15,00~~
 
 ~~134.00~~ ~~BLOQUEIO DE GRANDE, MÉDIA E PEQUENA MONTA~~
@@ -9518,37 +9592,32 @@ ou formulários 256,05
 
 ~~56.01~~
 
-~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes:~~
-~~Cinema de 1a Classe, por ano (na capital)~~
+~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes: Cinema de 1a Classe, por ano (na capital)~~
 
 ~~228,00~~
 
 ~~56.02~~
 
-~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes:~~
-~~Cinema de 2a Classe, por ano (na capital)~~
+~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes: Cinema de 2a Classe, por ano (na capital)~~
 
 ~~114,00~~
 
 ~~56.03~~
 
-~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes:~~
-~~Cinema de3a Classe, por ano (na capital )~~
+~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes: Cinema de3a Classe, por ano (na capital )~~
 
 ~~57,00~~
 
-<!-- p. 232 -->
+<!-- p. 230 -->
 ~~56.04~~
 
-~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes:~~
-~~Cinema de 1ª Classe, por ano (no interior)~~
+~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes: Cinema de 1ª Classe, por ano (no interior)~~
 
 ~~114,00~~
 
 ~~56.05~~
 
-~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes:~~
-~~Cinema 2ª classe, por ano (no interior)~~
+~~Atos relativos à fiscalização de espetáculos, jogos e diversões temporárias ou permanentes: Cinema 2ª classe, por ano (no interior)~~
 
 ~~57,00~~
 
@@ -9630,7 +9699,7 @@ ou formulários 256,05
 
 ~~459,00~~
 
-<!-- p. 233 -->
+<!-- p. 231 -->
 ~~60.01~~
 
 ~~Pelo funcionamento de cabaré, dancing, boite, grilroom, restaurante dançante, restaurante musical, bar musical ou similares, por mês, - 1ª classe (na capital)~~
@@ -9642,7 +9711,6 @@ ou formulários 256,05
 ~~Pelo funcionamento de cabaré, dancing, boite, grilroom, restaurante dançante, restaurante musical, bar musical ou similar, por ano, podendo ser pago em até 06 (seis) parcelas mensais-2ª classe (na capital)~~
 
 ~~321,00~~
-
 
 ~~60.03~~
 
@@ -9700,8 +9768,7 @@ ou formulários 256,05
 
 ~~61.00~~
 
-~~Pela exploração de jogos permitidos, inclusive bilhares, "snookers", bilharinas, boliches e similares, em estabelecimentos comerciais, clubes, associações ou bares, podendo ser pago em até~~
-~~06 (seis) parcelas mensais- 1ª classe na capital ou no interior, por ano~~
+~~Pela exploração de jogos permitidos, inclusive bilhares, "snookers", bilharinas, boliches e similares, em estabelecimentos comerciais, clubes, associações ou bares, podendo ser pago em até 06 (seis) parcelas mensais- 1ª classe na capital ou no interior, por ano~~
 
 ~~114,00~~
 
@@ -9735,7 +9802,7 @@ ou formulários 256,05
 
 ~~9,00~~
 
-<!-- p. 234 -->
+<!-- p. 232 -->
 ~~61.06~~
 
 ~~Pela exploração de jogos como bingo, diversões eletrônicas e similares, permanentes ou temporárias, por ano - na capital~~
@@ -9824,7 +9891,7 @@ ou formulários 256,05
 
 ~~75.00 ADIÇÃO DE CATEGORIA 75.01 Adição de categoria duas rodas 26,00~~
 
-<!-- p. 235 -->
+<!-- p. 233 -->
 ~~75.02 Licença de aprendizagem 13,00~~
 
 ~~75.03 Consulta ao RENACH 22,00~~
@@ -9891,7 +9958,7 @@ ou formulários 256,05
 
 ~~86.04 Cadastramento no RENACH 32,00~~
 
-<!-- p. 236 -->
+<!-- p. 234 -->
 ~~87.00 PERMISSÃO PARA DIRIGIR CATEGORIA B 87.01 Habilitação categoria quatro rodas 26,00~~
 
 ~~87.02 Licença de aprendizagem 13,00~~
@@ -9966,7 +10033,7 @@ ou formulários 256,05
 
 ~~106.00 Credenciamento e Renovação de despachantes (pessoa jurídica) 125,00~~
 
-<!-- p. 237 -->
+<!-- p. 235 -->
 ~~107.00 Vistoria especial (com deslocamento) 81,00~~
 
 ~~108.00 REGISTRO DE VEÍCULO SEM GRAVAME 108.01 Primeiro emplacamento 26,00~~
@@ -10035,7 +10102,7 @@ ou formulários 256,05
 
 ~~120.00~~ ~~MUDANÇA DE CARACTERÍSTICA~~
 
-<!-- p. 238 -->
+<!-- p. 236 -->
 ~~120.01 Alteração de características/dados do veículo 26,00~~
 
 ~~120.02 Vistoria para registro no Formulário RENAVAM ( 2) 30,00~~
@@ -10110,7 +10177,7 @@ ou formulários 256,05
 
 ~~127.00~~ ~~GRAVAÇÃO DE CHASSI (FABRICAÇÃO PRÓPRIA)~~
 
-<!-- p. 239 -->
+<!-- p. 237 -->
 ~~127.01 Gravação de chassi 26,00~~
 
 ~~127.02 Vistoria para registro no Formulário RENAVAM(antes e depois) 30,00~~
@@ -10187,7 +10254,7 @@ ou formulários 256,05
 
 ~~138.00 Telex 5,00~~
 
-<!-- p. 240 -->
+<!-- p. 238 -->
 ~~139.00 Atos relativos a serviços diversos - xerox 2,00~~
 
 ~~140.00 Atestado de antecedentes criminais ou policiais 9,00~~
@@ -10256,7 +10323,7 @@ ou formulários 256,05
 
 ~~6,00~~
 
-<!-- p. 241 -->
+<!-- p. 239 -->
 ~~TABELA DAS TAXAS DE FISCALIZAÇÃO DE SERVIÇOS DIVERSOS~~
 
 ~~Art. 98 da Lei 3.875/77, com a nova redação dada pela Lei 7.383/100 TABELA G - EMOLUMENTOS DA GERÊNCIA DE QUALIDADE DE VIDA~~
@@ -10346,11 +10413,10 @@ ou formulários 256,05
 
 ~~167.02 Renovação anual 16,00~~
 
-<!-- p. 242 -->
+<!-- p. 240 -->
 ~~168.00~~
 
 ~~Mercadorias, supermercados médios, pousadas, escolas, motéis, restaurantes, hotéis, bares classe “B”: Início das atividades 15,00~~
-
 
 ~~168.01 Renovação anual 9,00~~
 
@@ -10430,7 +10496,7 @@ ou formulários 256,05
 
 ~~176.01 Massas secas 146,00~~
 
-<!-- p. 243 -->
+<!-- p. 241 -->
 ~~176.02 Refinadora e envasadora de açúcar 146,00~~
 
 ~~176.03 Refinadora e envasadora de sal 146,00~~
@@ -10507,7 +10573,7 @@ ou formulários 256,05
 
 ~~177.27 Supermercados 243,00~~
 
-<!-- p. 244 -->
+<!-- p. 242 -->
 ~~177.28 Restaurante 243,00~~
 
 ~~177.29 Casas de doce 97,00~~
@@ -10588,7 +10654,7 @@ ou formulários 256,05
 
 ~~180.02 Equip. / instrumentos laboratorial 182,00~~
 
-<!-- p. 245 -->
+<!-- p. 243 -->
 ~~180.03 Equip. / instrumentos médico / hospitalar 182,00~~
 
 ~~180.04 Equip. / instrumento odontológico 182,00~~
@@ -10668,7 +10734,7 @@ ou formulários 256,05
 
 ~~185.05 Clínica médica 243,00~~
 
-<!-- p. 246 -->
+<!-- p. 244 -->
 ~~185.06 Clínica veterinária 122,00~~
 
 ~~185.07 Hemodiálise 61,00~~
@@ -10711,7 +10777,6 @@ ou formulários 256,05
 
 ~~243,00~~
 
-
 ~~189.00 MAIOR RISCO EPIDEMIOLÓGICO~~
 
 ~~189.01~~
@@ -10747,7 +10812,7 @@ ou formulários 256,05
 
 ~~191.01 Clínica de psicoterapia / desintoxicação 182,00~~
 
-<!-- p. 247 -->
+<!-- p. 245 -->
 ~~191.02 Clínica de psicanálise 182,00~~
 
 ~~191.03 Clínica de odontologia 182,00~~
@@ -10814,7 +10879,7 @@ ou formulários 256,05
 
 ~~192.11 Estabelecimento de ensino (todos os graus) regime internato 182,00~~
 
-<!-- p. 248 -->
+<!-- p. 246 -->
 ~~193.00 MAIOR RISCO EPIDEMIOLÓGICO 193.01 Radiologia industrial 243,00 193.02 Sauna 122,00~~
 
 ~~193.03 Zoológico 61,00~~
@@ -10893,7 +10958,7 @@ ou formulários 256,05
 
 ~~194.36 Transportadora produtos perecíveis (por veículo) 61,00~~
 
-<!-- p. 249 -->
+<!-- p. 247 -->
 ~~194.37 Transporte coletivo (terrestre, aéreo e marítimo) 61,00~~
 
 ~~194.38 Congêneres 61,00~~
@@ -10978,7 +11043,7 @@ ou formulários 256,05
 
 ~~Análise microbiológica de água mineral incluindo pseudomonas, enterecocus e clostidio sulfito redutor (iniciativa) 49,00~~
 
-<!-- p. 250 -->
+<!-- p. 248 -->
 ~~199.07 Eficiência de filtros para água (bacteriológico) 49,00~~
 
 ~~199.08 Eficiência de filtros para água (químico) 49,00~~
@@ -11060,7 +11125,7 @@ ou formulários 256,05
 
 ~~201.09.14 Colesterol 61,00~~
 
-<!-- p. 251 -->
+<!-- p. 249 -->
 ~~201.09.15~~
 
 ~~Óleos de amêndoa, gérmen de trigo e outros (para determinação do índice de acidez, peróxido, iodo, saponificação e refração) 73,00~~
@@ -11074,7 +11139,6 @@ ou formulários 256,05
 ~~61,00~~
 
 ~~202.02 Sucos e xaropes, (análise físico-químico, microscópico e microbiológico) 61,00~~
-
 
 ~~202.03 Suco de frutas 61,00~~
 
@@ -11148,7 +11212,7 @@ ou formulários 256,05
 
 ~~205.12 Vitamina PP (nicotinamina ou niacina) 43,00~~
 
-<!-- p. 252 -->
+<!-- p. 250 -->
 ~~205.13 Vitamina K (menadiona) em matéria prima 43,00~~
 
 ~~205.14 Pantotenato de cálcio ARBITRAR~~
@@ -11227,7 +11291,7 @@ ou formulários 256,05
 
 ~~206.00 ATOS RELATIVOS A FISCALIZAÇÃO DE MEDICAMENTOS~~
 
-<!-- p. 253 -->
+<!-- p. 251 -->
 ~~207.00~~
 
 ~~Testes físicos em medicamentos e matérias - primas (densidade, viscosidade, ponto de fusão, pH, umidade, teste de desintegração, de comprimido) cada um~~
@@ -11302,7 +11366,7 @@ ou formulários 256,05
 
 ~~212.02 De natureza complexa 97,00~~
 
-<!-- p. 254 -->
+<!-- p. 252 -->
 ~~212.03 Vistos 212.04 Em receitas de notificação de receitas ISENTO~~
 
 ~~212.05 Fornecimento de notificação de receita (por bloco), branco e azul 2,00~~
