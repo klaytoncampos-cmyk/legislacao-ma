@@ -1,3 +1,131 @@
+<<<DOC confaz/protocolo/protocolo-194-2010.md>>>
+---
+documento: "PROTOCOLO ICMS 194/10"
+tipo: protocolo
+numero: 194
+ano: 2010
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt194_10
+extraido_em: "2026-11-27"
+---
+
+# PROTOCOLO ICMS 194/10
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 194, DE 10 DE DEZEMBRO DE 2010
+
+· Publicado no DOU de 13.12.10, pelo Despacho 515/10 .
+
+Prorroga o início da vigência da obrigatoriedade da utilização da Nota Fiscal Eletrônica - NF-e, pelo critério de CNAE, prevista no Protocolo ICMS 42/09.
+
+Os Estados do Acre, Alagoas, Amazonas, Amapá, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e Distrito Federal, neste ato representados pelos seus respectivos Secretários de Fazenda e Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no § 2º da cláusula primeira do Ajuste SINIEF 07/05, de 30 de setembro de 2005, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Fica prorrogado para 1º de março de 2011, o início da vigência da obrigatoriedade de utilização da Nota Fiscal Eletrônica - NF-e, modelo 55, prevista no Protocolo ICMS 42/09 , de 3 de julho de 2009, para os contribuintes que tenham sua atividade principal enquadrada em um dos seguintes códigos da Classificação Nacional de Atividades Econômicas:
+
+I - 6110-8/01 Serviços de telefonia fixa comutada – STFC;
+
+II - 6110-8/02 Serviços de redes de transporte de telecomunicações – SRTT;
+
+III - 6110-8/03 Serviços de comunicação multimídia – SCM;
+
+IV - 6110-8/99 Serviços de telecomunicações por fio não especificados anteriormente;
+
+V - 6120-5/01 Telefonia móvel celular;
+
+VI - 6120-5/02 Serviço móvel especializado – SME;
+
+VII - 6120-5/99 Serviços de telecomunicações sem fio não especificados anteriormente;
+
+VIII - 6130-2/00.Telecomunicações por satélite;
+
+IX - 6141-8/00 Operadoras de televisão por assinatura por cabo;
+
+X - 6142-6/00 Operadoras de televisão por assinatura por microondas;
+
+XI - 6143-4/00 Operadoras de televisão por assinatura por satélite;
+
+XII - 6190-6/01 Provedores de acesso às redes de comunicações;
+
+XIII - 6190-6/02 Provedores de voz sobre protocolo internet – VOIP;
+
+XIV - 6190-6/99 Outras atividades de telecomunicações não especificadas anteriormente.
+
+Parágrafo único. A prorrogação prevista no caput aplica-se, inclusive, à obrigatoriedade de emissão de NF-e nas operações descritas nos incisos da cláusula segunda do Protocolo ICMS 42/09.”.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a desde 1º de dezembro de 2010.
+<<<DOC confaz/protocolo/protocolo-195-2010.md>>>
+---
+documento: "PROTOCOLO ICMS 195/10"
+tipo: protocolo
+numero: 195
+ano: 2010
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt195_10
+extraido_em: "2026-11-27"
+---
+
+# PROTOCOLO ICMS 195/10
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 195, DE 10 DE DEZEMBRO DE 2010
+
+· Publicado no DOU de 13.12.10, pelo Despacho 515/10 .
+
+Prorroga o início da vigência da obrigatoriedade da utilização da Nota Fiscal Eletrônica - NF-e, prevista na cláusula segunda do Protocolo ICMS 42/09.
+
+Os Estados do Acre, Amazonas, Alagoas, Amapá, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e Distrito Federal, neste ato representados pelos seus respectivos Secretários de Fazenda e Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no § 2º da cláusula primeira do Ajuste SINIEF 07/05, de 30 de setembro de 2005, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira: Fica prorrogado para 1º de julho de 2011 o início da vigência da obrigatoriedade de utilização da Nota Fiscal Eletrônica – NF-e , modelo 55, nas situações previstas nos incisos da Cláusula segunda do Protocolo 42/09 , de 3 de julho de 2009, para os contribuintes que tenham sua atividade principal enquadrada nos seguintes códigos da Classificação Nacional de Atividades Econômicas:
+
+I - 5811-5/00 Edição de Livros;
+
+II - 5812-3/00 Edição de Jornais;
+
+III - 5813-1/00 Edição de Revistas;
+
+IV - 5821-2/00 Edição Integrada a Impressão de Livros;
+
+V - 5822-1/00 Edição Integrada a Impressão de Jornais;
+
+VI - 5823-9/00 Edição Integrada a Impressão de Revistas.
+
+Cláusula segunda: Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de dezembro de 2010.
+<<<DOC confaz/protocolo/protocolo-196-2010.md>>>
+---
+documento: "PROTOCOLO ICMS 196/10"
+tipo: protocolo
+numero: 196
+ano: 2010
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt196_10
+extraido_em: "2026-11-27"
+---
+
+# PROTOCOLO ICMS 196/10
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 196, DE 10 DE DEZEMBRO DE 2010
+
+· Publicado no DOU de 13.12.10, pelo Despacho 515/10 .
+
+Altera o Protocolo ICMS 42/09, que estabelece a obrigatoriedade da utilização da Nota Fiscal Eletrônica (NF-e) em substituição à Nota Fiscal, modelo 1 ou 1-A, pelo critério de CNAE e operações com os destinatários que especifica.
+
+Os Estados do Acre, Amazonas, Alagoas, Amapá, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e Distrito Federal, neste ato representados pelos Secretários de Fazenda, Receita ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no § 2º da cláusula primeira do Ajuste SINIEF 07/05, de 30 de setembro de 2005, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O § 2º da cláusula segunda do Protocolo ICMS 42/09 , de 03 de julho de 2009, passa a vigorar com a seguinte redação:
+
+“§ 2º O disposto no inciso I do caput desta cláusula somente se aplica nas operações internas praticadas pelos Estados do Acre, Alagoas, Bahia, Ceará, Espírito Santo, Goiás, Mato Grosso do Sul, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Roraima, Santa Catarina, Sergipe, Tocantins e pelo Distrito Federal, a partir de 1º de abril de 2011.”.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 1º de dezembro de 2010.
 <<<DOC confaz/protocolo/protocolo-197-2010.md>>>
 ---
 documento: "PROTOCOLO ICMS 197/10"
@@ -6,7 +134,7 @@ numero: 197
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt197_10
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 197/10
@@ -515,7 +643,7 @@ numero: 199
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt199_10
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 199/10
@@ -551,7 +679,7 @@ numero: 200
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt200_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 200/09
@@ -581,7 +709,7 @@ numero: 205
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt205_10
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 205/10
@@ -609,7 +737,7 @@ numero: 215
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt215_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 215/12
@@ -840,7 +968,7 @@ numero: 216
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt216_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 216/12
@@ -1010,7 +1138,7 @@ numero: 217
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt217_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 217/12
@@ -1380,7 +1508,7 @@ numero: 220
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt220_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 220/12
@@ -1414,7 +1542,7 @@ numero: 221
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt221_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 221/12
@@ -1464,7 +1592,7 @@ numero: 222
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt222_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 222/12
@@ -1492,7 +1620,7 @@ numero: 223
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt223_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 223/12
@@ -1520,7 +1648,7 @@ numero: 226
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt226_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 226/09

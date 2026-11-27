@@ -1,5 +1,11 @@
 # Registro de atualizações da base
 
+## 2026-11-27 14:58
+
+- CONFAZ citado e baixado: protocolo 45/1991
+- CONFAZ citado e baixado: protocolo 85/2008
+- CONFAZ citado e baixado: protocolo 87/2022
+
 ## 2026-11-24 10:26
 
 - SEFAZ alterado: **LEI Nº 7.799, DE 19 DE DEZEMBRO DE 2002.pdf** (atualizado na fonte em 2026-11-20 09:47:49)

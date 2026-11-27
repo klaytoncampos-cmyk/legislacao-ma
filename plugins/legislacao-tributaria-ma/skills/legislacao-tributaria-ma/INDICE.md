@@ -1,6 +1,6 @@
 # Índice da base: legislação tributária do Maranhão
 
-Gerado em 2026-11-24. Este índice traz os documentos da SEFAZ-MA (CTE, RICMS, anexos) e as normas complementares por anexo; os catálogos completos ficam em `catalogo/normas.md` e `catalogo/confaz.md`. Os caminhos são os usados por `python3 scripts/buscar.py --ler <caminho>`.
+Gerado em 2026-11-27. Este índice traz os documentos da SEFAZ-MA (CTE, RICMS, anexos) e as normas complementares por anexo; os catálogos completos ficam em `catalogo/normas.md` e `catalogo/confaz.md`. Os caminhos são os usados por `python3 scripts/buscar.py --ler <caminho>`.
 
 ## SEFAZ-MA (CTE, RICMS e anexos)
 
@@ -297,7 +297,7 @@ Portarias, resoluções administrativas, decretos e instruções normativas cujo
 
 ## CONFAZ
 
-A base tem 2291 convênios icms, 854 protocolos icms, 387 ajustes sinief: os citados pela SEFAZ-MA, as normas que os alteram/aderem/denunciam (2º nível) e todas as do ano corrente. Catálogo com ementa e situação de cada uma: `catalogo/confaz.md` (ex.: `python3 scripts/buscar.py "autopeças" --doc catalogo/confaz`).
+A base tem 2291 convênios icms, 857 protocolos icms, 387 ajustes sinief: os citados pela SEFAZ-MA, as normas que os alteram/aderem/denunciam (2º nível) e todas as do ano corrente. Catálogo com ementa e situação de cada uma: `catalogo/confaz.md` (ex.: `python3 scripts/buscar.py "autopeças" --doc catalogo/confaz`).
 
 ## Citados mas NÃO disponíveis na base (42)
 

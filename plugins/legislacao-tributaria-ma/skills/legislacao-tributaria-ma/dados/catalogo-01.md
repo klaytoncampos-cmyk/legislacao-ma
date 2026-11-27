@@ -2300,7 +2300,7 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/convenio/convenio-138-2026.md | CONVÊNIO ICMS 138/26 | Altera o Convênio ICMS nº 4, de 27 de janeiro de 2026, que concede isenção e suspensão do ICMS nas operações e prestações relacionadas com a Copa do Mundo Feminina da FIFA 2027, e dá outras providências. |  |  |
 | confaz/convenio/convenio-139-2026.md | CONVÊNIO ICMS 139/26 | Altera o Convênio ICMS nº 77, de 5 de agosto de 2011, que dispõe sobre o regime de substituição tributária aplicável ao ICMS incidente sobre as sucessivas operações internas ou interestaduais relativas à circulação de en |  | via:convenio-77/11 |
 
-## Protocolos ICMS (854)
+## Protocolos ICMS (857)
 
 | arquivo | norma | ementa | situação | citado em |
 |---|---|---|---|---|
@@ -2346,6 +2346,7 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/protocolo/protocolo-033-1991.md | PROTOCOLO ICMS 33/91 | Dispõe sobre substituição tributária nas operações com açúcar de cana. |  | anexo-4.1, ricms-1995-anterior |
 | confaz/protocolo/protocolo-039-1991.md | PROTOCOLO ICMS 39/91 | Dispõe sobre o tratamento tributário do ICMS nas operações interestaduais de leite fresco, pasteurizado ou não. |  | anexo-1.2 |
 | confaz/protocolo/protocolo-041-1991.md | PROTOCOLO ICMS 41/91 | Dispõe sobre adesão dos Estados que menciona ao Protocolo ICMS 33/91, de 26 de setembro de 1991. |  | anexo-4.1, ricms-1995-anterior, via:protocolo-33/91 |
+| confaz/protocolo/protocolo-045-1991.md | PROTOCOLO ICMS 45/91 | Dispõe sobre a substituição tributária nas operações com sorvete. |  | via:protocolo-128/26 |
 | confaz/protocolo/protocolo-047-1991.md | PROTOCOLO ICMS 47/91 |  |  | via:convenio-71/90 |
 | confaz/protocolo/protocolo-048-1991.md | PROTOCOLO ICMS 48/91 |  |  | anexo-4.6, via:protocolo-11/85 |
 | confaz/protocolo/protocolo-049-1991.md | PROTOCOLO ICMS 49/91 |  |  | anexo-4.10, via:protocolo-15/85 |
@@ -2518,7 +2519,7 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/protocolo/protocolo-012-2005.md | PROTOCOLO ICMS 12/05 |  |  | via:protocolo-36/04 |
 | confaz/protocolo/protocolo-013-2005.md | PROTOCOLO ICMS 13/05 | Estabelece procedimentos para a cobrança do ICMS relativo à prestação de serviço de transporte de carga não acompanhada de documento fiscal idôneo. |  | anexo-9.6 |
 | confaz/protocolo/protocolo-016-2005.md | PROTOCOLO ICMS 16/05 | Dispõe sobre a cessão, sem ônus, pelos Estados entre si, de cópias de sistemas de sua propriedade para serem exclusivamente utilizados, aperfeiçoados, reproduzidos e distribuídos no âmbito de suas Secretarias de Fazenda, |  | anexo-4.35 |
-| confaz/protocolo/protocolo-020-2005.md | PROTOCOLO ICMS 20/05 | Dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorvete em máquina. |  | anexo-4.45, via:protocolo-119/26, via:protocolo-123/13, via:protocolo-40/26 |
+| confaz/protocolo/protocolo-020-2005.md | PROTOCOLO ICMS 20/05 | Dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorvete em máquina. |  | anexo-4.45, via:protocolo-119/26, via:protocolo-123/13, via:protocolo-127/26, via:protocolo-40/26 |
 | confaz/protocolo/protocolo-021-2005.md | PROTOCOLO ICMS 21/05 | Dispõe sobre a adesão do Estado do Goiás às disposições do Protocolo ICMS 52/00, que estabelece disciplina para as operações relacionadas com as remessas de mercadorias remetidas em consignação industrial para estabeleci |  | via:protocolo-52/00 |
 | confaz/protocolo/protocolo-023-2005.md | PROTOCOLO ICMS 23/05 |  |  | anexo-4.9, anexo-9.5, via:protocolo-46/00 |
 | confaz/protocolo/protocolo-024-2005.md | PROTOCOLO ICMS 24/05 | Dispõe sobre a substituição tributária nas operações com seringas e agulhas. |  | via:convenio-76/94 |
@@ -2630,6 +2631,7 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/protocolo/protocolo-077-2008.md | PROTOCOLO ICMS 77/08 | Dispõe sobre a obrigatoriedade da Escrituração Fiscal Digital - EFD, nos termos das cláusulas terceira e oitava-A do Convênio ICMS 143/06, que institui a Escrituração Fiscal Digital - EFD. |  | anexo-32, ricms-decreto-19714-2003, via:convenio-143/06 |
 | confaz/protocolo/protocolo-079-2008.md | PROTOCOLO ICMS 79/08 |  |  | via:protocolo-16/05 |
 | confaz/protocolo/protocolo-083-2008.md | PROTOCOLO ICMS 83/08 | Altera o Protocolo ICMS 41/08, que dispõe sobre a substituição tributária nas operações interestaduais com autopeças. |  | anexo-4.41, via:protocolo-41/08 |
+| confaz/protocolo/protocolo-085-2008.md | PROTOCOLO ICMS 85/08 | Dispõe sobre as operações realizadas por estabelecimentos industriais localizados na Zona Franca de Manaus por meio de armazém geral localizado no Município de Uberlândia - MG. |  | via:protocolo-124/26 |
 | confaz/protocolo/protocolo-087-2008.md | PROTOCOLO ICMS 87/08 | Altera as disposições do Protocolo ICMS 10/07, que estabelece a obrigatoriedade da utilização da Nota Fiscal Eletrônica (NF-e) para os setores que especifica. |  | anexo-26, via:protocolo-10/07 |
 | confaz/protocolo/protocolo-089-2008.md | PROTOCOLO ICMS 89/08 | Dispõe sobre a adesão dos Estados da Bahia, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe ao Protocolo ICMS 14/06 que dispõe sobre a substituição tributária nas operações com bebidas quentes. |  | via:protocolo-14/06 |
 | confaz/protocolo/protocolo-095-2008.md | PROTOCOLO ICMS 95/08 | Dispõe sobre a substituição tributária nas operações com cosméticos, perfumaria, artigos de higiene pessoal e de toucador. | **REVOGADO**: Revogado pelo Prot. ICMS 20/26, efeitos a partir de 01.04.26. | via:protocolo-20/26 |
@@ -2999,6 +3001,7 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/protocolo/protocolo-084-2022.md | PROTOCOLO ICMS 84/22 | Altera o Protocolo ICMS nº 20/05, que dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorvete em máquina. |  | via:protocolo-20/05 |
 | confaz/protocolo/protocolo-085-2022.md | PROTOCOLO ICMS 85/22 | Altera o Protocolo ICMS nº 17/85, que dispõe sobre a substituição tributária nas operações com lâmpada elétrica, diodos e aparelhos de iluminação. |  | via:protocolo-17/85 |
 | confaz/protocolo/protocolo-086-2022.md | PROTOCOLO ICMS 86/22 | Dispõe sobre a suspensão do recolhimento do ICMS na remessa interestadual de mercadorias para armazém geral não alfandegado, nos termos que especifica. |  | via:protocolo-123/26, via:protocolo-38/26 |
+| confaz/protocolo/protocolo-087-2022.md | PROTOCOLO ICMS 87/22 | Dispõe sobre as operações com aves, rações e insumos, no sistema de integração, promovidas entre cooperativas e produtores estabelecidos nos Estados do Paraná e de Santa Catarina. |  | via:protocolo-125/26 |
 | confaz/protocolo/protocolo-088-2022.md | PROTOCOLO ICMS 88/22 | Altera o Protocolo ICMS Nº 14/06, que dispõe sobre a substituição tributária nas operações com bebidas quentes. |  | via:protocolo-14/06 |
 | confaz/protocolo/protocolo-091-2022.md | PROTOCOLO ICMS 91/22 | Dispõe sobre a exclusão do Estado de Roraima do Protocolo ICMS nº 11/91, que dispõe sobre a substituição tributária nas operações com cerveja, refrigerantes, água mineral ou potável e gelo, em relação às operações com ág |  | via:protocolo-11/91 |
 | confaz/protocolo/protocolo-094-2022.md | PROTOCOLO ICMS 94/22 | Altera o Protocolo ICMS 26/04, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos. |  | via:protocolo-26/04 |

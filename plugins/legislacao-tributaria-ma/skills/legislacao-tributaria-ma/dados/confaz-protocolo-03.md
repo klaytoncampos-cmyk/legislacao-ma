@@ -6,7 +6,7 @@ numero: 39
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt039_06
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/06
@@ -64,7 +64,7 @@ numero: 39
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt039_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/07
@@ -100,7 +100,7 @@ numero: 39
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt039_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/09
@@ -469,7 +469,7 @@ numero: 39
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt039_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/11
@@ -515,7 +515,7 @@ numero: 39
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt039_19
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/19
@@ -551,7 +551,7 @@ numero: 39
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt039_20
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/20
@@ -581,7 +581,7 @@ numero: 39
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt039_21
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/21
@@ -611,7 +611,7 @@ numero: 39
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/PT039_24
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/24
@@ -643,7 +643,7 @@ numero: 39
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt039_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 39/26
@@ -684,7 +684,7 @@ numero: 40
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt040_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 40/08
@@ -712,7 +712,7 @@ numero: 40
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt040_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 40/09
@@ -1166,7 +1166,7 @@ numero: 40
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt040_16
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 40/16
@@ -1196,7 +1196,7 @@ numero: 40
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt040_19
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 40/19
@@ -1347,7 +1347,7 @@ numero: 40
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt040_21
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 40/21
@@ -1375,7 +1375,7 @@ numero: 40
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt040_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 40/26
@@ -1409,7 +1409,7 @@ numero: 41
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt041_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/91
@@ -1447,7 +1447,7 @@ numero: 41
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt041_06
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/06
@@ -7269,7 +7269,7 @@ numero: 41
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt041_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/08
@@ -8041,7 +8041,7 @@ numero: 41
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt041_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/09
@@ -8071,7 +8071,7 @@ numero: 41
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt041_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/11
@@ -8115,7 +8115,7 @@ numero: 41
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt041_14
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/14
@@ -8245,7 +8245,7 @@ numero: 41
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT041_15
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/15
@@ -8273,7 +8273,7 @@ numero: 41
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt041_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 41/26
@@ -8303,7 +8303,7 @@ numero: 42
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt042_06
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 42/06
@@ -8333,7 +8333,7 @@ numero: 42
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt042_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 42/08
@@ -8363,7 +8363,7 @@ numero: 42
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt042_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 42/09
@@ -9676,7 +9676,7 @@ numero: 42
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt042_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 42/12
@@ -9720,7 +9720,7 @@ numero: 42
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt042_22
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 42/22
@@ -9758,7 +9758,7 @@ numero: 42
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt042_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 42/26
@@ -9790,7 +9790,7 @@ numero: 43
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt043_04
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/04
@@ -9856,7 +9856,7 @@ numero: 43
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt043_06
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/06
@@ -9938,7 +9938,7 @@ numero: 43
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt043_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/07
@@ -9974,7 +9974,7 @@ numero: 43
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt043_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/08
@@ -10014,7 +10014,7 @@ numero: 43
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt043_09
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/09
@@ -10044,7 +10044,7 @@ numero: 43
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt043_20
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/20
@@ -10092,7 +10092,7 @@ numero: 43
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/PT043_24
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/24
@@ -10122,7 +10122,7 @@ numero: 43
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt043_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 43/26
@@ -10152,7 +10152,7 @@ numero: 44
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt044_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 44/08
@@ -10192,7 +10192,7 @@ numero: 44
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT044_15
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 44/15
@@ -10222,7 +10222,7 @@ numero: 44
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt044_20
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 44/20
@@ -10278,7 +10278,7 @@ numero: 44
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/PT044_24
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 44/24
@@ -10364,7 +10364,7 @@ numero: 44
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt044_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 44/26
@@ -10386,6 +10386,144 @@ Cláusula primeira Os itens 39 e 39.1 do Anexo Único do Protocolo ICMS nº 104,
 Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de julho de 2026.
 
 Alagoas - Renata dos Santos, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-045-1991.md>>>
+---
+documento: "PROTOCOLO ICMS 45/91"
+tipo: protocolo
+numero: 45
+ano: 1991
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt045_91
+extraido_em: "2026-11-27"
+---
+
+# PROTOCOLO ICMS 45/91
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 45/91
+
+· Publicado no DOU de 11.12.91.
+
+· Adesão do ES pelo Prot. ICMS 1 3/93 , efeitos a partir de 07.05.93.
+
+· Adesão do MG pelo Prot. ICMS 1 6/95 , efeitos a partir de 01.01.96.
+
+· Adesão do DF pelo Prot. ICMS 2 2/97 , efeitos a partir de 01.10.97.
+
+· Adesão do RS pelo Prot. I CMS 0 1 /99 , efeitos a partir de 01.06.99.
+
+· Adesão de RO pelo Prot. ICMS 1 4/99 , efeitos a partir de 29.07.99.
+
+· Adesão da BA pelo Prot. ICMS 1 6/99 , efeitos a partir de 01.08.99.
+
+· Adesão do TO pelo Prot. ICMS 2 8/99 , efeitos a partir de 01.01.00.
+
+· Adesão do AC pelo Prot. ICMS 2 2/00 , efeitos a partir de 01.10.00.
+
+· Adesão do RN pelo Prot. ICMS 12/0 1 , efeitos a partir de 20.04.01.
+
+· Adesão do AP pelo Prot. ICMS 20/01 , efeitos a partir de 01.09.01.
+
+· Adesão do PA pelo Prot. ICMS 0 4 / 0 4 , efeitos a partir de 04.02.04.
+
+· Adesão de PE e PI pelo Prot. ICMS 23/04 , efeitos a partir de 01.08.04.
+
+· Adesão da PB e SE pelo Prot. ICMS 42/04 , efeitos a partir de 01.01.05.
+
+· Adesão do CE pelo Prot. ICMS 52/04 , efeitos a partir de 01.01.05.
+
+· Denúncia de MG, PR, RJ e SP pelo Prot. ICMS 22/05 , efeitos a partir de 01.09.05.
+
+· Denúncia de PB, RO, SC, TO, SE e DF pelo Prot. ICMS 3 9 /05 , efeitos a partir de 01.11.05 e, para SE, a partir de 01.01.06.
+
+· Denúncia de MS pelo Prot. ICMS 06/ 0 6 , efeitos a partir de 01.05.07.
+
+· Denúncia do PI pelo Despacho 03/ 0 6 , efeitos a partir de 01.05.06.
+
+· Denúncia da BA pelo Prot. ICMS 09/07 , efeitos a partir de 01.05.07.
+
+· Denúncia do AC pelo Prot. ICMS 42/20 , efeitos a partir de 16.11.20.
+
+· Exclusão do RS pelo Prot. ICMS 08/24, efeitos a partir de 01.06.24.
+
+Dispõe sobre a substituição tributária nas operações com sorvete.
+
+> Nova redação dada ao Preâmbulo, efeitos a partir de 01.06.24.
+
+Os Estados do Amapá, Ceará, Espírito Santo, Pará, Pernambuco e Rio Grande do Norte, neste ato representados pelos seus respectivos Secretários de Fazenda, tendo em vista o disposto no parágrafo único do artigo 25 do Anexo Único ao Convênio ICM 66/88, de 14 de dezembro de 1988, conjugado com as disposições do artigo 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
+
+> Redação original, efeitos até 31.05.24.
+
+~~Os Estados de Mato Grosso do Sul, Paraná, Rio de Janeiro, Santa Catarina e São Paulo, neste ato representados pelos respectivos Secretários de Fazenda ou Finanças, tendo em vista o disposto no parágrafo único do artigo 25 do Anexo Único ao Convênio ICM 66/88, de 14 de dezembro de 1988, conjugado com as disposições do artigo 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte~~
+
+PROTOCOLO
+
+Cláusula primeira Nas operações interestaduais com sorvetes de qualquer espécie, realizadas entre estabelecimentos localizados em seus territórios, fica atribuída ao estabelecimento industrial ou importador, na qualidade de sujeito passivo por substituição, a responsabilidade pela retenção e recolhimento do ICMS devido pelas subseqüentes saídas, realizadas por estabelecimento atacadista ou varejista.
+
+§ 1º O disposto nesta cláusula aplica-se, também, aos acessórios ou componentes, tais como casquinhas, coberturas, copos ou copinhos, palitos, pazinhas, taças, recipientes, xaropes e outros produtos destinados a integrar ou acondicionar o sorvete.
+
+§ 2º Quando a saída interestadual for realizada por estabelecimento atacadista, distribuidor do fabricante, o Fisco do Estado destinatário da mercadoria poderá credenciar aquele como sujeito passivo por substituição.
+
+Cláusula segunda O regime de que trata este Protocolo não se aplica:
+
+I - à transferência de mercadorias entre estabelecimentos da empresa industrial ou importadora;
+
+II - às operações entre sujeitos passivos por substituição, industrial ou importador.
+
+Parágrafo único. Na hipótese desta cláusula, a substituição tributária caberá ao estabelecimento destinatário que promova a saída da mercadoria para estabelecimento de pessoa diversa.
+
+Cláusula terceira O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas, no Estado de destinação da mercadoria, sobre o preço máximo de venda a varejo fixado pela autoridade competente ou pelo próprio industrial ou importador, deduzindo-se, do valor obtido, o imposto devido pelas suas próprias operações.
+
+Parágrafo único. Na hipótese de não haver preço máximo fixado nos termos do disposto no caput , a base de cálculo para a retenção será o montante formado pelo preço praticado pelo industrial, importador, depósito ou atacadista, incluídos o frete e/ou carreto até o estabelecimento varejista, IPI e demais despesas debitadas ao estabelecimento destinatário, adicionada, ainda, a parcela de setenta por cento sobre o referido montante;
+
+Cláusula quarta No caso de operação interestadual realizada por distribuidor, depósito ou estabelecimento atacadista com as mercadorias a que se refere este Protocolo a substituição caberá ao remetente, mesmo que o imposto já tenha sido retido anteriormente, observado o seguinte:
+
+I - já tendo o imposto sido retido, o distribuidor, o depósito ou o estabelecimento atacadista emitirá Nota Fiscal para efeito de ressarcimento, junto ao estabelecimento que efetuou a primeira retenção, do valor do imposto retido em favor do Estado de destino acompanhada de cópia do respectivo documento de arrecadação;
+
+II - o estabelecimento destinatário da Nota Fiscal a que se refere o inciso anterior poderá deduzir, do próximo recolhimento ao Estado a favor do qual foi feita a primeira retenção, a importância correspondente ao imposto anteriormente retido, desde que disponha dos documentos ali mencionados.
+
+Parágrafo único. Em substituição à sistemática prevista nesta cláusula poderão os Estados estabelecer forma diversa de ressarcimento.
+
+Cláusula quinta O imposto retido pelo sujeito passivo por substituição será recolhido em banco oficial estadual signatário do Convênio patrocinado pela Associação Brasileira de Bancos Comerciais Estaduais, até o dia nove do mês subseqüente ao da remessa da mercadoria, mediante a Guia Nacional de Recolhimento de Tributos Estaduais.
+
+Parágrafo único. O imposto poderá também ser recolhido até o dia quinze do mês subseqüente ao da remessa da mercadoria, desde que com o valor monetariamente atualizado, na forma que dispuser a legislação de cada Estado.
+
+Cláusula sexta O sujeito passivo por substituição emitirá Nota Fiscal por ocasião da saída da mercadoria, contendo, além das indicações exigidas na legislação, o valor que serviu de base de cálculo para a retenção e o valor do imposto retido.
+
+Parágrafo único. Os Estados signatários poderão exigir que a Nota Fiscal tratada nesta cláusula refira-se apenas à mercadoria sujeita à substituição tributária.
+
+Cláusula sétima O Estado de destinação da mercadoria poderá atribuir ao sujeito passivo por substituição número de inscrição e código de atividade econômica, no seu Cadastro de Contribuintes.
+
+§ 1º O número de inscrição a que se refere esta cláusula deverá ser aposto em todos os documentos dirigidos ao Estado de destinação da mercadoria, inclusive no documento de arrecadação.
+
+§ 2º Para os fins previstos no caput , o sujeito passivo por substituição remeterá à Secretaria de Fazenda ou Finanças do Estado de destinação da mercadoria:
+
+I - cópia do instrumento constitutivo da empresa;
+
+II - cópia do documento de inscrição no Cadastro de Contribuintes do Ministério da Economia, Fazenda e Planejamento (CGC);
+
+III - outros documentos considerados necessários, desde que divulgada tal exigência mediante publicação na imprensa oficial.
+
+Cláusula oitava O sujeito passivo por substituição informará à Secretaria de Fazenda ou Finanças do Estado de destinação da mercadoria, até o dia quinze de cada mês, o montante das operações abrangidas por este Protocolo, efetuadas no mês anterior, contendo os seguintes elementos:
+
+I - nome e número de inscrição estadual do destinatário;
+
+II - número e valor da Nota Fiscal; e
+
+III - valor do imposto retido.
+
+Parágrafo único. O Estado de destinação da mercadoria poderá instituir documento próprio para a apresentação das informações a que se refere esta cláusula.
+
+Cláusula nona Constituem parcelas do crédito tributário do Estado de destinação da mercadoria os valores correspondentes ao imposto retido, à atualização monetária, às multas e aos demais acréscimos legais.
+
+Cláusula décima A fiscalização do sujeito passivo por substituição poderá ser exercida pelo Fisco do Estado de destinação da mercadoria, mediante credenciamento prévio na Secretaria de Fazenda ou Finanças do Estado do estabelecimento remetente.
+
+Cláusula décima primeira Os Estados signatários darão às operações internas o mesmo tratamento previsto neste Protocolo.
+
+Cláusula décima segunda Este Protocolo entrará em vigor na data da publicação no Diário Oficial da União, aplicando-se às operações efetuadas a partir de 1º de janeiro de 1992.
+
+Brasília, DF, 5 de dezembro de 1991.
 <<<DOC confaz/protocolo/protocolo-045-2002.md>>>
 ---
 documento: "PROTOCOLO ICMS 45/02"
@@ -10394,7 +10532,7 @@ numero: 45
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2002/pt045_02
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 45/02
@@ -10430,7 +10568,7 @@ numero: 45
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt045_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 45/08
@@ -10458,7 +10596,7 @@ numero: 45
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt045_13
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 45/13
@@ -10912,7 +11050,7 @@ numero: 45
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt045_22
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 45/22
@@ -10948,7 +11086,7 @@ numero: 45
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt045_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 45/26
@@ -10980,7 +11118,7 @@ numero: 46
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt046_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 46/00
@@ -11412,7 +11550,7 @@ numero: 46
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2002/pt046_02
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 46/02
@@ -11448,7 +11586,7 @@ numero: 46
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt046_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 46/11
@@ -11476,7 +11614,7 @@ numero: 46
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt046_22
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 46/22
@@ -11512,7 +11650,7 @@ numero: 46
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt046_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 46/26
@@ -11542,7 +11680,7 @@ numero: 47
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt047_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 47/91
@@ -11584,7 +11722,7 @@ numero: 47
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt047_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 47/00
@@ -11618,7 +11756,7 @@ numero: 47
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2002/pt047_02
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 47/02
@@ -11654,7 +11792,7 @@ numero: 47
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt047_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 47/07
@@ -11690,7 +11828,7 @@ numero: 47
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/pt047_15
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 47/15
@@ -11722,7 +11860,7 @@ numero: 47
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt047_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 47/26
@@ -11756,7 +11894,7 @@ numero: 48
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt048_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 48/91
@@ -11792,7 +11930,7 @@ numero: 48
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt048_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 48/00
@@ -11826,7 +11964,7 @@ numero: 48
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt048_06
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 48/06
@@ -11866,7 +12004,7 @@ numero: 48
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt048_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 48/07
@@ -11902,7 +12040,7 @@ numero: 48
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt048_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 48/26
@@ -11932,7 +12070,7 @@ numero: 49
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt049_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/91
@@ -11968,7 +12106,7 @@ numero: 49
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt049_92
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/92
@@ -12002,7 +12140,7 @@ numero: 49
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt049_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/00
@@ -12036,7 +12174,7 @@ numero: 49
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2002/pt049_02
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/02
@@ -12072,7 +12210,7 @@ numero: 49
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt049_04
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/04
@@ -12126,7 +12264,7 @@ numero: 49
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt049_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/08
@@ -12306,7 +12444,7 @@ numero: 49
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt049_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 49/26
@@ -12336,7 +12474,7 @@ numero: 50
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt050_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/91
@@ -12372,7 +12510,7 @@ numero: 50
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt050_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/00
@@ -12410,7 +12548,7 @@ numero: 50
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt050_04
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/04
@@ -12450,7 +12588,7 @@ numero: 50
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt050_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/07
@@ -12488,7 +12626,7 @@ numero: 50
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt050_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/12
@@ -12522,7 +12660,7 @@ numero: 50
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT050_15
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/15
@@ -12552,7 +12690,7 @@ numero: 50
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt050_16
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/16
@@ -12586,7 +12724,7 @@ numero: 50
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt050_22
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/22
@@ -12648,7 +12786,7 @@ numero: 50
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt050_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 50/26
@@ -12678,7 +12816,7 @@ numero: 51
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt051_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/91
@@ -12714,7 +12852,7 @@ numero: 51
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt051_92
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/92
@@ -12750,7 +12888,7 @@ numero: 51
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt051_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/00
@@ -12784,7 +12922,7 @@ numero: 51
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt051_04
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/04
@@ -12874,7 +13012,7 @@ numero: 51
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt051_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/12
@@ -12918,7 +13056,7 @@ numero: 51
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt051_19
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/19
@@ -12946,7 +13084,7 @@ numero: 51
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt051_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 51/26
@@ -12976,7 +13114,7 @@ numero: 52
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt052_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 52/91
@@ -13014,7 +13152,7 @@ numero: 52
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt052_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 52/00
@@ -13150,7 +13288,7 @@ numero: 52
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt052_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 52/12
@@ -13184,7 +13322,7 @@ numero: 52
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT052_15
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 52/15
@@ -13220,7 +13358,7 @@ numero: 52
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt052_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 52/26
@@ -13250,7 +13388,7 @@ numero: 53
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt053_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/91
@@ -13286,7 +13424,7 @@ numero: 53
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt053_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/07
@@ -13366,7 +13504,7 @@ numero: 53
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt053_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/08
@@ -13396,7 +13534,7 @@ numero: 53
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt053_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/11
@@ -13430,7 +13568,7 @@ numero: 53
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt053_12
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/12
@@ -13464,7 +13602,7 @@ numero: 53
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt053_22
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/22
@@ -13496,7 +13634,7 @@ numero: 53
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt053_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 53/26
@@ -13526,7 +13664,7 @@ numero: 54
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt054_13
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 54/13
@@ -13556,7 +13694,7 @@ numero: 54
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt054_21
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 54/21
@@ -13590,7 +13728,7 @@ numero: 54
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt054_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 54/26
@@ -13622,7 +13760,7 @@ numero: 55
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt055_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 55/91
@@ -13658,7 +13796,7 @@ numero: 55
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt055_00
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 55/00
@@ -13692,7 +13830,7 @@ numero: 55
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt055_04
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 55/04
@@ -13734,7 +13872,7 @@ numero: 55
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt055_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 55/07
@@ -13910,7 +14048,7 @@ numero: 55
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt055_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 55/11
@@ -14259,7 +14397,7 @@ numero: 55
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt055_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 55/26
@@ -14297,7 +14435,7 @@ numero: 56
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt056_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 56/91
@@ -14333,7 +14471,7 @@ numero: 56
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt056_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 56/07
@@ -14379,7 +14517,7 @@ numero: 56
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt056_08
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 56/08
@@ -14443,7 +14581,7 @@ numero: 56
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt056_13
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 56/13
@@ -14489,7 +14627,7 @@ numero: 56
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT056_15
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 56/15
@@ -14521,7 +14659,7 @@ numero: 56
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt056_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 56/26
@@ -14551,7 +14689,7 @@ numero: 57
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt057_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 57/91
@@ -14585,7 +14723,7 @@ numero: 57
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt057_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 57/07
@@ -14631,7 +14769,7 @@ numero: 57
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt057_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 57/11
@@ -15169,7 +15307,7 @@ numero: 57
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt057_13
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 57/13
@@ -15197,7 +15335,7 @@ numero: 57
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-57-18
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 57/18
@@ -15225,7 +15363,7 @@ numero: 57
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt057_26
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 57/26
@@ -15255,7 +15393,7 @@ numero: 58
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt058_91
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 58/91
@@ -15313,7 +15451,7 @@ numero: 58
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt058_07
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 58/07
@@ -15359,7 +15497,7 @@ numero: 58
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt058_11
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 58/11
@@ -15607,7 +15745,7 @@ numero: 58
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt058_13
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 58/13
@@ -15647,7 +15785,7 @@ numero: 58
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-58-18
-extraido_em: "2026-11-24"
+extraido_em: "2026-11-27"
 ---
 
 # PROTOCOLO ICMS 58/18
@@ -15699,174 +15837,3 @@ IV - entre o Estado do Pará e os Estados de Alagoas e Espírito Santo;
 V - entre os Estados de Alagoas, Espírito Santo, Mato Grosso e Paraná;
 
 Cláusula terceira Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
-<<<DOC confaz/protocolo/protocolo-058-2026.md>>>
----
-documento: "PROTOCOLO ICMS 58/26"
-tipo: protocolo
-numero: 58
-ano: 2026
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt058_26
-extraido_em: "2026-11-24"
----
-
-# PROTOCOLO ICMS 58/26
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS Nº 58, DE 1º DE JULHO DE 2026
-
-Publicado no DOU de 06.07.26, pelo Despacho 27/26.
-
-Altera o Protocolo ICMS nº 128, de 16 de agosto de 2010, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno.
-
-Os Estados de Pernambuco e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-PROTOCOLO
-
-Cláusula primeira O item 72 do Anexo Único do Protocolo ICMS nº 128, de 16 de agosto de 2010, publicado no Diário Oficial da União de 10 de setembro de 2010, fica revogado.
-
-Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de agosto de 2026.
-
-Pernambuco - Flávio Martins Sodre da Mota - São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
-<<<DOC confaz/protocolo/protocolo-059-1991.md>>>
----
-documento: "PROTOCOLO ICMS 59/91"
-tipo: protocolo
-numero: 59
-ano: 1991
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt059_91
-extraido_em: "2026-11-24"
----
-
-# PROTOCOLO ICMS 59/91
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 59/91
-
-Publicado no DOU de 11.12.91.
-
-Retificação DOU de 03.01.92 e 14.01.92.
-
-Dispõe sobre a adesão do Estado do Pará ao Protocolo ICMS 11/91.
-
-Os Estados do Acre, Bahia, Espírito Santo, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Pará, Rio Grande do Sul, Rio de Janeiro, Santa Catarina e São Paulo, neste ato representados pelos respectivos Secretários de Fazenda, Finanças e Economia reunidos em Brasília, DF, no dia 5 de dezembro de 1991, resolvem celebrar o seguinte
-
-PROTOCOLO
-
-Cláusula primeira
-
-Ficam estendidas ao Estado do Pará as disposições previstas no Protocolo ICMS 11/91 , e alterações.
-
-Cláusula segunda
-
-Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 1992.
-
-Brasília, DF, 5 de dezembro de 1991.
-<<<DOC confaz/protocolo/protocolo-059-2012.md>>>
----
-documento: "PROTOCOLO ICMS 59/12"
-tipo: protocolo
-numero: 59
-ano: 2012
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt059_12
-extraido_em: "2026-11-24"
----
-
-# PROTOCOLO ICMS 59/12
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 59, DE 22 DE JUNHO DE 2012
-
-· Publicado no DOU de 28.06.12, pelo Despacho 111/12 .
-
-Altera o Protocolo ICMS 84/11 que dispõe sobre a substituição tributária nas operações com materiais elétricos.
-
-Os Estados do Acre, Amapá, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia e Sergipe, neste ato representados pelos seus respectivos Secretários de Fazenda, Finanças ou Tributação e Gerente de Receita, reunidos em Maceió, AL, no dia 22 de junho de 2012, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira O item 17 do anexo único do Protocolo ICMS 84/11 de 30 de setembro de 2011 passa a vigorar com a seguinte redação:
-
-“
-
-| ITEM | NCM/SH | DESCRIÇÃO DAS MERCADORIAS | MVA (%) ORIGINAL |
-| 17 | 8536 | Aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta-circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas, exceto “starter” classificado na subposição 8536.50 e os de uso automotivo | 38 |
-
-“
-
-Cláusula segunda Este protocolo entrará em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir 1º de julho de 2012.
-<<<DOC confaz/protocolo/protocolo-059-2013.md>>>
----
-documento: "PROTOCOLO ICMS 59/13"
-tipo: protocolo
-numero: 59
-ano: 2013
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt059_13
-extraido_em: "2026-11-24"
----
-
-# PROTOCOLO ICMS 59/13
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 59, DE 14 DE JUNHO DE 2013
-
-· Publicado no DOU de 17.06.13, pelo Despacho 120/13 .
-
-Altera o Protocolo ICMS 16/85, que dispõe sobre a substituição tributária nas operações com lâmina de barbear, aparelho de barbear descartável e isqueiro.
-
-Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e o Tocantins, neste ato representados pelos seus respectivos Secretários de Fazenda, Finanças e Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte:
-
-P R O T O C O L O
-
-Cláusula primeira O §4º da cláusula terceira do Protocolo ICMS 16/85 , de 29 de julho de 1985, passa a vigorar com a seguinte redação:
-
-“§4º Na impossibilidade de inclusão do valor do frete na composição da base de cálculo, o recolhimento do imposto correspondente será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado de que tratam os §§ 1º, 2º e 5º.”.
-
-Cláusula segunda Fica acrescido o §5º à cláusula terceira do Protocolo ICMS 16/85 , com a seguinte redação:
-
-“§5º Na hipótese de a “ALQ intra” ser inferior à “ALQ inter”, deverá ser aplicada a “MVA – ST original”.”.
-
-Cláusula terceira Fica revogado o §3º da cláusula terceira do Protocolo ICMS 16/85 .
-
-Cláusula quarta O inciso III do §1º da cláusula terceira do Protocolo ICMS 16/85 , de 29 de julho de 1985, passa a vigorar com a seguitne redação:
-
-III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias.
-
-Cláusula quinta Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
-<<<DOC confaz/protocolo/protocolo-059-2015.md>>>
----
-documento: "PROTOCOLO ICMS 59/15"
-tipo: protocolo
-numero: 59
-ano: 2015
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT059_15
-extraido_em: "2026-11-24"
----
-
-# PROTOCOLO ICMS 59/15
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 59, DE 8 DE SETEMBRO DE 2015
-
-Publicado no DOU de 09.09.15, pelo Despacho 168/15.
-
-Altera o Protocolo ICMS 2/14, que concede tratamento diferenciado na prestação de serviço de transporte e na armazenagem de Etanol Hidratado Combustível - EHC no sistema dutoviário.
-
-Os Estados de Goiás, Mato Grosso do Sul, Minas Gerais, Rio de Janeiro e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda e Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira O § 2º da cláusula primeira do Protocolo ICMS 2/14, de 17 de fevereiro de 2014, passa a vigorar com a seguinte redação:
-
-“§ 2º A fruição do tratamento diferenciado de que trata este protocolo fica condicionada à apresentação, pelos prestadores de serviços de transporte que operarem no sistema dutoviário, de sistema de controle de movimentação de EHC, a ser disponibilizado por meio da internet aos estados signatários, conforme definido em Ato COTEPE/ICMS, sem prejuízo dos demais documentos exigidos.”.
-
-Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
