@@ -3,9 +3,9 @@
 documento: "Tabela de Valores de Referência: bebidas: cervejas e chopes"
 tipo: valores-de-referencia
 orgao: SEFAZ-MA
-gerado_em: "2026-11-27"
-portarias: 250
-registros: 24526
+gerado_em: "2026-11-30"
+portarias: 252
+registros: 24534
 ---
 
 # Tabela de Valores de Referência (ICMS): bebidas: cervejas e chopes
@@ -17,10 +17,10 @@ Montada automaticamente a partir das portarias da SEFAZ-MA que incluem, alteram 
 - Esquisitices de unidade e de grafia vêm do próprio PDF da portaria.
 - **Não foi possível ler**: portarias de 2003–2008 cujo PDF no portal não traz o anexo com a tabela, as Portarias 83/2012 e 84/2012 (tabela em imagem) e a Portaria 142/2011 (o PDF no portal é de outra portaria). O histórico lido começa em 2003.
 - **Nem toda portaria de pauta está no portal da SEFAZ** (ex.: Portarias 158, 159 e 178/2026, só no DOE). As conhecidas entram como "DOE, fora do portal"; para valor recente, pesquise na web portarias posteriores.
-- **Gerado em 2026-11-27**: "vigente" é o valor em vigor nessa data. Portarias já publicadas com vigência posterior estão em "Valores com vigência futura" e marcadas com → ao lado do valor atual; **se a data da consulta já alcançou a vigência futura, o valor futuro é o que vale**.
+- **Gerado em 2026-11-30**: "vigente" é o valor em vigor nessa data. Portarias já publicadas com vigência posterior estão em "Valores com vigência futura" e marcadas com → ao lado do valor atual; **se a data da consulta já alcançou a vigência futura, o valor futuro é o que vale**.
 - "Situação incerta" e "superado" por ausência numa relação completa são **dedução** (as portarias de pauta "alteram" valores e raramente excluem itens de forma expressa); revogações de portarias não são tratadas. Seções que ficam de fora de uma republicação (ex.: barris de chope de 10 a 50 L na Portaria 402/2026) mantêm o valor anterior.
 
-## Valores vigentes (1714)
+## Valores vigentes (1722)
 
 Item cuja última portaria é a mais recente sobre ele, sem exclusão, sem troca de código e sem ausência em relação completa posterior.
 
@@ -364,8 +364,15 @@ Item cuja última portaria é a mais recente sobre ele, sem exclusão, sem troca
 | 50625 | Cerveja Cerpa Tijuca Puro Malte - Lata 350 ml | und | 4,15 | 2026-11-01 (efeitos) | Port. 402/2026 |
 | 50623 | Cerveja Cerpa Tijuca Puro Malte – Long Neck 350 ml | und | 6,77 | 2026-11-01 (efeitos) | Port. 402/2026 |
 | 50619 | Cerpa Tijuca Puro Malte (retornável 600 ml) | und | 5,51 | 2026-11-01 (efeitos) | Port. 402/2026 |
+| 54583 | Cerveja Amstel Ultra - Lata 473 ml |  | 4,00 | 2026-11-19 (pub.) | Port. 425/2026 |
 | 50309 | Cerveja HB Lager Nacional – Vidro Descartavel 500 ml |  | 14,90 | 2026-11-04 (pub.) | Port. 411/2026 |
 | 50310 | Cerveja HB Weisse Nacional – Vidro Descartavel 500 ml |  | 14,90 | 2026-11-04 (pub.) | Port. 411/2026 |
+| 54582 | Cerveja Heineken Ultimate - Lata 473 ml |  | 5,54 | 2026-11-19 (pub.) | Port. 425/2026 |
+| 54581 | Cerveja Heineken Ultimate – Retornavel 600 ml |  | 10,90 | 2026-11-19 (pub.) | Port. 425/2026 |
+| 54590 | Cerveja Proibida Malzbier – Lata 355 ml |  | 3,50 | 2026-11-27 (pub.) | Port. 430/2026 |
+| 54584 | Cerveja Sol Pilsen - Lata 350 ml |  | 3,91 | 2026-11-19 (pub.) | Port. 425/2026 |
+| 54592 | Cerveja Verano Puro Malte - Lata 269 ml |  | 2,80 | 2026-11-27 (pub.) | Port. 430/2026 |
+| 54591 | Cerveja Verano Puro Malte – Lata 350 ml |  | 3,30 | 2026-11-27 (pub.) | Port. 430/2026 |
 | 50651 | Chopp Agnes 08 (1 L) | und | 11,92 | 2026-11-01 (efeitos) | Port. 402/2026 |
 | 54299 | Chopp Agnes 08 (barril 50 L) | und | 595,00 | 2026-05-01 (efeitos) | Port. 170/2026 |
 | 54292 | Chopp Agnes Apa (1 L) (⚠ este código já designou: Chopp Agnes Puro Malte (barril 50 L)) | und | 12,92 | 2026-11-01 (efeitos) | Port. 402/2026 |
@@ -468,6 +475,7 @@ Item cuja última portaria é a mais recente sobre ele, sem exclusão, sem troca
 | 50122 | Chopp Conti (barril 30 L) | und | 482,55 | 2026-05-01 (efeitos) | Port. 170/2026 |
 | 50130 | Chopp Conti (barril 50 L) | und | 804,21 | 2026-05-01 (efeitos) | Port. 170/2026 |
 | 53424 | Chopp Dalla Pilsen (descartável 1,5 L) | und | 12,93 | 2026-11-01 (efeitos) | Port. 402/2026 |
+| 54589 | Chopp de Vinho Rock Brewing – Vidro Descartavel 600 ml |  | 6,20 | 2026-11-27 (pub.) | Port. 430/2026 |
 | 50141 | Chopp DeBron Golden Ale (1 L) | und | 19,49 | 2026-11-01 (efeitos) | Port. 402/2026 |
 | 50901 | Chopp DeBron Golden Ale (barril 30 L) | und | 583,75 | 2026-05-01 (efeitos) | Port. 170/2026 |
 | 50902 | Chopp DeBron Golden Ale (barril 50 L) | und | 972,94 | 2026-05-01 (efeitos) | Port. 170/2026 |
@@ -3431,7 +3439,7 @@ O valor abaixo foi o último fixado, mas há motivo para duvidar que continue va
 | — | Sol (long neck 275 a 350 ml) | 1,43 | 2010-02-23 | não consta das relações completas das Portarias nº 74/2013 (2013-04-04) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
 | — | Sol (long neck 275 a 355 ml) | 1,41 | 2013-04-04 | não consta das relações completas das Portarias nº 176/2015 (2015-03-23) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
 | — | Sol Pilsen (descartável 250 ml) | 1,16 | 2016-05-03 | não consta das relações completas das Portarias nº 397/2016 (2016-10-31) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
-| 46701 | Sol Pilsen (lata 350 ml) | 2,81 | 2018-11-09 | não consta das relações completas das Portarias nº 285/2019 (2019-05-09) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
+| 46701 | Sol Pilsen (lata 350 ml) | 2,81 | 2018-11-09 | substituído pelo código 54584 (Cerveja Sol Pilsen - Lata 350 ml) a partir de 2026-11-19; valeu até 2026-11-18 |
 | — | Sol pilsen (lata 473 ml) | 2,62 | 2015-10-02 | não consta das relações completas das Portarias nº 222/2017 (2017-05-05) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
 | — | Sol Pilsen (long neck 200 a 355 ml) | 2,06 | 2016-10-31 | não consta das relações completas das Portarias nº 222/2017 (2017-05-05) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
 | 48948 | Sol pilsen – 473 ml | 3,12 | 2017-10-23 | não consta das relações completas das Portarias nº 383/2018 (2018-11-09) e nº 402/2026 (2026-11-01): saiu da tabela sem exclusão expressa |
@@ -11956,6 +11964,12 @@ Da portaria mais antiga à mais recente (ordem pela vigência). ⚠ marca mudan�
 |---|---|---|---|---|---|---|---|
 | 2022-05-23 (pub.) | 2022-05-17 | incluir | 34,38 |  |  | Cerveja Amstel Multipack - Kit com 18 Latas 350 ml | Port. 266/2022 |
 
+### Cerveja Amstel Ultra - Lata 473 ml (código 54583)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-19 (pub.) | 2026-11-16 | incluir | 4,00 |  |  | Cerveja Amstel Ultra - Lata 473 ml | Port. 425/2026 |
+
 ### Cerveja Amstel – Vidro Retornável 1.000 ml (código —)
 
 | vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
@@ -13568,6 +13582,18 @@ Da portaria mais antiga à mais recente (ordem pela vigência). ⚠ marca mudan�
 |---|---|---|---|---|---|---|---|
 | 2021-09-28 (pub.) | 2021-09-21 | alterar | 5,10 |  |  | Cerveja Heineken 330 ml | Port. 390/2021 |
 
+### Cerveja Heineken Ultimate - Lata 473 ml (código 54582)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-19 (pub.) | 2026-11-16 | incluir | 5,54 |  |  | Cerveja Heineken Ultimate - Lata 473 ml | Port. 425/2026 |
+
+### Cerveja Heineken Ultimate – Retornavel 600 ml (código 54581)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-19 (pub.) | 2026-11-16 | incluir | 10,90 |  |  | Cerveja Heineken Ultimate – Retornavel 600 ml | Port. 425/2026 |
+
 ### Cerveja Hemmer 100 Anos – Lager Extra - Vibro 500 ml (código —)
 
 | vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
@@ -14880,6 +14906,12 @@ Da portaria mais antiga à mais recente (ordem pela vigência). ⚠ marca mudan�
 |---|---|---|---|---|---|---|---|
 | 2013-08-21 (pub.) | 2013-08-13 | incluir | 1,70 |  |  | Cerveja Proibida - lata 473 ml | Port. 209/2013 |
 
+### Cerveja Proibida Malzbier – Lata 355 ml (código 54590)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-27 (pub.) | 2026-11-23 | incluir | 3,50 |  |  | Cerveja Proibida Malzbier – Lata 355 ml | Port. 430/2026 |
+
 ### Cerveja Proibida Pilsen - Descartável 335 ml (código —)
 
 | vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
@@ -15464,6 +15496,12 @@ Da portaria mais antiga à mais recente (ordem pela vigência). ⚠ marca mudan�
 |---|---|---|---|---|---|---|---|
 | 2007-01-04 (assin.) | 2007-01-04 | incluir | 1,43 |  |  | Cerveja Sol Long Neck 355 ml | Port. 3/2007 |
 
+### Cerveja Sol Pilsen - Lata 350 ml (código 54584)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-19 (pub.) | 2026-11-16 | incluir | 3,91 |  |  | Cerveja Sol Pilsen - Lata 350 ml | Port. 425/2026 |
+
 ### Cerveja Spoller Malzbier - Lata 350 ml (código —)
 
 | vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
@@ -15682,6 +15720,18 @@ Da portaria mais antiga à mais recente (ordem pela vigência). ⚠ marca mudan�
 | vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
 |---|---|---|---|---|---|---|---|
 | 2020-12-02 (pub.) | 2020-11-26 | incluir | 25,00 |  |  | Cerveja Urthel Samaranth - GARRAFA 330 ml | Port. 372/2020 |
+
+### Cerveja Verano Puro Malte - Lata 269 ml (código 54592)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-27 (pub.) | 2026-11-23 | incluir | 2,80 |  |  | Cerveja Verano Puro Malte - Lata 269 ml | Port. 430/2026 |
+
+### Cerveja Verano Puro Malte – Lata 350 ml (código 54591)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-27 (pub.) | 2026-11-23 | incluir | 3,30 |  |  | Cerveja Verano Puro Malte – Lata 350 ml | Port. 430/2026 |
 
 ### Cerveja Vold X - Vidro Descartavel (descartável 250 ml) (código 53723)
 
@@ -17721,6 +17771,12 @@ Da portaria mais antiga à mais recente (ordem pela vigência). ⚠ marca mudan�
 | 2025-11-01 (efeitos) | 2025-10-22 | alterar | 12,39 | +1.1% | und | Chopp Dalla Pilsen (descartável 1,5 L) | Port. 370/2025 |
 | 2026-05-01 (efeitos) | 2026-04-29 | alterar | 12,91 | +4.2% | und | Chopp Dalla Pilsen (descartável 1,5 L) | Port. 170/2026 |
 | 2026-11-01 (efeitos) | 2026-10-16 | alterar | 12,93 | +0.2% | und | Chopp Dalla Pilsen (descartável 1,5 L) | Port. 402/2026 |
+
+### Chopp de Vinho Rock Brewing – Vidro Descartavel 600 ml (código 54589)
+
+| vigência | assinatura | ação | valor (R$) | variação | unid. | descrição na portaria | portaria |
+|---|---|---|---|---|---|---|---|
+| 2026-11-27 (pub.) | 2026-11-23 | incluir | 6,20 |  |  | Chopp de Vinho Rock Brewing – Vidro Descartavel 600 ml | Port. 430/2026 |
 
 ### Chopp DeBron Golden Ale (1 L) (código 50141)
 
@@ -45361,3 +45417,5 @@ Links para o texto de cada portaria usada acima.
 - Port. 368/2026: [Portaria nº 368/2026](https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6c6e65e0-3bc2-4344-acb6-6087ca16bf07), vigência 2026-10-01 (pub.)
 - Port. 402/2026: [Portaria nº 402/2026](https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c97c66f2-9051-4f91-a763-ac27b07ba5e5), vigência 2026-11-01 (efeitos)
 - Port. 411/2026: [Portaria nº 411/2026](https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=057b095e-9af9-4a90-9c71-a0e5d6594524), vigência 2026-11-04 (pub.)
+- Port. 425/2026: [Portaria nº 425/2026](https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4145b853-94f4-4a2b-b2ad-e0b4ea4034f8), vigência 2026-11-19 (pub.)
+- Port. 430/2026: [Portaria nº 430/2026](https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7f2e03bd-be83-4e00-86a0-1377b2b5534e), vigência 2026-11-27 (pub.)

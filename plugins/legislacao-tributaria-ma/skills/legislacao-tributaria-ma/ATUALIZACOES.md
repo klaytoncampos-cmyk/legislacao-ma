@@ -1,5 +1,10 @@
 # Registro de atualizações da base
 
+## 2026-11-30 20:19
+
+- Pauta (valores de referência) NOVA: **PORTARIA Nº 430, DE 23 DE NOVEMBRO DE 2026**: Dispõe sobre inclusão de valores de produtos na tabela de Valores de Referência.
+- Pauta (valores de referência) NOVA: **PORTARIA Nº 425, DE 16 DE NOVEMBRO DE 2026**: Dispõe sobre inclusão de valores de produtos na tabela de Valores de Referência.
+
 ## 2026-11-27 14:58
 
 - CONFAZ citado e baixado: protocolo 45/1991
