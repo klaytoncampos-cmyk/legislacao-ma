@@ -1,6 +1,6 @@
 # Índice da base: legislação tributária do Maranhão
 
-Gerado em 2026-11-30. Este índice traz os documentos da SEFAZ-MA (CTE, RICMS, anexos) e as normas complementares por anexo; os catálogos completos ficam em `catalogo/normas.md` e `catalogo/confaz.md`. Os caminhos são os usados por `python3 scripts/buscar.py --ler <caminho>`.
+Gerado em 2026-12-03. Este índice traz os documentos da SEFAZ-MA (CTE, RICMS, anexos) e as normas complementares por anexo; os catálogos completos ficam em `catalogo/normas.md` e `catalogo/confaz.md`. Os caminhos são os usados por `python3 scripts/buscar.py --ler <caminho>`.
 
 ## SEFAZ-MA (CTE, RICMS e anexos)
 
@@ -16,7 +16,7 @@ Alertas (⚠): o anexo se apoia em norma do CONFAZ que, segundo o cabeçalho del
 | sefaz/anexo-1.1.md | ANEXO 1.1 Isenção por tempo indeterminado Alterado pela RA 37 - 25  - última atualização | Isenção por tempo Indeterminado | vigente |  | 56 | 18.6 | 2026-08-03 |
 | sefaz/anexo-1.2.md | ANEXO 1.2 | Isenção por tempo Determinado | vigente |  | 138 | 17.2 | 2026-11-23 |
 | sefaz/anexo-1.3.md | Anexo 1.3 | Diferimento do Lançamentoe do Pagamento do ICMS nas Operações Internas | vigente |  | 49 | 28.5 | 2026-08-03 |
-| sefaz/anexo-1.4.md | Anexo 1.4 | Redução de base de cálculo | vigente |  | 136 | 30.7 | 2026-08-03 |
+| sefaz/anexo-1.4.md | Anexo 1.4 | Redução de base de cálculo | vigente |  | 136 | 30.8 | 2026-12-01 |
 | sefaz/anexo-1.5.md | Anexo 1.5 | Crédito presumido | vigente |  | 21 | 37.8 | 2026-11-23 |
 | sefaz/anexo-1.5.1.md | Anexo 1.5.1 | Crédito Outorgado | vigente |  | 5 | 37.9 | 2026-08-03 |
 | sefaz/anexo-1.6.md | Anexo 1.6 | Manutenção Crédito Fiscal | vigente |  | 3 | 4.0 | 2026-08-03 |
@@ -57,7 +57,7 @@ Alertas (⚠): o anexo se apoia em norma do CONFAZ que, segundo o cabeçalho del
 | sefaz/anexo-4.27.md | Anexo 4.27 | Operações com Álcool para Fins não Combustíves | *parcial* |  | 4 | 51.2 | 2026-08-03 |
 | sefaz/anexo-4.28.md | Anexo 4.28 | Rações para animais domésticos | vigente |  | 4 | 35.8 | 2026-08-03 |
 | sefaz/anexo-4.29.md | Anexo 4.29 | Peças, componentes e acessórios para autopropulsados | vigente | ⚠ Prot. ICMS 36/04: DENUNCIADO (por outra norma) | 7 | 0.0 | 2026-08-03 |
-| sefaz/anexo-4.30.md | Anexo 4.30 | Responsabilidade Tributária em prestações de serviços de comunicação para a CEF | vigente |  | 2 | 0.0 | 2026-08-03 |
+| sefaz/anexo-4.30.md | Anexo 4.30 | Responsabilidade Tributária em prestações de serviços de comunicação para a CEF | vigente |  | 3 | 7.0 | 2026-12-01 |
 | sefaz/anexo-4.31.md | Anexo 4.31 | Controle de op. interestaduais com combustíveis derivados de petróleo, AEAC e Biodiesel | vigente | ⚠ Conv. ICMS 54/02: REVOGADO | 5 | 0.0 | 2026-08-03 |
 | sefaz/anexo-4.31.1.md | Anexo 4.31.1 | Tratamento Diferenciado na Prestação de Serviço de Transporte e no Armazenamento de Etanol | vigente |  | 18 | 6.6 | 2026-08-03 |
 | sefaz/anexo-4.32.md | Anexo 4.32 | Vinhos e sidras - REVOGADO - RESOLUÇÃO ADMINISTRATIVA 06/2012 | **REVOGADO** |  | 2 | 0.0 | 2026-08-03 |
@@ -297,7 +297,7 @@ Portarias, resoluções administrativas, decretos e instruções normativas cujo
 
 ## CONFAZ
 
-A base tem 2291 convênios icms, 857 protocolos icms, 387 ajustes sinief: os citados pela SEFAZ-MA, as normas que os alteram/aderem/denunciam (2º nível) e todas as do ano corrente. Catálogo com ementa e situação de cada uma: `catalogo/confaz.md` (ex.: `python3 scripts/buscar.py "autopeças" --doc catalogo/confaz`).
+A base tem 2291 convênios icms, 884 protocolos icms, 387 ajustes sinief: os citados pela SEFAZ-MA, as normas que os alteram/aderem/denunciam (2º nível) e todas as do ano corrente. Catálogo com ementa e situação de cada uma: `catalogo/confaz.md` (ex.: `python3 scripts/buscar.py "autopeças" --doc catalogo/confaz`).
 
 ## Citados mas NÃO disponíveis na base (42)
 

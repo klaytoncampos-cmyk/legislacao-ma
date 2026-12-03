@@ -1,5 +1,69 @@
 # Registro de atualizações da base
 
+## 2026-12-03 15:54
+
+- SEFAZ alterado: **Anexo 1.4.pdf** (atualizado na fonte em 2026-12-01 10:58:09)
+- SEFAZ alterado: **Anexo 4.30.pdf** (atualizado na fonte em 2026-12-01 10:58:24)
+- SEFAZ norma complementar NOVA: **RESOLUÇÃO ADMINISTRATIVA Nº 038/26**: Prorroga, até 18 de dezembro de 2026, o prazo para adesão ao Programa de Pagamento e Parcelamento de Créditos Tributários relacionados ao ICM e ao ICMS instituí
+- CONFAZ NOVO: protocolo 129/2026: "> PROTOCOLO ICMS Nº 129, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Altera o Protocolo ICMS nº 108, de 11 de outubro de 2013, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 108/2013
+  - ↳ norma alterada rebaixada: convenio 142/2018
+- CONFAZ NOVO: protocolo 130/2026: "> PROTOCOLO ICMS Nº 130, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Altera o Protocolo ICMS nº 114, de 16 de dezembro de 2011, que dispõe sobre a substituição tributár
+  - ↳ norma alterada rebaixada: protocolo 114/2011
+  - ↳ norma alterada rebaixada: convenio 142/2018
+- CONFAZ NOVO: protocolo 131/2026: "> PROTOCOLO ICMS Nº 131, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Altera o Protocolo ICMS nº 119, de 3 de setembro de 2012, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 119/2012
+  - ↳ norma alterada rebaixada: convenio 142/2018
+- CONFAZ NOVO: protocolo 132/2026: "> PROTOCOLO ICMS Nº 132, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Altera o Protocolo ICMS nº 175, de 6 de dezembro de 2013, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 175/2013
+- CONFAZ NOVO: protocolo 133/2026: "> PROTOCOLO ICMS Nº 132, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Altera o Protocolo ICMS nº 175, de 6 de dezembro de 2013, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 175/2013
+  - ↳ norma alterada rebaixada: protocolo 132/2026
+- CONFAZ NOVO: protocolo 134/2026: "> PROTOCOLO ICMS Nº 134, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Exclui o Estado de São Paulo do Protocolo ICMS nº 32, de 30 de julho de 1992, que dispõe sobre a su
+- CONFAZ NOVO: protocolo 135/2026: "> PROTOCOLO ICMS Nº 135, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Exclui o Estado de São Paulo do Protocolo ICMS nº 60, de 11 de agosto de 2011, que dispõe sobre a s
+  - ↳ norma alterada rebaixada: protocolo 60/2011
+- CONFAZ NOVO: protocolo 136/2026: "> PROTOCOLO ICMS Nº 136, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Revoga o Protocolo ICMS nº 11, de 5 de março de 2008, que dispõe sobre a substituição tributária na
+  - ↳ norma alterada rebaixada: protocolo 11/2008
+- CONFAZ NOVO: protocolo 137/2026: "> PROTOCOLO ICMS Nº 137, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Revoga o Protocolo ICMS nº 20, de 20 de fevereiro de 2013, que dispõe sobre a substituição tributár
+  - ↳ norma alterada rebaixada: protocolo 20/2013
+- CONFAZ NOVO: protocolo 138/2026: "> PROTOCOLO ICMS Nº 138, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Revoga o Protocolo ICMS nº 25, de 1º de abril de 2011, que dispõe sobre a substituição tributária n
+  - ↳ norma alterada rebaixada: protocolo 25/2011
+- CONFAZ NOVO: protocolo 139/2026: "> PROTOCOLO ICMS Nº 139, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Revoga o Protocolo ICMS nº 32, de 5 de junho de 2009, que dispõe sobre a substituição tributária na
+  - ↳ norma alterada rebaixada: protocolo 32/2009
+- CONFAZ NOVO: protocolo 140/2026: "> PROTOCOLO ICMS Nº 140, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Revoga o Protocolo ICMS nº 32, de 17 de julho de 2014, que dispõe sobre a substituição tributária n
+  - ↳ norma alterada rebaixada: protocolo 32/2014
+- CONFAZ NOVO: protocolo 141/2026: "> PROTOCOLO ICMS Nº 141, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 2.12.2026 Revoga o Protocolo ICMS nº 71, de 30 de setembro de 2011, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 71/2011
+- CONFAZ NOVO: protocolo 142/2026: "> PROTOCOLO ICMS Nº 142, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Revoga o Protocolo ICMS nº 92, de 23 de julho de 2009, que dispõe sobre a substituição tributária 
+  - ↳ norma alterada rebaixada: protocolo 92/2009
+- CONFAZ NOVO: protocolo 143/2026: "> PROTOCOLO ICMS Nº 143, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Revoga o Protocolo ICMS nº 104, de 16 de outubro de 2008, que dispõe sobre a substituição tributár
+  - ↳ norma alterada rebaixada: protocolo 104/2008
+- CONFAZ NOVO: protocolo 144/2026: "> PROTOCOLO ICMS Nº 144, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Revoga o Protocolo ICMS nº 104, de 10 de agosto de 2009, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 104/2009
+- CONFAZ NOVO: protocolo 145/2026: "> PROTOCOLO ICMS Nº 145, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Revoga o Protocolo ICMS nº 128, de 16 de agosto de 2010, que dispõe sobre a substituição tributári
+  - ↳ norma alterada rebaixada: protocolo 128/2010
+- CONFAZ NOVO: protocolo 146/2026: "> PROTOCOLO ICMS Nº 146, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 8, de 5 de março de 2008, que dispõe sobre a substituição tributária na
+  - ↳ norma alterada rebaixada: protocolo 8/2008
+- CONFAZ NOVO: protocolo 147/2026: "> PROTOCOLO ICMS Nº 147, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 31, de 5 de junho de 2009, que dispõe sobre a substituição tributária n
+  - ↳ norma alterada rebaixada: protocolo 31/2009
+- CONFAZ NOVO: protocolo 148/2026: "> PROTOCOLO ICMS Nº 148, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 57, de 11 de agosto de 2011, que dispõe sobre a substituição tributária
+  - ↳ norma alterada rebaixada: protocolo 57/2011
+- CONFAZ NOVO: protocolo 149/2026: "> PROTOCOLO ICMS Nº 149, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 136, de 6 de dezembro de 2013, que dispõe sobre a substituição tributár
+  - ↳ norma alterada rebaixada: protocolo 136/2013
+- CONFAZ NOVO: protocolo 150/2026: "> PROTOCOLO ICMS Nº 150, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 171, de 6 de dezembro de 2013, que dispõe sobre a substituição tributár
+  - ↳ norma alterada rebaixada: protocolo 171/2013
+- CONFAZ NOVO: protocolo 151/2026: "> PROTOCOLO ICMS Nº 151, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 14, de 8 de abril de 2016, que dispõe sobre a substituição tributária n
+  - ↳ norma alterada rebaixada: protocolo 14/2016
+- CONFAZ NOVO: protocolo 152/2026: "> PROTOCOLO ICMS Nº 152, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 28, de 5 de junho de 2009, que dispõe sobre a substituição tributária n
+  - ↳ norma alterada rebaixada: protocolo 28/2009
+  - ↳ norma alterada rebaixada: convenio 142/2018
+- CONFAZ NOVO: protocolo 153/2026: "> PROTOCOLO ICMS Nº 153, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 45, de 5 de abril de 2013, que dispõe sobre a substituição tributária n
+  - ↳ norma alterada rebaixada: protocolo 45/2013
+- CONFAZ NOVO: protocolo 154/2026: "> PROTOCOLO ICMS Nº 154, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Dispõe sobre a remessa de soja em grão do Estado de Mato Grosso para industrialização, por encomen
+- CONFAZ NOVO: protocolo 156/2026: "> PROTOCOLO ICMS Nº 156, DE 2 DE DEZEMBRO DE 2026 Publicado no DOU de 03.12.2026 Altera o Protocolo ICMS nº 15, de 23 de abril de 2007, que dispõe sobre a substituição tributária 
+  - ↳ norma alterada rebaixada: protocolo 15/2007
+  - ↳ norma alterada rebaixada: convenio 142/2018
+
 ## 2026-11-30 20:19
 
 - Pauta (valores de referência) NOVA: **PORTARIA Nº 430, DE 23 DE NOVEMBRO DE 2026**: Dispõe sobre inclusão de valores de produtos na tabela de Valores de Referência.

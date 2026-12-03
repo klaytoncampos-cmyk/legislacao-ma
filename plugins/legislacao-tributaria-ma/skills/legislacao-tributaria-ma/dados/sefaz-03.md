@@ -437,10 +437,10 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7680
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a44b6cd6-4663-4645-88df-9b8eb1dd3fd8
-atualizado_na_fonte: "2026-08-03 17:51:39"
-extraido_em: "2026-10-15"
-paginas: 2
-percentual_tachado: 0.0
+atualizado_na_fonte: "2026-12-01 10:58:24"
+extraido_em: "2026-12-03"
+paginas: 3
+percentual_tachado: 7.0
 paginas_escaneadas: []
 ---
 
@@ -455,28 +455,37 @@ ANEXO 4.0
 
 SUBSTITUIÇÃO TRIBUTÁRIA
 
-ANEXOS 4.30
+ANEXO 4.30
 
-DA ATRIBUIÇÃO DE RESPONSABILIDADE TRIBUTÁRIA, NO ÂMBITO DO ICMS, EM PRESTAÇÕES DE SERVIÇO DE COMUNICAÇÃO PARA A CAIXA ECONÔMICA FEDERAL.
+DA ATRIBUIÇÃO DE RESPONSABILIDADE TRIBUTÁRIA, NO ÂMBITO DO ICMS, EM PRESTAÇÕES DE SERVIÇO DE COMUNICAÇÃO PARA A
+
+CAIXA ECONÔMICA FEDERAL
+
 Acrescentado pelo Decreto nº 23.373 de 29 de agosto de 2007 DOE: 30 de agosto de 2007 Convênio ICMS 69/04 Vigência: na data de publicação do Decreto nº 23.373, produzindo efeitos a partir de 1º de janeiro de 2005.
+
 
 Art. 1º Na prestação de serviço de comunicação realizada por contribuinte para a Caixa Econômica Federal - CEF, referente às transações para captação de jogos lotéricos, efetuação de recebimento e pagamentos de contas e outras que utilizem o canal lotérico, fica atribuída à CEF, nos termos do artigo 124 do Código Tributário Nacional – Lei nº 5.172, de 25 de outubro de 1966, a responsabilidade pela retenção e recolhimento do ICMS relativo à mencionada prestação.
 
 §1º A base de cálculo é o preço do serviço, resultante do volume de transmissão originada em cada unidade federada.
 
-§2º Para cálculo do ICMS devido, será aplicada a alíquota interna no percentual de 25% (vinte e cinco) por cento, para os respectivos serviços, sobre a base definida no §1º.
+~~§2º Para cálculo do ICMS devido, será aplicada a alíquota interna no percentual de 25% (vinte e cinco) por cento, para os respectivos serviços, sobre a base definida no §1º.~~
+
+§2º Para cálculo do ICMS devido, será aplicada a alíquota interna no percentual de 23% (vinte e três) por cento, para os respectivos serviços, sobre a base definida no §1º.
+
+(NR com base na Lei 7.799/2002 (Art. 23, inciso III, alínea “h”)
 
 §3° Os créditos fiscais, para efeito de compensação pelo contribuinte, na conformidade da legislação do ICMS, deverão ser informados para a CEF, através de Nota Fiscal, com o objetivo de ser deduzido do valor do ICMS a ser retido.
 
 §4° A dedução do crédito fiscal indicado no §3º deverá ser rateada na proporção do valor da base de cálculo do ICMS referente a cada unidade federada
 
-§5° O recolhimento do ICMS retido deverá ser efetivado em favor de cada unidade federada até o 9° (nono) dia do mês subseqüente ao da ocorrência dos fatos geradores, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE.
+<!-- p. 2 -->
+§5° O recolhimento do ICMS retido deverá ser efetivado em favor de cada unidade federada até o 9° (nono) dia do mês subsequente ao da ocorrência dos fatos geradores, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE.
 
 Art. 2º A CEF informará a Secretaria de Fazenda, Finanças ou Tributação de cada unidade federada, até o 10º (décimo) dia após o recolhimento do imposto, o montante das prestações abrangidas pelo Convênio 69/04, de 24 de setembro de 2004, efetuadas no mês anterior, bem como o valor do imposto retido e do crédito deduzido.
 
 Art. 3º Fica a Comissão Técnica Permanente do ICMS autorizada a editar normas complementares ao Convênio 69/04, quando necessário, visando sua operacionalização.
 
-<!-- p. 2 -->
+<!-- p. 3 -->
 <<<DOC sefaz/anexo-4.31.1.md>>>
 ---
 documento: "Anexo 4.31.1"

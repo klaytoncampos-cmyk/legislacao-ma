@@ -1,0 +1,44 @@
+LEGISLAÇÃO TRIBUTÁRIA DO MARANHÃO (ICMS): SKILL PARA ASSISTENTES DE IA
+=====================================================================
+
+Texto integral e atualizado toda semana do CTE, do RICMS-MA e anexos, das normas da SEFAZ-MA, dos convênios e
+protocolos do CONFAZ e da pauta fiscal (valores de referência). Feita para o Claude Code; também pode ser testada
+no VS Code (Copilot), no Cursor e no Antigravity.
+
+Precisa de Python 3 instalado (no Windows, o mais simples é o "Python 3" da Microsoft Store).
+
+
+1) TEM O CLAUDE CODE? (RECOMENDADO: SE ATUALIZA SOZINHO)
+---------------------------------------------------------
+Não precisa deste arquivo. No Claude Code, rode:
+
+   /plugin marketplace add klaytoncampos-cmyk/legislacao-ma
+   /plugin install legislacao-tributaria-ma@legislacao-ma
+
+Depois: /plugin, Marketplaces, legislacao-ma, "Enable auto-update". Feche e abra o Claude Code.
+(Ou rode o instalador do item 2: ele percebe que o Claude Code existe e faz isso por você.)
+
+
+2) USA VS CODE (COPILOT), CURSOR, ANTIGRAVITY OU OUTRO ASSISTENTE?
+------------------------------------------------------------------
+a) Rode o instalador, que está na pasta "kit":
+     Windows:      clique duas vezes em kit\instalar-windows.cmd
+     Mac / Linux:  no Terminal, sh kit/instalar-mac-linux.sh --sem-claude
+   Ele copia a skill para a pasta "legislacao-ma-skill" da sua pasta de usuário.
+
+b) Abra o seu assistente, copie TODO o conteúdo de kit/COMECE-AQUI.md e cole no chat dele.
+   Ele registra a skill na configuração dele, faz um teste e te mostra o resultado.
+
+c) Para atualizar a base (sai versão nova toda semana), rode na pasta legislacao-ma-skill:
+     Windows:      atualizar-windows.cmd
+     Mac / Linux:  sh ~/legislacao-ma-skill/atualizar-mac-linux.sh
+   O assistente pode agendar isso para toda segunda-feira, se você pedir.
+
+
+AVISO
+-----
+Ferramenta de apoio à consulta. Não é publicação oficial da SEFAZ-MA nem do CONFAZ e não substitui a leitura do
+texto oficial (cada documento traz o link da fonte). Fora do Claude Code a skill funciona, mas foi testada com o
+Claude; confira as respostas com mais cuidado.
+
+Mais detalhes: README.md (nesta mesma pasta).

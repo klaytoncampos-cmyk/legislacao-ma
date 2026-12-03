@@ -65,6 +65,24 @@ Para testar, pergunte por exemplo:
 - *"Qual o valor de referência da Heineken lata 350 ml? E quanto era em março de 2024?"*
 - *"Histórico da pauta do cimento CP II Nassau 50 kg."*
 
+## Usar fora do Claude Code (VS Code, Cursor, Antigravity)
+
+A skill é feita para o Claude Code, mas é uma pasta comum (instruções em `SKILL.md`, base em Markdown e busca em
+Python), então outros assistentes que leem arquivos e rodam comandos também conseguem usá-la. Funciona, mas foi
+testada com o Claude: confira as respostas com mais cuidado.
+
+1. Baixe o kit (sempre a versão mais nova):
+   https://github.com/klaytoncampos-cmyk/legislacao-ma/archive/refs/heads/main.zip
+2. Descompacte e siga o `LEIA-ME.txt`: rode o instalador da pasta `kit` (Windows: `instalar-windows.cmd`;
+   Mac/Linux: `sh kit/instalar-mac-linux.sh --sem-claude`), que copia a skill para a pasta `legislacao-ma-skill`
+   da sua pasta de usuário.
+3. Cole o conteúdo de `kit/COMECE-AQUI.md` no chat do seu assistente: ele registra a skill na configuração dele e
+   faz um teste.
+4. Fora do Claude Code não há atualização automática: rode `atualizar-windows.cmd` ou `atualizar-mac-linux.sh`
+   (na pasta `legislacao-ma-skill`) toda semana, ou peça ao assistente para agendar.
+
+Se o instalador encontrar o Claude Code, ele instala o plugin pelo marketplace, que é o caminho recomendado.
+
 ## Atualizar na mão
 
 No terminal:

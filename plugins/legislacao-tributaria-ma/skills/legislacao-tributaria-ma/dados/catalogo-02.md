@@ -1,7 +1,7 @@
 <<<DOC catalogo/normas.md>>>
 # Catálogo: normas complementares da SEFAZ-MA
 
-2321 portarias, resoluções administrativas, decretos e instruções normativas cujo texto remete ao RICMS, a anexo do RICMS ou ao CTE, mais as normas *autônomas* de ICMS (benefícios, credenciamentos, prazos e regimes em decreto ou portaria próprios, que não citam o RICMS; *vigência não verificada* = anterior ao RICMS/2003). Situação: *vigente* = nenhuma revogação identificada no texto das outras normas da base (não é garantia); **REVOGADA** / *parcialmente revogada* = revogação encontrada em outra norma (detalhe no cabeçalho do arquivo); *alteradora* = só altera o RICMS/anexo (alteração já incorporada no texto consolidado).
+2322 portarias, resoluções administrativas, decretos e instruções normativas cujo texto remete ao RICMS, a anexo do RICMS ou ao CTE, mais as normas *autônomas* de ICMS (benefícios, credenciamentos, prazos e regimes em decreto ou portaria próprios, que não citam o RICMS; *vigência não verificada* = anterior ao RICMS/2003). Situação: *vigente* = nenhuma revogação identificada no texto das outras normas da base (não é garantia); **REVOGADA** / *parcialmente revogada* = revogação encontrada em outra norma (detalhe no cabeçalho do arquivo); *alteradora* = só altera o RICMS/anexo (alteração já incorporada no texto consolidado).
 
 | arquivo | tipo | data | ementa | remete a | situação |
 |---|---|---|---|---|---|
@@ -2326,3 +2326,4 @@
 | normas/resolucao/resolucao-035-2026-24757.md | resolucao | 2026-10-29 | Altera o Anexo 49 do Regulamento do ICMS-RICMS, aprovado pelo Decreto nº 19.714/03, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com gasolina e etanol anidro | Anexo 49, RICMS | alteradora (incorporada) |
 | normas/resolucao/resolucao-034-2026-24756.md | resolucao | 2026-10-29 | Altera o Anexo 48 do Regulamento do ICMS-RICMS, aprovado pelo Decreto nº 19.714/03, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações diesel, biodiesel e gás liqu | Anexo 48, RICMS | alteradora (incorporada) |
 | normas/resolucao/resolucao-021-2026-24923.md | resolucao | 2026-11-09 | Altera o Regulamento do ICMS-RICMS, aprovado pelo Decreto nº 19.714/03, relativamente ao Conhecimento de Transporte Eletrônico e Documento Auxiliar do Conhecimento de Transporte Eletrônico. | RICMS | alteradora com dispositivos próprios |
+| normas/resolucao/resolucao-038-2026-25143.md | resolucao | 2026-11-26 | Prorroga, até 18 de dezembro de 2026, o prazo para adesão ao Programa de Pagamento e Parcelamento de Créditos Tributários relacionados ao ICM e ao ICMS instituído pela Lei n° 12.591/25. | autônoma | autônoma (sem revogação identificada) |

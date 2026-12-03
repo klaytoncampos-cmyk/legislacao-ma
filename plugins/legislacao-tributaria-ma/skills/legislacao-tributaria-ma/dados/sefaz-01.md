@@ -12497,10 +12497,10 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7720
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c969174a-4153-4a1b-98ee-0f0bb1664e0f
-atualizado_na_fonte: "2026-08-03 17:43:38"
-extraido_em: "2026-10-15"
+atualizado_na_fonte: "2026-12-01 10:58:09"
+extraido_em: "2026-12-03"
 paginas: 136
-percentual_tachado: 30.7
+percentual_tachado: 30.8
 paginas_escaneadas: []
 ---
 
@@ -18142,7 +18142,11 @@ Parágrafo único. A opção a que se referem os incisos I e II será feita para
 Art. 15. Na hipótese de prestação de serviço de comunicação por meio de veiculação de mensagem de publicidade ou propaganda na televisão por assinatura, em rede nacional ou interestadual, adotar-se- á a proporcionalidade em relação à quantidade de assinantes de cada unidade federada, para fins de rateio do imposto devido entre as unidades federadas em cujo território ocorrer a prestação de serviço.
 
 
-§ 1º Para efeito do disposto no caput, aplicar-se-á o coeficiente proporcional à quantidade de assinantes de cada unidade federada sobre a base de cálculo original, sem redução, seguindo-se o cálculo do imposto devido pela aplicação do percentual de redução de base de cálculo e da alíquota de 25%.
+~~§ 1º Para efeito do disposto no caput, aplicar-se-á o coeficiente proporcional à quantidade de assinantes de cada unidade federada sobre a base de cálculo original, sem redução, seguindo-se o cálculo do imposto devido pela aplicação do percentual de redução de base de cálculo e da alíquota de 25%.~~
+
+§ 1º Para efeito do disposto no caput, aplicar-se-á o coeficiente proporcional à quantidade de assinantes de cada unidade federada sobre a base de cálculo original, sem redução, seguindo-se o cálculo do imposto devido pela aplicação do percentual de redução de base de cálculo e da alíquota de 23%.
+
+(NR com base na Lei 7.799/2002 (Art. 23, inciso III, alínea “h”)
 
 
 § 2º O imposto será recolhido pelo estabelecimento prestador do serviço:
@@ -18152,13 +18156,14 @@ I - neste Estado, até o 20º do mês subsequente à ocorrência do fato gerador
 
 II - às demais unidades federadas beneficiárias, até o décimo dia do mês subsequente à ocorrência do fato gerador, por meio de Guia Nacional de Recolhimento de Tributos Estaduais - GNRE, ou Documento de Arrecadação Estadual, conforme legislação de cada unidade da Federação.
 
+<!-- p. 106 -->
+7
+
 
 § 3º O estabelecimento que efetuar o recolhimento do imposto de que trata o § 1º, deverá:
 
 I - discriminar no livro registro de apuração do ICMS o valor recolhido em favor de cada unidade federada;
 
-<!-- p. 106 -->
-7
 
 II - remeter às Secretarias de Fazenda, Finanças, Tributação ou Controle da Receita das unidades federadas abrangidas pela prestação de serviço, até o último dia útil do mês subsequente à ocorrência do fato gerador, listagem ou arquivo magnético, conforme dispuserem as legislações tributárias respectivas, contendo as seguintes informações:
 
@@ -18188,13 +18193,16 @@ Parágrafo único. A reabilitação do contribuinte à fruição do benefício f
 
 (AC Dec.24.748/08)
 
-Art. 18 Fica reduzida a base de cálculo do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, incidente na prestação de serviços de telecomunicações destinada a empresa de call center, de forma que a respectiva carga tributária seja equivalente aos seguintes percentuais, a serem aplicados sobre o valor da prestação dos serviços:
+Art. 18 Fica reduzida a base de cálculo do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e
+
+<!-- p. 107 -->
+7
+
+Intermunicipal e de Comunicação - ICMS, incidente na prestação de serviços de telecomunicações destinada a empresa de call center, de forma que a respectiva carga tributária seja equivalente aos seguintes percentuais, a serem aplicados sobre o valor da prestação dos serviços:
 
 
 I - 10% (dez por cento), relativamente aos estabelecimentos localizados na região metropolitana de São Luís;
 
-<!-- p. 107 -->
-7
 
 II - 7% (sete por cento), relativamente aos estabelecimentos localizados fora da região metropolitana de São Luís.
 
@@ -18226,17 +18234,14 @@ III - a não haver nenhum ônus para o usuário (consumidor final) que efetuar a
 
 § 5º O contribuinte será descredenciado caso seja verificada a inobservância das normas de credenciamento estabelecidas no ato normativo previsto no inciso I, do parágrafo anterior. AC Dec. 25.373/09
 
+<!-- p. 108 -->
+7
 
 Art. 19. Na hipótese de desembaraço aduaneiro de mercadoria ou bem importado sob o amparo do Regime Especial Aduaneiro de Admissão Temporária previsto na legislação federal específica, a base de cálculo fica reduzida conforme o previsto no § 1o do art. 23 do Anexo 1.1 deste Regulamento.
 (AC RA 02/11)
 
 
-Art. 20. Fica reduzida a base de cálculo do ICMS incidente na prestação de serviço de
-
-<!-- p. 108 -->
-7
-
-comunicação, na modalidade de monitoramento e rastreamento de veículo e carga, de forma que a carga tributária seja equivalente à apuração do percentual de 5% (cinco por cento) do valor da prestação, observado o seguinte:
+Art. 20. Fica reduzida a base de cálculo do ICMS incidente na prestação de serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo e carga, de forma que a carga tributária seja equivalente à apuração do percentual de 5% (cinco por cento) do valor da prestação, observado o seguinte:
 
 
 I - a redução é aplicada, opcionalmente, pelo contribuinte, em substituição ao sistema normal de tributação do ICMS;
@@ -18270,13 +18275,15 @@ f) valor do ICMS cobrado.
 
 § 2º A redução da base de cálculo fica condicionada a que:
 
-I - o contribuinte beneficiado adote como base de cálculo do ICMS incidente sobre o serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo e carga, o valor total dos serviços cobrados do tomador;
-
-
-II - o contribuinte beneficiado desista formalmente de ações judiciais e recursos administrativos de sua iniciativa contra a Fazenda Pública deste Estado, visando ao afastamento da cobrança de ICMS sobre o serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo e carga.
+I - o contribuinte beneficiado adote como base de cálculo do ICMS incidente sobre o
 
 <!-- p. 109 -->
 7
+
+serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo e carga, o valor total dos serviços cobrados do tomador;
+
+
+II - o contribuinte beneficiado desista formalmente de ações judiciais e recursos administrativos de sua iniciativa contra a Fazenda Pública deste Estado, visando ao afastamento da cobrança de ICMS sobre o serviço de comunicação, na modalidade de monitoramento e rastreamento de veículo e carga.
 
 
 § 3º A empresa localizada em outra unidade federada que pretender prestar o serviço, no regime de redução de base de cálculo, para tomadores localizados neste Estado deverá inscrever-se no cadastro de contribuintes do ICMS do Maranhão, caso em que o recolhimento do imposto darse-á por GNRE - Guia Nacional de Recolhimento.
@@ -18308,7 +18315,12 @@ II - o contribuinte beneficiado desista formalmente de ações judiciais e recur
 ~~15.114.494/0002-93 12.406.820-0~~
 
 ~~03 GLENCORE SERVIÇOS S/A~~
-~~08.236.381/0003-86 12.407.414-6 04 TERMINAL CORREDOR NORTE S/A 14.907.194/0002-07 12.408.462-1 05 INTEGRAÇÃO MARANHENSE TRANSMISSORA DE ENERGIA S/A~~
+~~08.236.381/0003-86 12.407.414-6 04 TERMINAL CORREDOR NORTE S/A 14.907.194/0002-07 12.408.462-1~~
+
+<!-- p. 110 -->
+7
+
+~~05 INTEGRAÇÃO MARANHENSE TRANSMISSORA DE ENERGIA S/A~~
 
 ~~14.871.900/0002-08 12.393.442-7~~
 
@@ -18318,8 +18330,6 @@ II - o contribuinte beneficiado desista formalmente de ações judiciais e recur
 ~~07 ATE XX TRANSMISSORA DE ENERGIA S/A~~
 ~~18.274.502/0003-38 12.417.759-0~~
 
-<!-- p. 110 -->
-7
 
 Art. 21. Fica reduzida, até 31 de dezembro de 2021, a base de cálculo do ICMS em 50% (cinquenta por cento), nas operações internas com máquinas, equipamentos e aparelhos, bem como suas partes, peças e demais insumos, com a finalidade de concluir a implantação do terminal portuário do Estado do Maranhão, denominado Terminal de Grãos do Maranhão – TEGRAM.
 
@@ -18349,16 +18359,14 @@ Art. 21. Fica reduzida, até 31 de dezembro de 2021, a base de cálculo do ICMS 
 
 ~~III~~ ~~- possua sede no Estado concedente;~~
 
+<!-- p. 111 -->
+7
+
 ~~IV~~ ~~- comprove geração de empregos diretos no Estado concedente.~~
 
 ~~§ 1º O reconhecimento do benefício de que trata este artigo obedecerá ao disposto em regulamentação específica do Estado concedente.~~
 
-~~§ 2º Ao contribuinte que possuir as características previstas no caput deste artigo,~~
-
-<!-- p. 111 -->
-7
-
-~~observado o disposto no § 1º, poderá ser concedido diferimento do ICMS incidente sobre as operações de importação e do diferencial de alíquotas nas operações interestaduais para os bens indicados no seu Anexo Único.~~
+~~§ 2º Ao contribuinte que possuir as características previstas no caput deste artigo, observado o disposto no § 1º, poderá ser concedido diferimento do ICMS incidente sobre as operações de importação e do diferencial de alíquotas nas operações interestaduais para os bens indicados no seu Anexo Único.~~
 
 ~~(Art. 21-A e Anexo – AC pela RA nº 16/19)~~
 (Revogado pela RA nº 06/20)

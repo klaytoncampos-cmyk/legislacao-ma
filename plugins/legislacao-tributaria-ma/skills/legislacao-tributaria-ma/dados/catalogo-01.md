@@ -2300,7 +2300,7 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/convenio/convenio-138-2026.md | CONVÊNIO ICMS 138/26 | Altera o Convênio ICMS nº 4, de 27 de janeiro de 2026, que concede isenção e suspensão do ICMS nas operações e prestações relacionadas com a Copa do Mundo Feminina da FIFA 2027, e dá outras providências. |  |  |
 | confaz/convenio/convenio-139-2026.md | CONVÊNIO ICMS 139/26 | Altera o Convênio ICMS nº 77, de 5 de agosto de 2011, que dispõe sobre o regime de substituição tributária aplicável ao ICMS incidente sobre as sucessivas operações internas ou interestaduais relativas à circulação de en |  | via:convenio-77/11 |
 
-## Protocolos ICMS (857)
+## Protocolos ICMS (884)
 
 | arquivo | norma | ementa | situação | citado em |
 |---|---|---|---|---|
@@ -3161,6 +3161,33 @@ Situação lida do cabeçalho da norma no CONFAZ (vazio = nenhuma revogação/de
 | confaz/protocolo/protocolo-126-2026.md | PROTOCOLO ICMS 126/26 | Dispõe sobre a suspensão do ICMS nas operações com carne bovina, originadas do Estado de Alagoas com destino a industrialização no Estado de Pernambuco, e respectivo retorno dos produtos industrializados, promovidas entr |  |  |
 | confaz/protocolo/protocolo-127-2026.md | PROTOCOLO ICMS 127/26 | Dispõe sobre a exclusão do Estado do Espírito Santo e altera o Protocolo ICMS nº 20, de 1º de julho de 2005, que dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorve |  |  |
 | confaz/protocolo/protocolo-128-2026.md | PROTOCOLO ICMS 128/26 | Dispõe sobre a exclusão do Estado do Espírito Santo do Protocolo ICMS nº 45, de 5 de dezembro de 1991, que dispõe sobre a substituição tributária nas operações com sorvete. |  |  |
+| confaz/protocolo/protocolo-129-2026.md | PROTOCOLO ICMS 129/26 | Altera o Protocolo ICMS nº 108, de 11 de outubro de 2013, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-130-2026.md | PROTOCOLO ICMS 130/26 | Altera o Protocolo ICMS nº 114, de 16 de dezembro de 2011, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-131-2026.md | PROTOCOLO ICMS 131/26 | Altera o Protocolo ICMS nº 119, de 3 de setembro de 2012, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-132-2026.md | PROTOCOLO ICMS 132/26 | Altera o Protocolo ICMS nº 175, de 6 de dezembro de 2013, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-133-2026.md | PROTOCOLO ICMS 133/26 | Altera o Protocolo ICMS nº 175, de 6 de dezembro de 2013, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-134-2026.md | PROTOCOLO ICMS 134/26 |  |  |  |
+| confaz/protocolo/protocolo-135-2026.md | PROTOCOLO ICMS 135/26 |  |  |  |
+| confaz/protocolo/protocolo-136-2026.md | PROTOCOLO ICMS 136/26 | Revoga o Protocolo ICMS nº 11, de 5 de março de 2008, que dispõe sobre a substituição tributária nas operações com materiais de construção que especifica. |  |  |
+| confaz/protocolo/protocolo-137-2026.md | PROTOCOLO ICMS 137/26 | Revoga o Protocolo ICMS nº 20, de 20 de fevereiro de 2013, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-138-2026.md | PROTOCOLO ICMS 138/26 | Revoga o Protocolo ICMS nº 25, de 1º de abril de 2011, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-139-2026.md | PROTOCOLO ICMS 139/26 | Revoga o Protocolo ICMS nº 32, de 5 de junho de 2009, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-140-2026.md | PROTOCOLO ICMS 140/26 | Revoga o Protocolo ICMS nº 32, de 17 de julho de 2014, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-141-2026.md | PROTOCOLO ICMS 141/26 | Revoga o Protocolo ICMS nº 71, de 30 de setembro de 2011, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-142-2026.md | PROTOCOLO ICMS 142/26 | Revoga o Protocolo ICMS nº 92, de 23 de julho de 2009, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-143-2026.md | PROTOCOLO ICMS 143/26 | Revoga o Protocolo ICMS nº 104, de 16 de outubro de 2008, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-144-2026.md | PROTOCOLO ICMS 144/26 | Revoga o Protocolo ICMS nº 104, de 10 de agosto de 2009, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-145-2026.md | PROTOCOLO ICMS 145/26 | Revoga o Protocolo ICMS nº 128, de 16 de agosto de 2010, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno. |  |  |
+| confaz/protocolo/protocolo-146-2026.md | PROTOCOLO ICMS 146/26 | Altera o Protocolo ICMS nº 8, de 5 de março de 2008, que dispõe sobre a substituição tributária nas operações com produtos eletrodomésticos, eletroeletrônicos e equipamentos de informática. |  |  |
+| confaz/protocolo/protocolo-147-2026.md | PROTOCOLO ICMS 147/26 | Altera o Protocolo ICMS nº 31, de 5 de junho de 2009, que dispõe sobre a substituição tributária nas operações com produtos eletrônicos, eletroeletrônicos e eletrodomésticos. |  |  |
+| confaz/protocolo/protocolo-148-2026.md | PROTOCOLO ICMS 148/26 | Altera o Protocolo ICMS nº 57, de 11 de agosto de 2011, que dispõe sobre a substituição tributária nas operações com produtos eletrônicos, eletroeletrônicos e eletrodomésticos. |  |  |
+| confaz/protocolo/protocolo-149-2026.md | PROTOCOLO ICMS 149/26 | Altera o Protocolo ICMS nº 136, de 6 de dezembro de 2013, que dispõe sobre a substituição tributária nas operações com produtos eletrônicos, eletroeletrônicos e eletrodomésticos. |  |  |
+| confaz/protocolo/protocolo-150-2026.md | PROTOCOLO ICMS 150/26 | Altera o Protocolo ICMS nº 171, de 6 de dezembro de 2013, que dispõe sobre a substituição tributária nas operações com produtos eletrônicos, eletroeletrônicos e eletrodomésticos. |  |  |
+| confaz/protocolo/protocolo-151-2026.md | PROTOCOLO ICMS 151/26 | Altera o Protocolo ICMS nº 14, de 8 de abril de 2016, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-152-2026.md | PROTOCOLO ICMS 152/26 | Altera o Protocolo ICMS nº 28, de 5 de junho de 2009, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-153-2026.md | PROTOCOLO ICMS 153/26 | Altera o Protocolo ICMS nº 45, de 5 de abril de 2013, que dispõe sobre a substituição tributária nas operações com produtos alimentícios. |  |  |
+| confaz/protocolo/protocolo-154-2026.md | PROTOCOLO ICMS 154/26 | Dispõe sobre a remessa de soja em grão do Estado de Mato Grosso para industrialização, por encomenda, no Estado de Minas Gerais, com suspensão do ICMS. |  |  |
+| confaz/protocolo/protocolo-156-2026.md | PROTOCOLO ICMS 156/26 | Altera o Protocolo ICMS nº 15, de 23 de abril de 2007, que dispõe sobre a substituição tributária nas operações com produtos eletrodomésticos, eletroeletrônicos e equipamentos de informática. |  |  |
 
 ## Ajustes SINIEF (387)
 
