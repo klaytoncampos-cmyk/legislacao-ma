@@ -1,5 +1,9 @@
 # Registro de atualizações da base
 
+## 2026-12-07 09:43
+
+- CONFAZ citado e baixado: protocolo 32/1992
+
 ## 2026-12-03 15:54
 
 - SEFAZ alterado: **Anexo 1.4.pdf** (atualizado na fonte em 2026-12-01 10:58:09)
