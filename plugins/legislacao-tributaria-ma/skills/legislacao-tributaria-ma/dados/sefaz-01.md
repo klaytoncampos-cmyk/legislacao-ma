@@ -2554,8 +2554,8 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7722
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2542e265-d3a3-4917-ad21-8b5806720917
-atualizado_na_fonte: "2026-11-23 08:55:33"
-extraido_em: "2026-11-24"
+atualizado_na_fonte: "2026-12-11 08:46:22"
+extraido_em: "2026-12-13"
 paginas: 138
 percentual_tachado: 17.2
 paginas_escaneadas: []
@@ -2577,16 +2577,16 @@ ISENÇÕES, INCENTIVOS E BENEFÍCIOS FISCAIS
 ANEXO 1.2 DA ISENÇÃO POR TEMPO DETERMINADO Alterações:
 Decreto nº 19.892/03, Decreto nº 20.216/03, Decreto nº 20.272/04, Decreto nº 20.273/04, Decreto nº 20.275/04, Decreto nº 20.276/04, Decreto nº 20.417/04, Decreto nº 20.424/04 Decreto nº 20.609/04, Decreto nº 20.907/04, Decreto nº 21.378/05, Decreto nº 21.404/05 Decreto nº 21.405/05, Decreto nº 21.406/05, Decreto nº 21.602/05, Decreto nº 21.603/05 Decreto nº 21.604/05, Decreto nº 21.612/05, Decreto nº 21.903/06, Decreto nº 22.198/06 Decreto nº 22.199/06, Decreto nº 22.500/06, Decreto nº 22.502/06, Decreto nº 22.506/06 Decreto nº 22.843/06, Decreto nº 22.848/06, Decreto nº 22.850/06, Decreto nº 23.227/07 Decreto nº 23.232/07, Decreto nº 23.234/07, Decreto nº 23.235/07, Decreto nº 23.236/07 Decreto nº 23.240/07, Decreto nº 23.251/07, Decreto nº 23.253/07, Decreto nº 23.254/07 Decreto nº 23.255/07, Decreto nº 23.256/07, Decreto nº 23.269/07, Decreto nº 23.271/07 Decreto nº 23.274/07, Decreto nº 23.367/07, Decreto nº 23.368/07, Decreto nº 23.552/07 Decreto nº 23.553/07, Decreto nº 23.555/07, Decreto nº 23.559/07, Decreto nº 23.560/07 Decreto nº 23.561/07, Decreto nº 23.650/07, Decreto nº 23.652/07, Decreto nº 23.809/08 Decreto nº 24.022/08, Decreto nº 24.025/08, Decreto nº 24.038/08, Decreto nº 24.040/08 Decreto nº 24.223/08, Decreto nº 24.225/08, Decreto nº 24.430/08, Decreto nº 24.442/08 Decreto nº 24.630/08, Decreto nº 25.014/08, Decreto nº 25.020/08, Decreto nº 25.022/08 Decreto nº 25.023/08, Decreto nº 25.127/09, Decreto nº 25.312/09, Decreto nº 25.371/09 Decreto nº 25.667/08, Decreto nº 25.669/09, Decreto nº 26.243/09, Decreto nº 26.249/09 Decreto nº 26.257/09, Decreto nº 26.277/10, Decreto nº 26.399/10, Decreto nº 26.453/10
 
-Resoluções Administrativas nº: 06/11, 09/11, 11/12, 16/12, 35/12, 38/12, 41/12, 01/13, 09/13, 13/13, 19/13, 21/13, 26/13, 40/13, 47/13, 63/13, 72/13, 73/13, 74/13, 75/13, 03/14, 04/14, 08/15, 24/15, 03/16, 03/17, 09/17, 17/19, 18/19, 02/20, 20/20; 24/20, 41/20, 04/21, 05/21, 09/21, 10/21, 28/21, 43/21, 44/21, 45/21, 46/21, 50/21, 57/21, 58/21, 61/21, 62/21, 31/22, 32/22, 39/22, 40/22, 41/22, 51/22, 62/22, 63/22, 71/22, 72/22, 73/22, 75/22, 77/22, 81/22,86/22, 07/23, 21/23, 03/24,08/24, 01/25, 11/25; 12/25, 17/25, 18/25, 21/25, 29/25, 30/25, 31/25, 32/25, 46/25, 51/25, 14/26, 15/26, 16/26, 29/26
+Resoluções Administrativas nº: 06/11, 09/11, 11/12, 16/12, 35/12, 38/12, 41/12, 01/13, 09/13, 13/13, 19/13, 21/13, 26/13, 40/13, 47/13, 63/13, 72/13, 73/13, 74/13, 75/13, 03/14, 04/14, 08/15, 24/15, 03/16, 03/17, 09/17, 17/19, 18/19, 02/20, 20/20; 24/20, 41/20, 04/21, 05/21, 09/21, 10/21, 28/21, 43/21, 44/21, 45/21, 46/21, 50/21, 57/21, 58/21, 61/21, 62/21, 31/22, 32/22, 39/22, 40/22, 41/22, 51/22, 62/22, 63/22, 71/22, 72/22, 73/22, 75/22, 77/22, 81/22,86/22, 07/23, 21/23, 03/24,08/24, 01/25, 11/25; 12/25, 17/25, 18/25, 21/25, 29/25, 30/25, 31/25, 32/25, 46/25, 51/25, 14/26, 15/26, 16/26, 29/26, 37/26
 
 
 Art. 1° São isentas do ICMS conforme artigo 9° do RICMS:
 
-I – até 31 de dezembro de 2026, as operações de entrada de mercadorias importadas do exterior a serem utilizadas no processo de fracionamento e industrialização de componentes e derivados do sangue ou na sua embalagem, acondicionamento ou reacondicionamento desde que realizadas por órgão e entidade de hematologia e hemoterapia dos governos federal, estadual ou municipal sem fins lucrativos e na hipótese de a importação ser efetuada com isenção ou alíquota zero do Imposto de Importação; (Convênios ICMS 24/89, 124/93 e 121/95, 10/01, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23).
+I – até 31 de dezembro de 2028, as operações de entrada de mercadorias importadas do exterior a serem utilizadas no processo de fracionamento e industrialização de componentes e derivados do sangue ou na sua embalagem, acondicionamento ou reacondicionamento desde que realizadas por órgão e entidade de hematologia e hemoterapia dos governos federal, estadual ou municipal sem fins lucrativos e na hipótese de a importação ser efetuada com isenção ou alíquota zero do Imposto de Importação; (Convênios ICMS 24/89, 124/93 e 121/95, 10/01, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26).
 
-(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 03/13, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21,46/21,
+(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 03/13, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21,46/21, 08/24, 07/26, RA
 
-08/24, 07/26)
+37/26)
 
 <!-- p. 2 -->
 2
@@ -2598,12 +2598,11 @@ II ~~– até 31 de março de 2022, as saídas de óleo lubrificante usado ou co
 
 (Revogado pela RA nº 46/21- CV 60/21)
 
-III – até 31 de dezembro de 2026, as operações relativas às saídas de rapadura de qualquer tipo; (Convênios ICMS 74/90, 116/93, 22/95, 121/97, 23/98, 10/0, 48/03, 10/04, 149/06, 48/07, 76/07, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21, 226/23).
+III – até 31 de dezembro de 2028, as operações relativas às saídas de rapadura de qualquer tipo; (Convênios ICMS 74/90, 116/93, 22/95, 121/97, 23/98, 10/0, 48/03, 10/04, 149/06, 48/07, 76/07, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26).
 
 (NR Dec. 20.273/04, 20.609/04, 23.254/07, 23.235/07, 23.553/0, 23.650/0, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10,)
 
-(RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
-
+(RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 IV ~~– até 30 de abril de 2024, as operações relativas às aquisições de equipamentos e acessórios constantes da lista abaixo, que se destinem, exclusivamente, ao atendimento a pessoas portadoras de deficiência física, auditiva, mental, visual e múltipla, cuja aplicação seja indispensável ao tratamento de locomoção das mesmas, observado: (Convênios ICMS 38/91, 124/93, 121/95, 47/97, 7/00, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21)~~
 
@@ -2615,9 +2614,9 @@ a) ~~o benefício fiscal se estende às importações do exterior, desde que nã
 b) ~~a necessidade de que as aquisições sejam efetuadas por instituições públicas estaduais ou entidades assistenciais sem fins lucrativos e que estejam vinculadas a programa de recuperação do portador de deficiência;~~
 
 
-IV - até 31 de dezembro de 2026, as operações relativas às aquisições de equipamentos e acessórios constantes do Anexo Único do Convênio ICMS nº 38, de 7 de agosto de 1991, que se destinem, exclusivamente, ao atendimento a pessoas portadoras de deficiência física, auditiva, mental, visual e múltipla, cuja aplicação seja indispensável ao tratamento de locomoção das mesmas, observado: (Convênios ICMS 38/91, 124/93, 121/95, 47/97, 7/00, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+IV - até 31 de dezembro de 2028, as operações relativas às aquisições de equipamentos e acessórios constantes do Anexo Único do Convênio ICMS nº 38, de 7 de agosto de 1991, que se destinem, exclusivamente, ao atendimento a pessoas portadoras de deficiência física, auditiva, mental, visual e múltipla, cuja aplicação seja indispensável ao tratamento de locomoção das mesmas, observado: (Convênios ICMS 38/91, 124/93, 121/95, 47/97, 7/00, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR – RA 72/22, 08/24, 07/26)
+(NR – RA 72/22, 08/24, 07/26, 37/26)
 
 a) o benefício fiscal se estende às importações do exterior, desde que não exista equipamento ou acessório similar de fabricação nacional;
 
@@ -2663,9 +2662,9 @@ Convênio 47/97)
 
 7615.20.00 barra de apoio para portador de deficiência física (Conv. ICMS 94/03) AC Dec.20.216/03
 
-V – até 31 de dezembro de 2026, o recebimento dos remédios abaixo relacionados, sem similar nacional, importados do exterior diretamente pela APAE - Associação de Pais e Amigos dos Excepcionais: (Convênios ICMS 41/91, 124/93, 121/95, 10/01, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+V – até 31 de dezembro de 2028, o recebimento dos remédios abaixo relacionados, sem similar nacional, importados do exterior diretamente pela APAE - Associação de Pais e Amigos dos Excepcionais: (Convênios ICMS 41/91, 124/93, 121/95, 10/01, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08,15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08,15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 <!-- p. 5 -->
 5
@@ -2719,48 +2718,39 @@ itens 6 a 32 pelo Decreto nº 25.022/08
 44 - Reagente para determinação de Peptídio C 3002.1029
 45 - Reagente para determinação de cortisol 3002.1029
 46 - Reagente controle Kit Fasc controle de Hemoglobinas 3002.1029
+47 - Reagente para determinação de Alfafetoproteína 3002.1029
 
 <!-- p. 6 -->
 6
 
-47 - Reagente para determinação de Alfafetoproteína 3002.1029
-
 (itens 33 a 47 – AC pela RA 38/12 )
 
-VI – até 31 de dezembro de 2026, a importação do exterior de reprodutores e matrizes caprinas de comprovada superioridade genética, na forma estabelecida, em Portaria, pelo titular da Receita Estadual, quando efetuada diretamente por produtores; (Convênios ICMS 20/92, 121/95, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+VI – até 31 de dezembro de 2028, a importação do exterior de reprodutores e matrizes caprinas de comprovada superioridade genética, na forma estabelecida, em Portaria, pelo titular da Receita Estadual, quando efetuada diretamente por produtores; (Convênios ICMS 20/92, 121/95, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17;133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 20.272/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17,18/19, 20/20, 41/20, 09/21, 46/21, 08/24,07/26)
+(NR Dec. 20.272/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17,18/19, 20/20, 41/20, 09/21, 46/21, 08/24,07/26, 37/26)
 
-VII – até 31 de dezembro de 2026, a doação de mercadorias, em operações internas e interestaduais, por contribuintes do imposto, a Órgão de Estado da Educação, para distribuição, também por doação, à rede oficial de ensino, dispensado o estorno do crédito fiscal; (Convênios ICMS 78/92, 22/95, 121/97, 23/98, 10/01, 30/03, 18/05, 53/08, 71/08; 138/08, 69/09, 01/10, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+VII – até 31 de dezembro de 2028, a doação de mercadorias, em operações internas e interestaduais, por contribuintes do imposto, a Órgão de Estado da Educação, para distribuição, também por doação, à rede oficial de ensino, dispensado o estorno do crédito fiscal; (Convênios ICMS 78/92, 22/95, 121/97, 23/98, 10/01, 30/03, 18/05, 53/08, 71/08; 138/08, 69/09, 01/10, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
-VIII – até 31 de dezembro de 2026, as saídas internas e interestaduais de póslarva de camarão; (Convênios ICMS 123/92, 148/92, 121/97, 23/98, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+VIII – até 31 de dezembro de 2028, as saídas internas e interestaduais de póslarva de camarão; (Convênios ICMS 123/92, 148/92, 121/97, 23/98, 10/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 20.272/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10)
+(NR Dec. 20.272/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) ( RA 35/12, 04/14, 08/15, 03/16, 09/17,18/19, 20/20, 41/20, 09/21, 46/21, 08/24,07/26, 37/26)
 
-( RA 35/12, 04/14, 08/15, 03/16, 09/17,18/19, 20/20, 41/20, 09/21, 46/21, 08/24)
+IX – até 31 de dezembro de 2028, as prestações internas de transporte de calcário, desde que vinculado a programas estaduais de preservação ambiental; (Convênios ICMS 29/93, 151/94, 102/96, 23/98, 10/01, 14/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-IX – até 31 de dezembro de 2026, as prestações internas de transporte de calcário, desde que vinculado a programas estaduais de preservação ambiental; (Convênios ICMS 29/93, 151/94, 102/96, 23/98, 10/01, 14/01, 30/03, 18/05, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
-
-(NR Dec. 20.272/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10)
-
-(RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
-
+(NR Dec. 20.272/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26,37/26)
 
 X ~~– até 30 de abril de 2003, as aquisições de bens destinados ao ativo fixo ou imobilizado de estabelecimentos industriais e agropecuários, relativamente ao diferencial de alíquota; (Convênios ICMS 55/93, 151/94, 121/97, 23/98,10/01)~~
 
 (Revogado por decurso de prazo)
 
-XI – até 31 de dezembro de 2026, as operações com os produtos e equipamentos utilizados em diagnóstico em imunohematologia, sorologia e coagulação, abaixo relacionados, destinados a órgãos ou entidades da administração pública, direta ou indireta, bem como sua autarquias e fundações, ficando permitida a manutenção dos créditos de ICMS relativos às
+XI – até 31 de dezembro de 2028, as operações com os produtos e equipamentos utilizados em diagnóstico em imunohematologia, sorologia e coagulação, abaixo relacionados, destinados a órgãos ou entidades da administração pública, direta ou indireta, bem como sua autarquias e fundações, ficando permitida a manutenção dos créditos de ICMS relativos às entradas dos produtos e equipamentos cujas saídas subsequentes estejam alcançadas pela isenção:(Convênios ICMS 84/97, 66/00, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
+
+(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 <!-- p. 7 -->
 7
-
-entradas dos produtos e equipamentos cujas saídas subsequentes estejam alcançadas pela isenção:(Convênios ICMS 84/97, 66/00, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
-
-(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
-
 
 Descrição dos Produtos Posição NBM/SH
 1. Da linha de imunohematologia
@@ -2804,17 +2794,17 @@ d) Samplers (pipetador automático) para diagnósticos em imunohematologia/ soro
 8479.89.12
 
 
-XII – até 31 de dezembro de 2026, as operações e prestações referentes às saídas de mercadorias, em decorrência de doação a órgãos e entidades da administração direta e indireta da União, dos Estados e dos Municípios ou às entidades assistenciais reconhecidas como de utilidade pública, para assistência às vítimas de situação de seca nacionalmente
+XII – até 31 de dezembro de 2028, as operações e prestações referentes às saídas de mercadorias, em decorrência de doação a órgãos e entidades da administração direta e indireta da União, dos Estados e dos Municípios ou às entidades assistenciais reconhecidas como de utilidade pública, para assistência às vítimas de situação de seca nacionalmente reconhecida, na área de abrangência da Sudene, exceto nas saídas promovidas pela CONAB; (Convênios ICMS 57/98, 117/98, 10/01, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23,131/26)
+
+(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
+
+
+XIII ~~– até 30 de abril de 2024, as operações com os equipamentos e insumos abaixo indicados, classificados pela NBM/SH, ficando condicionada a fruição dos benefícios~~
 
 <!-- p. 8 -->
 8
 
-reconhecida, na área de abrangência da Sudene, exceto nas saídas promovidas pela CONAB; (Convênios ICMS 57/98, 117/98, 10/01, 30/03, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
-
-(NR Dec. 20.272/04, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
-
-
-XIII ~~– até 30 de abril de 2024, as operações com os equipamentos e insumos abaixo indicados, classificados pela NBM/SH, ficando condicionada a fruição dos benefícios previstos neste inciso o estabelecimento de isenção ou alíquota zero dos Impostos de Importação ou sobre Produtos Industrializados: (Convênios ICMS 01/99, 05/99, 55/99, 84/00,~~
+~~previstos neste inciso o estabelecimento de isenção ou alíquota zero dos Impostos de Importação ou sobre Produtos Industrializados: (Convênios ICMS 01/99, 05/99, 55/99, 84/00,~~
 
 ~~55/01, 80/02, 149/02, 30/03, 10/04, 149/06, 40/07, 104/11, 163/13, 49/17; 133/19; 101/20, 133/20, 28/21, 178/21)~~
 
@@ -2844,10 +2834,6 @@ ITEM NCM EQUIPAMENTOS E INSUMOS
 3006.10.19 Fio de nylon 10.0
 03
 3006.10.19 Fio de nylon 9.0
-
-<!-- p. 9 -->
-9
-
 04
 3004.90.99 Conjuntos de troca e concentrados polietrolíticos para diálise (Conv. ICMS 90/04) NR Dec. 23.367/07
 
@@ -2862,7 +2848,12 @@ ITEM NCM EQUIPAMENTOS E INSUMOS
 07
 3006.10.90 Tela inorgânica média (101 a 400 cm2)
 08
-3006.10.90 Tela inorgânica grande (acima de 401 cm2) ~~09~~
+3006.10.90 Tela inorgânica grande (acima de 401 cm2)
+
+<!-- p. 9 -->
+9
+
+~~09~~
 ~~3006.40.20 Cimento ortopédico (dose 40 g)~~
 09
 3006.40.20 Cimento ortopédico com medicamento ou não
@@ -2930,10 +2921,6 @@ Berrmann
 9018.39.29 Introdutor para cateter com e sem válvula
 36
 9018.39.29 Cateter de termodiluição
-
-<!-- p. 10 -->
-1
-
 37
 9018.39.29 Cateter tenckhoff ou similar de longa permanência para
 
@@ -2952,6 +2939,10 @@ diálise peritoneal
 9018.90.40 Rins artificiais
 44
 9018.90.95 Clips para aneurisma
+
+<!-- p. 10 -->
+1
+
 45
 9018.90.95 Kit grampeador intraluminar Sap
 46
@@ -3017,10 +3008,6 @@ Extra Corpórea
 9021.11.10 Endoprótese femural distal com articulação
 70
 9021.11.10 Endoprótese femural proximal
-
-<!-- p. 11 -->
-1
-
 71
 9021.11.10 Endoprótese femural diafisária
 72
@@ -3040,6 +3027,10 @@ revisão
 9021.11.90 Componente patelar
 77
 9021.11.90 Componente base tibial
+
+<!-- p. 11 -->
+1
+
 78
 9021.11.90 Componente patelar não cimentado
 79
@@ -3066,7 +3057,6 @@ revisão
 9021.11.90 Componente glenoidal
 90
 9021.11.90 Endoprótese umeral distal com articulação
-
 91
 9021.11.90 Endoprótese umeral proximal
 92
@@ -3104,10 +3094,6 @@ comprimento acima 220 mm
 9021.19.20 Placa reta auto compressão estreita (abaixo 16 mm)
 104
 9021.19.20 Placa semitubular para parafuso 4,5 mm
-
-<!-- p. 12 -->
-1
-
 105
 9021.19.20 Placa semitubular para parafuso 3,5 mm
 106
@@ -3128,6 +3114,10 @@ deslizante + contra-parafuso)
 9021.19.20 Conjunto placa tipo coventry (placa e parafuso
 
 pediátrico)
+
+<!-- p. 12 -->
+1
+
 113
 9021.19.20 Placa com finalidade específica - todas para parafuso até
 
@@ -3353,9 +3343,9 @@ Implantes ósseo integráveis, na forma de parafuso, e seus componentes manufatu
 
 (AC – RA 50/21)
 
-XIV – até 31 de dezembro de 2026: (Convênios ICMS 47/98, 51/01, 69/03, 123/04,148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+XIV – até 31 de dezembro de 2028: (Convênios ICMS 47/98, 51/01, 69/03, 123/04,148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 20.272/04, 23.368/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec. 20.272/04, 23.368/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 a) a saída de bens do ativo imobilizado e de uso ou consumo de estabelecimento da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA para outro estabelecimento da mesma ou para estabelecimento de empresa estadual integrante do Sistema Nacional de Pesquisa Agropecuária;
 
@@ -3373,21 +3363,21 @@ XV - até 31 de dezembro de 2005, as operações com mercadorias, bem como as pr
 XVI ~~- até 30 de abril de 2026, as operações com preservativos, classificados no código 4014.10.00 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado – NBM/SH, desde que o contribuinte abata do preço da mercadoria o valor equivalente ao imposto que seria devido se houvesse a isenção, indicando expressamente no documento fiscal; (Convênios ICMS 89/97, 23/98, 116/98, 90/99, 10/01, 127/01, 119/03, 149/06, 40/07, 104/11, 163/13; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)~~
 
 ~~(NR Dec. 20.417/04, 23.254/07, 23.236/07, RA 11/12) (RA 03/14, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24)~~
-XVI – até 31 de dezembro de 2026, as operações com preservativos, classificados no código 4014.10.00 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado – NBM/SH, desde que o contribuinte abata do preço da mercadoria o valor equivalente ao imposto que seria devido se não houvesse a isenção, indicando expressamente no documento
+XVI – até 31 de dezembro de 2028, as operações com preservativos, classificados no código 4014.10.00 da Nomenclatura Brasileira de Mercadorias – Sistema Harmonizado – NBM/SH, desde que o contribuinte abata do preço da mercadoria o valor equivalente ao imposto que seria devido se não houvesse a isenção, indicando expressamente no documento
 
 <!-- p. 16 -->
 1
 
-fiscal (Convênios ICMS 116/98, 90/99, 10/01, 127/01, 119/03, 149/06, 40/07, 104/11, 163/13; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 13/26
+fiscal (Convênios ICMS 116/98, 90/99, 10/01, 127/01, 119/03, 149/06, 40/07, 104/11, 163/13; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 13/26, 131/26)
 
-(NR – RA 16/26)
+(NR – RA 16/26, 37/26)
 
 XVII ~~– até 30 de abril de 2024, as importações realizadas pela Fundação Nacional de Saúde, dos produtos imunobiológicos, medicamentos e inseticidas, destinados às campanhas de vacinação e de combate à dengue, malária e febre amarela, promovidas pelo Governo Federal, abaixo relacionados: (Convênios ICMS 95/98, 78/00, 97/01, 108/02, 120/03, 149/06, 149/06, 40/07, 104/11, 163/13, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21)~~
 
 ~~(NR Dec. 20.424/04, 23.254/07, 23.236/07, Dec.25.127/09, RA 11/12, (RA 03/14, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21.~~
-XVII - até 31 de dezembro de 2026, as importações realizadas pela Fundação Nacional de Saúde, dos produtos imunobiológicos, medicamentos e inseticidas, destinados às campanhas de vacinação e de combate à dengue, malária e febre amarela, promovidas pelo Governo Federal, relacionados no Anexo Único do Convênio ICMS 95, de 18 de setembro de 1998. (Convênios ICMS 95/98, 78/00, 97/01, 108/02, 120/03, 149/06, 149/06, 40/07, 18/10, 104/11, 163/13, 49/17, 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+XVII - até 31 de dezembro de 2028, as importações realizadas pela Fundação Nacional de Saúde, dos produtos imunobiológicos, medicamentos e inseticidas, destinados às campanhas de vacinação e de combate à dengue, malária e febre amarela, promovidas pelo Governo Federal, relacionados no Anexo Único do Convênio ICMS 95, de 18 de setembro de 1998. (Convênios ICMS 95/98, 78/00, 97/01, 108/02, 120/03, 149/06, 149/06, 40/07, 18/10, 104/11, 163/13, 49/17, 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR – RA 71/22, 08/24, 07/26)
+(NR – RA 71/22, 08/24, 07/26, 37/26)
 
 ANEXO ÚNICO (Convênios ICMS nº 95/98 e 129/08)
 
@@ -7672,27 +7662,27 @@ Alfaeptacogue ativado (fator recombinante de coagulação VII ativado - rFVIIa)
 XXIV - ficam isentas do ICMS as saídas internas e interestaduais de veículo automotor novo, realizadas até 31 de maio de 2007, nos termos do Convênio ICMS 77/04, de 24 de setembro de 2004, cujos pedidos tenham sido protocolizados até 31 de janeiro de 2007. (Conv. ICMS 07/07). AC Dec. 22.234/07
 
 
-XXV - até 31 de dezembro de 2026, nas saídas internas e interestaduais de algaroba e seus derivados. (Conv. ICMS 03/92, 128/07, 63/11, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+XXV - até 31 de dezembro de 2028, nas saídas internas e interestaduais de algaroba e seus derivados. (Conv. ICMS 03/92, 128/07, 63/11, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
 (AC Dec. 24.025/08,)
-(NR- RA 11/12, 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/2, 08/24, 07/26)
+(NR- RA 11/12, 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/2, 08/24, 07/26, 37/26)
 
-XXVI – até 31 de dezembro de 2026, a prestação de serviço de transporte intermunicipal de cargas destinada a contribuinte do imposto, que tenha início e término no território deste Estado. (Conv. ICMS 04/04, 60/14, 49/17, 133/19, 101/20, 133/20, 28/21,178/21, 226/23).
+XXVI – até 31 de dezembro de 2028, a prestação de serviço de transporte intermunicipal de cargas destinada a contribuinte do imposto, que tenha início e término no território deste Estado. (Conv. ICMS 04/04, 60/14, 49/17, 133/19, 101/20, 133/20, 28/21,178/21, 226/23, 131/26).
 
 (AC - RA nº 17/19)
-(NR – RA 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR – RA 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 
 XXVII – no período de 1º de abril a 30 de junho de 2020, relativo à parcela da subvenção da tarifa de energia elétrica de consumo inferior ou igual a 220 (duzentos e vinte) KWh/mês de consumidores enquadrados na Subclasse Residencial de Baixa Renda, nos termos das Leis Federais nº 10.604, de 17 de dezembro de 2002 e nº 12.212, de 20 de janeiro de 2010. (Conv. ICMS 42/20).
 
 (AC – RA nº 07/20)
 
-~~Art. 4º Ficam isentas do ICMS, até 30 de setembro de 2.010 as operações com mercadorias, bem como as prestações de serviços de transporte a elas relativas, destinadas aos Programas de Fortalecimento e Modernização das Áreas de Gestão, de Planejamento e de Controle Externo, dos Estados e do Distrito Federal, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de~~
+~~Art. 4º Ficam isentas do ICMS, até 30 de setembro de 2.010 as operações com mercadorias, bem como as prestações de serviços de transporte a elas relativas, destinadas aos Programas de Fortalecimento e Modernização das Áreas de Gestão, de Planejamento e~~
 
 <!-- p. 74 -->
 5
 
-~~Desenvolvimento - BID.(Conv. ICMS 79/05).AC Dec. 21.406/05~~
+~~de Controle Externo, dos Estados e do Distrito Federal, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de Desenvolvimento - BID.(Conv. ICMS 79/05).AC Dec. 21.406/05~~
 
 
 Art. 4º Ficam isentas do ICMS, até 31 de dezembro de 2026, as operações com mercadorias, bem como as prestações de serviços de transporte a elas relativas, destinadas a programas de fortalecimento e modernização das áreas fiscal, de gestão, de planejamento e de controle externo deste Estado, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de Desenvolvimento - BID e Banco Nacional de Desenvolvimento Econômico e Social - BNDES. (Conv. ICMS 79/05, 97/10, 67/11. 101/12, 191/13, 27/15, 49/17, 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
@@ -7724,11 +7714,10 @@ II - à integração do bem ao ativo imobilizado de empresas beneficiadas pelo R
 
 ANEXO ÚNICO
 
-Item Descrição Código NCM
-
 <!-- p. 75 -->
 5
 
+Item Descrição Código NCM
 1
 
 Trilhos
@@ -7743,7 +7732,9 @@ Aparelhos e instrumentos de pesagem
 8423.82.00
 8423.89.00
 
+
 3
+
 
 Talhas, cadernais e moitões; Guinchos e cabrestantes
 
@@ -7814,6 +7805,8 @@ Vagões para transporte de mercadorias sobre vias férreas
 9 Tratores rodoviários para semi-reboques
 8701.20.00
 
+<!-- p. 76 -->
+5
 
 10
 
@@ -7824,10 +7817,6 @@ Veículos automóveis para transporte de mercadorias
 8704.23.10
 8704.23.90
 8704.90.00
-
-<!-- p. 76 -->
-5
-
 11 Veículos automóveis sem dispositivo de elevação, dos tipos utilizados em fábricas, armazéns, portos ou aeroportos, para transporte de mercadorias a curtas distâncias
 
 8709.11.00
@@ -7852,9 +7841,9 @@ Aparelhos de raios X
 9026.10.29
 AC Art. 6º e Anexo Único pelo Dec. 22.198/06
 
-Art. 7º Ficam isentas do ICMS, até 31 de dezembro de 2026, as transferências de bens indicados no anexo único a este decreto destinados à manutenção do Gasoduto Brasil- Bolívia. (Conv. ICMS 09/06, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20; 29/21, 178/21, 226/23)
+Art. 7º Ficam isentas do ICMS, até 31 de dezembro de 2028, as transferências de bens indicados no anexo único a este decreto destinados à manutenção do Gasoduto Brasil- Bolívia. (Conv. ICMS 09/06, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20; 29/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec. 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 § 1º O benefício previsto neste artigo somente se aplica aos bens transferidos dentro do território nacional pela Transportadora Brasileira Gasoduto Bolívia Brasil (TBG).
 
@@ -7876,6 +7865,7 @@ Item Descrição Código NCM Descrição do Código NCM
 
 
 turborreatores, turbopropulsores e outras turbinas a gásde potência superior à 5.000kw
+
 2 Turbina Saturno e Centauro
 
 
@@ -7890,6 +7880,10 @@ turborreatores, turbopropulsores e outras turbinas a gás de potência não supe
 
 
 bombas de ar ou de vácuo, compressores de ar ou de outros gases e ventiladores; coifas aspirantes (exaustores*) para extração ou reciclagem, com ventilador incorporado, mesmo filtrantes-outros compressores centrífugos
+
+<!-- p. 77 -->
+5
+
 4 Máquina de hot tapping e Estações
 
 8479.89.99
@@ -7898,9 +7892,6 @@ bombas de ar ou de vácuo, compressores de ar ou de outros gases e ventiladores;
 máquinas e aparelhos mecânicos com função própria, não especificados nem compreendidos em outras posições deste capítulo.
 
 de entrega tipo I, II, III, IV, V e VI
-
-<!-- p. 77 -->
-5
 
 5 Geradores Waukesha
 
@@ -8008,12 +7999,14 @@ Outros tubos (por exemplo: soldados ou rebitados),de seção circular, de diâme
 
 Recipientes para gases comprimidos ou liquefeitos, de ferro fundido, ferro ou aço (Art. 7º e Anexo Único – AC pelo Decreto nº 22.199/06.
 
-Art. 8º Até 31 de dezembro de 2026, a operação de circulação de mercadorias caracterizada pela emissão e negociação do Certificado de Depósito Agropecuário - CDA e do Warrant Agropecuário - WA, nos mercados de bolsa e de balcão como ativos financeiros, instituídos pela Lei nº 11.076, de 30 de dezembro de 2004. (Conv. ICMS 30/06, 104/06, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
-
-(NR Dec. 22.843/06, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24)
+Art. 8º Até 31 de dezembro de 2028, a operação de circulação de mercadorias caracterizada pela emissão e negociação do Certificado de Depósito Agropecuário - CDA e do Warrant Agropecuário - WA, nos mercados de bolsa e de balcão como ativos financeiros,
 
 <!-- p. 78 -->
 5
+
+instituídos pela Lei nº 11.076, de 30 de dezembro de 2004. (Conv. ICMS 30/06, 104/06, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
+
+(NR Dec. 22.843/06, 25.669/09, 26.277/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 37/26)
 
 § 1º A isenção prevista no “caput” não se aplica à operação relativa à transferência de propriedade da mercadoria ao credor do CDA, quando houver a retirada da mesma do estabelecimento depositário.
 
@@ -8047,16 +8040,15 @@ b) no campo Informações Complementares a expressão: ‘ICMS recolhido nos ter
 
 II - o depositante original, sem destaque do imposto e com as seguintes indicações:
 
+<!-- p. 79 -->
+5
+
 a) valor da operação que será o valor que serviu de base de cálculo na emissão da nota fiscal do inciso I;
 
 
 b) no campo INFORMAÇÕES COMPLEMENTARES a expressão ‘Nota fiscal emitida para efeito de baixa do estoque do depositante’. (Conv. ICMS nº 48/08)
 
 (NR Dec. 24.442/08)
-
-<!-- p. 79 -->
-5
-
 
 § 10. O depositário deverá anexar à via fixa da nota fiscal cópia do comprovante de arrecadação do ICMS que lhe foi entregue pelo endossatário do CDA para apresentação ao Fisco, quando solicitado.
 
@@ -8068,9 +8060,9 @@ b) no campo INFORMAÇÕES COMPLEMENTARES a expressão ‘Nota fiscal emitida par
 
 ~~Art. 9º Até 31 de dezembro de 2014, o ICMS incidente na importação, realizada por empresa concessionária de serviço de transporte ferroviário de cargas, dos produtos, sem similar produzido no país, classificados nos códigos da Nomenclatura Comum do Mercosul – NCM, a seguir indicados, para serem utilizados na prestação de serviço de transporte ferroviário de cargas: (Conv. ICMS 32/06, 138/08, 69/09, 01/10, 101/12).~~
 
-Art. 9º Fica isento, até 31 de dezembro de 2026, o ICMS incidente na importação dos produtos, sem similar produzido no país, classificados nos códigos da Nomenclatura Comum do Mercosul - NCM, a seguir indicados, para serem utilizados na prestação de serviço de transporte ferroviário de cargas: (Conv. ICMS 32/06, 138/08, 69/09, 01/10, 145/07, 101/12, 91/13, 191/13, 27/15, 49/17, 133/19,101/20, 133/20, 28/21, 178/21, 226/23)
+Art. 9º Fica isento, até 31 de dezembro de 2028, o ICMS incidente na importação dos produtos, sem similar produzido no país, classificados nos códigos da Nomenclatura Comum do Mercosul - NCM, a seguir indicados, para serem utilizados na prestação de serviço de transporte ferroviário de cargas: (Conv. ICMS 32/06, 138/08, 69/09, 01/10, 145/07, 101/12, 91/13, 191/13, 27/15, 49/17, 133/19,101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR - RA 47/13, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR - RA 47/13, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 I - locomotiva do tipo diesel-elétrico, com potência máxima superior a 3.000 (três) mil HP, 8602.10.00;
 
@@ -8083,13 +8075,14 @@ II - trilho para estrada de ferro, 7302.10.10.
 
 I - fica condicionado a que o produto seja desonerado do Imposto de Importação (II);
 
+<!-- p. 80 -->
+5
+
 II - aplica-se, também, na saída interestadual subseqüente;
 
 
 III - dispensa o recolhimento do ICMS relativo ao diferencial de alíquotas, na hipótese do inciso II;
 
-<!-- p. 80 -->
-5
 
 IV - aplica-se à importação de componentes, partes e peças, sem similar produzido no País, destinadas a estabelecimento industrial, exclusivamente para emprego na fabricação de locomotivas novas com potência máxima superior a 3.000 (três) mil HP.
 
@@ -8123,12 +8116,12 @@ ICMS 64/07).
 
 ~~III – cópia autenticada da Carteira Nacional de Habilitação, na qual conste as restrições referentes ao condutor e as adaptações necessárias ao veículo;~~
 
+<!-- p. 81 -->
+5
+
 ~~IV – cópia autenticada da autorização expedida pela Secretaria da Receita Federal para aquisição do veículo com isenção do IPI; V – comprovante de residência.~~
 
 ~~§ 4º Não será acolhido, para os efeitos deste artigo, o laudo previsto no inciso I do parágrafo anterior que não contiver detalhadamente todos os requisitos exigidos pelo mencionado dispositivo.~~
-
-<!-- p. 81 -->
-5
 
 ~~§ 5º Quando o interessado necessitar do veículo com característica específica para obter a Carteira Nacional de Habilitação, poderá adquiri-lo com isenção sem a apresentação da respectiva cópia autenticada.~~
 
@@ -8159,16 +8152,14 @@ ICMS 64/07).
 
 ~~(AC Dec. 23.274/07)~~
 
+<!-- p. 82 -->
+5
+
 ~~§ 10. A autorização de que trata o § 7º poderá ser disponibilizada em meio eletrônico no sítio da Secretaria de Estado de Fazenda, mediante fornecimento, ao interessado, de chave de acesso para a obtenção da autorização. (Convênio ICMS 74/09).~~
 
 ~~(AC Dec. 26.399/10)~~
 
-~~Art. 10. Ficam isentas do ICMS, até 31 de outubro de 2017, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas portadoras de~~
-
-<!-- p. 82 -->
-5
-
-~~deficiência física, visual, mental severa ou profunda, ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 27/15, 49/17). NR RA 72/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17.~~
+~~Art. 10. Ficam isentas do ICMS, até 31 de outubro de 2017, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas portadoras de deficiência física, visual, mental severa ou profunda, ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 27/15, 49/17). NR RA 72/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17.~~
 
 
 ~~Art. 10. Ficam isentas do ICMS, até 30 de abril de 2020, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas portadoras de deficiência física, visual, mental severa ou profunda, ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 38/12; 27/15, 49/17, 127/17, 28/19).~~
@@ -8193,6 +8184,8 @@ Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas
 
 § 2º O benefício previsto neste artigo somente se aplica a veículo automotor novo cujo preço de venda ao consumidor sugerido pelo fabricante, incluídos os tributos incidentes, não seja superior a R$ 70.000,00 (setenta mil reais).
 
+<!-- p. 83 -->
+5
 
 § 3º O benefício previsto neste artigo somente se aplica se o adquirente não tiver débitos para com a Fazenda Pública Estadual.
 
@@ -8201,9 +8194,6 @@ Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas
 
 
 § 5º O representante legal ou o assistente do deficiente responde solidariamente pelo imposto que deixar de ser pago em razão da isenção de que trata este artigo.
-
-<!-- p. 83 -->
-5
 
 (NR- RA 41/12)
 
@@ -8230,13 +8220,15 @@ Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas
 Art.10-A. Para os efeitos do art. 10 é considerada pessoa com:
 (NR – RA 45/21)
 
-~~I - deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentandose sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;~~
-
-
-I ~~- deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, nanismo, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções; NR Resolução Administrativa 03/2017.~~
+~~I - deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentandose sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro,~~
 
 <!-- p. 84 -->
 5
+
+~~paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;~~
+
+
+I ~~- deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, nanismo, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções; NR Resolução Administrativa 03/2017.~~
 
 
 I – deficiência física, aquela que apresenta alteração completa ou parcial de um ou mais segmentos do corpo humano, alcançando, tão somente, as deficiências de grau moderado ou grave, assim entendidas aquelas que causem comprometimento parcial ou total das funções dos segmentos corpóreos que envolvam a segurança da direção veicular, acarretando o comprometimento da função física e a incapacidade total ou parcial para dirigir, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, nanismo, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, amputação ou ausência de membro, paralisia cerebral, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções.
@@ -8266,12 +8258,13 @@ a) Deficiência persistente e clinicamente significativa da comunicação e da i
 
 (AC – RA nº 14/19)
 
+<!-- p. 85 -->
+5
+
+
 b) Padrões restritivos e repetitivos de comportamentos, interesses e atividades, manifestados por comportamentos motores ou verbais estereotipados ou por comportamentos sensoriais incomuns; excessiva aderência a rotinas e padrões de comportamento ritualizados; interesses restritos e fixos.
 
 (AC – RA nº 14/19)
-
-<!-- p. 85 -->
-5
 
 V - deficiência: toda perda ou anormalidade de uma estrutura ou função psicológica, fisiológica ou anatômica que gere incapacidade para o desempenho de uma atividade, dentro do padrão considerado normal para o ser humano;
 
@@ -8297,13 +8290,12 @@ VII - incapacidade: uma redução efetiva e acentuada da capacidade de integraç
 
 ~~I – mediante laudo emitido por Junta Médica do Estado, do DETRAN/MA ou de clínica por este credenciada, ou por laudo emitido por prestador de serviço público de saúde ou prestador de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde –SUS; ou, alternativamente, por:~~
 
-~~II - laudo apresentado à Secretaria da Receita Federal do Brasil para concessão da isenção do IPI, desde que o referido laudo tenha sido emitido por prestador de serviço público de saúde ou prestador de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde – SUS, servindo este para suprir, também, se for o caso, a comprovação da deficiência mental severa ou profunda, de que trata o inciso III do caput deste artigo, ou do autismo, de que trata o inciso IV. (Conv. ICMS 38/12)~~
-
-~~(NR – RA nº 12/20)~~
-
 <!-- p. 86 -->
 5
 
+~~II - laudo apresentado à Secretaria da Receita Federal do Brasil para concessão da isenção do IPI, desde que o referido laudo tenha sido emitido por prestador de serviço público de saúde ou prestador de serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde – SUS, servindo este para suprir, também, se for o caso, a comprovação da deficiência mental severa ou profunda, de que trata o inciso III do caput deste artigo, ou do autismo, de que trata o inciso IV. (Conv. ICMS 38/12)~~
+
+~~(NR – RA nº 12/20)~~
 
 § 1° A comprovação de uma das deficiências descritas nos incisos I e II do caput deste artigo, bem como do comprometimento da função física e da incapacidade total ou parcial para dirigir, será feita por:
 
@@ -8329,12 +8321,14 @@ b) serviço privado de saúde, contratado ou conveniado, que integre o Sistema �
 
 (NR – RA 45/21)
 
+<!-- p. 87 -->
+5
+
+
 a) serviço público de saúde;
 
 b) serviço privado de saúde, contratado ou conveniado, que integre o Sistema Único de Saúde (SUS), conforme o Anexo V do Convênio ICMS 38/2012, modelo constante do Anexo 5.0 (Modelos de Documentos Fiscais) deste Regulamento.
 
-<!-- p. 87 -->
-5
 
 ~~§ 3º Caso a pessoa portadora de deficiência ou o autista, beneficiário da isenção, não seja o condutor do veículo, por qualquer motivo, o veículo deverá ser dirigido por condutor autorizado pelo requerente, conforme identificação constante do Anexo VI do Convênio ICMS 38/2012, modelo relacionado no Anexo 5.0 (Modelos de Documentos Fiscais) deste Regulamento.~~
 
@@ -8355,13 +8349,15 @@ b) serviço privado de saúde, contratado ou conveniado, que integre o Sistema �
 § 5° O benefício previsto no art. 10 somente poderá ser concedido se a deficiência atender cumulativamente aos critérios de deficiência, deficiência permanente e incapacidade, manifestando-se sob uma das formas de deficiência física moderada ou grave, visual, mental severa ou profunda, síndrome de Down ou autismo.
 
 (NR – RA 45/21)
-§ 6º Para a deficiência prevista no inciso I do caput deste artigo, a indicação de terceiro condutor somente será permitida se declarado no Laudo de Avaliação Deficiência Física ou Visual, conforme modelo constante no Anexo 5.0 (Modelos de Documentos Fiscais) do RICMS, que o beneficiário se encontra em incapacidade total para dirigir.
-
-
-§ 7º Responde solidariamente pelo pagamento do imposto devido o profissional da área de saúde, caso seja comprovado fraude em laudo pericial, sem prejuízo das sanções penais e civis cabíveis, e a apresentação de denúncia ao Conselho Regional de Medicina.
+§ 6º Para a deficiência prevista no inciso I do caput deste artigo, a indicação de terceiro condutor somente será permitida se declarado no Laudo de Avaliação Deficiência Física ou Visual,
 
 <!-- p. 88 -->
 5
+
+conforme modelo constante no Anexo 5.0 (Modelos de Documentos Fiscais) do RICMS, que o beneficiário se encontra em incapacidade total para dirigir.
+
+
+§ 7º Responde solidariamente pelo pagamento do imposto devido o profissional da área de saúde, caso seja comprovado fraude em laudo pericial, sem prejuízo das sanções penais e civis cabíveis, e a apresentação de denúncia ao Conselho Regional de Medicina.
 
 (§§ 5º a 7º - AC pela RA 05/21)
 
@@ -8398,13 +8394,14 @@ b) (NR – RA 45/21)
 ~~b) dos condutores autorizados referidos no § 4º do art. 10-B, quando aplicável.~~
 ~~(NR – RA 05/21)~~
 
+<!-- p. 89 -->
+5
+
+
 b) dos condutores autorizados referidos no § 4º do art. 10- A, quando aplicável.
 (NR – RA 75/22)
 
 V - cópia da Carteira Nacional de Habilitação de todos os condutores autorizados de que trata os §§ 3º e 4º do art.10-A, caso seja feita a indicação na forma do § 4º;
-
-<!-- p. 89 -->
-5
 
 
 VI - declaração na forma do Anexo VI do Convênio ICMS 38/2012, modelo constante do Anexo 5.0 (Modelos de Documentos Fiscais) deste Regulamento, se for o caso;
@@ -8854,9 +8851,9 @@ Art. 12. Ficam isentas, até 31 de março de 2022, as saídas internas de gelade
 ~~RA18/19, RA 20/20, RA 41/20, RA09/21, RA 46/21.~~
 
 <!-- p. 99 -->
-Art. 13. Fica isenta, até 31 de dezembro de 2026, a saída do seguinte reagente destinada a órgão ou entidade da administração pública direta, suas autarquias e fundações: (Convênio ICMS 226/23)
+Art. 13. Fica isenta, até 31 de dezembro de 2028, a saída do seguinte reagente destinada a órgão ou entidade da administração pública direta, suas autarquias e fundações: (Convênio ICMS 226/23, 131/26)
 
-(NR – RA 08/24, 07/26) Descrição do produto NCM/SH
+(NR – RA 08/24, 07/26, 37/26) Descrição do produto NCM/SH
 
 Reagente para diagnóstico da Doença de Chagas pela técnica de enzimaimunoesai (ELISA) em microplacas utilizando uma mistura de Antigenos Recombinantes e Antígenos lisados purificados, para detecção simultânea qualitativa e semiquantitativa de anticorpos IgG e IgM anti Trypanosoma cruzi em soro ou plasma humano
 
@@ -8897,9 +8894,9 @@ Art. 14. Ficam isentas, até 31 de dezembro de 2026, as operações com ônibus,
 ~~Art. 15. Até 30 de abril de 2024, nas operações a seguir indicadas, realizadas com insumos, matérias-primas, componentes, partes, peças, instrumentos, materiais e acessórios, destinados à fabricação de aeronaves: (Conv. ICMS 65/07, 49/17 133/19, 101/20, 133/20, 28/21, 178/21, 73/22)~~
 
 ~~(NR – RA 09/17; RA18/19, RA 20/20, RA 41/20, RA 09/21, RA 46/21)~~
-Art. 15. Ficam isentas, até 31 de dezembro de 2026, as operações a seguir indicadas, realizadas com insumos, matérias-primas, componentes, partes, peças, instrumentos, materiais e acessórios, destinados à fabricação de aeronaves: (Convênio ICMS 226/23)
+Art. 15. Ficam isentas, até 31 de dezembro de 2028, as operações a seguir indicadas, realizadas com insumos, matérias-primas, componentes, partes, peças, instrumentos, materiais e acessórios, destinados à fabricação de aeronaves: (Convênio ICMS 226/23, 131/26)
 
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 37/26)
 
 I - desembaraço aduaneiro decorrente de importação de matérias- primas, insumos, componentes, partes e peças realizada por estabelecimento fabricante e destinados à fabricação das mercadorias relacionadas no § 1º;
 
@@ -9447,9 +9444,9 @@ IV - Ocorrendo destinação do leite para processo de industrialização no terr
 
 ~~(NR -- RA 14/2018; RA18/19, RA 20/20, 09/21, 43/21)~~
 
-Art. 33. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas de mercadorias, em decorrência das doações, nas operações internas e interestaduais destinadas ao atendimento do Programa de Segurança Alimentar e Nutricional. (Convênio ICMS 226/23)
+Art. 33. Ficam isentas do ICMS, até 31 de dezembro de 2028, as saídas de mercadorias, em decorrência das doações, nas operações internas e interestaduais destinadas ao atendimento do Programa de Segurança Alimentar e Nutricional. (Convênio ICMS 226/23, 131/26)
 
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 37/26)
 
 § 1º As mercadorias doadas ou adquiridas na forma deste artigo, bem assim as operações consequentes, devem ser perfeitamente identificadas em documento fiscal como “Mercadoria destinada ao Fome Zero.
 
@@ -9480,10 +9477,10 @@ III - às saídas em decorrência das aquisições de alimentos efetuadas pela C
 § 4º A isenção prevista neste artigo abrange as saídas internas em decorrência das aquisições de mercadorias efetuadas pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, destinadas ao atendimento do Programa de Segurança Alimentar e Nutricional, conforme termo de adesão ou convênio firmado com órgãos da administração pública estadual ou municipal direta e indireta.
 
 (NR – RA 31/25)
-Art. 33 - A Ficam isentas de ICMS até 31 de dezembro de 2026 as saídas decorrentes de doação, a título gratuito:
+Art. 33 - A Ficam isentas de ICMS até 31 de dezembro de 2028 as saídas decorrentes de doação, a título gratuito: (Conv. ICMS 131/26)
 
 (AC - RA 32/25)
-(NR – RA 07/26)
+(NR – RA 07/26, 37/26)
 I - por estabelecimentos dedicados à produção e ao fornecimento de alimentos, incluídos alimentos “in natura”, produtos industrializados e refeições prontas para o consumo, de excedentes não comercializados e ainda próprios para o consumo humano, nos termos estabelecidos na Lei nº 14.016, de 23 de junho de 2020;
 
 II - de gêneros alimentícios e excedentes de alimentos, nos termos estabelecidos na legislação estadual que discipline a doação e a reutilização das referidas mercadorias.
@@ -9672,9 +9669,9 @@ V – a semente não tenha outro destino que não seja a semeadura.
 ~~Art. 43. Ficam isentas do ICMS, até 30 de abril de 2023, as prestações de serviço de transporte intermunicipal realizado por meio de ferry-boat.~~
 
 ~~(RA 21/23)~~
-Art. 43. Ficam isentas do ICMS, até 31 de dezembro de 2026, as prestações de serviço de transporte intermunicipal realizado por meio de ferry boat. (Convênio ICMS 226/23)
+Art. 43. Ficam isentas do ICMS, até 31 de dezembro de 2028, as prestações de serviço de transporte intermunicipal realizado por meio de ferry boat. (Convênio ICMS 226/23, 131/26)
 
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 37/26)
 
 § 1º A isenção do caput fica condicionada a formalização de Termo de Acordo firmado entre a empresa de navegação contribuinte do imposto autorizada a prestar o serviço e a Secretaria de Estado de Governo -SEGOV, se comprometendo com o atendimento de, no mínimo, os seguintes requisitos:
 
@@ -9690,7 +9687,7 @@ V – proceder, em períodos de alta demanda pela prestação do serviço de tra
 
 § 2º Para a fruição do benefício de que trata este artigo, as empresas de navegação deverão apresentar à Secretaria de Estado da Fazenda - SEFAZ o Termo de Acordo firmado com a SEGOV, comprometendo-se com as contrapartidas para fruição do benefício.
 
-§ 3º À vista do Termo de Acordo firmado entre a empresa de navegação e a SEGOV, a SEFAZ, por meio da Secretaria Adjunta de Administração Tributária, emitirá Ato de Credenciamento ao benefício, adotando as demais providências administrativas para desincumbirse do feito;
+§ 3º À vista do Termo de Acordo firmado entre a empresa de navegação e a SEGOV, a SEFAZ, por meio da Secretaria Adjunta de Administração Tributária, emitirá Ato de Credenciamento ao benefício, adotando as demais providências administrativas para desincumbir-se do feito;
 
 § 4º Cumpridas as formalidades de adesão ao benefício, o contribuinte poderá fruir do mesmo a partir do primeiro dia do segundo mês subsequente ao da sua concessão.
 
@@ -9707,16 +9704,16 @@ V – proceder, em períodos de alta demanda pela prestação do serviço de tra
 ~~Art. 44. Ficam isentas do ICMS, até 31 de julho de 2025, as saídas internas e interestaduais dos seguintes pescados, criados em cativeiro, sejam frescos, resfriados ou congelados, bem como suas carnes e partes in natura:~~
 
 ~~(NR – RA 11/25)~~
-Art. 44. Ficam isentas do ICMS, até 31 de julho de 2027, as saídas internas e interestaduais dos seguintes pescados, criados em cativeiro, sejam frescos, resfriados ou congelados, bem como suas carnes e partes in natura:
+Art. 44. Ficam isentas do ICMS, até 31 de dezembro de 2028, as saídas internas e interestaduais dos seguintes pescados, criados em cativeiro, sejam frescos, resfriados ou congelados, bem como suas carnes e partes in natura: (Conv. ICMS 131/26)
 
-(NR – RA 17/25)
+(NR – RA 17/25, 37/26)
 I - pirarucu;
 II - tambaqui;
+
+<!-- p. 124 -->
 III - pintado;
 IV - jatuarana (matrinchã);
 V - curimatã (curimatá);
-
-<!-- p. 124 -->
 VI - caranha;
 VII – piau;
 VIII – tambatinga.
@@ -9725,9 +9722,9 @@ Parágrafo único A isenção prevista no caput aplica-se também ao pirarucu ca
 (Art. 44 – AC pela RA nº 21/21)
 ~~Art. 45. Fica isento do ICMS, até 31 de dezembro de 2021, o fornecimento de energia elétrica aos hospitais filantrópicos abaixo relacionados:~~
 
-Art. 45. Fica isento do ICMS, até 31 de dezembro de 2026, o fornecimento de energia elétrica aos hospitais filantrópicos abaixo relacionados: (Convênio ICMS 19/16, 226/23)
+Art. 45. Fica isento do ICMS, até 31 de dezembro de 2028, o fornecimento de energia elétrica aos hospitais filantrópicos abaixo relacionados: (Convênio ICMS 19/16, 226/23, 131/26)
 
-(NR – RA 62/21, 08/24, 07/26) ENTIDADE CNPJ MUNICÍPIO
+(NR – RA 62/21, 08/24, 07/26, 37/26) ENTIDADE CNPJ MUNICÍPIO
 
 Centro Assistencial Elgitha Brandão
 
@@ -9755,14 +9752,14 @@ Santa Casa de Misericórdia de Cururupu
 § 1º Para a fruição da isenção, a beneficiária relacionada no caput deverá manter a classificação de entidade beneficente, nos termos da Lei Complementar Federal n° 187, de 16 de dezembro de 2021, sujeitando-se ao pagamento do imposto devido e acréscimos legais no caso de perda da referida condição.
 
 (Renomeado – RA 41/22)
+
+<!-- p. 125 -->
 § 2º A isenção mensal para as entidades é limitada a R$ 100.000,00 (cem mil reais) e condicionada à demonstração da redução equivalente no valor das faturas pelo consumo de energia elétrica. (CV ICMS 19/16)
 
 (AC – RA 41/22)
+Art. 46. Ficam isentas do ICMS, até 31 de dezembro de 2028, as operações de importação de um guindaste móvel portuário, diesel, hidráulico, sobre pneus, para movimentação de containers e granéis sólidos em grandes navios, marca LIEBHERR, modelo LHM 550 Litronic, classificado no código 8426.41.10 da Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado – Nomenclatura Comum do Mercosul - NNBM/SH-NCM, sem similar produzido no país, por empresa portuária para aparelhamento dos Terminais Marítimos da Ilha de São Luís - Maranhão. (Convênio ICMS 226/23, 131/26)
 
-<!-- p. 125 -->
-Art. 46. Ficam isentas do ICMS, até 31 de dezembro de 2026, as operações de importação de um guindaste móvel portuário, diesel, hidráulico, sobre pneus, para movimentação de containers e granéis sólidos em grandes navios, marca LIEBHERR, modelo LHM 550 Litronic, classificado no código 8426.41.10 da Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado – Nomenclatura Comum do Mercosul - NNBM/SH-NCM, sem similar produzido no país, por empresa portuária para aparelhamento dos Terminais Marítimos da Ilha de São Luís - Maranhão. (Convênio ICMS 226/23)
-
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 37/26)
 ~~Parágrafo único. O benefício previsto neste artigo fica condicionado à integração do bem ao ativo imobilizado da empresa beneficiada e a seu efetivo uso, em porto localizado em território maranhense, na execução dos serviços referidos no caput, pelo prazo mínimo de 5 (cinco) anos.~~
 
 ~~(Art. 46 e § único- AC pela RA 57/21)~~
@@ -9778,11 +9775,12 @@ Art. 46. Ficam isentas do ICMS, até 31 de dezembro de 2026, as operações de i
 
 ~~Art. 47. Ficam isentas do ICMS, até 31 de dezembro de 2023, as operações internas e em relação ao imposto devido em razão da diferença entre as alíquotas interna e interestadual com os produtos a seguir indicados e respectivas classificações na Nomenclatura Comum do Mercosul baseada no Sistema Harmonizado - NCM/SH - quando destinados à geração de energia elétrica a partir do biogás:~~
 
-Art. 47. Ficam isentas do ICMS, até 31 de dezembro de 2026, as operações internas e em relação ao imposto devido em razão da diferença entre as alíquotas interna e interestadual com os produtos a seguir indicados e respectivas classificações na Nomenclatura Comum do Mercosul baseada no Sistema Harmonizado - NCM/SH - quando destinados à geração de energia elétrica a partir do biogás: (Convênio ICMS nº 189/23)
-
-(NR - RA nº 08/24, 07/26)
+Art. 47. Ficam isentas do ICMS, até 31 de dezembro de 2028, as operações internas e em relação ao imposto devido em razão da diferença entre as alíquotas interna e interestadual
 
 <!-- p. 126 -->
+com os produtos a seguir indicados e respectivas classificações na Nomenclatura Comum do Mercosul baseada no Sistema Harmonizado - NCM/SH - quando destinados à geração de energia elétrica a partir do biogás: (Convênio ICMS nº 189/23, 131/26)
+
+(NR - RA nº 08/24, 07/26, 37/26)
 I - sistema para tratamento de efluentes - 84798999;
 II - aparelhos para coleta e drenagem de gás, combate a espumas e monitoramento de pressão em sistemas de produção de biogás - 84798999;
 
@@ -9808,10 +9806,10 @@ XV - unidade controladora de temperatura; fluido anticongelante e módulo comuni
 
 XVI - tanque em chapas de aço vitrificados - 73090090;
 XVII - decanter centrífugo rotativo horizontal - 8421199;
-XVIII - sistema biodigestor - 84059000;
-XIX - soprador de biogás - 84145990.
 
 <!-- p. 127 -->
+XVIII - sistema biodigestor - 84059000;
+XIX - soprador de biogás - 84145990.
 Parágrafo único. Fica dispensado o estorno do crédito fiscal de que trata o art. 21 da Lei Complementar nº 87, de 13 de setembro de 1996, nas operações de que trata este artigo.
 
 (Art. 47 AC – RA 57/21)
@@ -9847,6 +9845,8 @@ ITEM NCM Descrição
 2501.00.90 Cloreto de sódio puro
 5
 2804.40.00 Oxigênio medicinal
+
+<!-- p. 128 -->
 6
 2811.21.00 Dióxido de carbono medicinal
 7
@@ -9854,10 +9854,7 @@ ITEM NCM Descrição
 8
 2836.50.00 Carbonato de cálcio
 9
-2847.00.00 Peróxido de hidrogênio(água oxigenada), mesmo solidificado com
-
-<!-- p. 128 -->
-ureia.
+2847.00.00 Peróxido de hidrogênio(água oxigenada), mesmo solidificado com ureia.
 10
 2853.90.90 Ar comprimido medicinal
 11
@@ -9916,14 +9913,14 @@ ureia.
 3808.94.29 Peróxido de hidrogênio (água oxigenada), acondicionado como soluções de limpeza para superfícies ou aparelhos
 38
 3822.00.90 Kits de teste para COVID-19, baseados no teste de ácido nucleico da reação em cadeia da polimerase (PCR)
+
+<!-- p. 129 -->
 39
 3906.90.19 Polímeros acrílicos em líquidos e pastas, incluindo as dispersões (emulsões e suspensões) e as soluções
 40
 3906.90.43 Carboxipolimetileno, em pó
 41
 3926.20.00 Vestuário e seus acessórios de proteção, de plástico
-
-<!-- p. 129 -->
 42
 3926.20.00 Luvas de proteção, de plástico
 43
@@ -9966,13 +9963,12 @@ ureia.
 6210.10.00 Vestuário de proteção de falso tecido, mesmo impregnado, revestido, recoberto ou estratificado, com tecidos
 62
 6210.20.00 Capas, casacos e artigos semelhantes de proteção, de uso masculino, de tecidos impregnados, revestidos, recobertos ou estratificados, com plástico ou com outras matérias, ou de tecidos com borracha
+
+<!-- p. 130 -->
 63
 6210.30.00 Capas, casacos e artigos semelhante de proteção, de uso feminino, de tecidos impregnados, revestidos, recobertos ou estratificados, com plástico ou com outras matérias, ou de tecidos com borracha
 64
-6210.40.00 Vestuário de uso masculino, de tecidos impregnados, revestidos,
-
-<!-- p. 130 -->
-recobertos ou estratificados, com plástico ou com outras matérias, ou de tecidos com borracha
+6210.40.00 Vestuário de uso masculino, de tecidos impregnados, revestidos, recobertos ou estratificados, com plástico ou com outras matérias, ou de tecidos com borracha
 65
 6210.50.00 Vestuário de uso feminino, de tecidos impregnados, revestidos, recobertos ou estratificados, com plástico ou com outras matérias, ou de tecidos com borracha
 66
@@ -10023,14 +10019,14 @@ recobertos ou estratificados, com plástico ou com outras matérias, ou de tecid
 9018.32.12 De aço cromo-níquel, bisel trifacetado e diâmetro exterior igual ou superior a 1,6 mm, do tipo das utilizadas com bolsas de sangue
 89
 9018.32.19 Agulhas tubulares de metal
+
+<!-- p. 131 -->
 90
 9018.32.20 Agulhas para suturas
 91
 9018.39.10 Agulhas para medicina e cirurgia
 92
 9018.39.22 Cateteres de poli(cloreto de vinila), para embolectomia arterial
-
-<!-- p. 131 -->
 93
 9018.39.23 Cateteres de poli(cloreto de vinila), para termodiluição
 94
@@ -10108,6 +10104,7 @@ Dextrocetamina
 
 Diazepam
 
+<!-- p. 132 -->
 117
 2937.90.90
 3003.39.99
@@ -10116,11 +10113,12 @@ Diazepam
 Epinefrina
 
 118
-2933.29.99 Etomidato
-
-<!-- p. 132 -->
+2933.29.99
 3003.90.79
 3004.90.69
+
+Etomidato
+
 119
 2933.33.63
 3003.90.79
@@ -10214,11 +10212,9 @@ Baricitinibe
 132
 3004.90.69 Nirmatrelvir e ritonavir
 
-(Itens 131 e 132 – AC pela RA 81/22)
-Art. 49. Ficam isentas do ICMS, até 30 de abril de 2024, as operações e prestações internas e de importação com as seguintes mercadorias destinadas ao uso no âmbito das
-
 <!-- p. 133 -->
-medidas de prevenção ao contágio, de enfretamento e de contingenciamento da pandemia da doença infecciosa viral respiratória causada pelo novo agente do coronavírus (SARSCoV-2), realizadas por órgão da Administração Pública Estadual ou Municipal, suas Fundações e Autarquias (Convênio ICMS 66/20):
+(Itens 131 e 132 – AC pela RA 81/22)
+Art. 49. Ficam isentas do ICMS, até 30 de abril de 2024, as operações e prestações internas e de importação com as seguintes mercadorias destinadas ao uso no âmbito das medidas de prevenção ao contágio, de enfretamento e de contingenciamento da pandemia da doença infecciosa viral respiratória causada pelo novo agente do coronavírus (SARSCoV-2), realizadas por órgão da Administração Pública Estadual ou Municipal, suas Fundações e Autarquias (Convênio ICMS 66/20):
 
 I - kits de teste para Covid-19 (NCM 3002.15.90 e 3822.00.90);
 II - aparelhos respiratórios (NCM 9019.20 e 90.20.00).
@@ -10242,10 +10238,9 @@ III - às doações realizadas nos termos do inciso II do caput deste artigo.
 §3º O disposto neste artigo não autoriza a restituição ou compensação de valores eventualmente já recolhidos.
 
 (Art. 50 – AC pela RA 58/21)
-Art. 51. Ficam isentas do ICMS, até 30 de abril de 2024, as operações internas e de importação do exterior, bem como as correspondentes prestações de serviço de transporte, realizadas no âmbito das medidas de prevenção e de enfrentamento à pandemia causada pelo
 
 <!-- p. 134 -->
-novo agente do Coronavírus (SARSCoV-2), em relação a mercadoria a seguir descrita (Convênio ICMS 41/21):
+Art. 51. Ficam isentas do ICMS, até 30 de abril de 2024, as operações internas e de importação do exterior, bem como as correspondentes prestações de serviço de transporte, realizadas no âmbito das medidas de prevenção e de enfrentamento à pandemia causada pelo novo agente do Coronavírus (SARSCoV-2), em relação a mercadoria a seguir descrita (Convênio ICMS 41/21):
 
 ITEM NCM/SH Descrição
 1
@@ -10269,9 +10264,9 @@ d) tenha inscrição como contribuinte autônomo no Instituto Nacional de Seguri
 
 e) tenha realizado o curso de relações humanas, direção defensiva, primeiros socorros, mecânica e elétrica básica de veículos, promovido por entidade reconhecida pelo respectivo órgão autorizatário, conforme previsto no inciso II do art. 3º da Lei Federal nº 12.468 de 26 de agosto de 2011;
 
+<!-- p. 135 -->
 f) tenha a Permissão ou Alvará para a exploração do serviço de transporte individual de passageiro em táxi, conforme alínea “c” do inciso I do art. 12 do Decreto nº 20.685 de 23 de julho de 2004;
 
-<!-- p. 135 -->
 g) não exerça outra atividade que exija dedicação exclusiva;
 h) não exerça outra atividade vedada nas leis municipais que disciplinem a atividade de taxista;
 
@@ -10297,9 +10292,9 @@ III - as respectivas operações de saída sejam amparadas por isenção do Impo
 (NR – RA 14/26)
 Art. 53. A isenção prevista no art. 52 aplica-se inclusive às saídas promovidas pelos estabelecimentos fabricantes ou por seus revendedores autorizados destinadas a taxista Microempreendedor Individual (MEI) assim considerado nos termos do § 3º do art. 18-A da Lei Complementar nº 123, de 14 de dezembro de 2006, e inscrito no CNPJ com o CNAE 4923- 0/01.
 
+<!-- p. 136 -->
 § 1º Nas operações amparadas pelo benefício do art. 52 não será exigido o estorno do crédito fiscal de que trata o artigo 21 da Lei Complementar nº 87, de 13 de setembro de 1996.
 
-<!-- p. 136 -->
 § 2º O benefício do art. 52 não alcança os acessórios opcionais, que não sejam equipamentos originais do veículo adquirido.
 
 Art. 54. A transmissão do veículo adquirido com a isenção de taxista a pessoa, que não satisfaça os requisitos e as condições estabelecidos no art. 52, sujeitará o transmitente ao pagamento do tributo dispensado, monetariamente corrigido.
@@ -10321,9 +10316,9 @@ IV - autorização expedida pela Receita Federal do Brasil concedendo isenção 
 
 V – documento que comprove a condição de taxista Microempreendedor Individual (MEI) do interessado, quando enquadrado nessa situação;
 
+<!-- p. 137 -->
 VI – comprovante de inscrição do interessado como segurado do Instituto Nacional de Seguridade Social – INSS, conforme previsto no inciso V do art. 3º da Lei Federal nº 12.468 de 26 de agosto de 2011;
 
-<!-- p. 137 -->
 VII – lei municipal publicada em diário oficial que disponha sobre o serviço de transporte de passageiros, na categoria de automóvel de aluguel (táxi), no local da outorga da permissão ou alvará para exploração do serviço emitida pelo órgão competente.
 
 ~~Parágrafo único. A autenticação e a assinatura digital previstas no inciso I deste artigo serão obrigatórias a partir de 01 de janeiro de 2026.~~
@@ -10352,12 +10347,10 @@ II - encaminhar, mensalmente, à SEFAZ, juntamente com a declaração referida n
 
 a) endereço do adquirente e seu número de inscrição no Cadastro de Pessoas Físicas - CPF;
 
+<!-- p. 138 -->
 b) número, série e data da nota fiscal emitida e dos dados identificadores do veículo vendido.
 
-Art. 58. Os estabelecimentos fabricantes ficam autorizados a promover as saídas dos veículos com o benefício previsto no art. 52, mediante encomenda dos revendedores
-
-<!-- p. 138 -->
-autorizados, desde que, em 120 (cento e vinte) dias, contados da data daquela saída, possam demonstrar perante o fisco o cumprimento do disposto no inciso II do art. 57, por parte daqueles revendedores.
+Art. 58. Os estabelecimentos fabricantes ficam autorizados a promover as saídas dos veículos com o benefício previsto no art. 52, mediante encomenda dos revendedores autorizados, desde que, em 120 (cento e vinte) dias, contados da data daquela saída, possam demonstrar perante o fisco o cumprimento do disposto no inciso II do art. 57, por parte daqueles revendedores.
 
 Art. 59. Os estabelecimentos fabricantes deverão:
 I - quando da saída de veículos amparada pelo benefício do art. 52, especificar o valor a ele correspondente;
@@ -12497,8 +12490,8 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7720
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c969174a-4153-4a1b-98ee-0f0bb1664e0f
-atualizado_na_fonte: "2026-12-01 10:58:09"
-extraido_em: "2026-12-03"
+atualizado_na_fonte: "2026-12-11 08:47:40"
+extraido_em: "2026-12-13"
 paginas: 136
 percentual_tachado: 30.8
 paginas_escaneadas: []
@@ -12523,7 +12516,7 @@ Alterações:
 
 Decreto nº 20.209/03, Decreto nº 20.271/04, Decreto nº 20.272/04, Decreto nº 20.274/04; Decreto nº 20.278/04, Decreto nº 20.279/04, Decreto nº 20.284/04, Decreto nº 20.412/04; Decreto nº 20.416/04, Decreto nº 20.424/04, Decreto nº 20.609/04, Decreto nº 20.735/04; Decreto nº 20.907/04, Decreto nº 21.179/05, Decreto nº 21.302/05, Decreto nº 21.334/05; Decreto nº 21.377/05, Decreto nº 21.385/05, Decreto nº 21.526/05, Decreto nº 21.606/05 Decreto nº 21.607/05, Decreto nº 21.904/06, Decreto nº 21.937/06, Decreto nº 21.938/06 Decreto nº 21.943/06, Decreto nº 22.047/06, Decreto nº 22.048/06, Decreto nº 22.495/06; Decreto nº 22.517/06, Decreto nº 22.846/06, Decreto nº 22.849/06, Decreto nº 23.235/07 Decreto nº 23.240/07, Decreto nº 23.250/07, Decreto nº 23.254/07, Decreto nº 23.265/07;
 Decreto nº 23.553/07, Decreto nº 23.650/07, Decreto nº 24.024/08, Decreto nº 24.038/08; Decreto nº 24.223/08, Decreto nº 24.630/08, Decreto nº 24.748/08, Decreto nº 25.015/08 Decreto nº 25.026/08, Decreto nº 25.145/09, Decreto nº 25.312/09, Decreto nº 25.373/09 Decreto nº 25.669/09, Decreto nº 26.244/09, Decreto nº 26.246/09, Decreto nº 26.277/10; Decreto nº 26.399/10, Decreto nº 30.242/14, Decreto nº 30.396/14, Decreto nº 30.702/15, Decreto nº 30.680/15, Decreto nº 30.879/15, Decreto nº 31.535/16, Decreto nº 31.982/16.
-Resoluções Administrativas nº: 02/11, 11/12, 27/12, 35/12, 42/12, 16/13, 23/13, 24/13, 34/13, 58/13, 0/13, 77/13, 80/13, 02/14, 04/14, 08/14, 09/14, 08/15, 21/15, 02/16, 03/16, 06/16, 04/17, 09/17,20/17;13/19; 24/20, 41/20, 09/21, 10/21; 19/21, 34/21, 34/21 (republicada), 36/21, 46/21, 60/21, 01/22, 03/22, 20/22, 26/22,31/22, 46/22, 01/22 (Republicada), 53/22, 90/22, 25/23, 37/23, 43/23; 08/24, 14/24; 16/24, 28/24, 05/25, 07/25, 36/25, 48/25, 07/26, 15/26
+Resoluções Administrativas nº: 02/11, 11/12, 27/12, 35/12, 42/12, 16/13, 23/13, 24/13, 34/13, 58/13, 0/13, 77/13, 80/13, 02/14, 04/14, 08/14, 09/14, 08/15, 21/15, 02/16, 03/16, 06/16, 04/17, 09/17,20/17;13/19; 24/20, 41/20, 09/21, 10/21; 19/21, 34/21, 34/21 (republicada), 36/21, 46/21, 60/21, 01/22, 03/22, 20/22, 26/22,31/22, 46/22, 01/22 (Republicada), 53/22, 90/22, 25/23, 37/23, 43/23; 08/24, 14/24; 16/24, 28/24, 05/25, 07/25, 36/25, 48/25, 07/26, 15/26, 37/26
 
 
 REDUÇÃO DE BASE DE CÁLCULO DO ICMS CONFORME ARTIGO 27 RICMS.
@@ -12657,7 +12650,9 @@ l) aves inteiras. (Dec. 21.334/05 e 21.377/05);
 (NR – RA 16/24)
 V - em 51,11% (cinquenta e um inteiros e onze centésimos por cento), nas operações internas com equinos puros- sangues, excluído o equino puro-sangue inglês - PSI (Convênio ICMS 50/92);
 
-VI - até 31 de dezembro de 2026, em 24,44% (vinte e quatro inteiros e quarenta e quatro centésimos por cento), nas saídas internas dos produtos abaixo indicados, classificados pela NBM/SH: (Convênios ICMS 50/93, 151/94, 121/97, 23/98, 07/00, 21/02, 10/04, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17, 101/20, 133/20, 28/21, 178/21, 226/23) (NR Dec. 20.609/04, 23.650/07, 24.223/08, 25.312/09, 25.669/09, 6.277/10) (RA 35/12, RA 04/14, RA 08/15, RA 03/16, RA 09/17, RA 20/20, RA 41/20, 09/21, 46/21, 08/24, 07/26)
+VI - até 31 de dezembro de 2028, em 24,44% (vinte e quatro inteiros e quarenta e quatro centésimos por cento), nas saídas internas dos produtos abaixo indicados, classificados pela NBM/SH: (Convênios ICMS 50/93, 151/94, 121/97, 23/98, 07/00, 21/02, 10/04, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
+
+NR Dec. 20.609/04, 23.650/07, 24.223/08, 25.312/09, 25.669/09, 6.277/10) (RA 35/12, RA 04/14, RA 08/15, RA 03/16, RA 09/17, RA 20/20, RA 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 a) tijolos cerâmicos, não esmaltados nem vitrificados - 6904.10.0000;
 b) tijoleiras (peças ocas para tetos e pavimentos) e tapa - vigas (complementos da tijoleira) de cerâmica não esmaltada nem vitrificada - 6904.90.0000;
@@ -12749,9 +12744,9 @@ pescados;
 
 XI - nas operações com programas para computadores, em meio magnético ou ótico (disquete ou CD Room), de forma que a carga tributária seja equivalente a 7% (sete por cento); (Convênio ICMS 84/96)
 
-XII – até 31 de dezembro de 2026, em 33,33% (trinta e três inteiros e trinta e três centésimos por cento), nas saídas internas de pedra britada e de mão; (Convênio ICMS 13/94, 100/00, 21/02, 10/04, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17, 101/20, 133/20, 28/21, 178/21, 226/23)
+XII – até 31 de dezembro de 2028, em 33,33% (trinta e três inteiros e trinta e três centésimos por cento), nas saídas internas de pedra britada e de mão; (Convênio ICMS 13/94, 100/00, 21/02, 10/04, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
-(NR Dec. 20.609/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) RA 35/12, 04/14, 08/15, RA 03/16, RA 09/17, RA 20/20, RA 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec. 20.609/04, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10) RA 35/12, 04/14, 08/15, RA 03/16, RA 09/17, RA 20/20, RA 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
 
 XIII ~~– até 31 de dezembro de 2014, em 30% (trinta por cento) no fornecimento de refeições promovidas por bares, restaurantes e estabelecimentos similares, assim como na saída promovida por empresa preparadora de refeições coletivas, excetuando, em qualquer hipótese, o fornecimento ou a saída de bebidas alcoólicas. (Conv. ICMS 09/93; 44/01, 120/03, 18/05,124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12).~~
 
@@ -12768,9 +12763,9 @@ b) ~~5% (cinco por cento) na saída promovida por empresa preparadora de refeiç
 
 ~~(NR RA 42/12, RA 04/14)~~
 
-XIII - Fica reduzida, até 31 de dezembro de 2026, a base de cálculo do ICMS (Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação) de forma que a carga tributária seja equivalente a aplicação de percentual de 2% (dois por cento) sobre o valor do fornecimento de refeições promovido por bares, restaurantes e estabelecimentos similares, assim como na saída promovida por empresas preparadoras de refeições coletivas. (Convênio ICMS 91/2012, 178/21, 226/23)
+XIII - Fica reduzida, até 31 de dezembro de 2028, a base de cálculo do ICMS (Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação) de forma que a carga tributária seja equivalente a aplicação de percentual de 2% (dois por cento) sobre o valor do fornecimento de refeições promovido por bares, restaurantes e estabelecimentos similares, assim como na saída promovida por empresas preparadoras de refeições coletivas. (Convênio ICMS 91/2012, 178/21, 226/23, 131/26)
 
-(NR - RA 34/21, 46/21, 08/24, 07/26)
+(NR - RA 34/21, 46/21, 08/24, 07/26, 37/26)
 
 <!-- p. 10 -->
 XIV – até 30 de abril de 2017, em 60% (sessenta por cento) nas saídas internas de milho; (Convênio ICMS 114/93, 100/97, 58/01, 21/02, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 14/13, 191/13, 27/15)
@@ -12818,10 +12813,10 @@ I - pedra britada, toda rocha resultante de processo de comunicação com utiliz
 
 II - pedra de mão, toda rocha gerada a partir de desmonte realizado em jazida caracterizada tecnologicamente para aproveitamento em aplicações diversas na construção civil, tais como pedra baldame, pedra bruta, pedra marroada, rachão, pedra aparelhada, bloco, rocha "tout-venant", raspagem de pedreira, raspa de pedreira, expurgo de pedreira, pedra de cantaria, macadame. AC RA 06/16 (§ 5º e incisos I e II)
 
-XVII - até 31 de dezembro de 2026, em 33,33% (trinta e três inteiros e trinta e três centésimos por cento), nas saídas internas de areia, lavada ou não. (Convênio ICMS 41/05)
+XVII - até 31 de dezembro de 2028, em 33,33% (trinta e três inteiros e trinta e três centésimos por cento), nas saídas internas de areia, lavada ou não. (Convênio ICMS 41/05, 131/26)
 
 (AC – RA 07/25, com efeitos a partir de 01.03.25)
-(NR – RA 07/26)
+(NR – RA 07/26, 37/26)
 
 REDUÇÃO DE BASE DE CÁLCULO NAS OPERAÇÕES COM INSUMOS
 
@@ -13091,9 +13086,9 @@ REDUÇÃO DA BASE DE CÁLCULO NAS OPERAÇÕES COM EQUIPAMENTOS INDUSTRIAIS E IMP
 <!-- p. 20 -->
 ~~NR Dec.20.272/04, 20.609/04, 23.650/07, 24.024/08, 24.223/08, 25.015/08, 25.312/09, 25.669/09, 26.277/10, RA 35/12, RA 34/13, RA 60/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17; RA 18/19~~
 
-Art. 4º Fica reduzida, até 31 de dezembro de 2026, a base de cálculo do ICMS nas operações com máquinas e implementos agrícolas, arrolados na Tabela 01 abaixo, inclusive na importação do exterior, de forma que a carga tributária seja equivalente aos percentuais a seguir: (Convênios ICMS 52/91, 87/91, 65/93, 22/95, 21/96, 21/97, 23/98, 05/99, 01/00, 10/01, 158/02, 30/03, 10/04, 124/07, 149/07, 53/08, 91/08, 138/08, 69/09, 01/10, 101/12, 14/13, 191/13, 27/15, 49/17; 133/19, 22/20, 133/20, 28/21, 178/21, 154/15, 113/17, 129/19, 30/20, 115/20 e 146/20, 226/23).
+Art. 4º Fica reduzida, até 31 de dezembro de 2028, a base de cálculo do ICMS nas operações com máquinas e implementos agrícolas, arrolados na Tabela 01 abaixo, inclusive na importação do exterior, de forma que a carga tributária seja equivalente aos percentuais a seguir: (Convênios ICMS 52/91, 87/91, 65/93, 22/95, 21/96, 21/97, 23/98, 05/99, 01/00, 10/01, 158/02, 30/03, 10/04, 124/07, 149/07, 53/08, 91/08, 138/08, 69/09, 01/10, 101/12, 14/13, 191/13, 27/15, 49/17; 133/19, 22/20, 133/20, 28/21, 178/21, 154/15, 113/17, 129/19, 30/20, 115/20 e 146/20, 226/23, 131/26).
 
-(NR Dec.20.272/04, 20.609/04, 23.650/07, 24.024/08, 24.223/08, 25.015/08, 25.312/09, 25.669/09, .277/10) (RA 35/12, RA 34/13, RA 60/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17; RA 18/19,08/20, 41/20, 09/21, 46/21, 26/22, 08/24, 07/26)
+(NR Dec.20.272/04, 20.609/04, 23.650/07, 24.024/08, 24.223/08, 25.015/08, 25.312/09, 25.669/09, .277/10) (RA 35/12, RA 34/13, RA 60/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17; RA 18/19,08/20, 41/20, 09/21, 46/21, 26/22, 08/24, 07/26, 37/26)
 
 I - nas operações interestaduais:
 
@@ -13772,11 +13767,11 @@ MÁQUINAS APARELHOS E EQUIPAMENTOS INDUSTRIAIS
 
 ~~(NR Dec. 20.272/04, 24.024/08, 25.015/08, 25.312/09, 25.669/09, 26.277/10, RA 35/12, RA 34/13, RA 60/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17; RA18/19)~~
 
-Art. 5° Fica reduzida, até 31 de dezembro de 2026, a base de cálculo do ICMS nas operações com máquinas, aparelhos e equipamentos industriais arrolados na Tabela 02 abaixo, inclusive na importação do exterior, de forma que a carga tributária seja equivalente aos percentuais a seguir: (Conv. ICMS 52/91 65/93, 22/95,21/96,21/97,23/98,05/99, 01/00, 10/01,01/02, 158/02,30/03, 10/04, 149/07, 53/08, 91/08, 138/08, 69/09, 01/10, 101/12, 14/13, 191/13, 27/15, 49/17, 133/19, 22/20, 133/20, 28/21, 178/21, 154/15, 226/23).
+Art. 5° Fica reduzida, até 31 de dezembro de 2028, a base de cálculo do ICMS nas operações com máquinas, aparelhos e equipamentos industriais arrolados na Tabela 02 abaixo, inclusive na importação do exterior, de forma que a carga tributária seja equivalente aos percentuais a seguir: (Conv. ICMS 52/91 65/93, 22/95,21/96,21/97,23/98,05/99, 01/00, 10/01,01/02, 158/02,30/03, 10/04, 149/07, 53/08, 91/08, 138/08, 69/09, 01/10, 101/12, 14/13, 191/13, 27/15, 49/17, 133/19, 22/20, 133/20, 28/21, 178/21, 154/15, 226/23, 131/26).
 
 (NR Dec. 20.272/04, 24.024/08, 25.015/08, 25.312/09, 25.669/09, 26.277/10)
 
-(RA 35/12, RA 34/13, RA 60/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17; RA18/19, RA 08/20, RA 41/20, 9/21, 46/21, 26/22, 08/24, 07/26)
+(RA 35/12, RA 34/13, RA 60/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17; RA18/19, RA 08/20, RA 41/20, 9/21, 46/21, 26/22, 08/24, 07/26, 37/26)
 
 
 I - nas operações interestaduais:
@@ -18691,9 +18686,9 @@ Art. 29. Fica reduzida, até 31 de dezembro de 2022, a base de cálculo do ICMS 
 Parágrafo único. Fica dispensado o estorno do crédito tributário de que trata o art. 21 da Lei Complementar nº 87, de 13 de setembro de 1996, na hipótese de concessão deste benefício.
 
 (Art. 29 - AC pela RA 60/21)
-Art.30. Fica reduzida, até 31 de dezembro de 2026, a base de cálculo do ICMS incidente nas operações internas e interestaduais com caranguejos vivos, produzidos em território maranhense, de modo que a carga tributária seja equivalente à aplicação do percentual de 1,0% (um por cento) sobre o valor da respectiva operação. (Convênio ICMS 213/21, 226/23)
+Art.30. Fica reduzida, até 31 de dezembro de 2028, a base de cálculo do ICMS incidente nas operações internas e interestaduais com caranguejos vivos, produzidos em território maranhense, de modo que a carga tributária seja equivalente à aplicação do percentual de 1,0% (um por cento) sobre o valor da respectiva operação. (Convênio ICMS 213/21, 226/23, 131/26)
 
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 37/26)
 
 <!-- p. 123 -->
 7
@@ -18866,10 +18861,10 @@ e) constatado descumprimento de obrigação tributária, principal ou acessória
 § 11. Poderá ser concedido o benefício a contribuinte não imediatamente egresso do Simples Nacional, desde que atendidas todas as condições previstas neste artigo.
 
 (Art. 31 - AC pela RA 01/22 - republicada em 14.07.22)
-Art. 32. Fica reduzida, até 31 de dezembro de 2026, a base de cálculo do ICMS nas operações com os seguintes produtos, de forma que a carga tributária seja equivalente a 4% (quatro por cento) aplicada sobre o valor da operação: (Convênio ICMS 28/15, 226/23)
+Art. 32. Fica reduzida, até 31 de dezembro de 2028, a base de cálculo do ICMS nas operações com os seguintes produtos, de forma que a carga tributária seja equivalente a 4% (quatro por cento) aplicada sobre o valor da operação: (Convênio ICMS 28/15, 226/23, 131/26)
 
 (AC - RA 03/22)
-(NR – RA 08/24, RA 07/26)
+(NR – RA 08/24, RA 07/26, 37/26)
 
 I - aeronaves, inclusive veículo aéreo não-tripulado (VANT);
 II - veículos espaciais;
@@ -19258,8 +19253,8 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7719
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e23ee6b6-6b21-4d86-937b-cfe84e0f93b2
-atualizado_na_fonte: "2026-11-23 08:56:28"
-extraido_em: "2026-11-24"
+atualizado_na_fonte: "2026-12-11 08:48:43"
+extraido_em: "2026-12-13"
 paginas: 21
 percentual_tachado: 37.8
 paginas_escaneadas: []
@@ -19282,7 +19277,7 @@ ANEXO 1.5
 DO CRÉDITO PRESUMIDO Alterações:
 Decreto nº20.061/03, Decreto nº20.198/03, Decreto nº20.244/04, Decreto nº20.272/04, Decreto nº 20.277/04, Decreto nº20.425/04, Decreto nº20.607/04, Decreto nº20.609/04, Decreto nº 20.969/04, Decreto nº 21302/05, Decreto nº22.842/06, Lei nº 7.918/03 e Lei nº 8.147/04, Decreto nº23.235/07, Decreto nº 23.254/07, Decreto nº23.363/07, Decreto nº23.368/07, Decreto nº23.553/07, Decreto nº 23.650/07, Decreto nº24.038/08, Decreto nº24.223/08, Decreto nº25.104/09, Decreto nº25.312/09, Decreto nº 25.669/09, Decreto nº 25.884/09, Decreto nº26.092/09, Decreto nº l26.093/09,Decreto nº 26.254/09, Decreto nº 26.277/10, Decreto nº 26.515/10,Decreto nº 26.864/10,Decreto nº 27.203/10, Decreto nº 27.885/11, Decreto nº 27.888/11, Decreto nº 31.287/15, Decreto nº 31.480/16, Decreto nº 31.534/16, Decreto nº 33.110/17, Decreto 33.321/17, Decreto nº 33.428/17, Decreto nº 36.650/21, 36.657/21, Decreto nº 36.701/21, Decreto nº 36.870/21, Decreto nº 37.117/21, 37.562/22, 38.109/23, 38.807/23; 38.837/24; 39.582/24; 41.282/25; 41.442/26
 
-Resoluções Administrativas nº: 32/12, 35/12, 72/13, 04/14, 08/15, 03/16, 09/16, 09/17, 41/20,09/21, 46/21, 25/23, 33/23, 08/24; 23/24; 07/26, 13/26. .
+Resoluções Administrativas nº: 32/12, 35/12, 72/13, 04/14, 08/15, 03/16, 09/16, 09/17, 41/20,09/21, 46/21, 25/23, 33/23, 08/24; 23/24; 07/26, 13/26, 37/26. .
 Art. 1° Constitui crédito presumido do imposto, na forma do artigo 39 do RICMS, as operações e prestações que seguem, no limite da legislação específica, citada para cada caso:
 
 
@@ -19315,11 +19310,11 @@ e) condiciona-se o incentivo, à elaboração e entrega, nos prazos, à Receita 
 III - em montante igual a 50% (cinquenta por cento) do imposto incidente na saída de obra de arte, recebida diretamente do autor com isenção do ICMS; (Convênios ICMS 59/91 e 151/94)
 
 
-IV – até 31 de dezembro de 2026, aos estabelecimentos extratores de sal marinho, o equivalente a 15% (quinze por cento) calculado sobre o valor do imposto incidente nas saídas internas ou interestaduais, sendo o benefício previsto neste inciso, utilizado opcionalmente, pelo contribuinte, em substituição ao sistema normal de tributação, vedado o aproveitamento de quaisquer outros créditos; (Convênios ICMS 02/92, 22/95, 21/96, 121/97, 23/98, 05/99, 10/01, 51/01, 69/03, 10/04, 149/06, 48/07, 76/07, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17, 133/19, 101/20, 133/20, 28/21, 178/21, 226/23)
+IV – até 31 de dezembro de 2028, aos estabelecimentos extratores de sal marinho, o equivalente a 15% (quinze por cento) calculado sobre o valor do imposto incidente nas saídas internas ou interestaduais, sendo o benefício previsto neste inciso, utilizado opcionalmente, pelo contribuinte, em substituição ao sistema normal de tributação, vedado o aproveitamento de quaisquer outros créditos; (Convênios ICMS 02/92, 22/95, 21/96, 121/97, 23/98, 05/99, 10/01, 51/01, 69/03, 10/04, 149/06, 48/07, 76/07, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17, 133/19, 101/20, 133/20, 28/21, 178/21, 226/23, 131/26)
 
 (NR - Dec. 20.272/04, 20.609/04, 23.254/07, 23.235/07, 23.553/0, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10)
 
-(NR - RA 35/12, RA 04/14, RA 08/15, RA 03/16, RA09/17, RA 20/20, RA 41/20, RA 09/21, RA 46/21, RA 08/24, 07/26)
+(NR - RA 35/12, RA 04/14, RA 08/15, RA 03/16, RA09/17, RA 20/20, RA 41/20, RA 09/21, RA 46/21, RA 08/24, 07/26, 37/26)
 
 V - nas saídas internas e interestaduais promovidas pelas indústrias ceramistas, o percentual equivalente, de forma que a carga tributária resulte em 2% (dois por cento), calculados sobre as operações de saída de telhas, tijolos, lajotas e manilhas, sendo o benefício previsto neste inciso utilizado opcionalmente pelo contribuinte, em substituição ao sistema normal de tributação, vedado o aproveitamento de quaisquer outros créditos ou utilização cumulativa de outros benefícios previstos na legislação;
 
@@ -19459,10 +19454,11 @@ b) nas saídas de óleo bruto e refinado derivados da amêndoa de babaçu para f
 
 XIII – Revogado pelo Decreto nº 20.607/04.
 
-XIV – até 31 de dezembro de 2026, o correspondente a 60% (sessenta por cento) do valor do ICMS incidente nas saídas internas de produto denominado adesivo hidroxilado, cuja matéria-prima específica seja material resultante da moagem ou trituração de garrafa PET, observado o seguinte: (Conv. ICMS 08/03, 123/04, 111/07, 101/12, 191/13, 27/15, 49/17, 133/19, 101/20, 133/20, 28/21,178/21, 226/23)
+XIV – até 31 de dezembro de 2028, o correspondente a 60% (sessenta por cento) do valor do ICMS incidente nas saídas internas de produto denominado adesivo hidroxilado, cuja matéria-prima específica seja material resultante da moagem ou trituração de garrafa PET, observado o seguinte: (Conv. ICMS 08/03, 123/04, 111/07, 101/12, 191/13, 27/15, 49/17, 133/19, 101/20, 133/20, 28/21,178/21, 226/23, 131/26)
 
 (NR Dec. 23.368/07)
-(NR RA 35/12, 04/14, 27/15, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR RA 35/12, 04/14, 27/15, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 37/26)
+
 
 a) não se compreende na operação de saída referida neste inciso aquela cujo produto seja objeto de posterior retorno, real ou simbólico;
 
@@ -19482,13 +19478,14 @@ XV – Revogado pelo Decreto nº 27.885/11
 <!-- p. 7 -->
 7
 
+
 XVI - o percentual equivalente, de modo que a carga tributária resultante seja de 4% (quatro por cento), sobre o valor das prestações de serviços de transporte rodoviário intermunicipal de passageiros, vedada a utilização de quaisquer outros créditos, condicionada a fruição deste benefício a requerimento de opção do contribuinte junto à Secretaria de Estado da Fazenda, o qual será deferido por ato de credenciamento se comprovada a regularidade fiscal do optante.
 
 (AC Dec. 26.515/10)
-XVII - até 31 de dezembro de 2026, o valor correspondente ao preço pago pelos Selos Fiscais de Controle e Qualidade, efetivamente, utilizados pelos contribuintes envasadores nos vasilhames de água mineral natural, água natural ou água adicionada de sais comercializados em cada período de apuração, para fins de compensação com o tributo devido na apuração do imposto a recolher. (Convênio ICMS 119/21, 226/23). (Ver Portaria 461/23)
+XVII - até 31 de dezembro de 2028, o valor correspondente ao preço pago pelos Selos Fiscais de Controle e Qualidade, efetivamente, utilizados pelos contribuintes envasadores nos vasilhames de água mineral natural, água natural ou água adicionada de sais comercializados em cada período de apuração, para fins de compensação com o tributo devido na apuração do imposto a recolher. (Convênio ICMS 119/21, 226/23, 131/26). (Ver Portaria 461/23)
 
 (AC – RA 33/23)
-(NR - RA 08/24, 07/26)
+(NR - RA 08/24, 07/26, 37/26)
 
 ~~Art. 2º Até 31 de dezembro de 2014, fica concedido crédito presumido do ICMS aos contribuintes que financiarem projetos culturais vinculados a órgão da administração pública estadual responsável pela cultura, no percentual de até 80% (oitenta por cento) do valor aplicado no projeto. (Conv. ICMS 74/03, 92/06, 149/06, 48/07,76/07,124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12)~~
 
@@ -19509,11 +19506,10 @@ XVII - até 31 de dezembro de 2026, o valor correspondente ao preço pago pelos 
 
 ~~V - 1,5% (um e meio por cento) para contribuintes que recolhem mensalmente valores entre R$ 1.000.000,00 (um milhão de reais) e R$ 3.000.000,00 (três milhões de reais);~~
 
-~~VI - 2,0% (dois por cento) para contribuintes que recolhem mensalmente valores entre R$ 700.000,00 (setecentos mil reais) e R$ 1.000.000,00 (um milhão de reais);~~
-
 <!-- p. 8 -->
 8
 
+~~VI - 2,0% (dois por cento) para contribuintes que recolhem mensalmente valores entre R$ 700.000,00 (setecentos mil reais) e R$ 1.000.000,00 (um milhão de reais);~~
 
 ~~VII - 2,5% (dois e meio por cento) para contribuintes que recolhem mensalmente valores entre R$ 500.000,00 (quinhentos mil reais) e R$ 700.000,00 (setecentos mil reais);~~
 
@@ -19545,10 +19541,10 @@ XVII - até 31 de dezembro de 2026, o valor correspondente ao preço pago pelos 
 
 ~~(AC. Art. 2º pelo Dec. 20.198/03)~~
 
-(Art. 2º Revogado pelo Decreto nº 27.731/11 )
-
 <!-- p. 9 -->
 9
+
+(Art. 2º Revogado pelo Decreto nº 27.731/11 )
 
 ~~Art. 4º Constitui crédito presumido do imposto, nas operações internas com gado suíno vivo ou abatido, realizadas pelos estabelecimentos enquadrados no CNAE 01449/00 de forma que a carga tributária seja de 0% (zero por cento), sendo o benefício previsto neste artigo, utilizado opcionalmente, pelo contribuinte, em substituição ao sistema normal de tributação, vedado o aproveitamento de quaisquer outros créditos.~~
 
@@ -19575,12 +19571,14 @@ Art. 5º Fica concedido crédito presumido do imposto, mediante opção do contr
 
 ~~(AC Dec. 26.254/09)~~
 
-§ 2º Nas operações internas alcançadas pelo benefício de que trata este artigo, a nota fiscal será emitida com a redução do valor da base de cálculo no percentual de 33.34% (trinta e três inteiros e trinta e quatro centésimos por cento), de forma que o imposto a destacar corresponda a 12% (doze por cento) do valor da operação.
-
-(NR Dec. 31.534/2016)
+§ 2º Nas operações internas alcançadas pelo benefício de que trata este artigo, a nota fiscal será emitida com a redução do valor da base de cálculo no percentual de 33.34% (trinta e
 
 <!-- p. 10 -->
 10
+
+três inteiros e trinta e quatro centésimos por cento), de forma que o imposto a destacar corresponda a 12% (doze por cento) do valor da operação.
+
+(NR Dec. 31.534/2016)
 
 Art. 6º Fica concedido crédito presumido do imposto, no percentual equivalente, de tal forma que a carga tributária seja de 2% (dois por cento) nas saídas de mercadorias produzidas pela indústria de móveis estabelecida neste Estado.
 
@@ -19608,12 +19606,11 @@ c) 3103900 - Fabricação de Móveis com predominância de outros materiais.
 ~~Art. 7º Em substituição ao procedimento de estorno de débito previsto nos §§ 3º a 8º do art. 415 deste Regulamento, fica concedido, até 30 de abril de 2024, crédito presumido do imposto no percentual de 1% (um por cento) do valor dos débitos de ICMS relacionados à prestação de serviços de telecomunicação cujo documento fiscal seja emitido em via única. (Conv. 56/12; 106/12; 116/13; 143/14; 107/15; 49/17; 133/19, 101/20, 133/20, 28/21, 178/21)~~
 
 ~~(NR RA 09/2016, RA 18/19, RA 20/20, RA 41/20, 09/21, 46/21)~~
-Art. 7º Em substituição ao procedimento de estorno de débito previsto nos §§ 3º a 8º do art. 415 deste Regulamento, fica concedido, até 31 de dezembro de 2026, crédito presumido
 
 <!-- p. 11 -->
 11
 
-do imposto no percentual de 1% (um por cento) do valor dos débitos de ICMS relacionados à prestação de serviços de telecomunicação cujo documento fiscal seja emitido em via única.
+Art. 7º Em substituição ao procedimento de estorno de débito previsto nos §§ 3º a 8º do art. 415 deste Regulamento, fica concedido, até 31 de dezembro de 2026, crédito presumido do imposto no percentual de 1% (um por cento) do valor dos débitos de ICMS relacionados à prestação de serviços de telecomunicação cujo documento fiscal seja emitido em via única.
 
 (NR – RA 23/24)
 
@@ -19865,15 +19862,14 @@ II - seja contribuinte devidamente inscrito no CAD ICMS, possua regularidade fis
 ~~Art. 11. Fica concedido, até 30 de abril de 2026, crédito presumido do imposto equivalente ao percentual de 89% (oitenta e nove por cento) do valor da alíquota “ad rem” do ICMS, nas operações com:~~
 
 ~~(NR – RA 08/24)~~
-Art. 11. Fica concedido, até 31 de dezembro de 2026, crédito presumido do imposto equivalente ao percentual de 89% (oitenta e nove por cento) do valor da alíquota “ad rem” do ICMS, nas operações com:
+Art. 11. Fica concedido, até 31 de dezembro de 2028, crédito presumido do imposto equivalente ao percentual de 89% (oitenta e nove por cento) do valor da alíquota “ad rem” do ICMS, nas operações com: (Conv. ICMS 131/26)
+
+(NR – RA 37/26)
 
 I - óleo diesel marítimo (NCM 2710.19.2, CEST 06.006.08) a ser consumido pelo sistema de transporte de ferry-boat.
 
-(Prorrogado pela RA 13/26)
-
 II - óleo diesel e biodiesel, desde que destinados às empresas concessionárias ou permissionárias de transporte coletivo de passageiros.
 
-(Prorrogado pela RA 07/26)
 § 1º O benefício de que trata o inciso II alcança as seguintes modalidades de transporte coletivo de passageiros:
 
 <!-- p. 20 -->

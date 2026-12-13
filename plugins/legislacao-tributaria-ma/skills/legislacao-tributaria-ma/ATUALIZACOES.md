@@ -1,5 +1,52 @@
 # Registro de atualizações da base
 
+## 2026-12-13 17:05
+
+- SEFAZ alterado: **Anexo 1.5.pdf** (atualizado na fonte em 2026-12-11 08:48:43)
+- SEFAZ alterado: **Anexo 1.4.pdf** (atualizado na fonte em 2026-12-11 08:47:40)
+- SEFAZ alterado: **ANEXO 1.2 .pdf** (atualizado na fonte em 2026-12-11 08:46:22)
+- SEFAZ norma complementar NOVA: **RESOLUÇÃO ADMINISTRATIVA Nº 036/26**: Altera dispositivos dos Anexos 1.2, 1.4 e 1.5 do Regulamento do ICMS – RICMS, aprovado pelo Decreto nº 19.714, de 10 de julho de 2003, para prorrogar os prazos 
+- SEFAZ norma complementar NOVA: **RESOLUÇÃO ADMINISTRATIVA Nº 037/26**: Altera os Anexos 1.2, 1.4 e 1.5 do RICMS para prorrogar os prazos de vigência de benefícios fiscais, nos termos do Convênio ICMS nº 131, de 27 de outubro de 202
+- SEFAZ norma complementar alterada: **DECRETO Nº 27.731 DE 18 DE OUTUBRO DE 2011**: Regulamenta a Lei 9.437/2011, que dispõe sobre a concessão de incentivo fiscal para contribuinte do ICMS que financiar projeto cultural, e dá outras providência
+- CONFAZ NOVO: convenio 140/2026: Altera o Convênio ICMS nº 141, de 3 de outubro de 2025, que autoriza a concessão de remissão dos créditos tributários do ICMS nas hipóteses e condições que especifica.
+- CONFAZ NOVO: convenio 141/2026: Prorroga as disposições do Convênio ICMS nº 4, de 18 de fevereiro de 1998, que autoriza o Estado do Rio de Janeiro a conceder isenção do ICMS nas operações com transporte ferroviár
+- CONFAZ NOVO: convenio 142/2026: Altera o Convênio ICMS nº 132, de 17 de novembro de 2026, que dispõe sobre o atendimento de condicionantes relativas ao PIS/Pasep, à Cofins e ao IPI previstas em convênios ICMS.
+  - ↳ norma alterada rebaixada: convenio 132/2026
+- CONFAZ NOVO: convenio 143/2026: Autoriza a concessão de benefícios fiscais destinados aos estabelecimentos localizados no município de Tupanciretã declarado em estado de calamidade pública por legislação estadual
+- CONFAZ NOVO: convenio 144/2026: Autoriza o restabelecimento, a suspensão da rescisão e postergação do vencimento de parcelas relativas a parcelamentos de ICM/ICMS, nos termos em que especifica.
+- CONFAZ NOVO: convenio 145/2026: Autoriza a redução das bases médias de faturamento bruto e ICMS definidas na forma do Decreto Estadual nº 49.205, de 11 de junho de 2012, e do Decreto Estadual nº 56.055, de 26 de 
+- CONFAZ NOVO: convenio 146/2026: Altera o Convênio ICMS nº 79, de 2 de setembro de 2020, que autoriza as unidades federadas que menciona a dispensar ou reduzir juros, multas e demais acréscimos legais, mediante qu
+  - ↳ norma alterada rebaixada: convenio 79/2020
+- CONFAZ NOVO: convenio 147/2026: Dispõe sobre a adesão do Distrito Federal e altera o Convênio ICM nº 44, 10 de dezembro de 1975, que dispõe sobre a isenção de produtos hortifrutigranjeiros.
+- CONFAZ NOVO: convenio 148/2026: Autoriza a concessão de remissão do ICMS e demais acréscimos, conforme o caso, na forma que especifica.
+- CONFAZ NOVO: convenio 149/2026: Dispõe sobre a adesão dos Estados de Minas Gerais, Paraná e Piauí, e altera o Convênio ICMS nº 30, de 11 de abril de 2025, que autoriza a concessão de redução na base de cálculo do
+  - ↳ norma alterada rebaixada: convenio 30/2025
+- CONFAZ NOVO: convenio 150/2026: Autoriza a concessão de remissão e anistia de créditos tributários do ICMS vinculados aos regimes de tributação que especifica.
+- CONFAZ NOVO: convenio 151/2026: Altera o Convênio ICMS nº 52, de 5 abril de 2019, que Autoriza o Estado do Rio Grande do Sul a conceder crédito presumido de ICMS correspondente aos valores destinados ao aparelham
+- CONFAZ NOVO: convenio 152/2026: Dispõe sobre a adesão dos Estados do Acre e Paraná e altera o Convênio ICMS nº 79, de 3 de julho de 2026, que autoriza a concessão de isenção do ICMS nas operações internas relativ
+  - ↳ norma alterada rebaixada: convenio 79/2026
+- CONFAZ NOVO: convenio 153/2026: Autoriza a não constituir, desconstituir ou extinguir créditos tributários relativos ao ICMS, na forma que especifica.
+- CONFAZ NOVO: convenio 154/2026: Autoriza a revogação da isenção do ICMS prevista no Convênio ICMS nº 20, de 28 de março de 1989, que autoriza os Estados que menciona a isentar do ICMS o fornecimento de energia el
+  - ↳ norma alterada rebaixada: convenio 20/1989
+- CONFAZ NOVO: convenio 155/2026: Altera o Convênio ICMS nº 73, de 24 de setembro de 2004, que autoriza os Estados que menciona a conceder isenção de ICMS nas operações ou prestações internas destinadas a órgãos do
+- CONFAZ NOVO: convenio 156/2026: Altera o Convênio ICMS nº 102, de 4 de setembro de 2026, que autoriza a concessão de isenção de ICMS na importação de equipamento "Flying Theater (o-Ride)" destinado à empresa Iter
+  - ↳ norma alterada rebaixada: convenio 102/2026
+- CONFAZ NOVO: convenio 157/2026: Prorroga e altera as disposições do Convênio ICMS nº 28, de 27 de março de 2026, que autoriza a considerar atendidas as condicionantes de desoneração ou de redução de carga de trib
+  - ↳ norma alterada rebaixada: convenio 28/2026
+- CONFAZ NOVO: convenio 158/2026: Autoriza a concessão de isenção e redução de base de cálculo de ICMS nas operações internas, nas importações e no diferencial de alíquotas, incidente nas aquisições realizadas pela
+- CONFAZ NOVO: convenio 159/2026: Autoriza a concessão de isenção de ICMS na importação de equipamento "Flying Theater (o-Ride)", destinado à empresa Iter Experiências LTDA.
+- CONFAZ NOVO: convenio 160/2026: Autoriza a concessão de isenção do ICMS nas operações com barras de apoio para portador de deficiência física e a não constituir, desconstituir ou extinguir créditos tributários de
+- CONFAZ NOVO: convenio 161/2026: Prorroga as disposições e altera o Convênio ICMS nº 39, de 25 de abril de 2024, que autoriza o Estado do Ceará a reduzir a base de cálculo do ICMS nas operações internas com contad
+- CONFAZ NOVO: convenio 162/2026: Dispõe sobre a adesão do Estado de Roraima e altera o Convênio ICMS nº 210, de 8 de dezembro de 2023, que autoriza as unidades federadas que menciona a instituir transação nos term
+  - ↳ norma alterada rebaixada: convenio 210/2023
+- CONFAZ NOVO: convenio 163/2026: Altera o Convênio ICMS nº 51, de 15 de setembro de 2000, que estabelece disciplina relacionada com as operações com veículos automotores novos efetuadas por meio de faturamento dir
+  - ↳ norma alterada rebaixada: convenio 51/2000
+- CONFAZ NOVO: convenio 164/2026: Altera o Convênio ICMS nº 102, de 29 de setembro de 2017, que dispõe sobre a substituição tributária nas operações com pneumáticos, câmaras de ar e protetores de borracha relaciona
+  - ↳ norma alterada rebaixada: convenio 142/2018
+  - ↳ norma alterada rebaixada: convenio 102/2017
+- CONFAZ NOVO: convenio 165/2026: Dispõe sobre os procedimentos a serem observados pelas empresas envolvidas nas ofertas e nas prestações do Serviço Móvel Pessoal por Rede Virtual nas condições de autorizado, crede
+- CONFAZ NOVO: convenio 166/2026: Altera o Convênio ICMS nº 142, de 14 dezembro de 2018, que dispõe sobre os regimes de substituição tributária e de antecipação de recolhimento do Imposto sobre Operações relativas 
+
 ## 2026-12-07 09:43
 
 - CONFAZ citado e baixado: protocolo 32/1992

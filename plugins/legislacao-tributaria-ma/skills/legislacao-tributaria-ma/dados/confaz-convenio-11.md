@@ -1,3 +1,273 @@
+<<<DOC confaz/convenio/convenio-148-2015.md>>>
+---
+documento: "CONVÊNIO ICMS 148/15"
+tipo: convenio
+numero: 148
+ano: 2015
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV148_15
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 148/15
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS 148, DE 11 DE DEZEMBRO DE 2015
+
+Publicado no DOU de 15.12.15, pelo Despacho 236/15.
+
+Altera o Convênio ICMS 77/11, que dispõe sobre o regime de substituição tributária aplicável ao ICMS incidente sobre as sucessivas operações internas ou interestaduais relativas à circulação de energia elétrica, desde a produção ou importação até a última operação que a destine ao consumo de destinatário que a tenha adquirido em ambiente de contratação livre.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 159ª reunião ordinária, realizada em Maceió, AL, no dia 11 de dezembro de 2015, tendo em vista o disposto no art. 9º, § 1º, inciso II, e § 2º, da Lei Complementar nº 87, de 13 de setembro de 1996, e nos arts. 102, 128 e 199 do Código Tributário Nacional - CTN (Lei nº 5.172, de 25 de outubro de 1966), resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira Ficam acrescidos os §§ 1º e 2º à cláusula quarta-A do Convênio ICMS 77/11, de 5 de agosto de 2011, com a seguinte redação:
+
+“§ 1º Fica o Estado de Goiás autorizado a exigir o cumprimento das obrigações principal e acessória impostas ao agente da CCEE, nos termos do Convênio ICMS 15/07, não se lhe aplicando o disposto no inciso I do caput desta cláusula.
+
+§ 2º O disposto no inciso III desta cláusula não se aplica ao estado de Mato Grosso.”.
+
+Cláusula segunda Este convênio entra em vigor na data da publicação no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-148-2018.md>>>
+---
+documento: "CONVÊNIO ICMS 148/18"
+tipo: convenio
+numero: 148
+ano: 2018
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2018/CV148_18
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 148/18
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS 148/18, DE 14 DE DEZEMBRO DE 2018
+
+Publicado no DOU de 19.12.18, pelo Despacho 154/18.
+
+Altera o Convênio ICMS 134/16, que dispõe sobre o fornecimento de informações prestadas por instituições financeiras e de pagamento, integrantes ou não do Sistema de Pagamentos Brasileiro – SPB, relativas às transações com cartões de débito, crédito, de loja (private label) e demais instrumentos de pagamento eletrônicos, realizadas por pessoas jurídicas inscritas no Cadastro Nacional de Pessoa Jurídica – CNPJ ou pessoas físicas inscritas no Cadastro de Pessoa Física – CPF, ainda que não inscritas no cadastro de contribuintes do ICMS, e revoga o Protocolo ECF 04/01.
+
+O Conselho Nacional de Política Fazendária - CONFAZ e a Secretaria da Receita Federal do Brasil, na 171ª Reunião Ordinária do Conselho Nacional de Política Fazendária - CONFAZ, realizada em Salvador, BA, no dia 14 de dezembro de 2018, tendo em vista o disposto na Lei Complementar nº 105, de 10 de janeiro de 2001, e no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) resolvem celebrar o seguinte
+
+C O N V Ê N I O
+
+Cláusula primeira Fica alterado o caput da cláusula terceira do Convênio ICMS 134/16, de 9 de dezembro de 2016, que passa a vigorar com a seguinte redação:
+
+“Cláusula terceira As instituições financeiras e de pagamento, integrantes ou não do Sistema de Pagamentos Brasileiro – SPB, fornecerão às unidades federadas alcançadas por este convênio, até o último dia do mês subsequente, todas as informações relativas às operações realizadas pelos beneficiários de pagamentos que utilizem os instrumentos de pagamento de que trata este convênio, conforme leiaute previsto em ato COTEPE/ICMS.”.
+
+Cláusula segunda Fica revogado o Protocolo ECF 04/01, de 24 de setembro de 2001.
+
+Cláusula terceira Este convênio entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2020.
+<<<DOC confaz/convenio/convenio-148-2021.md>>>
+---
+documento: "CONVÊNIO ICMS 148/21"
+tipo: convenio
+numero: 148
+ano: 2021
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV148_21
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 148/21
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 148, DE 1º DE OUTUBRO DE 2021
+
+Publicado no DOU de 06.10.21, pelo despacho 68/21.
+
+Ratificação Nacional no DOU de 22.10.21, pelo Ato Declaratório 26/21.
+
+Dispõe sobre a adesão dos Estados do Maranhão e Rio Grande do Sul e altera o Convênio ICMS nº 3/17, que autoriza as unidades federadas que menciona a instituir Programa de Fomento às Empresas Prestadoras de Serviço de Comunicação Multimídia que migrarem do Simples Nacional para o Regime Normal, concedendo redução de base de cálculo do ICMS nas prestações internas de serviços de comunicação a que se refere.
+
+O Conselho Nacional de Política Fazendária – CONFAZ, na sua 182ª Reunião Ordinária, realizada em Brasília, DF, no dia 1º de outubro de 2021, tendo em vista o disposto na Lei Complementar nº 24, de 07 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira Os Estados do Maranhão e Rio Grande do Sul ficam incluídos nas disposições do Convênio ICMS nº 3, de 30 de janeiro de 2017.
+
+Cláusula segunda Os dispositivos a seguir indicados do Convênio ICMS nº 3/17 passam a vigorar com as seguintes redações:
+
+I – a cláusula primeira:
+
+“Cláusula primeira Os Estados do Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Paraná, Rio Grande do Sul, Rondônia e Santa Catarina ficam autorizados a instituir o Programa de Fomento SCM, destinado a promover o crescimento das empresas prestadoras do Serviço de Comunicação Multimídia que migrarem do Simples Nacional para o regime normal.”;
+
+II - o “caput” do § 4º da cláusula segunda:
+
+“§ 4º Tratando-se de contribuinte enquadrado nas faixas de faturamento previstas nos incisos III e IV do caputdesta cláusula poderão, conforme dispuser a legislação da respectiva unidade federada, ser admitidos os créditos proporcionais relativos:”.
+
+Cláusula terceira Os dispositivos a seguir indicados ficam acrescidos ao Convênio ICMS nº 3/17:
+
+I – o inciso IV ao “caput” da cláusula segunda:
+
+“IV - 21% (vinte e um por cento), para empresas cuja receita bruta acumulada nos 12 meses anteriores ao pedido de concessão do benefício seja superior a R$ 12 milhões e até R$ 15 milhões.”;
+
+II – a cláusula sexta-A:
+
+“Cláusula sexta-A Legislação estadual poderá estabelecer outras condições para a fruição do benefício de que trata este convênio.”.
+
+Cláusula quarta Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do primeiro mês subsequente ao da ratificação.
+<<<DOC confaz/convenio/convenio-148-2023.md>>>
+---
+documento: "CONVÊNIO ICMS 148/23"
+tipo: convenio
+numero: 148
+ano: 2023
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV148_23
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 148/23
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 148, DE 29 DE SETEMBRO DE 2023
+
+Publicado no DOU de 03.10.23., pelo despacho 54/23.
+
+Altera o Convênio ICMS nº 201/17, que dispõe sobre a obrigatoriedade da geração e entrega de arquivos eletrônicos de controle auxiliar para contribuintes prestadores de serviços de comunicação que emitem seus documentos fiscais nos termos do Convênio ICMS 115/03, que dispõe sobre a uniformização e disciplina a emissão, escrituração, manutenção e prestação das informações dos documentos fiscais emitidos em via única por sistema eletrônico de processamento de dados para contribuintes prestadores de serviços de comunicação e fornecedores de energia elétrica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 190ª Reunião Ordinária, realizada no Rio de Janeiro, RJ, no dia 29 de setembro de 2023, tendo em vista o disposto no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolve celebrar o seguinte
+
+C O N V Ê N I O
+
+Cláusula primeira O subitem 4.2.2.1.9 do Anexo Único do Convênio ICMS nº 201, de 15 de dezembro de 2017, passa a vigorar com a seguinte redação:
+
+“4.2.2.1.9 Volume (V) - cada volume será composto por até um milhão de registros, devendo o volume ser indicado em ordem crescente a partir de 1. Respeitado o limite, a última fatura do volume deverá conter todos os seus itens; ”.
+
+Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da sua publicação.
+<<<DOC confaz/convenio/convenio-148-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 148/26"
+tipo: convenio
+numero: 148
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV148_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 148/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 148, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a concessão de remissão do ICMS e demais acréscimos, conforme o caso, na forma que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado de Alagoas fica autorizado a conceder remissão de créditos tributários relativos ao Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, inclusive multas, juros e demais acréscimos legais, devidos pela empresa LATICINIOS SANTA MARIA LTDA., CNPJ 04.439.268/0001-85, nas operações interestaduais de remessa, a título de doação, de tanques de refrigeração de leite, classificados na Nomenclatura Comum do Mercosul/ Sistema Harmonizado - NCM/SH - 8434.20.10, a produtores rurais não contribuintes do imposto localizados no Estado de Alagoas, no âmbito do Programa Mais Leite Saudável, de que trata o Decreto nº 8.533, de 30 de setembro de 2015, cujos fatos geradores tenham ocorrido no período de 1º de janeiro de 2021 a 31 de dezembro de 2024.
+
+§ 1º O ICMS de que trata o "caput" compreende:
+
+I - a diferença entre a alíquota interna do Estado de Alagoas e a alíquota interestadual, de que tratam os incisos VII e VIII do § 2º do art. 155 da Constituição Federal; e
+
+II - a parcela correspondente ao adicional destinado ao Fundo Estadual de Combate e Erradicação da Pobreza - FECOEP.
+
+§ 2º A remissão de que trata o "caput":
+
+I - aplica-se exclusivamente aos créditos tributários constituídos pelo Auto de Infração nº 80.00001.681, relativos a operações acobertadas por Nota Fiscal Eletrônica - NF-e na qual conste como destinatário produtor rural não contribuinte localizado no Estado de Alagoas;
+
+II - não autoriza a restituição, a compensação ou o aproveitamento de valores eventualmente já recolhidos em favor do beneficiário; e
+
+III - fica condicionada à desistência expressa e irretratável de impugnações, defesas e recursos, administrativos ou judiciais, relativos aos créditos tributários alcançados, com renúncia ao direito sobre o qual se fundam.
+
+Cláusula segunda A legislação estadual disporá sobre as demais condições, prazos e procedimentos para a fruição do benefício de que trata este convênio.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-149-2002.md>>>
+---
+documento: "CONVÊNIO ICMS 149/02"
+tipo: convenio
+numero: 149
+ano: 2002
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV149_02
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 149/02
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+CONVÊNIO ICMS 149/02
+
+Publicado no DOU de 19.12.02
+
+Ratificação Nacional DOU de 08.01.03, pelo Ato Declaratório
+
+1/03 .
+
+Dá nova redação ao item 10 do Anexo Único do Convênio ICMS 01/99, de 02.03.99, que concede isenção do ICMS às operações com equipamentos e insumos destinados à prestação de serviços de saúde.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 108 ª reunião ordinária, realizada em Natal, RN, no dia 13 de dezembro de 2002, tendo em vista o disposto na Lei Complementar n o 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira
+
+O item 10 do Anexo Único do Convênio ICMS 01/99 , de 2 de março de 1999, passa a vigorar com a seguinte redação:
+
+| "10 | 3701.10.10 | Chapas e Filmes para raios-X, sensibilizados em uma face" |
+
+Cláusula segunda
+
+Este convênio entra em vigor na data da publicação de sua ratificação nacional.
+
+Natal, RN, 13 de dezembro de 2002.
+<<<DOC confaz/convenio/convenio-149-2005.md>>>
+---
+documento: "CONVÊNIO ICMS 149/05"
+tipo: convenio
+numero: 149
+ano: 2005
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV149_05
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 149/05
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+CONVÊNIO ICMS 149/05
+
+Publicado no DOU de 21.12.05.
+
+Ratificação Nacional DOU de 09.01.06, pelo Ato Declaratório
+
+01/06 .
+
+Altera o Convênio ICMS 100/97, que reduz a base de cálculo do ICMS nas saídas de insumos agropecuários.
+
+O Conselho Nacional de Política Fazendária - CONFAZ
+
+, na sua 120ª reunião ordinária, realizada em Mata de São João, BA, no dia 16 de dezembro de 2005, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+C O N V Ê N I O
+
+Cláusula primeira
+
+A cláusula segunda do Convênio ICMS 100/97 , de 4 de novembro de 1997, fica acrescida do inciso IV com a seguinte redação:
+
+"IV - aveia e farelo de aveia, destinados à alimentação animal ou ao emprego na fabricação de ração animal.".
+
+Cláusula segunda
+
+Este convênio entra em vigor na data da publicação de sua ratificação nacional.
+
+Mata de São João, BA, 16 de dezembro de 2005.
 <<<DOC confaz/convenio/convenio-149-2006.md>>>
 ---
 documento: "CONVÊNIO ICMS 149/06"
@@ -6,7 +276,7 @@ numero: 149
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV149_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/06
@@ -176,7 +446,7 @@ numero: 149
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2007/CV149_07
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/07
@@ -208,7 +478,7 @@ numero: 149
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV149_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/08
@@ -258,7 +528,7 @@ numero: 149
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV149_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/13
@@ -336,7 +606,7 @@ numero: 149
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV149_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/15
@@ -394,7 +664,7 @@ numero: 149
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV149_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/17
@@ -456,7 +726,7 @@ numero: 149
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2020/CV149_20
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/20
@@ -498,7 +768,7 @@ numero: 149
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV149_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/21
@@ -579,7 +849,7 @@ numero: 149
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV149_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 149/24
@@ -607,6 +877,52 @@ Cláusula segunda O inciso I da cláusula trigésima primeira do Convênio ICMS 
 "I - constatação de operações de recebimento do produto, cujo imposto não tenha sido recolhido pelo sujeito passivo da tributação monofásica ou repassado à UF que efetuar a comunicação;".
 
 Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-149-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 149/26"
+tipo: convenio
+numero: 149
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV149_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 149/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 149, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Dispõe sobre a adesão dos Estados de Minas Gerais, Paraná e Piauí, e altera o Convênio ICMS nº 30, de 11 de abril de 2025, que autoriza a concessão de redução na base de cálculo do ICMS nas operações de entrada de mercadorias e bens destinados às obras de instalação e construção de linhas de transmissão de energia elétrica nas hipóteses e condições que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira Os Estados de Minas Gerais, Paraná e Piauí ficam incluídos nas disposições do Convênio ICMS nº 30, de 11 de abril de 2025, publicado no Diário Oficial da União de 15 de abril de 2025.
+
+Cláusula segunda Os dispositivos a seguir indicados da cláusula primeira do Convênio ICMS nº 30/25 passam a vigorar com as seguintes redações:
+
+I - o “caput”:
+
+“Cláusula primeira Os Estados do Ceará, Goiás, Minas Gerais, Paraná, Piauí, Rondônia e Tocantins ficam autorizados a conceder redução de base de cálculo do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS – incidente nas operações de entrada de mercadorias e bens destinados às obras de instalação e construção de linhas de transmissão de energia elétrica, de forma que a carga tributária seja equivalente aos seguintes percentuais, em função da origem das mercadorias:”;
+
+II - o inciso I:
+
+“I - nas importações, do exterior, de mercadorias ou bens que não tenham similar produzido no país:
+
+a) no mínimo de 12% (doze por cento) para os Estados de Minas Gerais e Paraná;
+
+b) no mínimo 8,8% (oito inteiros e oito décimos por cento) para as demais unidades federadas participantes;”.
+
+Cláusula terceira O § 2º fica acrescido à cláusula primeira do Convênio ICMS nº 30/25, renumerando o parágrafo único para § 1º, com a seguinte redação:
+
+“§ 2º Em relação ao Estado do Paraná, o disposto na alínea “a” do inciso I e no inciso II aplica-se somente às operações decorrentes de licitações ocorridas a partir de 1º de janeiro de 2027.”.
+
+Cláusula quarta Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-150-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 150/94"
@@ -615,7 +931,7 @@ numero: 150
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV150_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/94
@@ -653,7 +969,7 @@ numero: 150
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV150_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/05
@@ -701,7 +1017,7 @@ numero: 150
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2007/CV150_07
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/07
@@ -819,7 +1135,7 @@ numero: 150
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV150_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/08
@@ -948,7 +1264,7 @@ numero: 150
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV150_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/10
@@ -982,7 +1298,7 @@ numero: 150
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2012/CV150_12
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/12
@@ -1032,7 +1348,7 @@ numero: 150
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2020/CV150_20
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/20
@@ -1183,7 +1499,7 @@ numero: 150
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV150_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/21
@@ -1217,7 +1533,7 @@ numero: 150
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV150_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/22
@@ -1257,7 +1573,7 @@ numero: 150
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV150_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 150/24
@@ -1281,6 +1597,42 @@ Cláusula primeira O § 1º da cláusula décima quarta do Convênio ICMS no 15,
 "§ 1º O disposto nesta cláusula aplica-se também ao estabelecimento que tiver recebido combustível derivado de petróleo ou EAC, daquele estabelecimento indicado no "caput" e aos estabelecimentos subsequentes na cadeia de comercialização.".
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do 1º mês subsequente ao da publicação.
+<<<DOC confaz/convenio/convenio-150-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 150/26"
+tipo: convenio
+numero: 150
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV150_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 150/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 150, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a concessão de remissão e anistia de créditos tributários do ICMS vinculados aos regimes de tributação que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado de Mato Grosso fica autorizado a conceder remissão e anistia dos créditos tributários do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, constituídos ou não, inclusive os espontaneamente confessados, inscritos ou não em dívida ativa, ainda que ajuizados, desde que representem, exclusivamente, saldos devedores em aberto vinculados ao Regime de Estimativa por Operação Simplificado – Regime de Estimativa Simplificado, ao Regime do ICMS Garantido e ao Programa ICMS Garantido Integral, de que tratavam, respectivamente, os artigos 157 a 171-A, 777 a 780 e 781 a 802, todos do Regulamento do ICMS daquele Estado, aprovado pelo Decreto Estadual nº 2.212, de 20 de março de 2014, decorrentes de fatos geradores ocorridos até 31 de dezembro de 2019.
+
+Parágrafo único. O disposto no “caput” aplica-se somente aos créditos tributários cujo montante não ultrapasse o equivalente a 500 (quinhentas) Unidades Padrão Fiscal do Estado de Mato Grosso (UPF/MT).
+
+Cláusula segunda A remissão e a anistia de que trata a cláusula primeira:
+
+I - não autorizam a restituição ou a compensação de importâncias já recolhidas ou compensadas, nem o levantamento de valores depositados; e
+
+II - serão efetivadas conforme dispuser a legislação tributária do Estado.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-151-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 151/94"
@@ -1289,7 +1641,7 @@ numero: 151
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV151_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/94
@@ -1441,7 +1793,7 @@ numero: 151
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV151_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/05
@@ -1477,7 +1829,7 @@ numero: 151
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV151_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/08
@@ -1509,7 +1861,7 @@ numero: 151
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV151_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/13
@@ -1547,7 +1899,7 @@ numero: 151
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV151_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/15
@@ -1589,7 +1941,7 @@ numero: 151
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV151_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/17
@@ -1621,7 +1973,7 @@ numero: 151
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV151_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/21
@@ -1739,7 +2091,7 @@ numero: 151
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV151_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 151/25
@@ -1855,6 +2207,42 @@ IV - outras condições não previstas neste convênio para concessão da anisti
 Cláusula sétima O disposto neste convênio não autoriza a restituição ou compensação de importâncias já pagas.
 
 Cláusula oitava Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-151-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 151/26"
+tipo: convenio
+numero: 151
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV151_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 151/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 151, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Altera o Convênio ICMS nº 52, de 5 abril de 2019, que Autoriza o Estado do Rio Grande do Sul a conceder crédito presumido de ICMS correspondente aos valores destinados ao aparelhamento da segurança pública estadual no âmbito do Programa de Incentivo ao Aparelhamento da Segurança Pública do Estado do Rio Grande do Sul – PISEG/RS, e autoriza a não constituir, desconstituir ou extinguir créditos tributários relativos ao ICMS, na forma que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira A cláusula primeira do Convênio ICMS nº 52, de 5 de abril de 2019, publicado no Diário Oficial da União de 9 de abril de 2019, passa a vigorar com a seguinte redação:
+
+"Cláusula primeira O Estado do Rio Grande do Sul fica autorizado a conceder crédito fiscal presumido de Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - correspondente a até 100% (cem por cento) dos valores destinados pelos contribuintes no âmbito do Programa de Incentivo ao Aparelhamento da Segurança Pública do Estado do Rio Grande do Sul – PISEG/RS – criado pela Lei Complementar Estadual nº 15.224, de 10 de setembro de 2018.".
+
+Cláusula segunda O Estado do Rio Grande do Sul fica autorizado a não constituir, desconstituir ou extinguir créditos tributários de ICMS, inscritos ou não em dívida ativa, decorrentes da utilização indevida do crédito fiscal presumido de ICMS previsto no Regulamento do ICMS do Rio Grande do Sul, aprovado pelo Decreto Estadual nº 37.699, de 26 de agosto de 1997, Livro I, art. 32, inciso CLXXIX, autorizado pelo Convênio ICMS nº 52, de 5 de abril de 2019, relativamente a destinação de valores realizadas no âmbito do PISEG para a execução de reforma, revitalização, ampliação, construção e modernização de prédios e áreas da segurança pública estadual, no período de 28 de agosto de 2023 até a data da publicação da ratificação nacional deste convênio no Diário Oficial da União.
+
+§ 1º Legislação da unidade federada poderá estabelecer condições, limites e restrições para a concessão e a fruição do benefício de que trata esta cláusula.
+
+§ 2º O benefício previsto nesta cláusula não confere qualquer direito à restituição ou à compensação de importâncias já pagas ou compensadas anteriormente.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-152-2002.md>>>
 ---
 documento: "CONVÊNIO ICMS 152/02"
@@ -1863,7 +2251,7 @@ numero: 152
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV152_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 152/02
@@ -1903,7 +2291,7 @@ numero: 152
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV152_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 152/06
@@ -1945,7 +2333,7 @@ numero: 152
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV152_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 152/08
@@ -1991,7 +2379,7 @@ numero: 152
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV152_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 152/15
@@ -2097,6 +2485,38 @@ Cláusula terceira-A Para o recolhimento do imposto de que trata a alínea “c�
 ~~§ 2º Fica o Distrito Federal autorizado a estender o disposto no caput aos fatos geradores a serem realizados até 30 de novembro de 2016.~~
 
 Cláusula quarta Este convênio entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2016.
+<<<DOC confaz/convenio/convenio-152-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 152/26"
+tipo: convenio
+numero: 152
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV152_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 152/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 152, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Dispõe sobre a adesão dos Estados do Acre e Paraná e altera o Convênio ICMS nº 79, de 3 de julho de 2026, que autoriza a concessão de isenção do ICMS nas operações internas relativas às aquisições de armas e munições por órgãos da Administração Pública Direta Municipal e suas Fundações e Autarquias.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira Os Estados do Acre e Paraná ficam incluídos nas disposições do Convênio ICMS nº 79, de 3 de julho de 2026, publicado no Diário Oficial da União de 8 de julho de 2026.
+
+Cláusula segunda A cláusula primeira do Convênio ICMS nº 79/26 passa a vigorar com a seguinte redação:
+
+“Cláusula primeira Os Estados do Acre, Pará, Paraná, Santa Catarina e São Paulo ficam autorizados a conceder isenção do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - nas operações internas com mercadorias relacionadas no Anexo Único e destinadas a órgão da administração municipal direta, com a finalidade de aparelhamento de Guarda Civil Municipal formalmente instituída nos moldes do Estatuto Geral das Guardas Municipais – Lei nº 13.022, de 8 de agosto de 2014.”.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-153-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 153/94"
@@ -2105,7 +2525,7 @@ numero: 153
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV153_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/94
@@ -2151,7 +2571,7 @@ numero: 153
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2004/CV153_04
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/04
@@ -2419,7 +2839,7 @@ numero: 153
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV153_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/05
@@ -2467,7 +2887,7 @@ numero: 153
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV153_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/06
@@ -2509,7 +2929,7 @@ numero: 153
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV153_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/15
@@ -2553,7 +2973,7 @@ numero: 153
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV153_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/17
@@ -2587,7 +3007,7 @@ numero: 153
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV153_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/21
@@ -2628,7 +3048,7 @@ numero: 153
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV153_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/24
@@ -2671,7 +3091,7 @@ numero: 153
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV153_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 153/25
@@ -2693,6 +3113,40 @@ Cláusula primeira A cláusula terceira-A fica acrescida ao Convênio ICMS nº 8
 “Cláusula terceira-A A critério da unidade federada, a diferença a menor no volume, apurada em conferência física nos despachos aduaneiros de operações com sucos de frutas, classificados na posição 2009 da Nomenclatura Comum do Mercosul baseada no Sistema Harmonizado - NCM/SH, será admitida até o limite de 0,5% (cinco décimos por cento), desde que ocorra durante o transporte e para formação de lote para exportação.”.
 
 Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/convenio/convenio-153-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 153/26"
+tipo: convenio
+numero: 153
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV153_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 153/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 153, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a não constituir, desconstituir ou extinguir créditos tributários relativos ao ICMS, na forma que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado do Rio Grande do Sul fica autorizado a não constituir, desconstituir ou extinguir créditos tributários do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, inscritos ou não em dívida ativa, cujos fatos geradores tenham ocorrido até a data da ratificação nacional deste convênio, relativos à aplicação da redução de base de cálculo autorizada pelo Convênio ICMS nº 151, de 9 de dezembro de 2020, sem a devida observância de condicionante prevista na legislação estadual.
+
+Parágrafo único. A condicionante referida no "caput" veda a fruição do benefício por contribuinte que tenha crédito tributário constituído, relacionado com o ICMS, inscrito como Dívida Ativa nos últimos 5 (cinco) anos, exceto se esse crédito estiver parcelado ou garantido por depósito em dinheiro, fiança bancária, seguro garantia, hipoteca ou penhora de bens imóveis devidamente registrada no Registro de Imóveis.
+
+Cláusula segunda Legislação da unidade federada poderá estabelecer condições, limites e restrições para a fruição do benefício de que trata este convênio.
+
+Cláusula terceira O benefício previsto neste convênio não confere qualquer direito à restituição ou compensação de importâncias já pagas ou compensadas.
+
+Cláusula quarta Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-154-2005.md>>>
 ---
 documento: "CONVÊNIO ICMS 154/05"
@@ -2701,7 +3155,7 @@ numero: 154
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV154_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 154/05
@@ -2765,7 +3219,7 @@ numero: 154
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV154_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 154/15
@@ -2817,7 +3271,7 @@ numero: 154
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV154_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 154/22
@@ -2863,7 +3317,7 @@ numero: 154
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV154_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 154/24
@@ -2902,7 +3356,7 @@ numero: 154
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV154_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 154/25
@@ -2926,6 +3380,34 @@ Cláusula primeira Os §§ 1º e 2º ficam acrescidos ao “caput” da cláusul
 § 2º O disposto no § 1º não se aplica ao Estado de Goiás.”.
 
 Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/convenio/convenio-154-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 154/26"
+tipo: convenio
+numero: 154
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV154_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 154/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 154, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a revogação da isenção do ICMS prevista no Convênio ICMS nº 20, de 28 de março de 1989, que autoriza os Estados que menciona a isentar do ICMS o fornecimento de energia elétrica nos casos que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado de Pernambuco fica autorizado a revogar a isenção do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS - prevista no Convênio ICMS nº 20, de 28 de março de 1989, publicado no Diário Oficial da União de 30 de março de 1989.
+
+Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-155-2002.md>>>
 ---
 documento: "CONVÊNIO ICMS 155/02"
@@ -2934,7 +3416,7 @@ numero: 155
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV155_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 155/02
@@ -2976,7 +3458,7 @@ numero: 155
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV155_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 155/13
@@ -3010,7 +3492,7 @@ numero: 155
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV155_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 155/15
@@ -3030,6 +3512,38 @@ CONVÊNIO
 Cláusula primeira Os Convênios e Protocolos que versam sobre os regimes de substituição tributária e de antecipação de recolhimento do ICMS com o encerramento de tributação, relativos às operações subsequentes, continuam a produzir efeitos, naquilo que não forem contrários às disposições do Convênio ICMS 92/15, de 20 de agosto de 2015.
 
 Cláusula segunda Este convênio passa a vigorar a partir de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2016.
+<<<DOC confaz/convenio/convenio-155-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 155/26"
+tipo: convenio
+numero: 155
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV155_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 155/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS N° 155, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Altera o Convênio ICMS nº 73, de 24 de setembro de 2004, que autoriza os Estados que menciona a conceder isenção de ICMS nas operações ou prestações internas destinadas a órgãos do Poder Executivo da Administração Pública Estadual Direta e suas Fundações e Autarquias.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O § 6° da cláusula primeira do Convênio ICMS nº 73, de 24 de setembro de 2004, publicado no Diário Oficial da União de 30 de setembro de 2004, passa a vigorar com a seguinte redação:
+
+“§ 6° Os Estados do Acre e Mato Grosso ficam autorizados a dispensar a condição prevista no § 5º.”.
+
+Cláusula segunda O Estado de Mato Grosso fica autorizado a convalidar, nos termos da legislação estadual, os atos praticados antes da vigência deste convênio que estejam em conformidade com o § 6º da cláusula primeira do Convênio ICMS nº 73/04, na redação dada pela cláusula primeira deste convênio.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-156-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 156/94"
@@ -3038,7 +3552,7 @@ numero: 156
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV156_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/94
@@ -4650,7 +5164,7 @@ numero: 156
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV156_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/02
@@ -4761,7 +5275,7 @@ numero: 156
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV156_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/08
@@ -4795,7 +5309,7 @@ numero: 156
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV156_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/15
@@ -4871,7 +5385,7 @@ numero: 156
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV156_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/17
@@ -4901,7 +5415,7 @@ numero: 156
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV156_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/23
@@ -4943,7 +5457,7 @@ numero: 156
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV156_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 156/25
@@ -4965,6 +5479,42 @@ Cláusula primeira O inciso II da cláusula segunda do Convênio ICMS nº 199, d
 “II - com bens e mercadorias classificados no CEST 25.032.00, quando tiverem como origem ou destino o Estado do Rio Grande do Sul.”.
 
 Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/convenio/convenio-156-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 156/26"
+tipo: convenio
+numero: 156
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV156_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 156/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS N° 156, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Altera o Convênio ICMS nº 102, de 4 de setembro de 2026, que autoriza a concessão de isenção de ICMS na importação de equipamento "Flying Theater (o-Ride)" destinado à empresa Iter Participações S.A.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+C O N V Ê N I O
+
+Cláusula primeira Os dispositivos a seguir indicados do Convênio ICMS nº 102, de 4 de setembro de 2026, publicado no Diário Oficial da União de 9 de setembro de 2026, passam a vigorar com as seguintes redações:
+
+I - a ementa:
+
+"Autoriza a concessão de isenção de ICMS na importação de equipamento "Flying Theater (o-Ride)", destinado à empresa Iter Experiências LTDA.”;
+
+II - o "caput" da cláusula primeira:
+
+"Cláusula primeira O Estado do Rio Grande do Sul fica autorizado a conceder isenção do Imposto sobre Operações relativas à Circulação de Mercadorias e Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS na importação de equipamento "Flying Theater (o-Ride)", classificado no código 9508.24.00 da Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado - Nomenclatura Comum do Mercosul - NBM/SH-NCM, sem similar produzido no país, destinado à empresa Iter Experiências LTDA., CNPJ 46.852.518/0002-35, para instalação no município de Gramado, no Estado do Rio Grande do Sul.”.
+
+Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-157-2006.md>>>
 ---
 documento: "CONVÊNIO ICMS 157/06"
@@ -4973,7 +5523,7 @@ numero: 157
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV157_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 157/06
@@ -5025,7 +5575,7 @@ numero: 157
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV157_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 157/10
@@ -5059,7 +5609,7 @@ numero: 157
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV157_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 157/15
@@ -5089,7 +5639,7 @@ numero: 157
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV157_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 157/19
@@ -5141,7 +5691,7 @@ numero: 157
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV157_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 157/21
@@ -5165,6 +5715,38 @@ Cláusula primeira O item 12 fica acrescido à alínea “a” do inciso II da c
 “12 - Entricitabina, 2934.99.29;”.
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-157-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 157/26"
+tipo: convenio
+numero: 157
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV157_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 157/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS N° 157, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Prorroga e altera as disposições do Convênio ICMS nº 28, de 27 de março de 2026, que autoriza a considerar atendidas as condicionantes de desoneração ou de redução de carga de tributos federais previstas nos convênios ICMS quando o não cumprimento decorra do disposto no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira As disposições do Convênio ICMS nº 28, de 27 de março de 2026, publicado no Diário Oficial da União de 31 de março de 2026, ficam prorrogadas até 31 de dezembro de 2028.
+
+Cláusula segunda A cláusula terceira do Convênio ICMS nº 28/26 passa a vigorar com a seguinte redação:
+
+“Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos desde 1º de janeiro de 2026 até 31 de dezembro de 2028.”.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-158-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 158/94"
@@ -5173,7 +5755,7 @@ numero: 158
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV158_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/94
@@ -5275,7 +5857,7 @@ numero: 158
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV158_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/02
@@ -5313,7 +5895,7 @@ numero: 158
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV158_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/05
@@ -5349,7 +5931,7 @@ numero: 158
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV158_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/06
@@ -5710,7 +6292,7 @@ numero: 158
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV158_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/08
@@ -5744,7 +6326,7 @@ numero: 158
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV158_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/13
@@ -5781,7 +6363,7 @@ numero: 158
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV158_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/15
@@ -5809,7 +6391,7 @@ numero: 158
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV158_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 158/19
@@ -5851,7 +6433,7 @@ numero: 158
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV158_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 158/21
@@ -5882,6 +6464,44 @@ Cláusula primeira Os itens 242 e 243 ficam acrescidos ao Anexo Único do Convê
 ”.
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2022.
+<<<DOC confaz/convenio/convenio-158-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 158/26"
+tipo: convenio
+numero: 158
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV158_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 158/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS N° 158, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a concessão de isenção e redução de base de cálculo de ICMS nas operações internas, nas importações e no diferencial de alíquotas, incidente nas aquisições realizadas pela Companhia de Tecnologia da Informação do Estado de Minas Gerais – PRODEMGE, nos termos que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado de Minas Gerais fica autorizado a conceder isenção do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS – incidente sobre:
+
+I – operações internas com equipamentos para recepção, conversão, transmissão ou regeneração de voz, imagens ou outros dados, aparelhos de comutação e roteamento, todos classificados na posição Nomenclatura Comum do Mercosul - NCM - 8517.62, destinados à Companhia de Tecnologia da Informação do Estado de Minas Gerais – Prodemge;
+
+II – diferencial de alíquotas relativo às operações interestaduais com as mercadorias de que trata o inciso I.
+
+Cláusula segunda O Estado de Minas Gerais fica autorizado a conceder redução de base de cálculo do ICMS incidente sobre as importações dos bens do ativo de que trata o inciso I da cláusula primeira, de forma que a carga tributária seja equivalente a 12 % (doze porcento).
+
+Cláusula terceira Os bens adquiridos nos termos deste convênio serão incorporados ao ativo imobilizado da Prodemge e utilizados exclusivamente no desenvolvimento da sua atividade-fim consistente na prestação de serviços aos órgãos e entidades da Administração Pública Estadual, suas Fundações e Autarquias.
+
+Cláusula quarta O Estado de Minas Gerais fica autorizado a dispensar o estorno do crédito fiscal de que trata o art. 21 da Lei Complementar nº 87, de 13 de setembro de 1996.
+
+Cláusula quinta Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos até 31 de dezembro de 2027.
 <<<DOC confaz/convenio/convenio-159-2010.md>>>
 ---
 documento: "CONVÊNIO ICMS 159/10"
@@ -5890,7 +6510,7 @@ numero: 159
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV159_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 159/10
@@ -5922,7 +6542,7 @@ numero: 159
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV159_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 159/13
@@ -5998,7 +6618,7 @@ numero: 159
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2020/CV159_20
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 159/20
@@ -6032,7 +6652,7 @@ numero: 159
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV159_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 159/21
@@ -6056,6 +6676,38 @@ Cláusula primeira Os Estados do Ceará, Maranhão, Paraná e Santa Catarina fic
 Cláusula segunda A unidade federada fica autorizada a não exigir o estorno do crédito tributário de que trata o art. 21 da Lei Complementar nº 87, de 13 de setembro de 1996, na hipótese de concessão do benefício previsto neste convênio.
 
 Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos até 31 de dezembro de 2022.
+<<<DOC confaz/convenio/convenio-159-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 159/26"
+tipo: convenio
+numero: 159
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV159_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 159/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS N° 159, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a concessão de isenção de ICMS na importação de equipamento "Flying Theater (o-Ride)", destinado à empresa Iter Experiências LTDA.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado do Rio de Janeiro fica autorizado a conceder isenção do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - na importação de equipamento "Flying Theater (o-Ride)", classificado no código 9508.24.00 da Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado - Nomenclatura Comum do Mercosul - NBM/SH-NCM, sem similar produzido no país, destinado à empresa Iter Experiências LTDA, CNPJ 46.852.518/0001-54, para instalação no município do Rio de Janeiro.
+
+Parágrafo único. A inexistência de produto similar produzido no país será atestada por órgão federal competente ou entidade representativa do setor produtivo de máquinas, aparelhos e equipamentos com abrangência em todo o território nacional.
+
+Cláusula segunda Legislação da unidade federada poderá estabelecer condições, limites e restrições para a fruição do benefício de que trata este convênio.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos até 31 de dezembro de 2028.
 <<<DOC confaz/convenio/convenio-160-2002.md>>>
 ---
 documento: "CONVÊNIO ICMS 160/02"
@@ -6064,7 +6716,7 @@ numero: 160
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV160_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 160/02
@@ -6100,7 +6752,7 @@ numero: 160
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV160_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 160/06
@@ -6162,7 +6814,7 @@ numero: 160
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2008/CV160_08
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 160/08
@@ -6192,7 +6844,7 @@ numero: 160
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV160_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 160/10
@@ -6239,7 +6891,7 @@ numero: 160
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV160_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 160/24
@@ -6263,6 +6915,42 @@ Cláusula primeira A cláusula primeira do Convênio ICMS nº 56, de 22 de junho
 "Cláusula primeira Em substituição ao procedimento de estorno de débitos previsto nos §§ 3º a 9º da cláusula terceira do Convênio ICMS nº 126, de 11 de dezembro de 1998, ou ao procedimento previsto nos incisos I a III da Cláusula décima sétima do Ajuste SINIEF nº 7, de 7 de abril de 2022, ou a qualquer outra sistemática de repetição de indébito de mesma natureza vigente, fica autorizada cada unidade federada, mediante termo de acordo, a conceder crédito fiscal no percentual de até 1% (um por cento) do valor dos débitos de Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - relacionados à prestação de serviços de telecomunicação, cujo documento fiscal seja emitido em via única, nos termos do Convênio ICMS nº 115, de 12 de dezembro de 2003, ou em formato eletrônico, nos termos do Ajuste SINIEF Nº 7/22.".
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-160-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 160/26"
+tipo: convenio
+numero: 160
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV160_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 160/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 160, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Autoriza a concessão de isenção do ICMS nas operações com barras de apoio para portador de deficiência física e a não constituir, desconstituir ou extinguir créditos tributários decorrentes dessas operações.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira Os Estados do Acre, Amapá, Ceará, Goiás, Maranhão, Minas Gerais, Pará, Paraíba, Rio Grande do Sul, Rondônia e Roraima ficam autorizados a isentar do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS – as operações com barras de apoio para portador de deficiência física, classificadas sob o código 8302.41.00 da Nomenclatura Comum do Mercosul – NCM.
+
+Parágrafo único. Não será exigido o estorno do crédito fiscal de que trata o art. 21 da Lei Complementar nº 87, de 13 de setembro de 1996.
+
+Cláusula segunda Os Estados do Acre, Amapá, Ceará, Goiás, Maranhão, Minas Gerais, Pará, Paraíba, Rio Grande do Sul, Rondônia e Roraima ficam autorizados a não constituir, desconstituir ou extinguir créditos tributários de ICMS, inscritos ou não em dívida ativa, relativos a operações com barras de apoio para portador de deficiência física classificadas sob o código 8302.41.00 da Nomenclatura Comum do Mercosul – NCM, realizadas até a data de ratificação nacional deste convênio.
+
+§ 1º O benefício previsto nesta cláusula não confere qualquer direito à restituição ou à compensação de importâncias já pagas ou compensadas.
+
+§ 2º Legislação da unidade federada poderá estabelecer condições, limites e restrições para a concessão e a fruição do benefício de que trata esta cláusula.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-161-2002.md>>>
 ---
 documento: "CONVÊNIO ICMS 161/02"
@@ -6271,7 +6959,7 @@ numero: 161
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV161_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 161/02
@@ -6308,7 +6996,7 @@ numero: 161
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV161_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 161/21
@@ -6431,7 +7119,7 @@ numero: 161
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV161_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 161/23
@@ -6463,7 +7151,7 @@ numero: 161
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV161_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 161/25
@@ -6501,6 +7189,38 @@ Cláusula primeira Os Estados do Maranhão e Rio Grande do Sul ficam autorizados
 ~~§ 3º O Estado do Rio Grande do Sul fica autorizado a dispensar a condição prevista no § 1º em relação às operações realizadas até 30 de abril de 2026.~~
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos até 31 de dezembro de 2026.
+<<<DOC confaz/convenio/convenio-161-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 161/26"
+tipo: convenio
+numero: 161
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV161_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 161/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 161, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Prorroga as disposições e altera o Convênio ICMS nº 39, de 25 de abril de 2024, que autoriza o Estado do Ceará a reduzir a base de cálculo do ICMS nas operações internas com contadores líquidos de peso inferior ou igual a 50 kg.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira As disposições contidas no Convênio ICMS nº 39, de 25 de abril de 2024, publicado no Diário Oficial da União de 29 de abril de 2024, ficam prorrogadas até 31 de dezembro de 2028.
+
+Cláusula segunda A cláusula terceira do Convênio ICMS nº 39/24 passa a vigorar com a seguinte redação:
+
+“Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos até 31 de dezembro de 2028.”.
+
+Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-162-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 162/94"
@@ -6509,7 +7229,7 @@ numero: 162
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV162_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 162/94
@@ -6946,7 +7666,7 @@ numero: 162
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV162_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 162/13
@@ -6978,7 +7698,7 @@ numero: 162
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV162_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 162/19
@@ -7028,6 +7748,50 @@ III – o parágrafo único à cláusula sexta:
 Cláusula terceira Quanto aos atos concessivos de benefícios fiscais, editados com base nas cláusulas décima segunda e décima terceira do Convênio ICMS 190/17, ficam convalidados todos os registros e depósitos realizados até o último dia do terceiro mês subsequente ao da sua edição.
 
 Cláusula quarta Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-162-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 162/26"
+tipo: convenio
+numero: 162
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV162_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 162/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS N° 162, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Dispõe sobre a adesão do Estado de Roraima e altera o Convênio ICMS nº 210, de 8 de dezembro de 2023, que autoriza as unidades federadas que menciona a instituir transação nos termos que especifica.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Estado de Roraima fica incluído nas disposições do Convênio ICMS nº 210, de 8 de dezembro de 2023, publicado no Diário Oficial da União de 13 de dezembro de 2023.
+
+Cláusula segunda Os Estados do Acre e Rio Grande do Sul ficam excluídos da cláusula décima primeira-B do Convênio ICMS nº 210/23.
+
+Cláusula terceira Os dispositivos a seguir indicados do Convênio ICMS nº 210/23 passam a vigorar com as seguintes redações:
+
+I - o “caput” da cláusula primeira:
+
+"Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e Tocantins e o Distrito Federal ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.";
+
+II - o “caput” da cláusula sétima:
+
+"Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.";
+
+III - a cláusula décima primeira-B:
+
+"Cláusula décima primeira-B Para os Estados de Mato Grosso e Roraima o disposto neste convênio não se aplica ao devedor contumaz, assim definido nos termos da legislação tributária estadual ou federal.".
+
+Cláusula quarta Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-163-1994.md>>>
 ---
 documento: "CONVÊNIO ICMS 163/94"
@@ -7036,7 +7800,7 @@ numero: 163
 ano: 1994
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/1994/CV163_94
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 163/94
@@ -7076,7 +7840,7 @@ numero: 163
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV163_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 163/02
@@ -7114,7 +7878,7 @@ numero: 163
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV163_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 163/10
@@ -7146,7 +7910,7 @@ numero: 163
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV163_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 163/13
@@ -7200,7 +7964,7 @@ numero: 163
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV163_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 163/15
@@ -7244,7 +8008,7 @@ numero: 163
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV163_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 163/21
@@ -7282,6 +8046,36 @@ III - o § 4º:
 "§ 4ºFica isenta a diferença existente entre o valor do imposto apurado com base na taxa cambial vigente no momento da ocorrência do fato gerador e o valor do imposto apurado com base na taxa cambial utilizada pela Secretaria Especial da Receita Federal do Brasil, para cálculo do imposto federal na importação de bens ou mercadorias sujeitos ao regime de tributação simplificada.".
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-163-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 163/26"
+tipo: convenio
+numero: 163
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV163_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 163/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 163, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Altera o Convênio ICMS nº 51, de 15 de setembro de 2000, que estabelece disciplina relacionada com as operações com veículos automotores novos efetuadas por meio de faturamento direto para o consumidor.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O § 4º fica incluído na cláusula primeira do Convênio ICMS nº 51, de 15 de setembro de 2000, publicado no Diário Oficial da União de 20 de setembro de 2000, com a seguinte redação:
+
+“§ 4º O disposto neste convênio se aplica nas operações com veículos destinados ao ativo imobilizado das concessionárias revendedoras, inclusive quando se tratar de veículos destinados para “Test Drive”, sem prejuízo a aplicação do disposto no Convênio ICMS nº 64, de 7 de julho de 2006.”.
+
+Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União.
 <<<DOC confaz/convenio/convenio-164-2013.md>>>
 ---
 documento: "CONVÊNIO ICMS 164/13"
@@ -7290,7 +8084,7 @@ numero: 164
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV164_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 164/13
@@ -7330,7 +8124,7 @@ numero: 164
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV164_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 164/15
@@ -7358,6 +8152,36 @@ II - o § 2º:
 “§ 2º O Cupom Fiscal, uma vez emitido com a devida identificação do passageiro, poderá ser substituído para efeito de embarque pelo documento “Cupom de Embarque” previsto na alínea “c” do item 1 do requisito LIII, do Anexo I do Ato COTEPE/ICMS 09/13.”.
 
 Cláusula segunda Este convênio entra em vigor na data de sua publicação no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-164-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 164/26"
+tipo: convenio
+numero: 164
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV164_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 164/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 164, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Altera o Convênio ICMS nº 102, de 29 de setembro de 2017, que dispõe sobre a substituição tributária nas operações com pneumáticos, câmaras de ar e protetores de borracha relacionados no Anexo XVI do Convênio ICMS 142/18, que dispõe sobre os regimes de substituição tributária e de antecipação de recolhimento do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviço de Transporte Interestadual e de Comunicação (ICMS) com encerramento de tributação, relativos ao imposto devido pelas operações subsequentes.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista disposto nos arts. 6º a 10 da Lei Complementar nº 87, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), na alínea “a” do inciso XIII do § 1º e nos §§ 7º e 8º do art. 13, no art. 21-B e nos §§ 12 a 14 do art. 26, todos da Lei Complementar nº 123, de 14 de dezembro de 2006, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O “caput” da cláusula primeira do Convênio ICMS nº 102, de 29 de setembro de 2017, publicado no Diário Oficial da União de 5 de outubro de 2017, passa a vigorar com a seguinte redação:
+
+“Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rondônia, Roraima, Santa Catarina, Sergipe, Tocantins e o Distrito Federal acordam adotar o regime de substituição tributária nas operações interestaduais com bens e mercadorias relacionados no Anexo XVI do Convênio ICMS nº 142, de 14 de dezembro de 2018, exceto os classificados nos Códigos Especificadores da Substituição Tributária - CEST 16.005.00, 16.006.00, 16.007.01 e 16.009.00.”.
+
+Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2027.
 <<<DOC confaz/convenio/convenio-165-2010.md>>>
 ---
 documento: "CONVÊNIO ICMS 165/10"
@@ -7366,7 +8190,7 @@ numero: 165
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV165_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 165/10
@@ -7408,7 +8232,7 @@ numero: 165
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV165_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 165/19
@@ -7503,7 +8327,7 @@ numero: 165
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/cv165_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 165/21
@@ -7535,7 +8359,7 @@ numero: 165
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV165_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 165/25
@@ -7593,6 +8417,52 @@ II - no prazo indicado no inciso II e § 1º da cláusula décima na saída de e
 § 4º O disposto no § 1º não se aplica aos agentes classificados como distribuidor de GLP/GLGN.”.
 
 Cláusula segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, retroagindo seus efeitos a 1º de maio de 2023 em relação ao inciso V da cláusula primeira, e produzindo efeitos partir da ratificação em relação aos demais dispositivos.
+<<<DOC confaz/convenio/convenio-165-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 165/26"
+tipo: convenio
+numero: 165
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV165_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 165/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 165, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Dispõe sobre os procedimentos a serem observados pelas empresas envolvidas nas ofertas e nas prestações do Serviço Móvel Pessoal por Rede Virtual nas condições de autorizado, credenciado ou parceiro.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, tendo em vista o disposto no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira Os prestadores do Serviço Móvel Pessoal - SMP - por Rede Virtual, na condição de autorizado, quando ofertarem e prestarem os serviços ao consumidor final, diretamente ou por meio de credenciado, deverão:
+
+I – inscrever-se no Cadastro de Contribuintes do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - da Unidade da Federação onde se localizar a prestação dos serviços, nos termos do Convênio ICMS nº 113, de 10 de dezembro de 2004;
+
+II – emitir a Nota Fiscal Fatura de Serviços de Comunicação Eletrônica-NFCom, modelo 62, nos termos do Ajuste SINIEF nº 7, de 7 de abril de 2022.
+
+Parágrafo único. Quando o credenciado executar outros serviços de comunicação e realizar a cobrança do Serviço Móvel Pessoal em nome da Prestadora Origem, deverão ser observadas as regras de cobrança de terceiros previstas no Manual de Orientação do Contribuinte - MOC - da NFCom, publicado em Ato COTEPE/ICMS.
+
+Cláusula segunda Nas situações em que o credenciado junto à Prestadora Origem adquirir e revender capacidade de telecomunicações, atuando como um intermediário e firmando contratos de parceria com prestadores de serviços de comunicação para que a oferta do Serviço Móvel Pessoal, ao consumidor final, ocorra por intermédio do parceiro, será obrigatória a inscrição do credenciado no Cadastro de Contribuintes do ICMS da Unidade da Federação de localização do parceiro, observando-se:
+
+I - a Prestadora Origem deverá emitir NFCom, com destaque do imposto e contendo todas as cobranças, para documentar a capacidade de serviço de telecomunicação vendida ao credenciado;
+
+II – o credenciado deverá emitir NFCom, com destaque do imposto e contendo todas as cobranças, para documentar a capacidade de serviço de telecomunicação revendida ao parceiro;
+
+III – o parceiro deverá emitir NFCom ao consumidor final, com destaque do imposto e contendo todas as cobranças ao tomador do serviço ou, no caso de serviço na modalidade pré-paga, o valor total de cada aquisição antecipada de créditos.
+
+Parágrafo único. O credenciado deverá elaborar mensalmente arquivo eletrônico, individualizado por parceiro, contendo todas as informações relativas aos clientes, planos de serviço e valores cobrados dos consumidores finais, para exibição ao fisco, quando solicitado.
+
+Cláusula terceira O disposto neste convênio se aplica, no que couber, aos casos em que a Prestadora Origem possuir rede de telecomunicações própria.
+
+Cláusula quarta Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao de sua publicação.
 <<<DOC confaz/convenio/convenio-166-2002.md>>>
 ---
 documento: "CONVÊNIO ICMS 166/02"
@@ -7601,7 +8471,7 @@ numero: 166
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2002/CV166_02
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/02
@@ -7647,7 +8517,7 @@ numero: 166
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2006/CV166_06
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/06
@@ -7689,7 +8559,7 @@ numero: 166
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV166_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/13
@@ -7727,7 +8597,7 @@ numero: 166
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV166_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/17
@@ -7767,7 +8637,7 @@ numero: 166
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV166_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/21
@@ -7795,7 +8665,7 @@ numero: 166
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV166_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/22
@@ -7877,7 +8747,7 @@ numero: 166
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV166_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 166/25
@@ -7933,6 +8803,66 @@ V - a cláusula décima primeira-B:
 "Cláusula décima primeira-B Fica assegurado ao estabelecimento distribuidor de combustíveis que realizar a mistura de gasolina A com EAC, cujo volume de EAC seja adicionado em percentual inferior ao obrigatório, nos casos previstos e/ou autorizados pela agência reguladora, o direito ao ressarcimento do imposto em relação ao volume de biocombustível resultante da diferença entre o correspondente ao obrigatório e ao misturado a menor, nos termos da legislação estadual.”.
 
 Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
+<<<DOC confaz/convenio/convenio-166-2026.md>>>
+---
+documento: "CONVÊNIO ICMS 166/26"
+tipo: convenio
+numero: 166
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2026/CV166_26
+extraido_em: "2026-12-13"
+---
+
+# CONVÊNIO ICMS 166/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS Nº 166, DE 4 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 09.12.26, pelo Despacho 58/26.
+
+Altera o Convênio ICMS nº 142, de 14 dezembro de 2018, que dispõe sobre os regimes de substituição tributária e de antecipação de recolhimento do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviço de Transporte Interestadual e de Comunicação (ICMS) com encerramento de tributação, relativos ao imposto devido pelas operações subsequentes.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 203ª Reunião Ordinária, realizada em Fortaleza, CE, no dia 4 de dezembro de 2026, considerando o disposto nos arts. 6º a 10 da Lei Complementar nº 87, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), na alínea "a" do inciso XIII do § 1º e no § 7º do art. 13, no art. 21-B e nos §§ 12 a 14 do art. 26, todos da Lei Complementar nº 123, de 14 de dezembro de 2006, resolve celebrar o seguinte
+
+CONVÊNIO
+
+Cláusula primeira O Anexo XIV do Convênio ICMS nº 142, de 14 de dezembro de 2018, publicado no Diário Oficial da União em 19 de dezembro de 2018, passa a vigorar com a seguinte redação:
+
+“ANEXO XIV
+
+MEDICAMENTOS DE USO HUMANO E OUTROS PRODUTOS
+
+FARMACÊUTICOS PARA USO HUMANO OU VETERINÁRIO
+
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| 1.0 | 13.001.00 | 3003 3004 | Medicamentos de referência, exceto para uso veterinário |
+| 2.0 | 13.002.00 | 3003 3004 | Medicamentos genérico, exceto para uso veterinário |
+| 3.0 | 13.003.00 | 3003 3004 | Medicamentos similar, exceto para uso veterinário |
+| 4.0 | 13.004.00 | 3003 3004 | Outros tipos de medicamentos, exceto para uso veterinário |
+| 5.0 | 13.005.00 | 3006.60.00 | Preparações químicas contraceptivas de referência, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas |
+| 5.2 | 13.005.02 | 3006.60.00 | Preparações químicas contraceptivas genérico, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas |
+| 5.4 | 13.005.04 | 3006.60.00 | Preparações químicas contraceptivas similar, à base de hormônios, de outros produtos da posição 29.37 ou de espermicidas |
+| 6.0 | 13.006.00 | 2936 | Provitaminas e vitaminas, naturais ou reproduzidas por síntese (incluídos os concentrados naturais), bem como os seus derivados utilizados principalmente como vitaminas, misturados ou não entre si, mesmo em quaisquer soluções |
+| 7.0 | 13.007.00 | 3006.30 | Preparações opacificantes (contrastantes) para exames radiográficos e reagentes de diagnóstico concebidos para serem administrados ao paciente |
+| 8.0 | 13.008.00 | 3002 | Antissoro, outras frações do sangue, produtos imunológicos modificados, mesmo obtidos por via biotecnológica, exceto para uso veterinário |
+| 9.0 | 13.009.00 | 3002 | Vacinas e produtos semelhantes, exceto para uso veterinário |
+| 10.0 | 13.010.00 | 3005.10.10 | Curativos (pensos) adesivos e outros artigos com uma camada adesiva, impregnados ou recobertos de substâncias farmacêuticas |
+| 11.0 | 13.011.00 | 3005 | Algodão, atadura, esparadrapo, gazes, pensos, sinapismos, e outros, acondicionados para venda a retalho para usos medicinais, cirúrgicos ou dentários, não impregnados ou recobertos de substâncias farmacêuticas |
+| 12.0 | 13.012.00 | 4015.12.00 4015.19.00 | Luvas cirúrgicas e luvas de procedimento |
+| 13.0 | 13.013.00 | 4014.10.00 | Preservativo |
+| 14.0 | 13.014.00 | 9018.31 | Seringas, mesmo com agulhas |
+| 15.0 | 13.015.00 | 9018.32.1 | Agulhas para seringas |
+| 16.0 | 13.016.00 | 3926.90.90 9018.90.99 | Contraceptivos (dispositivos intrauterinos - DIU) |
+
+.”.
+
+Cláusula segunda Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2027.
+
+CARLOS HENRIQUE DE AZEVEDO OLIVEIRA
+
+Desenvolvido com o CMS de código aberto Plone
 <<<DOC confaz/convenio/convenio-167-2005.md>>>
 ---
 documento: "CONVÊNIO ICMS 167/05"
@@ -7941,7 +8871,7 @@ numero: 167
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV167_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 167/05
@@ -7977,7 +8907,7 @@ numero: 167
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV167_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 167/10
@@ -8019,7 +8949,7 @@ numero: 167
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV167_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 167/15
@@ -8049,7 +8979,7 @@ numero: 167
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV167_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 167/19
@@ -8083,7 +9013,7 @@ numero: 167
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV167_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 167/21
@@ -8117,7 +9047,7 @@ numero: 167
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV167_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 167/22
@@ -8149,7 +9079,7 @@ numero: 168
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV168_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 168/05
@@ -8643,7 +9573,7 @@ numero: 168
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV168_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 168/10
@@ -8680,7 +9610,7 @@ numero: 168
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV168_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 168/15
@@ -8730,7 +9660,7 @@ numero: 168
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV168_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 168/17
@@ -8898,7 +9828,7 @@ numero: 168
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV168_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 168/21
@@ -8934,7 +9864,7 @@ numero: 168
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV168_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 168/25
@@ -9016,7 +9946,7 @@ numero: 169
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2005/CV169_05
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 169/05
@@ -9056,7 +9986,7 @@ numero: 169
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV169_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 169/10
@@ -9084,7 +10014,7 @@ numero: 169
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV169_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 169/15
@@ -9182,7 +10112,7 @@ numero: 169
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV169_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 169/17
@@ -9284,7 +10214,7 @@ numero: 169
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV169_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 169/19
@@ -9314,7 +10244,7 @@ numero: 169
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV169_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 169/21
@@ -9376,7 +10306,7 @@ numero: 169
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV169_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 169/25
@@ -9418,7 +10348,7 @@ numero: 170
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV170_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 170/10
@@ -9532,7 +10462,7 @@ numero: 170
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV170_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 170/21
@@ -9658,7 +10588,7 @@ numero: 170
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV170_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 170/23
@@ -9700,7 +10630,7 @@ numero: 170
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV170_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 170/25
@@ -9750,7 +10680,7 @@ numero: 171
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV171_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 171/10
@@ -9794,7 +10724,7 @@ numero: 171
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV171_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 171/19
@@ -9828,7 +10758,7 @@ numero: 171
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV171_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 171/21
@@ -9860,7 +10790,7 @@ numero: 171
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV171_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 171/23
@@ -9938,7 +10868,7 @@ numero: 172
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV172_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 172/10
@@ -9970,7 +10900,7 @@ numero: 172
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV172_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 172/15
@@ -10014,7 +10944,7 @@ numero: 172
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV172_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 172/17
@@ -10102,7 +11032,7 @@ numero: 172
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV172_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 172/19
@@ -10130,7 +11060,7 @@ numero: 172
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV172_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 172/23
@@ -10164,7 +11094,7 @@ numero: 172
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV172_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 172/24
@@ -10280,7 +11210,7 @@ numero: 173
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV173_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 173/10
@@ -10318,7 +11248,7 @@ numero: 173
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV173_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 173/19
@@ -10346,7 +11276,7 @@ numero: 173
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV173_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 173/22
@@ -10376,7 +11306,7 @@ numero: 173
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV173_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 173/23
@@ -10408,7 +11338,7 @@ numero: 173
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV173_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 173/24
@@ -10543,7 +11473,7 @@ numero: 174
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV174_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 174/24
@@ -10588,7 +11518,7 @@ numero: 175
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV175_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 175/10
@@ -10618,7 +11548,7 @@ numero: 175
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV175_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 175/13
@@ -10666,7 +11596,7 @@ numero: 175
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV175_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 175/24
@@ -10696,7 +11626,7 @@ numero: 176
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV176_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 176/10
@@ -10736,7 +11666,7 @@ numero: 176
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV176_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 176/13
@@ -10766,7 +11696,7 @@ numero: 176
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV176_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 176/24
@@ -10820,7 +11750,7 @@ numero: 176
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2025/CV176_25
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 176/25
@@ -10872,7 +11802,7 @@ numero: 177
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV177_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 177/13
@@ -10902,7 +11832,7 @@ numero: 177
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV177_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 177/17
@@ -10934,7 +11864,7 @@ numero: 178
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV178_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 178/17
@@ -10966,7 +11896,7 @@ numero: 178
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV178_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 178/21
@@ -11488,7 +12418,7 @@ numero: 178
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV178_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 178/24
@@ -11525,7 +12455,7 @@ numero: 179
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV179_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 179/10
@@ -11555,7 +12485,7 @@ numero: 179
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV179_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 179/13
@@ -11585,7 +12515,7 @@ numero: 179
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV179_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 179/24
@@ -11617,7 +12547,7 @@ numero: 180
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV180_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 180/13
@@ -11647,7 +12577,7 @@ numero: 180
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV180_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 180/15
@@ -11679,7 +12609,7 @@ numero: 180
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV180_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 180/22
@@ -11740,7 +12670,7 @@ numero: 180
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV180_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 180/23
@@ -11772,7 +12702,7 @@ numero: 180
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV180_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 180/24
@@ -11817,7 +12747,7 @@ numero: 181
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV181_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 181/10
@@ -11853,7 +12783,7 @@ numero: 181
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV181_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 181/13
@@ -11883,7 +12813,7 @@ numero: 181
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV181_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 181/17
@@ -11957,7 +12887,7 @@ numero: 181
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV181_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 181/22
@@ -11995,7 +12925,7 @@ numero: 181
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV181_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 181/24
@@ -12077,7 +13007,7 @@ numero: 182
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV182_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 182/10
@@ -12123,7 +13053,7 @@ numero: 182
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV182_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 182/13
@@ -12179,7 +13109,7 @@ numero: 182
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV182_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 182/17
@@ -12213,7 +13143,7 @@ numero: 182
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV182_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 182/22
@@ -12245,7 +13175,7 @@ numero: 182
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2024/CV182_24
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 182/24
@@ -12291,7 +13221,7 @@ numero: 183
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV183_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 183/10
@@ -12321,7 +13251,7 @@ numero: 183
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV183_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 183/13
@@ -12351,7 +13281,7 @@ numero: 184
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV184_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 184/13
@@ -12387,7 +13317,7 @@ numero: 184
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2015/CV184_15
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 184/15
@@ -12433,7 +13363,7 @@ numero: 184
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV184_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 184/17
@@ -12465,7 +13395,7 @@ numero: 185
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV185_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 185/10
@@ -12515,7 +13445,7 @@ numero: 185
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV185_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 185/13
@@ -12560,7 +13490,7 @@ numero: 185
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV185_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 185/17
@@ -12588,7 +13518,7 @@ numero: 185
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV185_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 185/19
@@ -12618,7 +13548,7 @@ numero: 186
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV186_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 186/13
@@ -12650,7 +13580,7 @@ numero: 186
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV186_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 186/21
@@ -12684,7 +13614,7 @@ numero: 186
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV186_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 186/23
@@ -12724,7 +13654,7 @@ numero: 187
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV187_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 187/10
@@ -12756,7 +13686,7 @@ numero: 187
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV187_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 187/23
@@ -12786,7 +13716,7 @@ numero: 188
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV188_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 188/17
@@ -12958,7 +13888,7 @@ numero: 188
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV188_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 188/19
@@ -12998,7 +13928,7 @@ numero: 189
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV189_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 189/13
@@ -13030,7 +13960,7 @@ numero: 189
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV189_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 189/23
@@ -13070,7 +14000,7 @@ numero: 190
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV190_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 190/10
@@ -13098,7 +14028,7 @@ numero: 190
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV190_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 190/13
@@ -13138,7 +14068,7 @@ numero: 190
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV190_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 190/17
@@ -13808,7 +14738,7 @@ numero: 191
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2013/CV191_13
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 191/13
@@ -14266,7 +15196,7 @@ numero: 191
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV191_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 191/17
@@ -14296,7 +15226,7 @@ numero: 191
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV191_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 191/21
@@ -14328,7 +15258,7 @@ numero: 192
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV192_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 192/10
@@ -14360,7 +15290,7 @@ numero: 192
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV192_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 192/17
@@ -14496,7 +15426,7 @@ numero: 192
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV192_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 192/21
@@ -14528,7 +15458,7 @@ numero: 193
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV193_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 193/10
@@ -14568,7 +15498,7 @@ numero: 193
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV193_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 193/23
@@ -14607,7 +15537,7 @@ numero: 194
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV194_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 194/17
@@ -14637,7 +15567,7 @@ numero: 194
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV194_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 194/23
@@ -14747,7 +15677,7 @@ numero: 195
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2010/CV195_10
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 195/10
@@ -14779,7 +15709,7 @@ numero: 195
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV195_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 195/22
@@ -15006,7 +15936,7 @@ numero: 196
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV196_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 196/17
@@ -15036,7 +15966,7 @@ numero: 197
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV197_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 197/17
@@ -15066,7 +15996,7 @@ numero: 197
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV197_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 197/22
@@ -15102,7 +16032,7 @@ numero: 198
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV198_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 198/17
@@ -15170,7 +16100,7 @@ numero: 198
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV198_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 198/19
@@ -15204,7 +16134,7 @@ numero: 199
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV199_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 199/17
@@ -15349,7 +16279,7 @@ numero: 199
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV199_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 199/21
@@ -15389,7 +16319,7 @@ numero: 199
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV199_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 199/22
@@ -16483,7 +17413,7 @@ numero: 199
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV199_23
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 199/23
@@ -16521,7 +17451,7 @@ numero: 200
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV200_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 200/17
@@ -16656,7 +17586,7 @@ numero: 200
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV200_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 200/22
@@ -16690,7 +17620,7 @@ numero: 201
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV201_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 201/17
@@ -17363,7 +18293,7 @@ numero: 201
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV201_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 201/22
@@ -17393,7 +18323,7 @@ numero: 202
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV202_19
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # Convênio ICMS 202/19
@@ -17457,7 +18387,7 @@ numero: 202
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2022/CV202_22
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 202/22
@@ -17487,7 +18417,7 @@ numero: 203
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV203_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 203/17
@@ -17535,7 +18465,7 @@ numero: 204
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV204_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 204/17
@@ -17601,7 +18531,7 @@ numero: 204
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV204_21
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 204/21
@@ -17647,7 +18577,7 @@ numero: 205
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV205_17
-extraido_em: "2026-12-07"
+extraido_em: "2026-12-13"
 ---
 
 # CONVÊNIO ICMS 205/17
@@ -17669,791 +18599,3 @@ Cláusula primeira O § 11 fica incluído à cláusula décima primeira do Conv�
 “§ 11. Em se tratando de bem ou mercadoria importado, o preço praticado pelo substituto a que se refere o inciso III do caput, para efeito de apuração da base de cálculo, não poderá ser inferior ao que serviu de base de cálculo para pagamento dos Impostos de Importação (II) e sobre Produtos Industrializados (IPI).”.
 
 Cláusula segunda Este convênio entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do dia 1º de janeiro de 2018.
-<<<DOC confaz/convenio/convenio-205-2021.md>>>
----
-documento: "CONVÊNIO ICMS 205/21"
-tipo: convenio
-numero: 205
-ano: 2021
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV205_21
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 205/21
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS Nº 205, DE 09 DE DEZEMBRO DE 2021
-
-Publicado no DOU de 10.12.21, pelo despacho 83/21
-
-Altera o Convênio ICMS nº 110/07, que dispõe sobre o regime de substituição tributária do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviço de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) devido pelas operações com combustíveis e lubrificantes, relacionados no Anexo VII do Convênio ICMS 142/18, e estabelece procedimentos para o controle, apuração, repasse, dedução, ressarcimento e complemento do imposto e convalida a utilização do FCV previsto no Ato COTEPE/ICMS nº 64/19 no período de 1º de janeiro a 31 de dezembro de 2021.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 183ª Reunião Ordinária, realizada em Brasília, DF, no dia 09 de dezembro de 2021, tendo em vista o disposto nos arts. 6º ao 10 da Lei Complementar nº 87, de 13 de setembro de 1996, e nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira O § 10 fica acrescido à cláusula nona do Convênio ICMS nº 110, de 28 de setembro de 2007, com a seguinte redação:
-
-“§ 10 Na impossibilidade, por qualquer motivo, de atendimento do § 6º desta cláusula, o valor do FCV anteriormente informado permanece inalterado.”.
-
-Cláusula segunda A aplicação do FCV constante do Ato COTEPE/ICMS nº 64, de 20 de novembro de 2019, fica convalidada nas operações realizadas no período de 1º de janeiro de 2021 até a data de entrada em vigor deste convênio.
-
-Cláusula terceira Este convênio entra em vigor na data da sua publicação no Diário Oficial da União.
-<<<DOC confaz/convenio/convenio-206-2023.md>>>
----
-documento: "CONVÊNIO ICMS 206/23"
-tipo: convenio
-numero: 206
-ano: 2023
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV206_23
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 206/23
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS Nº 206, DE 8 DE DEZEMBRO DE 2023
-
-Publicado no DOU de 13.12.23, pelo despacho 78/23.
-
-Altera o Convênio ICMS nº 142/18, que dispõe sobre os regimes de substituição tributária e de antecipação de recolhimento do Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestações de Serviço de Transporte Interestadual e de Comunicação (ICMS) com encerramento de tributação, relativos ao imposto devido pelas operações subsequentes.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 191ª Reunião Ordinária, realizada em Bonito, MS, no dia 8 de dezembro de 2023, tendo em vista o disposto nos arts. 6º a 10 da Lei Complementar nº 87, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), na alínea “a” do inciso XIII do § 1º e nos §§ 7º e 8º do art. 13, no art. 21-B e nos §§ 12 a 14 do art. 26, todos da Lei Complementar nº 123, de 14 de dezembro de 2006, resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira Os dispositivos a seguir indicados do Convênio ICMS nº 142, de 14 de dezembro de 2018, passam a vigorar com as seguintes redações:
-
-I - os itens 79.0, 79.1, 79.2, 79.3 e 87.2, do Anexo XVII:
-
-“
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 79.0 | 17.079.00 | 1602 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06, 17.079.07 e 17.079.08 |
-| 79.1 | 17.079.01 | 1602.31.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08 |
-| 79.2 | 17.079.02 | 1602.32.10 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08 |
-| 79.3 | 17.079.03 | 1602.32.20 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08 |
-| 87.2 | 17.087.02 | 0207.1 0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg |
-
-”;
-
-II - o item 110.0 do Anexo XX:
-
-"
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 110.0 | 21.110.00 | 8517 | Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio, tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo, os classificados nos códigos NCM/SH 8517.62.51, 8517.62.52 e 8517.62.53 e no código CEST 21.127.00 |
-
-”;
-
-III - os itens 4, 5, 6, 7 e 21 em “CARNES E SUAS PREPARAÇÕES CONSTANTES DO ANEXO XVII” do Anexo XXVII:
-
-“
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 4 | 17.079.00 | 1602 | Outras preparações e conservas de carne, miudezas ou de sangue, exceto as descritas nos CEST 17.079.01, 17.079.02, 17.079.03, 17.079.04, 17.079.05, 17.079.06 e 17.079.08 |
-| 5 | 17.079.01 | 1602.31.00 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de peruas e de perus, exceto as descritas no CEST 17.079.08 |
-| 6 | 17.079.02 | 1602.32.10 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, não cozidas, exceto as descritas no CEST 17.079.08 |
-| 7 | 17.079.03 | 1602.32.20 | Outras preparações e conservas de carne, de miudezas ou de sangue, de aves da posição 01.05: de galos e de galinhas, com conteúdo de carne ou de miudezas superior ou igual a 57 %, em peso, cozidas, exceto as descritas no CEST 17.079.08 |
-| 21 | 17.087.02 | 0207.1 0207.2 | Carnes de aves inteiras e com peso unitário superior a 3 kg |
-
-”.
-
-Cláusula segunda Os dispositivos a seguir indicados ficam acrescidos ao Convênio ICMS nº 142/18, com as seguintes redações:
-
-I – o item 79.8 ao Anexo XVII:
-
-“
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 79.8 | 17.079.08 | 1602.31 1602.32 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
-
-”;
-
-II - o item 127.0 ao Anexo XX:
-
-“
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 127.0 | 21.127.00 | 8517.62.77 | Aparelho emissor com receptor incorporado, digital, com tecnologias de transmissão/recepção sem fio, tela sensível ao toque “smartwatch” |
-
-”;
-
-III – o item 10.2 em “CARNES E SUAS PREPARAÇÕES CONSTANTES DO ANEXO XVII” do Anexo XXVII:
-
-“
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 10.2 | 17.079.08 | 1602.31 1602.32 | Carnes de aves inteiras e com peso unitário superior a 3 kg, temperadas |
-
-”.
-
-Cláusula terceira Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
-<<<DOC confaz/convenio/convenio-207-2021.md>>>
----
-documento: "CONVÊNIO ICMS 207/21"
-tipo: convenio
-numero: 207
-ano: 2021
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV207_21
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 207/21
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS Nº 207, DE 09 DE DEZEMBRO DE 2021
-
-Publicado no DOU de 10.12.2021, pelo despacho 83/21.
-
-Altera o Convênio ICMS nº 134/16, que dispõe sobre o fornecimento de informações prestadas por instituições e intermediadores financeiros e de pagamento, integrantes ou não do Sistema de Pagamentos Brasileiro - SPB, relativas às transações com cartões de débito, crédito, de loja (private label), transferência de recursos, transações eletrônicas do Sistema de Pagamento Instantâneo e demais instrumentos de pagamento eletrônicos, bem como sobre o fornecimento de informações prestadas por intermediadores de serviços e de negócios referentes às transações comerciais ou de prestação de serviços intermediadas, realizadas por pessoas jurídicas inscritas no Cadastro Nacional de Pessoa Jurídica - CNPJ ou pessoas físicas inscritas no Cadastro de Pessoa Física - CPF, ainda que não inscritas no cadastro de contribuintes do ICMS.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 183ª Reunião Ordinária, realizada em Brasília, DF, no dia 09 de dezembro de 2021, tendo em vista o disposto na Lei Complementar nº 105, de 10 de janeiro de 2001, e no art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira O § 4º da cláusula terceira do Convênio ICMS nº 134, de 09 de dezembro de 2016, passa a vigorar com a seguinte redação:
-
-“§ 4º Os bancos de qualquer espécie, referentes às operações não relacionadas aos serviços de adquirência, deverão enviar as informações de que trata este convênio a partir do movimento de janeiro de 2022, até o dia 31 de julho de 2022. O envio dos arquivos dos meses subsequentes obedecerá ao disposto no caput desta cláusula.”.
-
-Cláusula segunda O § 5º da cláusula terceira do Convênio ICMS nº 134/16 fica revogado.
-
-Cláusula terceira Este convênio entra em vigor na data da sua publicação no Diário Oficial da União.
-<<<DOC confaz/convenio/convenio-208-2017.md>>>
----
-documento: "CONVÊNIO ICMS 208/17"
-tipo: convenio
-numero: 208
-ano: 2017
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV208_17
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 208/17
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 208/17, DE 15 DE DEZEMBRO DE 2017
-
-Publicado no DOU de 19.12.17, pelo Despacho 175/17.
-
-Altera o Convênio ICMS 24/11, que dispõe sobre a concessão de regime especial, na área do ICMS, nas operações e prestações que envolvam revistas e periódicos e dá outras providências.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 167ª Reunião Ordinária, realizada em Vitória, ES, no dia 15 de dezembro de 2017, tendo em vista o disposto no artigo 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) resolve celebrar o seguinte
-
-C O N V Ê N I O
-
-Cláusula primeira O § 3º da cláusula sexta do Convênio ICMS 24/11, de 1º de abril de 2011, passa a vigorar com a seguinte redação:
-
-"§ 3º Os distribuidores, revendedores, consignatários ficam dispensados até 31 de dezembro de 2019 da emissão de NF-e prevista no caput e nos §§ 1º e 2º, observado o disposto no § 4º desta cláusula.".
-
-Cláusula segunda Este convênio entra em vigor na data da publicação, produzindo efeitos a partir de 1º de janeiro de 2018.
-<<<DOC confaz/convenio/convenio-208-2023.md>>>
----
-documento: "CONVÊNIO ICMS 208/23"
-tipo: convenio
-numero: 208
-ano: 2023
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV208_23
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 208/23
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS Nº 208, DE 8 DE DEZEMBRO DE 2023
-
-Publicado no DOU de 13.12.23, pelo despacho 78/23.
-
-Dispõe sobre a exclusão do Estado da Bahia e altera o Convênio ICMS nº 213/17, que dispõe sobre a substituição tributária nas operações com aparelhos celulares e cartões inteligentes relacionados no Anexo XX do Convênio ICMS 142/18.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 191ª Reunião Ordinária, realizada em Bonito, MS, no dia 8 de dezembro de 2023, tendo em vista o disposto nos arts. 6º a 10 da Lei Complementar nº 87, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), na alínea “a” do inciso XIII do § 1º, nos §§ 7º e 8º do art. 13, no art. 21-B e nos §§ 12 a 14 do art. 26, todos da Lei Complementar nº 123, de 14 de dezembro de 2006, e no Convênio ICMS nº 142, de 14 de dezembro de 2018, resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira O Estado da Bahia fica excluído das disposições do Convênio ICMS nº 213, de 15 de dezembro de 2017.
-
-Cláusula segunda O “caput” da cláusula primeira do Convênio ICMS nº 213/17 passa a vigorar com a seguinte redação:
-
-“Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Rio de Janeiro, Sergipe e Tocantins, nos termos deste convênio e do Convênio ICMS nº 142, de 14 de dezembro de 2018, acordam em adotar o regime de substituição tributária nas operações interestaduais com bens e mercadorias, classificados nos Códigos Especificadores da Substituição Tributária - CEST 21.053.00, 21.053.01, 21.063.00 e 21.064.00, relacionados no Anexo XX do referido convênio.”.
-
-Cláusula terceira Este convênio entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir 1º de janeiro de 2024.
-<<<DOC confaz/convenio/convenio-210-2017.md>>>
----
-documento: "CONVÊNIO ICMS 210/17"
-tipo: convenio
-numero: 210
-ano: 2017
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV210_17
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 210/17
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 210/17, DE 15 DE DEZEMBRO DE 2017
-
-Publicado no DOU de 19.12.17, pelo Despacho 175/17.
-
-Ratificação Nacional no DOU de 05.01.18, pelo Ato Declaratório 1/18.
-
-Altera o Convênio ICMS 162/94, que autoriza os Estados e o Distrito Federal conceder isenção do ICMS nas operações com medicamentos destinados ao tratamento de câncer.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 167ª Reunião Ordinária, realizada em Vitória, ES, no dia 15 de dezembro de 2017, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-C O N V Ê N I O
-
-Cláusula primeira O § 1º da cláusula primeira do Convênio ICMS 162/94, de 7 de dezembro de 1994, passa a vigorar com a seguinte redação:
-
-“§ 1º A fruição do benefício de que trata este convênio fica condicionada:
-
-I - ao cumprimento, pelos contribuintes, das obrigações instituídas na legislação estadual;
-
-II - relativamente ao produto previsto no item 69 do Anexo Único deste convênio, a que a operação esteja contemplada:
-
-a) com isenção ou tributação com alíquota zero pelo Imposto de Importação;
-
-b) com desoneração das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social - COFINS.”.
-
-Cláusula segunda O item 69 do Anexo Único do Convênio ICMS 162/94, de 7 de dezembro de 1994, passa a vigorar com a seguinte redação:
-
-“
-
-| ITEM | MEDICAMENTO |
-| 69 | Cloridrato de pazopanibe |
-
-.”.
-
-Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.
-<<<DOC confaz/convenio/convenio-210-2019.md>>>
----
-documento: "Convênio ICMS 210/19"
-tipo: convenio
-numero: 210
-ano: 2019
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV210_19
-extraido_em: "2026-12-07"
----
-
-# Convênio ICMS 210/19
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 210/19, DE 13 DE DEZEMBRO DE 2019
-
-Publicado no DOU de 17.12.19, pelo Despacho 93/19.
-
-Ratificação Nacional no DOU de 02.01.20, pelo Ato Declaratório 23/19.
-
-Altera o Convênio ICMS 10/02, que concede isenção do ICMS a operações com medicamento destinado ao tratamento dos portadores do vírus da AIDS.
-
-O Conselho Nacional de Política Fazendária - CONFAZ na sua 175ª Reunião Ordinária, realizada em Curitiba, PR, no dia 13 de dezembro de 2019, tendo em vista o disposto na Lei Complementar n° 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira Fica acrescido o item 11 à alínea “a” do inciso II do caput da cláusula primeira do Convênio ICMS 10/02, de 15 de março de 2002, com a seguinte redação:
-
-"11 – Sulfato de Atazanavir, 3004.90.68.".
-
-Cláusula segunda Este convênio entra em vigor na data da publicação no Diário Oficial da União de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.
-<<<DOC confaz/convenio/convenio-210-2023.md>>>
----
-documento: "CONVÊNIO ICMS 210/23"
-tipo: convenio
-numero: 210
-ano: 2023
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV210_23
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 210/23
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS Nº 210, DE 8 DE DEZEMBRO DE 2023
-
-Publicado no DOU de 13.12.23, pelo despacho 78/23.
-
-Ratificação Nacional no DOU de 02.01.24, pelo Ato Declaratório 53/23.
-
-Adesão da BA, ES e MS, a partir de 28.12.23, pelo Conv. ICMS 215/23.
-
-Alterado pelo Conv. ICMS 215/23, 05/24, 33/24, 65/24, 101/24, 53/25, 68/25, 96/25, 126/25, 02/26, 57/26.
-
-Adesão de SE, a partir de 05.02.24, pelo Conv. ICMS 05/24.
-
-Adesão de TO, a partir de 16.05.24, pelo Conv. ICMS 33/24.
-
-Adesão de GO, a partir de 06.06.24, pelo Conv. ICMS 65/24.
-
-Adesão do PA, a partir de 12.08.24, pelo Conv. ICMS 101/24.
-
-Adesão de MG e do DF, a partir de 06.05.25, pelo Conv. ICMS 53/25.
-
-Adesão de SC, a partir de 09.06.25, pelo Conv. ICMS 68/25.
-
-Exclusão de MT da cláusula sétima, a partir de 13.10.25, pelo Conv. ICMS 126/25.
-
-Exclusão do RS do § 3º da cláusula segunda, a partir de 04.02.26, pelo Conv. ICMS 02/26.
-
-Autoriza as unidades federadas que menciona a instituir transação nos termos que especifica
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 191ª Reunião Ordinária, realizada em Bonito, MS, no dia 8 de dezembro de 2023, tendo em vista o disposto no art. 171 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-CONVÊNIO
-
-> Nova redação dada ao caput da cláusula primeira pelo Conv. ICMS 68/25, efeitos a partir de 09.06.25.
-
-Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe e Tocantins e o Distrito Federal ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.
-
-> Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 53/25, efeitos de 06.05.25. a 08.06.25.
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, São Paulo, Sergipe e Tocantins e o Distrito Federal ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 101/24, efeitos de 12.08.24 a 05.06.25.
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe, São Paulo e Tocantins ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 65/24, efeitos de 06.06.24 a 11.08.24.
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe, São Paulo e Tocantins ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 33/24, efeitos de 16.05.24. a 05.06.24
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe, São Paulo e Tocantins ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 05/24, efeitos de 05.02.24 a 15.05.24.
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe e São Paulo ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Conv. ICMS 215/23, efeitos de 28.12.23. a 04.02.24
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia e São Paulo ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-> Redação original, efeitos até 27.12.23.
-
-~~Cláusula primeira Os Estados do Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Mato Grosso, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul e São Paulo ficam autorizados a instituir transação resolutiva de litígios relativos à cobrança de créditos tributários decorrentes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação – ICMS, de acordo com as disposições deste convênio.~~
-
-Parágrafo único. Os créditos tributários passíveis da fruição do benefício previsto no “caput” se restringem àqueles que estejam inscritos em dívida ativa e que atendam a uma das seguintes condições:
-
-I – sejam classificados como irrecuperáveis ou de difícil recuperação, conforme os critérios disciplinados pelo próprio ente;
-
-II – sejam de pequeno valor, cujo montante seja igual ou inferior àquele estabelecido pelo próprio ente;
-
-III – sejam objeto de litígios tributários decorrentes de relevante e disseminada controvérsia jurídica.
-
-Cláusula segunda As multas, juros, demais acréscimos legais e honorários advocatícios sobre os débitos da cláusula primeira poderão ser reduzidos em até 65% (sessenta e cinco por cento) do valor consolidado.
-
-§ 1º A aplicação das reduções previstas no “caput” não poderá implicar a redução do valor principal do imposto devido.
-
-§ 2º Poderão ser incluídos na consolidação os valores decorrentes de infrações relacionadas a fatos geradores do Imposto sobre Operações relativas à Circulação de Mercadorias – ICM – e do ICMS.´
-
-> Revogado o § 3º da cláusula segunda pelo Conv. ICMS 57/26, efeitos a partir de 29.05.26
-
-> §3º Revogado
-
-> Redação anterior dada do o §3º à cláusula segunda pelo Conv. ICMS 02/26, efeitos de 04.02.26 a 28.05.26.
-
-~~§ 3º Para o Estado de Mato Grosso, a aplicação das reduções previstas no "caput" não poderá implicar redução do valor principal do imposto devido, assim compreendido o seu valor originário atualizado pelo Índice Nacional de Preço ao Consumidor Amplo - IPCA.~~
-
-> Redação anterior acrescida do §3º à cláusula segunda pelo Conv. ICMS 126/25, efeitos de 13.10.25 a 03.02.26.
-
-~~§ 3º Para os Estados de Mato Grosso e Rio Grande do Sul, a aplicação das reduções previstas no "caput" não poderá implicar redução do valor principal do imposto devido, assim compreendido o seu valor originário atualizado pelo Índice Nacional de Preço ao Consumidor Amplo – IPCA.~~
-
-Cláusula terceira O débito inscrito consolidado poderá ser quitado, na forma a ser regulamentada na legislação estadual, mediante:
-
-I - parcelamento em até 120 (cento e vinte) meses;
-
-II - formas de pagamento especiais, incluídos o diferimento e a moratória, obedecido o prazo máximo de quitação de 60 (sessenta) meses;
-
-III - utilização de créditos líquidos, certos e exigíveis, próprios ou adquiridos de terceiros, consubstanciados em precatórios decorrentes de decisões judiciais transitadas em julgado e não mais passíveis de medida de defesa ou desconstituição, conforme reconhecidos pelo Estado, suas autarquias, fundações e empresas dependentes, para compensação da dívida principal, da multa e dos juros, limitados a 75% (setenta e cinco por cento) do valor do débito;
-
-IV – utilização de créditos acumulados, próprios ou de terceiros, de créditos de ressarcimento de ICMS homologados pela autoridade competente, para compensação da dívida tributária principal de ICMS, da multa e dos juros, limitados a 75% (setenta e cinco por cento) do valor do débito.
-
-> Acrescido o parágrafo único à cláusula terceira pelo Conv. ICMS 65/24, efeitos a partir de 06.06.24.
-
-Parágrafo único. O disposto no inciso IV do “caput” não se aplica ao Estado de Goiás.
-
-Cláusula quarta Na hipótese de transação que envolva pessoa natural, microempresa ou empresa de pequeno porte, a redução máxima do débito tributário consolidado será de até 70% (setenta por cento), com prazo máximo de quitação de até 145 (cento e quarenta e cinco) meses.
-
-Parágrafo único. Também se incluem no mesmo percentual de desconto e no mesmo prazo máximo de quitação previsto no “caput” os créditos previstos no inciso I do parágrafo único da cláusula primeira devidos por empresas em processo de recuperação judicial, liquidação judicial, liquidação extrajudicial ou falência.
-
-Cláusula quinta A legislação estadual poderá dispor sobre:
-
-I - o valor mínimo de cada parcela;
-
-II - a redução do valor dos honorários advocatícios;
-
-III - os percentuais de redução de juros e multas, observados os limites e os prazos estabelecidos neste convênio;
-
-IV - as hipóteses de extinção do crédito tributário;
-
-V - o tratamento a ser dispensado na liquidação antecipada das parcelas;
-
-VI - outros parâmetros, procedimentos, condições, limites e critérios necessários para a concessão dos benefícios tratados neste convênio.
-
-Cláusula sexta O disposto neste convênio:
-
-I - não autoriza a restituição ou a compensação das quantias pagas;
-
-II - não autoriza o levantamento, pelo contribuinte ou pelo interessado, de importância depositada em juízo, quando houver decisão transitada em julgado a favor do Estado.
-
-> Nova redação dada ao caput da cláusula sétima pelo Conv. ICMS 126/25, efeitos a partir de 13.10.25.
-
-Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 96/25, efeitos de 25.07.25 a 12.10.25
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 96/25, efeitos de 25.07.25 a 12.10.25
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 68/25, efeitos de 09.06.25 a 24.07.25.
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Santa Catarina, São Paulo, Sergipe e Tocantins ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 53/25, efeitos de 06.05.25. a 08.06.25.
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, São Paulo, Sergipe e Tocantins ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> .
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 101/24, efeitos de 12.08.24 a 05.05.25.
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Pará, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe, São Paulo e Tocantins ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 33/24, efeitos de 16.05.24 a 11.08.24
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe, São Paulo e Tocantins ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 05/24, efeitos de 05.02.24 a 15.05.24.
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Sergipe e São Paulo ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação anterior dada ao caput da cláusula sétima pelo Conv. ICMS 215/23, efeitos de 28.12.23 a 04.02.24
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia e São Paulo ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa.~~
-
-> Redação original, efeitos até 27.12.23.
-
-~~Cláusula sétima Os Estados do Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Mato Grosso, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul e São Paulo ficam autorizados a instituir modalidade excepcional de transação que preveja normas diferenciadas relativamente aos juros de mora incidentes sobre os débitos inscritos em dívida ativa~~
-
-Parágrafo único. O disposto nesta cláusula aplica-se, inclusive, aos casos em que os juros dos débitos já tenham sido retificados em decorrência de decisão judicial ou revisão administrativa.
-
-Cláusula oitava A modalidade excepcional de transação, prevista na cláusula sétima, é de livre adesão pelo contribuinte sempre que possuir débitos inscritos em dívida ativa contemplando a incidência de juros de mora, sendo atribuídos os seguintes benefícios aos aderentes:
-
-I – desconto de até 100% (cem por cento) sobre os juros de mora;
-
-II – desconto de até 50% (cinquenta por cento) do débito inscrito remanescente após a dedução dos juros de mora prevista no inciso I.
-
-Parágrafo único A aplicação das reduções previstas no “caput” não poderá implicar a redução do valor principal do imposto devido.
-
-Cláusula nona O débito inscrito consolidado poderá ser quitado mediante parcelamento em até 120 (cento e vinte) meses, podendo ser utilizados:
-
-I - créditos acumulados, créditos de ressarcimento de ICMS homologados pela autoridade competente, para compensação da dívida tributária principal de ICMS, da multa e dos juros, limitados a 75% (setenta e cinco por cento) do valor do débito;
-
-II - créditos líquidos, certos e exigíveis, próprios ou adquiridos de terceiros, consubstanciados em precatórios decorrentes de decisões judiciais transitadas em julgado e não mais passíveis de medida de defesa ou desconstituição, reconhecidos pelo Estado, suas autarquias, fundações e empresas dependentes, para compensação da dívida principal, da multa e dos juros, limitados a 75% (setenta e cinco por cento) do valor do débito.
-
-Cláusula décima Para o Estado de São Paulo, a adesão à modalidade excepcional de transação de que trata a cláusula oitava limitar-se-á ao prazo de 120 (cento e vinte) dias contados da data da publicação da ratificação nacional do presente convênio.
-
-Cláusula décima primeira Para o Estado de São Paulo, o disposto neste convênio, inclusive no tocante à modalidade excepcional de transação relativamente aos juros de mora, poderá ser aplicado às transações realizadas com fundamento nas Leis Estaduais nº 17.843, de 7 de novembro de 2023, bem como com fundamento nas Leis Estaduais nº 13.918, de 22 de dezembro de 2009, e nº 16.497, de 18 de julho de 2017, no que alteraram os dispositivos de juros de mora no artigo 96, §1º, e §1º, item 2, respectivamente, da Lei Estadual nº 6.374, de 1º de março de 1989, todas do Estado de São Paulo.
-
-> Acrescida a cláusula décima primeira-A pelo Conv. ICMS 68/25, efeitos a partir de 09.06.25.
-
-Cláusula décima primeira-A Para o Estado de Santa Catarina, o disposto neste convênio se aplica somente aos débitos inscritos em dívida ativa até 31 de dezembro de 2020.
-
-> Acrescida a cláusula décima primeira-B pelo Conv. ICMS 126/25, efeitos a partir de 13.10.25
-
-Cláusula décima primeira-B Para os Estados do Acre, Mato Grosso e Rio Grande do Sul o disposto neste convênio não se aplica ao devedor contumaz, assim definido nos termos da legislação tributária estadual ou federal.
-
-Cláusula décima segunda Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.
-<<<DOC confaz/convenio/convenio-211-2017.md>>>
----
-documento: "CONVÊNIO ICMS 211/17"
-tipo: convenio
-numero: 211
-ano: 2017
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV211_17
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 211/17
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 211/17, DE 15 DE DEZEMBRO DE 2017
-
-Publicado no DOU de 19.12.17, pelo Despacho 175/17.
-
-Ratificação Nacional no DOU de 05.01.18, pelo Ato Declaratório 1/18.
-
-Revoga incisos da cláusula segunda do Convênio ICMS 49/17, que dispõe sobre benefícios fiscais.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 167ª Reunião Ordinária, realizada em Vitória, ES, no dia 15 de dezembro de 2017, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-C O N V Ê N I O
-
-Cláusula primeira Os dispositivos a seguir indicados da cláusula segunda do Convênio ICMS 49/17, de 25 de abril de 2017, ficam revogados:
-
-I - LXIII - Convênio ICMS 19/02, de 15 de março de 2002, que autoriza o Estado de São Paulo a conceder isenção do ICMS na importação de mercadorias destinadas a construção de usina produtora de energia elétrica;
-
-II - LXVI - Convênio ICMS 58/02, de 26 de junho de 2002, que autoriza o Estado de São Paulo a conceder isenção do ICMS relativo ao diferencial de alíquotas e à importação, bem como a conceder redução da base de cálculo nas operações internas, relativamente a fornecimento de mercadorias a usinas produtoras de energia elétrica;
-
-III - LXXVIII - Convênio ICMS 34/03, de 4 de abril de 2003, que autoriza o Estado de Santa Catarina a isentar as saídas de mercadorias destinadas à Secretaria da Articulação Nacional de Santa Catarina;
-
-IV - XCIII - Convênio ICMS 66/04, de 18 de junho de 2004, que autoriza o Estado de Santa Catarina a isentar doações de mercadorias para a Fundação Nova Vida;
-
-V - CX - Convênio ICMS 85/05, de 1º de julho de 2005, que autoriza o Estado de Santa Catarina a conceder crédito presumido para a execução do Programa Luz para Todos;
-
-VI - CXXVI - Convênio ICMS 65/06, de 26 de março de 2006, que autoriza os Estado de Alagoas e Bahia a conceder isenção do ICMS nas saídas de cisternas para captação de água de chuva;
-
-VII - CLV - Convênio ICMS 14/10, de 26 de março de 2010, que autoriza o Estado de Santa Catarina a conceder crédito presumido para a execução do Programa Luz para Todos;
-
-VIII - CLXXX - Convênio ICMS 31/13, de 11 de abril de 2013, que concede isenção do ICMS nas aquisições de equipamentos, partes e peças destinadas ao Projeto do Centro Capixaba de Monitoramento Hidrometeorológico.
-
-Cláusula segunda Este convênio entra em vigor na data da publicação no Diário Oficial da União de sua ratificação nacional, produzindo efeitos desde 27 de abril de 2017.
-<<<DOC confaz/convenio/convenio-211-2019.md>>>
----
-documento: "Convênio ICMS 211/19"
-tipo: convenio
-numero: 211
-ano: 2019
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV211_19
-extraido_em: "2026-12-07"
----
-
-# Convênio ICMS 211/19
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 211/19, DE 13 DE DEZEMBRO DE 2019
-
-Publicado no DOU de 17.12.19, pelo Despacho 93/19.
-
-Ratificação Nacional no DOU de 02.01.20, pelo Ato Declaratório 23/19.
-
-Retificação publicada no DOU de 23.12.19.
-
-Retificação publicada no DOU de 10.01.20.
-
-Altera o Convênio ICMS 87/02, que concede isenção do ICMS nas operações com fármacos e medicamentos destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal.
-
-O Conselho Nacional de Política Fazendária - CONFAZ na sua 175ª Reunião Ordinária, realizada em Curitiba, PR, no dia 13 de dezembro de 2019, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira Ficam acrescidos os itens 221 a 224 ao Anexo Único do Convênio ICMS 87/02, de 28 de junho de 2002, com as seguintes redações:
-
-| Item | Fármacos | NCM | Medicamentos | NCM |
-| Fármacos | Medicamentos |
-| 221 | Insulina Glulisina | 2937.19.90 | 100 u/ml sol inj ct 1 carp vd inc x 3 ml | 3004.39.29 |
-| 100 u/ml sol inj ct 5 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas |
-| 100 u/ml sol inj ct 5 carp vd inc x 5 ml |
-| 222 | Insulina Lispro | 2937.19.90 | 100 ui/ml sol inj ct 5 carp vd inc x 3 ml | 3004.39.29 |
-| 100 ui/ml sol inj ct 1 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 2 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas |
-| 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas |
-| 100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas |
-| 223 | Insulina Humana NPH | 2937.12.00 | Caneta Injetável 100 UI/ML x 3 ML | 3004.31.00 |
-| 224 | Insulina Humana NPH | 2937.12.00 | Caneta Injetável 100 UI/ML x 3 ML x 5 | 3004.31.00 |
-
-Cláusula segunda Este convênio entra em vigor na data da publicação no Diário Oficial da União de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.
-
-## RETIFICAÇÃO
-
-Publicado no DOU de 23.12.19.
-
-No item 221 da cláusula primeira do Convênio ICMS 211/19, de 13 de dezembro de 2019, publicado no DOU de 17 de dezembro de 2019, Seção 1, página 123, na coluna “Fármaco” onde se lê: “Insulina Glulisilina”, leia-se: “Insulina Glulisina”.
-
-BRUNO PESSANHA NEGRIS
-
-Diretor do CONFA
-
-## RETIFICAÇÃO
-
-Publicado no DOU de 10.01.20.
-
-No item 222 da cláusula primeira do Convênio ICMS 211/19, de 13 de dezembro de 2019, publicado no DOU de 17 de dezembro de 2019, Seção 1, página 123,
-
-onde se lê:
-
-“
-
-| Item | Fármacos | NCM | Medicamentos | NCM |
-| Fármacos | Medicamentos |
-| 222 | Insulina Lispro | 2937.19.90 | 100 ui/ml sol inj ct 5 carp vd inc x 3 ml | |
-| 100 ui/ml sol inj ct 1 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 2 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas |
-| 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas |
-| 100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas |
-
-”,
-
-leia-se:
-
-“
-
-| Item | Fármacos | NCM | Medicamentos | NCM |
-| Fármacos | Medicamentos |
-| 222 | Insulina Lispro | 2937.19.90 | 100 ui/ml sol inj ct 5 carp vd inc x 3 ml | 3004.39.29 |
-| 100 ui/ml sol inj ct 1 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 2 carp vd inc x 3 ml |
-| 100 u/ml sol inj ct 5 carp vd inc x 3 ml + 5 sist aplic plas |
-| 100 u/ml sol inj ct 1 carp vd inc x 3 ml + 1 sist aplic plas |
-| 100 u/ml sol inj ct 2 carp vd inc x 3 ml + 2 sist aplic plas |
-
-”.
-
-RENATA LARISSA SILVESTRE
-
-Diretora do CONFAZ - Substituta
-<<<DOC confaz/convenio/convenio-212-2017.md>>>
----
-documento: "CONVÊNIO ICMS 212/17"
-tipo: convenio
-numero: 212
-ano: 2017
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV212_17
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 212/17
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 212/17, DE 15 DE DEZEMBRO DE 2017
-
-Publicado no DOU de 19.12.17, pelo Despacho 175/17.
-
-Ratificação Nacional no DOU de 05.01.18, pelo Ato Declaratório 1/18.
-
-Altera o Convênio ICMS 01/99, que concede isenção do ICMS às operações com equipamentos e insumos destinados à prestação de serviços de saúde.
-
-O Conselho Nacional de Política Fazendária - CONFAZ, na sua 167ª Reunião Ordinária, realizada em Vitória, ES, no dia 15 de dezembro de 2017, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-C O N V Ê N I O
-
-Cláusula primeira A cláusula terceira do Convênio ICMS 01/99, de 2 de março de 1999, passa a vigorar com a seguinte redação:
-
-“Cláusula terceira A fruição do benefício previsto neste convênio fica condicionada:
-
-I - ao estabelecimento de isenção ou alíquota zero do Imposto sobre Produtos Industrializados ou do Imposto de Importação, para os equipamentos e acessórios indicados no anexo;
-
-II - a que a operação esteja contemplada com a desoneração das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social - COFINS, relativamente o item 73 do Anexo Único deste convênio.”.
-
-Cláusula segunda O item 73 do Anexo Único do Convênio ICMS 01/99, de 2 de março de 1999, passa a vigorar com a seguinte redação:
-
-“
-
-| 73 | 9021.39.80 | Prótese de silicone |
-
-”.
-
-Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da ratificação.
-<<<DOC confaz/convenio/convenio-212-2019.md>>>
----
-documento: "Convênio ICMS 212/19"
-tipo: convenio
-numero: 212
-ano: 2019
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV212_19
-extraido_em: "2026-12-07"
----
-
-# Convênio ICMS 212/19
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS 212/19, DE 13 DE DEZEMBRO DE 2019
-
-Publicado no DOU de 17.12.19, pelo Despacho 93/19.
-
-Ratificação Nacional no DOU de 02.01.20, pelo Ato Declaratório 23/19.
-
-Dispõe sobre a adesão do Estado da Paraíba e altera o Convênio ICMS 04/04, que autoriza os Estados que menciona a conceder isenção do ICMS à prestação de serviço de transporte intermunicipal de cargas.
-
-O Conselho Nacional de Política Fazendária - CONFAZ na sua 175ª Reunião Ordinária, realizada em Curitiba, PR, no dia 13 de dezembro de 2019, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira Fica o Estado da Paraíba incluído nas disposições do Convênio ICMS 04/04, de 2 de abril de 2004,
-
-Cláusula segunda Fica acrescido o parágrafo único à cláusula primeira do Convênio ICMS 04/04, com a seguinte redação:
-
-“Parágrafo único. O disposto no caput desta cláusula só se aplica ao Estado da Paraíba se a prestação de serviço de transporte intermunicipal de cargas tiver início ou término no Porto de Cabedelo.”.
-
-Cláusula terceira Este convênio entra em vigor na data da publicação no Diário Oficial da União de sua ratificação nacional.
-<<<DOC confaz/convenio/convenio-212-2023.md>>>
----
-documento: "CONVÊNIO ICMS 212/23"
-tipo: convenio
-numero: 212
-ano: 2023
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV212_23
-extraido_em: "2026-12-07"
----
-
-# CONVÊNIO ICMS 212/23
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## CONVÊNIO ICMS Nº 212, DE 21 DE DEZEMBRO DE 2023
-
-Publicado no DOU de 22.12.23, pelo despacho 82/23.
-
-Ratificação Nacional no DOU de 28.12.23, pelo Ato Declaratório 51/23.
-
-Altera o Convênio ICMS nº 15/23, que dispõe sobre o regime de tributação monofásica do ICMS a ser aplicado nas operações com gasolina e etanol anidro combustível, nos termos da Lei Complementar nº 192, de 11 de março de 2022, e estabelece procedimentos para o controle, apuração, repasse e dedução do imposto.
-
-O Conselho Nacional de Política Fazendária – CONFAZ, na sua 386ª Reunião Extraordinária, realizada em Brasília, DF, no dia 21 de dezembro de 2023, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, e nos termos da Lei nº 9.478, de 6 de agosto de 1997 e da Lei nº 14.134, de 8 de abril de 2021, resolve celebrar o seguinte
-
-CONVÊNIO
-
-Cláusula primeira Os dispositivos a seguir indicados da cláusula décima do Convênio ICMS nº 15, de 31 de março de 2023, passam a vigorar com as seguintes redações:
-
-I – o “caput” do § 6°:
-
-“§ 6º O disposto no § 2º, nos incisos I e III do § 3º, no § 3°-A e no § 5º somente se aplica aos estabelecimentos relacionados em Ato COTEPE/ICMS, observado o seguinte:”;
-
-II – os incisos II e III do § 6°:
-
-“II - a administração tributária de cada unidade federada comunicará à Secretaria- Executiva do Conselho Nacional de Política Fazendária – SE/CONFAZ, a qualquer momento, a inclusão ou exclusão dos estabelecimentos habilitados ao diferimento e a suspensão, e esta providenciará a publicação do Ato COTEPE/ICMS no Diário Oficial da União e disponibilização no sítio eletrônico do CONFAZ;
-
-III - o Ato COTEPE/ICMS deve conter, no mínimo: Razão Social, número CNPJ, a unidade federada do domicílio fiscal do contribuinte e a data do início da vigência da concessão prevista no § 2º, nos incisos I e III do § 3º, no § 3°-A e no § 5º.”;
-
-III - o “caput” do § 9°:
-
-“§ 9º O recolhimento do imposto nas operações com EAC não alcançadas pelo diferimento previsto no § 3º e pela suspensão prevista no § 3°-A deve ser realizado:”;
-
-IV – o § 12:
-
-“§ 12 Nos termos da legislação de cada unidade federada, poderão ser atribuídos outros critérios para a concessão do diferimento e da suspensão nas operações de que trata o inciso II do § 3º e o § 3°-A desta cláusula.”.
-
-Cláusula segunda O § 3°-A fica acrescido à cláusula décima do Convênio ICMS n° 15/23 com a seguinte redação:
-
-“§ 3°-A O recolhimento do imposto incidente sobre as remessas internas e interestaduais para armazenagem de EAC, realizadas pelo estabelecimento produtor nacional, fica suspenso, desde que retorne, real ou simbolicamente, pelo prazo de até 180 (cento e oitenta) dias contados da data da respectiva saída.”.
-
-Cláusula terceira Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União, retroagindo seus efeitos a 1° de junho de 2023.
