@@ -1,5 +1,10 @@
 # Registro de atualizações da base
 
+## 2026-12-17 17:30
+
+- Inclusão manual: **normas gerais nacionais** (pasta `normas/nacional/`), com texto compilado do Planalto: **CTN** (Lei 5.172/1966), **LC 87/1996** (Lei Kandir, já com a LC 190/2022), **LC 24/1975** e **LC 123/2006** (Simples Nacional). Ficam fora do cruzamento de revogações com as normas do Maranhão e vêm na busca depois das normas maranhenses.
+- Correções da revisão: revogação narrativa ("que revogou"), identificação das leis no Legisla pelo título, id estável das leis, conferência semanal dos PDFs da Assembleia e leis que alteram o CTE como alteradoras.
+
 ## 2026-12-17 15:09
 
 - Inclusão manual: **51 leis estaduais tributárias** (pasta `normas/lei/`), que o portal da SEFAZ não publica: FUMACOP (Lei 8.205/2004), saldo credor de exportação (8.616/07, 10.489/16, 11.382/20), incentivos cultural e esportivo (9.437 e 9.436/11), Nota Legal (10.279/15) e Viva Nota, PROMARANHÃO, MAIS EMPRESAS, Mais Logística, centros de distribuição, Mais Empregos, SINCOEX, avicultura, refinaria, termelétrica, siderurgia, pellets, grãos, call center, construção civil, cesta básica, Cheque Minha Casa, DANFOP, parcelamentos e REFIS (REFIM 7.938/03 a 12.591/25), DT-e, Código de Defesa do Contribuinte, CEI e dívida ativa. Texto do Legisla da Casa Civil (consolidado, 22 leis) ou do PDF da Assembleia Legislativa (como publicado, 29 leis, com aviso). Passam a ser atualizadas toda semana. Ficaram de fora a Lei 5.261/1991 (PRODEIN) e a 4.862/1988, que não estão em nenhuma das duas fontes.

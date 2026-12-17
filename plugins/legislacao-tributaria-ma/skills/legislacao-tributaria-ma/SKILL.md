@@ -1,14 +1,14 @@
 ---
 name: legislacao-tributaria-ma
 description: >-
-  Especialista em legislação tributária do Maranhão (ICMS). Use SEMPRE que a pergunta envolver ICMS no Maranhão,
+  Legislação tributária do Maranhão (ICMS). Use SEMPRE que a pergunta envolver ICMS no Maranhão,
   RICMS-MA (Decreto 19.714/2003), Código Tributário Estadual (Lei 7.799/2002), anexos do RICMS-MA, substituição
   tributária, antecipação, isenção, redução de base de cálculo, crédito presumido, diferimento, alíquotas, MVA,
   pauta fiscal ou valores de referência do ICMS (Tabela de Valores de Referência da SEFAZ-MA: cimento, materiais de
   construção, madeira, farinha de trigo e produtos agrícolas, bovinos e pecuária, cervejas, refrigerantes,
   energéticos, águas, sorvetes), NCM/CEST, segmentos (autopeças, combustíveis, bebidas, medicamentos etc.), ou
-  convênios, protocolos e ajustes SINIEF do CONFAZ citados pela legislação maranhense. Contém o texto integral e
-  atualizado dessas normas, com histórico de redações. Consulte primeiro a base local (texto oficial) e use a web
+  convênios, protocolos e ajustes SINIEF do CONFAZ citados pela legislação maranhense, ou CTN e LC 87/1996
+  no ICMS (decadência, prescrição, responsabilidade). Traz o texto integral e atualizado, com histórico de redações. Consulte primeiro a base local (texto oficial) e use a web
   para complementar: normas fora da base, alterações recentes, jurisprudência e interpretação.
 ---
 
@@ -26,12 +26,15 @@ Esta skill traz o **texto integral** das normas, extraído das fontes oficiais:
   siderurgia, grãos), Nota Legal, parcelamentos e REFIS, DT-e, Código de Defesa do Contribuinte. O portal da SEFAZ não publica
   leis: o texto vem do **Legisla da Casa Civil** (consolidado, com as redações revogadas tachadas) ou, quando a lei não está lá,
   do **PDF da Assembleia Legislativa** (lei como publicada: **pode não ter as alterações posteriores**; o cabeçalho avisa).
+- **Normas gerais nacionais** (pasta `normas/nacional/`), com texto compilado do **Planalto**: CTN (Lei 5.172/1966),
+  LC 87/1996 (Lei Kandir, já com as alterações da LC 190/2022 sobre o DIFAL), LC 24/1975 (convênios para benefícios) e
+  LC 123/2006 (Simples Nacional; para ST, art. 13, § 1º, XIII, e §§ 5º a 8º, e art. 21-B).
 - **CONFAZ**: os convênios ICMS, protocolos ICMS e ajustes SINIEF **citados** nesses documentos; as normas que **alteram, aderem,
   denunciam ou revogam** essas normas (citadas no cabeçalho e nas notas de alteração delas, ex.: o Prot. ICMS 50/16, que alterou o 41/08);
   e todas as do ano corrente. O texto das normas citadas já vem **consolidado** pelo CONFAZ, com as alterações incorporadas e as notas
   "Nova redação dada… pelo Prot. X"; a norma alteradora serve para conferir o texto original da alteração e suas regras de vigência.
 
-Os documentos (6.132 nesta edição: 143 da SEFAZ-MA, 2.377 normas complementares, 3.599 do CONFAZ) ficam agrupados em poucos arquivos `dados/*.md`, cada um começando por uma linha
+Os documentos (6.136 nesta edição: 143 da SEFAZ-MA, 2.381 normas complementares, 3.599 do CONFAZ) ficam agrupados em poucos arquivos `dados/*.md`, cada um começando por uma linha
 `<<<DOC caminho>>>`. Use sempre `scripts/buscar.py`, que separa os documentos e busca/lê cada um pelo seu caminho. `INDICE.md` (na raiz da skill) lista todos os documentos, com descrição,
 situação (vigente/parcial/revogado), data de atualização na fonte e caminho.
 
@@ -84,6 +87,14 @@ Rode os comandos a partir da pasta da skill (onde está este `SKILL.md`). No Win
      o cabeçalho avisa e traz o link.
    - *Leis estaduais*: a lei prevalece sobre o decreto que a regulamenta; cite a lei e o decreto. Lei de **parcelamento/REFIS**
      tem prazo de adesão: diga que o prazo pode ter vencido ou sido prorrogado e confira antes de afirmar que está aberto.
+   - *Normas gerais nacionais* (CTN, LC 87, LC 24, LC 123): regulam o ICMS em nível nacional, e o CTE e o RICMS-MA aplicam
+     essas regras no Maranhão. **Cite primeiro a norma maranhense** e use a nacional para o que ela não trata. Exemplos:
+     decadência e prescrição (CTN, arts. 150, § 4º, 173 e 174); responsabilidade, sucessão e denúncia espontânea (CTN,
+     arts. 121 a 138); fato gerador, base de cálculo e ST (LC 87, arts. 6º a 10). **Se o CTE e a norma nacional parecerem
+     divergir**, mostre os dois textos lado a lado e aponte o possível conflito, sem decidir qual prevalece: a solução costuma
+     estar na jurisprudência do STJ ou do STF, que não está na base (sugira a pesquisa na web). **Benefício sem convênio**: a
+     LC 24/1975 exige convênio do CONFAZ; se um benefício do RICMS-MA não citar convênio, aponte como ponto de atenção, sem
+     afirmar que é inválido.
    - sem etiqueta: nenhuma revogação identificada. **Não é garantia de vigência**, porque a detecção é automática e conservadora.
 5. **Siga as remissões.** Se o texto maranhense remete a um convênio ("Conv. ICMS 142/18", "Protocolo ICMS 41/08"), leia
    `confaz/<tipo>/<tipo>-NNN-AAAA.md` (ex.: `confaz/convenio/convenio-142-2018.md`, `confaz/protocolo/protocolo-041-2008.md`).
@@ -209,6 +220,7 @@ dados/*.md                      os documentos agrupados (lidos pelo buscar.py):
     catalogo/confaz.md          catálogo de todas as normas do CONFAZ (ementa, situação, onde é citada)
     normas/<tipo>/*.md          portarias, resoluções, decretos e instruções normativas que remetem ao RICMS/anexos/CTE
     normas/lei/*.md             leis estaduais tributárias fora do CTE (Legisla/STC ou Assembleia Legislativa)
+    normas/nacional/*.md        normas gerais nacionais: CTN, LC 87/1996, LC 24/1975, LC 123/2006 (Planalto)
     confaz/convenio/*.md        convênios ICMS (citados, suas alteradoras e os do ano corrente)
     confaz/protocolo/*.md       protocolos ICMS (citados, seus alteradores e os do ano corrente)
     confaz/ajuste/*.md          ajustes SINIEF (citados e seus alteradores)
