@@ -121,6 +121,8 @@ def prioridade(nome, tags):
         return (1, nome)
     if nome.startswith("sefaz/"):
         return (2, nome)
+    if nome.startswith("normas/lei/"):
+        return (3, "0" + nome)  # entre as normas, a lei vem antes do decreto que a regulamenta
     if nome.startswith("normas/"):
         return (3, nome)
     return (4, nome)

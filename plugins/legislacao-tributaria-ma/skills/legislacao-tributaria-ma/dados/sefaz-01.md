@@ -2554,8 +2554,8 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7722
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2542e265-d3a3-4917-ad21-8b5806720917
-atualizado_na_fonte: "2026-12-11 08:46:22"
-extraido_em: "2026-12-13"
+atualizado_na_fonte: "2026-12-17 08:38:25"
+extraido_em: "2026-12-17"
 paginas: 138
 percentual_tachado: 17.2
 paginas_escaneadas: []
@@ -2577,7 +2577,7 @@ ISENÇÕES, INCENTIVOS E BENEFÍCIOS FISCAIS
 ANEXO 1.2 DA ISENÇÃO POR TEMPO DETERMINADO Alterações:
 Decreto nº 19.892/03, Decreto nº 20.216/03, Decreto nº 20.272/04, Decreto nº 20.273/04, Decreto nº 20.275/04, Decreto nº 20.276/04, Decreto nº 20.417/04, Decreto nº 20.424/04 Decreto nº 20.609/04, Decreto nº 20.907/04, Decreto nº 21.378/05, Decreto nº 21.404/05 Decreto nº 21.405/05, Decreto nº 21.406/05, Decreto nº 21.602/05, Decreto nº 21.603/05 Decreto nº 21.604/05, Decreto nº 21.612/05, Decreto nº 21.903/06, Decreto nº 22.198/06 Decreto nº 22.199/06, Decreto nº 22.500/06, Decreto nº 22.502/06, Decreto nº 22.506/06 Decreto nº 22.843/06, Decreto nº 22.848/06, Decreto nº 22.850/06, Decreto nº 23.227/07 Decreto nº 23.232/07, Decreto nº 23.234/07, Decreto nº 23.235/07, Decreto nº 23.236/07 Decreto nº 23.240/07, Decreto nº 23.251/07, Decreto nº 23.253/07, Decreto nº 23.254/07 Decreto nº 23.255/07, Decreto nº 23.256/07, Decreto nº 23.269/07, Decreto nº 23.271/07 Decreto nº 23.274/07, Decreto nº 23.367/07, Decreto nº 23.368/07, Decreto nº 23.552/07 Decreto nº 23.553/07, Decreto nº 23.555/07, Decreto nº 23.559/07, Decreto nº 23.560/07 Decreto nº 23.561/07, Decreto nº 23.650/07, Decreto nº 23.652/07, Decreto nº 23.809/08 Decreto nº 24.022/08, Decreto nº 24.025/08, Decreto nº 24.038/08, Decreto nº 24.040/08 Decreto nº 24.223/08, Decreto nº 24.225/08, Decreto nº 24.430/08, Decreto nº 24.442/08 Decreto nº 24.630/08, Decreto nº 25.014/08, Decreto nº 25.020/08, Decreto nº 25.022/08 Decreto nº 25.023/08, Decreto nº 25.127/09, Decreto nº 25.312/09, Decreto nº 25.371/09 Decreto nº 25.667/08, Decreto nº 25.669/09, Decreto nº 26.243/09, Decreto nº 26.249/09 Decreto nº 26.257/09, Decreto nº 26.277/10, Decreto nº 26.399/10, Decreto nº 26.453/10
 
-Resoluções Administrativas nº: 06/11, 09/11, 11/12, 16/12, 35/12, 38/12, 41/12, 01/13, 09/13, 13/13, 19/13, 21/13, 26/13, 40/13, 47/13, 63/13, 72/13, 73/13, 74/13, 75/13, 03/14, 04/14, 08/15, 24/15, 03/16, 03/17, 09/17, 17/19, 18/19, 02/20, 20/20; 24/20, 41/20, 04/21, 05/21, 09/21, 10/21, 28/21, 43/21, 44/21, 45/21, 46/21, 50/21, 57/21, 58/21, 61/21, 62/21, 31/22, 32/22, 39/22, 40/22, 41/22, 51/22, 62/22, 63/22, 71/22, 72/22, 73/22, 75/22, 77/22, 81/22,86/22, 07/23, 21/23, 03/24,08/24, 01/25, 11/25; 12/25, 17/25, 18/25, 21/25, 29/25, 30/25, 31/25, 32/25, 46/25, 51/25, 14/26, 15/26, 16/26, 29/26, 37/26
+Resoluções Administrativas nº: 06/11, 09/11, 11/12, 16/12, 35/12, 38/12, 41/12, 01/13, 09/13, 13/13, 19/13, 21/13, 26/13, 40/13, 47/13, 63/13, 72/13, 73/13, 74/13, 75/13, 03/14, 04/14, 08/15, 24/15, 03/16, 03/17, 09/17, 17/19, 18/19, 02/20, 20/20; 24/20, 41/20, 04/21, 05/21, 09/21, 10/21, 28/21, 43/21, 44/21, 45/21, 46/21, 50/21, 57/21, 58/21, 61/21, 62/21, 31/22, 32/22, 39/22, 40/22, 41/22, 51/22, 62/22, 63/22, 71/22, 72/22, 73/22, 75/22, 77/22, 81/22,86/22, 07/23, 21/23, 03/24,08/24, 01/25, 11/25; 12/25, 17/25, 18/25, 21/25, 29/25, 30/25, 31/25, 32/25, 46/25, 51/25, 14/26, 15/26, 16/26, 29/26, 37/26, 40/26
 
 
 Art. 1° São isentas do ICMS conforme artigo 9° do RICMS:
@@ -2818,9 +2818,9 @@ XIII ~~– até 30 de abril de 2024, as operações com os equipamentos e insumo
 ~~XIII – até 31 de julho de 2025 as operações com os equipamentos e insumos indicados na tabela integrante deste inciso, classificados pela NCM/SH, ficando a fruição do benefício condicionada: (Convênio ICMS 119/21, 226/26, 143/24)~~
 
 ~~(NR – RA 01/25)~~
-XIII – até 31 de dezembro de 2026, as operações com os equipamentos e insumos indicados na tabela integrante deste inciso, classificados pela NCM/ SH, ficando a fruição do benefício condicionada: (Convênios ICMS 01/99 e 78/25)
+XIII – até 31 de dezembro de 2027, as operações com os equipamentos e insumos indicados na tabela integrante deste inciso, classificados pela NCM/ SH, ficando a fruição do benefício condicionada: (Convênios ICMS 01/99, 78/25, 133/26)
 
-(NR – RA 29/25)
+(NR – RA 40/26)
 a) ao estabelecimento de isenção ou alíquota zero do Imposto Sobre Produtos Industrializados ou Imposto de Importação;
 
 b) a que a operação esteja contemplada com a desoneração das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público - PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social - COFINS, relativamente ao item 73 da tabela integrante deste inciso.
@@ -3822,12 +3822,12 @@ M-MLV Reverse Transcriptase
 
 (Anexo Único – NR pelo Dec.25.127/09)
 
-XVIII - até 31 de dezembro de 2026, o recebimento de aparelhos, máquinas, equipamentos e instrumentos médico - hospitalares ou técnico - científicos laboratoriais, sem similar produzido no país, importados do exterior diretamente por órgãos ou entidades da administração pública, direta ou indireta, bem como fundações ou entidades beneficentes ou de assistência social portadoras do Certificado de Entidade de Fins Filantrópicos, fornecido pelo Conselho Nacional de Serviço Social, condicionando-se a inexistência de produto similar produzido no país, que será atestada por órgão federal competente ou por entidade representativa do setor produtivo de máquinas, aparelhos e equipamentos com abrangência em todo o território nacional, ficando (Convênios ICMS 104/89, 68/94, 95/95, 121/95, 20/99, 7/00, 21/02, 10/04, 152/06, 24/07, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23).
+XVIII - até 31 de dezembro de 2027, o recebimento de aparelhos, máquinas, equipamentos e instrumentos médico - hospitalares ou técnico - científicos laboratoriais, sem similar produzido no país, importados do exterior diretamente por órgãos ou entidades da administração pública, direta ou indireta, bem como fundações ou entidades beneficentes ou de assistência social portadoras do Certificado de Entidade de Fins Filantrópicos, fornecido pelo Conselho Nacional de Serviço Social, condicionando-se a inexistência de produto similar produzido no país, que será atestada por órgão federal competente ou por entidade representativa do setor produtivo de máquinas, aparelhos e equipamentos com abrangência em todo o território nacional, ficando (Convênios ICMS 104/89, 68/94, 95/95, 121/95, 20/99, 7/00, 21/02, 10/04, 152/06, 24/07, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21, 226/23,133/26).
 
 <!-- p. 22 -->
 1
 
-(NR Dec. 20.609/04, 23.253/07, 23.269/0, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10, 26.399/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec. 20.609/04, 23.253/07, 23.269/0, 23.650/07, 24.038/08, 24.223/08, 25.312/09, 25.669/09, 26.277/10, 26.399/10) (RA 35/12, 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 40/26)
 
 a) a apresentação do atestado de inexistência de similaridade dispensada nas importações beneficiadas pela Lei Federal nº 8.010, de 29 de março de 1990, realizadas pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (CNPq) e por entidades sem fins lucrativos por ele credenciadas para fomento, coordenação e execução de programas de pesquisa científica e tecnológica ou de ensino (Convênio ICMS 24/00);
 
@@ -3837,9 +3837,9 @@ b) a apresentação do Certificado de Entidade de Fins Filantrópicos dispensada
 
 XIX - até 30 de abril de 2004, as saídas de arroz, feijão, milho e farinha de mandioca, promovidas pela Companhia Nacional de Abastecimento (CONAB), dentro do Programa de Distribuição Emergencial de Alimentos no Nordeste Semi-árido (PRODEA) e doados à SUDENE para serem distribuídos às populações alistadas em frentes de emergência constituídas no âmbito do Programa de Combate à Fome no Nordeste; (Convênios ICMS 108/93, 22/95, 121/97, 23/98, 7/00 e 21/02)
 
-XX - até 31 de dezembro de 2026, as operações internas com veículos automotores, máquinas e equipamentos, quando adquiridos pelos Corpos de Bombeiros Voluntários, devidamente constituídos e reconhecidos de utilidade pública, através de Lei Municipal, para utilização nas suas atividades específicas, atendidas as seguintes condições: (Convênios ICMS 32/95, 121/97, 23/98, 7/00, 21/02, 10/04, 149/06, 48/07, 76/07, 104/11, 163/13, 49/17; 133/19, 101/20, 133/20, 178/21, 226/23)
+XX - até 31 de dezembro de 2027, as operações internas com veículos automotores, máquinas e equipamentos, quando adquiridos pelos Corpos de Bombeiros Voluntários, devidamente constituídos e reconhecidos de utilidade pública, através de Lei Municipal, para utilização nas suas atividades específicas, atendidas as seguintes condições: (Convênios ICMS 32/95, 121/97, 23/98, 7/00, 21/02, 10/04, 149/06, 48/07, 76/07, 104/11, 163/13, 49/17; 133/19, 101/20, 133/20, 178/21, 226/23, 133/26)
 
-(NR Dec.20.609/04, 23.254/07, Dec.23.235/07, 23.553/07) (RA 11/12, 03/14, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26)
+(NR Dec.20.609/04, 23.254/07, Dec.23.235/07, 23.553/07) (RA 11/12, 03/14, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 08/24, 07/26, 40/26)
 
 a) a fruição do benefício previsto neste inciso fica condicionada a que a operação esteja isenta do IPI;
 
@@ -3863,9 +3863,9 @@ b) que a parcela relativa à receita bruta decorrente da operação esteja deson
 
 XXII ~~- até 30 de abril de 2024, as operações realizadas com os medicamentos abaixo relacionados, condicionada a que a parcela relativa à receita bruta decorrente das operações realizadas esteja desonerada das contribuições do PIS/PASEP e COFINS: (Convênios ICMS 140/01, 119/02, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 178/21)~~
 
-XXII - até 31 de dezembro de 2026, as operações realizadas com os medicamentos abaixo relacionados, condicionada a que a parcela relativa à receita bruta decorrente das operações realizadas esteja desonerada das contribuições do PIS/PASEP e COFINS: (Convênios ICMS 140/01, 119/02, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 98/21 e 178/21, 226/23)
+XXII - até 31 de dezembro de 2027, as operações realizadas com os medicamentos abaixo relacionados, condicionada a que a parcela relativa à receita bruta decorrente das operações realizadas esteja desonerada das contribuições do PIS/PASEP e COFINS: (Convênios ICMS 140/01, 119/02, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 133/20, 28/21, 98/21 e 178/21, 226/23, 1433/26)
 
-(NR Dec. 25.312/09, 25.669/09, 26.277/10, RA 35/12,) (RA 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 32/22, 08/24, 07/26)
+(NR Dec. 25.312/09, 25.669/09, 26.277/10, RA 35/12,) (RA 04/14, 08/15, 03/16, 09/17, 18/19, 20/20, 41/20, 09/21, 46/21, 32/22, 08/24, 07/26, 40/26)
 
 a) à base de mesilato de imatinib – NBM/SH 3003.90.99 e NBM/SH 3004.90.99;
 b) interferon alfa–2A – NBM/SH 3002.10.39;
@@ -3901,7 +3901,7 @@ p) - Tenecteplase, nas concentrações de 40 mg e 50 mg - NCM 3004.90.99. (alín
 (alínea “p” AC pela RA 75/13)
 
 
-XXIII - até 31 de dezembro de 2026, as operações realizadas com os fármacos e medicamentos relacionados no Anexo Único abaixo, destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal, condicionado a que: (Conv. ICMS 87/02, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 41/20, 28/21, 178/21, 226/23)
+XXIII - até 31 de dezembro de 2027, as operações realizadas com os fármacos e medicamentos relacionados no Anexo Único abaixo, destinados a órgãos da Administração Pública Direta Federal, Estadual e Municipal, condicionado a que: (Conv. ICMS 87/02, 18/05, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 41/20, 28/21, 178/21, 226/23, 133/26)
 
 (AC Dec. 20.276/04)
 
@@ -8175,9 +8175,9 @@ ICMS 64/07).
 
 ~~(NR - RA 72/13, RA 04/14, RA 08/15, RA 03/16, RA 09/17, RA 19/18, RA 05/19, RA 08/20, RA 41/20, RA 09/21, RA 45/21, RA 46/21)~~
 
-Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2026, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas com deficiência física, visual, mental severa ou profunda, síndrome de Down ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 38/12; 27/15, 49/17, 127/17, 28/19, 22/20, 133/20, 28/21, 161/21, 178/21, 226/21).
+Art. 10. Ficam isentas do ICMS, até 31 de dezembro de 2027, as saídas internas e interestaduais de veículo automotor novo quando adquirido por pessoas com deficiência física, visual, mental severa ou profunda, síndrome de Down ou autistas, diretamente ou por intermédio de seu representante legal. (Convênio ICMS 38/12; 27/15, 49/17, 127/17, 28/19, 22/20, 133/20, 28/21, 161/21, 178/21, 226/21, 133/26).
 
-(NR – RA 03/24, 07/26)
+(NR – RA 03/24, 07/26, 40/26)
 
 § 1º O benefício correspondente deverá ser transferido ao adquirente do veículo, mediante redução no seu preço.
 
@@ -8531,9 +8531,9 @@ Art. 10-H. A autorização de que trata o art. 10-C será emitida em formulário
 ~~§ 2º A inexistência de produto similar produzido no País será atestado por órgão federal competente ou por entidade representativa do setor produtivo de máquinas, aparelhos e equipamentos, com abrangência em todo território nacional.~~
 
 <!-- p. 92 -->
-Art. 11. Fica isento, até 31 de dezembro de 2026, o ICMS incidente na importação de máquinas, equipamentos, aparelhos, instrumentos, suas respectivas partes, peças e acessórios, arrolados no Anexo Único do Convênio ICMS nº 10, de 30 de março de 2007, sem similar produzido no País, efetuada por empresa concessionária da prestação de serviços públicos de radiodifusão sonora e de sons e imagens de recepção livre e gratuita. (Conv. ICMS 10/07, 68/07, 01/10, 52/10, 101/12, 191/13, 27/15, 107/15, 49/17, 127/17, 28/19, 22/20, 133/20, 28/21, 178/21, 226/23)
+Art. 11. Fica isento, até 31 de dezembro de 2027, o ICMS incidente na importação de máquinas, equipamentos, aparelhos, instrumentos, suas respectivas partes, peças e acessórios, arrolados no Anexo Único do Convênio ICMS nº 10, de 30 de março de 2007, sem similar produzido no País, efetuada por empresa concessionária da prestação de serviços públicos de radiodifusão sonora e de sons e imagens de recepção livre e gratuita. (Conv. ICMS 10/07, 68/07, 01/10, 52/10, 101/12, 191/13, 27/15, 107/15, 49/17, 127/17, 28/19, 22/20, 133/20, 28/21, 178/21, 226/23, 133/26)
 
-(NR – RA 77/22, 08/24, 07/26)
+(NR – RA 77/22, 08/24, 07/26, 40/26)
 § 1º O benefício previsto neste artigo fica condicionado a que os produtos sejam desonerados do Imposto de Importação – II e das contribuições para os Programas de Integração Social e de Formação do Patrimônio do Servidor Público – PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social – COFINS.
 
 (NR – RA 77/22))
@@ -8877,9 +8877,9 @@ II - à indicação, no respectivo documento fiscal, do valor do desconto.
 ~~AC Dec.23.227/07)~~
 ~~(NR Dec.26.277/10;RA 35/12, RA 04/14, 08/15, RA 03/16, RA 09/17, RA 08/20, RA 09/21, RA 46/21)~~
 
-Art. 14. Ficam isentas, até 31 de dezembro de 2026, as operações com ônibus, micro-ônibus, e embarcações, destinados ao transporte escolar, adquiridos no âmbito do Programa Caminho da Escola, do Ministério da Educação – MEC, instituído pela RESOLUÇÃO/FNDE/CD/Nº 003, de 28 de março de 2007. (Convênio ICMS 226/23)
+Art. 14. Ficam isentas, até 31 de dezembro de 2027, as operações com ônibus, micro-ônibus, e embarcações, destinados ao transporte escolar, adquiridos no âmbito do Programa Caminho da Escola, do Ministério da Educação – MEC, instituído pela RESOLUÇÃO/FNDE/CD/Nº 003, de 28 de março de 2007. (Convênio ICMS 226/23, 133/26)
 
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 40/26)
 
 § 1º O disposto no caput somente se aplica à operação que esteja contemplada com isenção ou tributada a alíquota zero pelos Impostos de Importação e sobre Produtos Industrializados – IPI e, também, a desoneração das contribuições para o Programa de Integração Social e de Formação do Patrimônio do Servidor Público – PIS/PASEP e da contribuição para o financiamento da seguridade social – COFINS.
 
@@ -8926,10 +8926,10 @@ IV – saída de mercadoria para depósito sob o regime de Deposito Alfandegado 
 ~~RA18/19, RA 20/20)~~
 
 
-Art. 16. Até 31 de dezembro de 2026, ficam isentas do ICMS as operações que destinem equipamentos didáticos, científicos e médico-hospitalares, inclusive peças de reposição e os materiais necessários às respectivas instalações, ao Ministério da Educação e do Desporto - MEC para atender ao “Programa de Modernização e Consolidação da Infra - Estrutura Acadêmica das Instituições Federais de Ensino Superior e Hospitais Universitários” instituído pela Portaria nº 469, de 25 de março de 1997, do Ministério da Educação e do Desporto. (Conv. ICMS 123/97, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 58/21, 178/21, 226/23).
+Art. 16. Até 31 de dezembro de 2027, ficam isentas do ICMS as operações que destinem equipamentos didáticos, científicos e médico-hospitalares, inclusive peças de reposição e os materiais necessários às respectivas instalações, ao Ministério da Educação e do Desporto - MEC para atender ao “Programa de Modernização e Consolidação da Infra - Estrutura Acadêmica das Instituições Federais de Ensino Superior e Hospitais Universitários” instituído pela Portaria nº 469, de 25 de março de 1997, do Ministério da Educação e do Desporto. (Conv. ICMS 123/97, 124/07, 148/07, 53/08, 71/08, 138/08, 69/09, 01/10, 101/12, 191/13, 27/15, 49/17; 133/19, 101/20, 58/21, 178/21, 226/23, 133/26).
 
 (Revigorado pela RA 46/21)
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 40/26)
 
 § 1º A isenção alcança, também, as distribuições das mercadorias pelo MEC a cada uma das instituições beneficiadas.
 
@@ -8980,12 +8980,12 @@ II - a aquisição realizada por meio de Pregão, ou outros processos licitatór
 ~~(AC Dec.24.225/08, 25.312/09, 25.669/09)~~
 ~~(NR Dec.26.277/10; RA 35/12, RA 04/14, RA 08/15, RA 03/16, RA 09/17, RA18/19, 20/20, 41/20, 09/21, 46/21, 73/22)~~
 
-Art. 19. Ficam isentas, até 31 de dezembro de 2026, as operações de importação de bens relacionados no Anexo Único, deste artigo, destinados a integrar o ativo imobilizado de empresas beneficiadas pelo Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária - REPORTO, instituído pela Lei n° 11.033, de 21 de dezembro de 2004, para utilização exclusiva em portos localizados em seus territórios, na
+Art. 19. Ficam isentas, até 31 de dezembro de 2027, as operações de importação de bens relacionados no Anexo Único, deste artigo, destinados a integrar o ativo imobilizado de empresas beneficiadas pelo Regime Tributário para Incentivo à Modernização e à Ampliação da Estrutura Portuária - REPORTO, instituído pela Lei n° 11.033, de 21 de dezembro de 2004, para utilização exclusiva em portos localizados em seus territórios, na
 
 <!-- p. 103 -->
-execução de serviços de carga, descarga e movimentação de mercadorias. (Convênio ICMS 226/23)
+execução de serviços de carga, descarga e movimentação de mercadorias. (Convênio ICMS 226/23, 133/26)
 
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 40/26)
 
 § 1º O benefício previsto neste artigo fica condicionado:
 
@@ -10250,9 +10250,9 @@ ITEM NCM/SH Descrição
 §2º Fica dispensado o estorno do crédito de ICMS previsto nos incisos I e II do art. 21 da Lei Complementar nº 87, de 13 de setembro de 1996.
 
 (Art. 51 – AC pela RA 58/21)
-Art. 52. As saídas internas e interestaduais promovidas pelos estabelecimentos fabricantes ou por seus revendedores autorizados, de automóveis novos de passageiros equipados com motor de cilindrada não superior a dois mil centímetros cúbicos (2.0l), movidos a combustíveis de origem renovável, sistema reversível de combustão ou híbrido e elétricos, quando destinados a motoristas profissionais (taxistas), ficam isentas do ICMS, até 31 de dezembro de 2026, desde que, cumulativa e comprovadamente:
+Art. 52. As saídas internas e interestaduais promovidas pelos estabelecimentos fabricantes ou por seus revendedores autorizados, de automóveis novos de passageiros equipados com motor de cilindrada não superior a dois mil centímetros cúbicos (2.0l), movidos a combustíveis de origem renovável, sistema reversível de combustão ou híbrido e elétricos, quando destinados a motoristas profissionais (taxistas), ficam isentas do ICMS, até 31 de dezembro de 2027, desde que, cumulativa e comprovadamente: (Conv. ICMS: 10,11,12 e 21/26, 133/26)
 
-(NR – RA 07/26)
+(NR – RA 07/26, 40/26)
 I - o adquirente:
 a) exerça, há pelo menos 1 (ano), a atividade de condutor autônomo de passageiros, na categoria de aluguel (táxi), em veículo de sua propriedade;
 
@@ -12490,8 +12490,8 @@ orgao: SEFAZ-MA
 categoria_id: 242
 arquivo_id: 7720
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c969174a-4153-4a1b-98ee-0f0bb1664e0f
-atualizado_na_fonte: "2026-12-11 08:47:40"
-extraido_em: "2026-12-13"
+atualizado_na_fonte: "2026-12-17 08:39:24"
+extraido_em: "2026-12-17"
 paginas: 136
 percentual_tachado: 30.8
 paginas_escaneadas: []
@@ -12516,7 +12516,7 @@ Alterações:
 
 Decreto nº 20.209/03, Decreto nº 20.271/04, Decreto nº 20.272/04, Decreto nº 20.274/04; Decreto nº 20.278/04, Decreto nº 20.279/04, Decreto nº 20.284/04, Decreto nº 20.412/04; Decreto nº 20.416/04, Decreto nº 20.424/04, Decreto nº 20.609/04, Decreto nº 20.735/04; Decreto nº 20.907/04, Decreto nº 21.179/05, Decreto nº 21.302/05, Decreto nº 21.334/05; Decreto nº 21.377/05, Decreto nº 21.385/05, Decreto nº 21.526/05, Decreto nº 21.606/05 Decreto nº 21.607/05, Decreto nº 21.904/06, Decreto nº 21.937/06, Decreto nº 21.938/06 Decreto nº 21.943/06, Decreto nº 22.047/06, Decreto nº 22.048/06, Decreto nº 22.495/06; Decreto nº 22.517/06, Decreto nº 22.846/06, Decreto nº 22.849/06, Decreto nº 23.235/07 Decreto nº 23.240/07, Decreto nº 23.250/07, Decreto nº 23.254/07, Decreto nº 23.265/07;
 Decreto nº 23.553/07, Decreto nº 23.650/07, Decreto nº 24.024/08, Decreto nº 24.038/08; Decreto nº 24.223/08, Decreto nº 24.630/08, Decreto nº 24.748/08, Decreto nº 25.015/08 Decreto nº 25.026/08, Decreto nº 25.145/09, Decreto nº 25.312/09, Decreto nº 25.373/09 Decreto nº 25.669/09, Decreto nº 26.244/09, Decreto nº 26.246/09, Decreto nº 26.277/10; Decreto nº 26.399/10, Decreto nº 30.242/14, Decreto nº 30.396/14, Decreto nº 30.702/15, Decreto nº 30.680/15, Decreto nº 30.879/15, Decreto nº 31.535/16, Decreto nº 31.982/16.
-Resoluções Administrativas nº: 02/11, 11/12, 27/12, 35/12, 42/12, 16/13, 23/13, 24/13, 34/13, 58/13, 0/13, 77/13, 80/13, 02/14, 04/14, 08/14, 09/14, 08/15, 21/15, 02/16, 03/16, 06/16, 04/17, 09/17,20/17;13/19; 24/20, 41/20, 09/21, 10/21; 19/21, 34/21, 34/21 (republicada), 36/21, 46/21, 60/21, 01/22, 03/22, 20/22, 26/22,31/22, 46/22, 01/22 (Republicada), 53/22, 90/22, 25/23, 37/23, 43/23; 08/24, 14/24; 16/24, 28/24, 05/25, 07/25, 36/25, 48/25, 07/26, 15/26, 37/26
+Resoluções Administrativas nº: 02/11, 11/12, 27/12, 35/12, 42/12, 16/13, 23/13, 24/13, 34/13, 58/13, 0/13, 77/13, 80/13, 02/14, 04/14, 08/14, 09/14, 08/15, 21/15, 02/16, 03/16, 06/16, 04/17, 09/17,20/17;13/19; 24/20, 41/20, 09/21, 10/21; 19/21, 34/21, 34/21 (republicada), 36/21, 46/21, 60/21, 01/22, 03/22, 20/22, 26/22,31/22, 46/22, 01/22 (Republicada), 53/22, 90/22, 25/23, 37/23, 43/23; 08/24, 14/24; 16/24, 28/24, 05/25, 07/25, 36/25, 48/25, 07/26, 15/26, 37/26, 40/26
 
 
 REDUÇÃO DE BASE DE CÁLCULO DO ICMS CONFORME ARTIGO 27 RICMS.
@@ -17994,9 +17994,9 @@ IV – palma. (Conv. ICMS 160/06).
 
 (AC Dec. 22.846/06)
 
-Art. 12. Fica concedida, até 31 de dezembro de 2026, redução da base de cálculo do ICMS incidente no momento do desembaraço aduaneiro de bens ou mercadorias classificados nos códigos da Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado (NBM/SH) constantes do Anexo Único deste Decreto, importados sob o amparo do Regime Aduaneiro Especial de Admissão Temporária, para aplicação nas instalações de produção de petróleo e gás natural, nos termos das normas federais específicas que regulamentam o Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e de Lavra das Jazidas de Petróleo e de Gás Natural - REPETRO, disciplinado no Capítulo XI do Decreto federal nº 4543, de 26 de dezembro de 2002, de forma que a carga tributária seja equivalente a 7,5% (sete inteiros e cinco décimos por cento) em regime não-cumulativo ou, alternativamente, a critério do contribuinte, a 3% (três inteiros por cento), sem apropriação do crédito correspondente.
+Art. 12. Fica concedida, até 31 de dezembro de 2027, redução da base de cálculo do ICMS incidente no momento do desembaraço aduaneiro de bens ou mercadorias classificados nos códigos da Nomenclatura Brasileira de Mercadorias/Sistema Harmonizado (NBM/SH) constantes do Anexo Único deste Decreto, importados sob o amparo do Regime Aduaneiro Especial de Admissão Temporária, para aplicação nas instalações de produção de petróleo e gás natural, nos termos das normas federais específicas que regulamentam o Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e de Lavra das Jazidas de Petróleo e de Gás Natural - REPETRO, disciplinado no Capítulo XI do Decreto federal nº 4543, de 26 de dezembro de 2002, de forma que a carga tributária seja equivalente a 7,5% (sete inteiros e cinco décimos por cento) em regime não-cumulativo ou, alternativamente, a critério do contribuinte, a 3% (três inteiros por cento), sem apropriação do crédito correspondente. (Conv. ICMS: 10,11,12 e 21/26, 133/26
 
-(NR – RA 07/26)
+(NR – RA 07/26, 40/26)
 
 § 1º O benefício fiscal previsto neste artigo aplica-se, também, às máquinas e equipamentos sobressalentes, às ferramentas e aparelhos e outras partes e peças destinadas a garantir a operacionalidade dos bens de que trata o caput deste artigo.
 
@@ -18945,21 +18945,19 @@ IV - proprietários ou arrendatários de aeronaves identificados como tais pela 
 
 § 6º A empresa interessada em constar da relação de candidatas ao benefício previsto neste artigo, relacionada pelo Comando da Aeronáutica do Ministério da Defesa, deverá cumprir, também, os requisitos estabelecidos por aquele órgão.
 
-Art. 33. Fica reduzida, até 31 de dezembro de 2026, a base de cálculo do ICMS nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convênio ICMS 95/12, 226/23)
+Art. 33. Fica reduzida, até 31 de dezembro de 2027, a base de cálculo do ICMS nas operações realizadas pelo estabelecimento industrial fabricante com destino ao Ministério da Defesa e seus órgãos, com as seguintes mercadorias, de forma que a carga tributária seja equivalente a 4% (quatro por cento) sobre o valor da operação: (Convênio ICMS 95/12, 226/23, 10,11,12 e 21/26, 133/26)
 
 (AC - RA 03/22)
-(NR – RA 08/24, 07/26)
+(NR – RA 08/24, 07/26, 40/26)
 
 I - veículos militares:
 
 a) viatura operacional militar;
 
-b) carro blindado e carro de combate, terrestre ou anfíbio, sobre lagartas ou rodas, com
-
 <!-- p. 132 -->
 7
 
-ou sem armamento;
+b) carro blindado e carro de combate, terrestre ou anfíbio, sobre lagartas ou rodas, com ou sem armamento;
 
 c) outros veículos de qualquer tipo, para uso pelas Forças Armadas, com especificação própria dos Órgãos Militares.
 
@@ -19008,12 +19006,12 @@ Parágrafo único. A empresa de que trata o caput deve estar regularmente inscri
 
 Art. 37. O pagamento do ICMS incidente sobre as mercadorias ou bens contidos em remessas internacionais será efetuado à ECT ou à empresa de courier pelo destinatário, ou efetuado em seu nome nos casos do Programa Remessa Conforme – PRC – de que trata o art. 20-A da Instrução Normativa RFB nº 1.737, de 15 de setembro de 2017, ou a norma que a substituir.
 
-Art. 38. O recolhimento do ICMS das importações processadas por intermédio do “SISCOMEX REMESSA” será realizado, pela ECT e pelas empresas de courier, quando o destinatário da remessa estiver situado neste Estado, por meio da Guia Nacional de Recolhimento de
+Art. 38. O recolhimento do ICMS das importações processadas por intermédio do “SISCOMEX REMESSA” será realizado, pela ECT e pelas empresas de courier, quando o
 
 <!-- p. 134 -->
 7
 
-Tributos Estaduais – GNRE – ou Documento Estadual de Arrecadação, individualizado para cada remessa, em nome do destinatário, com a respectiva identificação da ECT ou da empresa de courier responsável pelo recolhimento.
+destinatário da remessa estiver situado neste Estado, por meio da Guia Nacional de Recolhimento de Tributos Estaduais – GNRE – ou Documento Estadual de Arrecadação, individualizado para cada remessa, em nome do destinatário, com a respectiva identificação da ECT ou da empresa de courier responsável pelo recolhimento.
 
 Parágrafo único. Fica autorizado, mediante prévia autorização concedida pelo Setor de Comércio Exterior da Secretaria de Estado da Fazenda, o recolhimento do ICMS disposto neste artigo em nome da ECT ou da empresa de courier, para diversas remessas em um único documento de arrecadação, com o devido detalhamento das remessas incluídas em cada recolhimento.
 
@@ -19041,11 +19039,10 @@ fevereiro do ano subsequente.
 
 I - dados da empresa informante: CNPJ, razão social;
 
-II - dados do destinatário: CPF ou CNPJ ou número do seu passaporte, quando houver, nome ou razão social, endereço;
-
 <!-- p. 135 -->
 7
 
+II - dados do destinatário: CPF ou CNPJ ou número do seu passaporte, quando houver, nome ou razão social, endereço;
 
 III - dados da mercadoria ou bem: número da declaração, data de desembaraço, valor aduaneiro da totalidade dos bens contidos na remessa internacional, descrição da mercadoria ou bem;
 

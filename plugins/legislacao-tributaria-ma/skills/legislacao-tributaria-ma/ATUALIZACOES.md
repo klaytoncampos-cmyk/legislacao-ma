@@ -1,5 +1,23 @@
 # Registro de atualizações da base
 
+## 2026-12-17 15:09
+
+- Inclusão manual: **51 leis estaduais tributárias** (pasta `normas/lei/`), que o portal da SEFAZ não publica: FUMACOP (Lei 8.205/2004), saldo credor de exportação (8.616/07, 10.489/16, 11.382/20), incentivos cultural e esportivo (9.437 e 9.436/11), Nota Legal (10.279/15) e Viva Nota, PROMARANHÃO, MAIS EMPRESAS, Mais Logística, centros de distribuição, Mais Empregos, SINCOEX, avicultura, refinaria, termelétrica, siderurgia, pellets, grãos, call center, construção civil, cesta básica, Cheque Minha Casa, DANFOP, parcelamentos e REFIS (REFIM 7.938/03 a 12.591/25), DT-e, Código de Defesa do Contribuinte, CEI e dívida ativa. Texto do Legisla da Casa Civil (consolidado, 22 leis) ou do PDF da Assembleia Legislativa (como publicado, 29 leis, com aviso). Passam a ser atualizadas toda semana. Ficaram de fora a Lei 5.261/1991 (PRODEIN) e a 4.862/1988, que não estão em nenhuma das duas fontes.
+- Inclusão manual: **Decreto 24.513/2008** (Regulamento do FUMACOP), antes excluído pela triagem por citar "Conselho" na ementa.
+
+- SEFAZ alterado: **Anexo 1.4.pdf** (atualizado na fonte em 2026-12-17 08:39:24)
+- SEFAZ alterado: **ANEXO 1.2 .pdf** (atualizado na fonte em 2026-12-17 08:38:25)
+- SEFAZ norma complementar NOVA: **RESOLUÇÃO ADMINISTRATIVA Nº 040/26**: Altera dispositivos dos Anexos 1.2 e 1.4 do Regulamento do ICMS – RICMS, aprovado pelo Decreto nº 19.714, de 10 de julho de 2003, para prorrogar os prazos de vi
+- CONFAZ citado e baixado: convenio 4/1998
+- CONFAZ citado e baixado: convenio 73/2004
+- CONFAZ citado e baixado: convenio 39/2024
+- CONFAZ citado e baixado: convenio 141/2025
+- CONFAZ NOVO: protocolo 157/2026: "> PROTOCOLO ICMS Nº 157, DE 14 DE DEZEMBRO DE 2026 Publicado no DOU de 15.12.2026 Dispõe sobre a exclusão do Estado de São Paulo e altera o Protocolo ICMS nº 13, de 23 de abril de
+- CONFAZ NOVO: protocolo 158/2026: "> PROTOCOLO ICMS Nº 158, DE 14 DE DEZEMBRO DE 2026 Publicado no DOU de 15.12.2026 Revoga o Protocolo ICMS nº 9, de 5 de março de 2008, que dispõe sobre a substituição tributária n
+- CONFAZ NOVO: protocolo 159/2026: "> PROTOCOLO ICMS Nº 159, DE 14 DE DEZEMBRO DE 2026 Publicado no DOU de 15.12.2026 Revoga o Protocolo ICMS nº 17, de 14 de março de 2008, que dispõe sobre a substituição tributária
+- CONFAZ NOVO: protocolo 160/2026: "> PROTOCOLO ICMS Nº 160, DE 14 DE DEZEMBRO DE 2026 Publicado no DOU de 15.12.2026 Revoga o Protocolo ICMS nº 98, de 30 de setembro de 2008, que dispõe sobre a substituição tributá
+- CONFAZ NOVO: protocolo 161/2026: "> PROTOCOLO ICMS Nº 161, DE 14 DE DEZEMBRO DE 2026 Publicado no DOU de 15.12.2026 Dispõe sobre a exclusão do Estado de São Paulo e altera o Protocolo ICMS nº 31, de 30 de julho de
+
 ## 2026-12-13 17:05
 
 - SEFAZ alterado: **Anexo 1.5.pdf** (atualizado na fonte em 2026-12-11 08:48:43)

@@ -6,7 +6,7 @@ numero: 188
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt188_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 188/09
@@ -937,7 +937,7 @@ numero: 191
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt191_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 191/10
@@ -983,7 +983,7 @@ numero: 192
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt192_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 192/09
@@ -1493,7 +1493,7 @@ numero: 192
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt192_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 192/10
@@ -1527,7 +1527,7 @@ numero: 193
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt193_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 193/10
@@ -1567,7 +1567,7 @@ numero: 194
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt194_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 194/10
@@ -1625,7 +1625,7 @@ numero: 195
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt195_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 195/10
@@ -1665,7 +1665,7 @@ numero: 196
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt196_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 196/10
@@ -1695,7 +1695,7 @@ numero: 197
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt197_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 197/10
@@ -2204,7 +2204,7 @@ numero: 199
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt199_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 199/10
@@ -2240,7 +2240,7 @@ numero: 200
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt200_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 200/09
@@ -2270,7 +2270,7 @@ numero: 205
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt205_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 205/10
@@ -2298,7 +2298,7 @@ numero: 215
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt215_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 215/12
@@ -2529,7 +2529,7 @@ numero: 216
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt216_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 216/12
@@ -2699,7 +2699,7 @@ numero: 217
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt217_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 217/12
@@ -3069,7 +3069,7 @@ numero: 220
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt220_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 220/12
@@ -3103,7 +3103,7 @@ numero: 221
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt221_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 221/12
@@ -3153,7 +3153,7 @@ numero: 222
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt222_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 222/12
@@ -3181,7 +3181,7 @@ numero: 223
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt223_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 223/12
@@ -3209,7 +3209,7 @@ numero: 226
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt226_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 226/09

@@ -6,7 +6,7 @@ numero: 104
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt104_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 104/09
@@ -830,7 +830,7 @@ numero: 104
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt104_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 104/12
@@ -1101,7 +1101,7 @@ numero: 104
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt104_14
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 104/14
@@ -1143,7 +1143,7 @@ numero: 104
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt104_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 104/26
@@ -1196,7 +1196,7 @@ numero: 105
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt105_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 105/08
@@ -1441,7 +1441,7 @@ numero: 105
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt105_14
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 105/14
@@ -1471,7 +1471,7 @@ numero: 105
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt105_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 105/26
@@ -1501,7 +1501,7 @@ numero: 106
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt106_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 106/08
@@ -1892,7 +1892,7 @@ numero: 106
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt106_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 106/13
@@ -1991,7 +1991,7 @@ numero: 106
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt106_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 106/26
@@ -2021,7 +2021,7 @@ numero: 107
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt107_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 107/26
@@ -2051,7 +2051,7 @@ numero: 108
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt108_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 108/13
@@ -2873,7 +2873,7 @@ numero: 108
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt108_14
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 108/14
@@ -2901,7 +2901,7 @@ numero: 108
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt108_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 108/26
@@ -2931,7 +2931,7 @@ numero: 109
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt109_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 109/09
@@ -3371,7 +3371,7 @@ numero: 109
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt109_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 109/12
@@ -3491,7 +3491,7 @@ numero: 109
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt109_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 109/26
@@ -3521,7 +3521,7 @@ numero: 110
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt110_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 110/09
@@ -3751,7 +3751,7 @@ numero: 110
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt110_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 110/26
@@ -3781,7 +3781,7 @@ numero: 111
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt111_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 111/08
@@ -3811,7 +3811,7 @@ numero: 111
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt111_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 111/09
@@ -3865,7 +3865,7 @@ numero: 111
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt111_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 111/26
@@ -3895,7 +3895,7 @@ numero: 112
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt112_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 112/08
@@ -3925,7 +3925,7 @@ numero: 112
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt112_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 112/09
@@ -3965,7 +3965,7 @@ numero: 112
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt112_11
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 112/11
@@ -4103,7 +4103,7 @@ numero: 112
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt112_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 112/26
@@ -4133,7 +4133,7 @@ numero: 113
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt113_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 113/08
@@ -4194,7 +4194,7 @@ numero: 113
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt113_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 113/26
@@ -4224,7 +4224,7 @@ numero: 114
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt114_11
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 114/11
@@ -4763,7 +4763,7 @@ numero: 114
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt114_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 114/26
@@ -4793,7 +4793,7 @@ numero: 115
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt115_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 115/26
@@ -4823,7 +4823,7 @@ numero: 116
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt116_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 116/09
@@ -4859,7 +4859,7 @@ numero: 116
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt116_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 116/26
@@ -4889,7 +4889,7 @@ numero: 117
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt117_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 117/26
@@ -4919,7 +4919,7 @@ numero: 118
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt118_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 118/26
@@ -4949,7 +4949,7 @@ numero: 119
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt119_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 119/08
@@ -4991,7 +4991,7 @@ numero: 119
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt119_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 119/12
@@ -5448,7 +5448,7 @@ numero: 119
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt119_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 119/26
@@ -5488,7 +5488,7 @@ numero: 120
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt120_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 120/09
@@ -5829,7 +5829,7 @@ numero: 120
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt120_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 120/26
@@ -5867,7 +5867,7 @@ numero: 121
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt121_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 121/09
@@ -6016,7 +6016,7 @@ numero: 121
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt121_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 121/26
@@ -6050,7 +6050,7 @@ numero: 122
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt122_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 122/09
@@ -6171,7 +6171,7 @@ numero: 122
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt122_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 122/26
@@ -6201,7 +6201,7 @@ numero: 123
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt123_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 123/09
@@ -6305,7 +6305,7 @@ numero: 123
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt123_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 123/13
@@ -6333,7 +6333,7 @@ numero: 123
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt123_26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 123/26
@@ -6370,7 +6370,7 @@ numero: 124
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt124_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 124/09
@@ -6476,7 +6476,7 @@ numero: 124
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-124-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 124/26
@@ -6506,7 +6506,7 @@ numero: 125
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt125_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 125/09
@@ -6684,7 +6684,7 @@ numero: 125
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-125-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 125/26
@@ -6718,7 +6718,7 @@ numero: 126
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt126_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 126/09
@@ -6889,7 +6889,7 @@ numero: 126
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-126-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 126/26
@@ -6951,7 +6951,7 @@ numero: 127
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt127_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 127/08
@@ -7000,7 +7000,7 @@ numero: 127
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt127_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 127/09
@@ -7110,7 +7110,7 @@ numero: 127
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-127-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 127/26
@@ -7144,7 +7144,7 @@ numero: 128
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt128_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 128/09
@@ -7258,7 +7258,7 @@ numero: 128
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt128_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 128/10
@@ -7593,7 +7593,7 @@ numero: 128
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/protocolo-icms-128-13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 128/13
@@ -7649,7 +7649,7 @@ numero: 128
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-128-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 128/26
@@ -7683,7 +7683,7 @@ numero: 129
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt129_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 129/08
@@ -7711,7 +7711,7 @@ numero: 129
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt129_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 129/09
@@ -7834,7 +7834,7 @@ numero: 129
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt129_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 129/10
@@ -8171,7 +8171,7 @@ numero: 129
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt129_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 129/13
@@ -8259,7 +8259,7 @@ numero: 129
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-129-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 129/26
@@ -8291,7 +8291,7 @@ numero: 130
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt130_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 130/08
@@ -8319,7 +8319,7 @@ numero: 130
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt130_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 130/09
@@ -8506,7 +8506,7 @@ numero: 130
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt130_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 130/13
@@ -8534,7 +8534,7 @@ numero: 130
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-130-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 130/26
@@ -8566,7 +8566,7 @@ numero: 131
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt131_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 131/08
@@ -8594,7 +8594,7 @@ numero: 131
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt131_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 131/09
@@ -8721,7 +8721,7 @@ numero: 131
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-131-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 131/26
@@ -8753,7 +8753,7 @@ numero: 132
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt132_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 132/09
@@ -8916,7 +8916,7 @@ numero: 132
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt132_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 132/10
@@ -9084,7 +9084,7 @@ numero: 132
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt132_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 132/13
@@ -9193,7 +9193,7 @@ numero: 132
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-132-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 132/26
@@ -9223,7 +9223,7 @@ numero: 133
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt133_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 133/09
@@ -9404,7 +9404,7 @@ numero: 133
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt133_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 133/10
@@ -9512,7 +9512,7 @@ numero: 133
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-133-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 133/26
@@ -9542,7 +9542,7 @@ numero: 134
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt134_08
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 134/08
@@ -9570,7 +9570,7 @@ numero: 134
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/convenio-icms-134-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 134/26
@@ -9604,7 +9604,7 @@ numero: 135
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt135_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 135/13
@@ -9746,7 +9746,7 @@ numero: 135
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-135-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 135/26
@@ -9780,7 +9780,7 @@ numero: 136
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt136_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 136/13
@@ -10106,7 +10106,7 @@ numero: 136
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-136-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 136/26
@@ -10136,7 +10136,7 @@ numero: 137
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-137-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 137/26
@@ -10166,7 +10166,7 @@ numero: 138
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-138-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 138/26
@@ -10196,7 +10196,7 @@ numero: 139
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-139-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 139/26
@@ -10226,7 +10226,7 @@ numero: 140
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-140-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 140/26
@@ -10256,7 +10256,7 @@ numero: 141
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt141_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 141/12
@@ -10286,7 +10286,7 @@ numero: 141
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-141-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 141/26
@@ -10316,7 +10316,7 @@ numero: 142
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-142-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 142/26
@@ -10346,7 +10346,7 @@ numero: 143
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-143-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 143/26
@@ -10376,7 +10376,7 @@ numero: 144
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-144-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 144/26
@@ -10406,7 +10406,7 @@ numero: 145
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt145_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 145/12
@@ -10434,7 +10434,7 @@ numero: 145
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-145-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 145/26
@@ -10464,7 +10464,7 @@ numero: 146
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt146_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 146/12
@@ -10494,7 +10494,7 @@ numero: 146
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-146-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 146/26
@@ -10524,7 +10524,7 @@ numero: 147
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-147-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 147/26
@@ -10554,7 +10554,7 @@ numero: 148
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-148-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 148/26
@@ -10584,7 +10584,7 @@ numero: 149
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-149-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 149/26
@@ -10614,7 +10614,7 @@ numero: 150
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt150_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 150/09
@@ -10644,7 +10644,7 @@ numero: 150
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt150_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 150/10
@@ -10826,7 +10826,7 @@ numero: 150
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-150-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 150/26
@@ -10856,7 +10856,7 @@ numero: 151
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-151-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 151/26
@@ -10886,7 +10886,7 @@ numero: 152
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-152-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 152/26
@@ -10918,7 +10918,7 @@ numero: 153
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-153-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 153/26
@@ -10952,7 +10952,7 @@ numero: 154
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-154-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 154/26
@@ -11092,7 +11092,7 @@ numero: 156
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-156-26
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 156/26
@@ -11120,6 +11120,70 @@ I – do primeiro dia do primeiro mês subsequente ao da publicação, em relaç
 II – de 1º de fevereiro de 2027, em relação à não aplicação da substituição tributária para os CEST 21.001.00, 21.023.00, 21.045.00, 21.087.00, 21.098.00, 21.102.00 e 21.103.00.
 
 Alagoas - Renata dos Santos, Mato Grosso do Sul - Flávio César Mendes de Oliveira, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-157-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 157/26"
+tipo: protocolo
+numero: 157
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-157-26
+extraido_em: "2026-12-17"
+---
+
+# PROTOCOLO ICMS 157/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 157, DE 14 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 15.12.2026
+
+Dispõe sobre a exclusão do Estado de São Paulo e altera o Protocolo ICMS nº 13, de 23 de abril de 2007, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
+
+Os Estados de Alagoas, Mato Grosso do Sul e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Estado de São Paulo fica excluído das disposições do Protocolo ICMS nº 13, de 23 de abril de 2007, publicado no Diário Oficial da União de 10 de maio de 2007.
+
+Cláusula segunda O preâmbulo do Protocolo ICMS nº 13/07 passa a vigorar com a seguinte redação:
+
+“Os Estados de Alagoas e Mato Grosso do Sul, neste ato representados pelos seus respectivos Secretários de Estado de Fazenda, reunidos em São Paulo, SP, no dia 23 de abril de 2007, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte”.
+
+Cláusula terceira Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Alagoas – Renata dos Santos, Mato Grosso do Sul – Flávio César Mendes de Oliveira, São Paulo – Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-158-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 158/26"
+tipo: protocolo
+numero: 158
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-158-26
+extraido_em: "2026-12-17"
+---
+
+# PROTOCOLO ICMS 158/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 158, DE 14 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 15.12.2026
+
+Revoga o Protocolo ICMS nº 9, de 5 de março de 2008, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
+
+Os Estados de Mato Grosso e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Protocolo ICMS nº 9, de 5 de março de 2008, publicado no Diário Oficial da União de 19 de março de 2008, fica revogado.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Mato Grosso – Fábio Fernandes Pimenta, São Paulo – Samuel Yoshiaki Oliveira Kinoshita.
 <<<DOC confaz/protocolo/protocolo-159-2009.md>>>
 ---
 documento: "PROTOCOLO ICMS 159/09"
@@ -11128,7 +11192,7 @@ numero: 159
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt159_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 159/09
@@ -11405,6 +11469,36 @@ Publicada no DOU de 19.11.09
 No Protocolo ICMS 159/09, de 1° de outubro de 2009, publicado no DOU de 16 de novembro de 2009, Seção 1, páginas 21 e 22, na Cláusula primeira, onde se lê: “... destinadas ao Estado de Minas Gerais ou ao Estado da Bahia...”, leia-se: “... destinadas ao Estado de Minas Gerais ou ao Estado de São Paulo...”,
 
 MANUEL DOS ANJOS MARQUES TEIXEIRA
+<<<DOC confaz/protocolo/protocolo-159-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 159/26"
+tipo: protocolo
+numero: 159
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-159-26
+extraido_em: "2026-12-17"
+---
+
+# PROTOCOLO ICMS 159/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 159, DE 14 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 15.12.2026
+
+Revoga o Protocolo ICMS nº 17, de 14 de março de 2008, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
+
+Os Estados de Ceará e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Protocolo ICMS nº 17, de 14 de março de 2008, publicado no Diário Oficial da União de 24 de março de 2008, fica revogado.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Ceará – Fabrízio Gomes Santos, São Paulo – Samuel Yoshiaki Oliveira Kinoshita.
 <<<DOC confaz/protocolo/protocolo-160-2013.md>>>
 ---
 documento: "PROTOCOLO ICMS 160/13"
@@ -11413,7 +11507,7 @@ numero: 160
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt160_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 160/13
@@ -11443,6 +11537,36 @@ II - o § 3º:
 Cláusula segunda Fica o Estado do Maranhão excluído das disposições do Protocolo ICMS 84/11.
 
 Cláusula terceira Este protocolo entrará em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2014.
+<<<DOC confaz/protocolo/protocolo-160-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 160/26"
+tipo: protocolo
+numero: 160
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-160-26
+extraido_em: "2026-12-17"
+---
+
+# PROTOCOLO ICMS 160/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 160, DE 14 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 15.12.2026
+
+Revoga o Protocolo ICMS nº 98, de 30 de setembro de 2008, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
+
+Os Estados de Pernambuco e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Protocolo ICMS nº 98, de 30 de setembro de 2008, publicado no Diário Oficial da União de 17 de outubro de 2008, fica revogado.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Pernambuco – Flávio Martins Sodré da Mota, São Paulo – Samuel Yoshiaki Oliveira Kinoshita.
 <<<DOC confaz/protocolo/protocolo-161-2013.md>>>
 ---
 documento: "PROTOCOLO ICMS 161/13"
@@ -11451,7 +11575,7 @@ numero: 161
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt161_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 161/13
@@ -11481,6 +11605,40 @@ II - o § 3º:
 Cláusula segunda Fica o Estado do Maranhão excluído das disposições do Protocolo ICMS 85/11.
 
 Cláusula terceira Este protocolo entrará em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2014.
+<<<DOC confaz/protocolo/protocolo-161-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 161/26"
+tipo: protocolo
+numero: 161
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/protocolo-icms-161-26
+extraido_em: "2026-12-17"
+---
+
+# PROTOCOLO ICMS 161/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 161, DE 14 DE DEZEMBRO DE 2026
+
+Publicado no DOU de 15.12.2026
+
+Dispõe sobre a exclusão do Estado de São Paulo e altera o Protocolo ICMS nº 31, de 30 de julho de 1992, que dispõe sobre a substituição tributária nas operações com tintas em geral.
+
+Os Estados do Ceará Goiás, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Rio de Janeiro, Rio Grande do Sul, Santa Catarina, São Paulo, Tocantins e o Distrito Federal neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Estado de São Paulo fica excluído das disposições do Protocolo ICMS nº 31, de 30 de julho de 1992, publicado no Diário Oficial da União de 6 de agosto de 1992.
+
+Cláusula segunda O preâmbulo do Protocolo ICMS nº 31/92 passa a vigorar com a seguinte redação:
+
+“Os Estados do Ceará, Goiás, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Rio de Janeiro, Rio Grande do Sul, Santa Catarina, Tocantins e o Distrito Federal neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte”.
+
+Cláusula terceira Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
+
+Ceará - Fabrízio Gomes Santos, Distrito Federal - Valdivino José de Oliveira, Goiás - Renata Lacerda Noleto, Mato Grosso - Fábio Fernandes Pimenta, Mato Grosso do Sul - Flávio César Mendes de Oliveira, Minas Gerais - Luciana Mundim de Mattos Paixão, Paraná - Norberto Anacleto Ortigara, Rio de Janeiro - Guilherme Macedo Reis Mercês, Rio Grande do Sul - Pricilla Maria Santana, Santa Catarina - Cleverson Siewert, São Paulo - Samuel Yoshiaki Oliveira Kinoshita, Tocantins - Donizeth Aparecido Silva.
 <<<DOC confaz/protocolo/protocolo-162-2013.md>>>
 ---
 documento: "PROTOCOLO ICMS 162/13"
@@ -11489,7 +11647,7 @@ numero: 162
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt162_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 162/13
@@ -11541,7 +11699,7 @@ numero: 164
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt164_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 164/10
@@ -11821,7 +11979,7 @@ numero: 164
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt164_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 164/13
@@ -11851,7 +12009,7 @@ numero: 165
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt165_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 165/12
@@ -11879,7 +12037,7 @@ numero: 166
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt166_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 166/10
@@ -11911,7 +12069,7 @@ numero: 166
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt166_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 166/12
@@ -11939,7 +12097,7 @@ numero: 167
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt167_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 167/12
@@ -11967,7 +12125,7 @@ numero: 170
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt170_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 170/12
@@ -12007,7 +12165,7 @@ numero: 171
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt171_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 171/13
@@ -12313,7 +12471,7 @@ numero: 172
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt172_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 172/13
@@ -12421,7 +12579,7 @@ numero: 173
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt173_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 173/12
@@ -12457,7 +12615,7 @@ numero: 173
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt173_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 173/13
@@ -12557,7 +12715,7 @@ numero: 174
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt174_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 174/13
@@ -12693,7 +12851,7 @@ numero: 175
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt175_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 175/13
@@ -12972,7 +13130,7 @@ numero: 176
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt176_10
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 176/10
@@ -13134,7 +13292,7 @@ numero: 176
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt176_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 176/12
@@ -13164,7 +13322,7 @@ numero: 177
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt177_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 177/12
@@ -13192,7 +13350,7 @@ numero: 179
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt179_12
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 179/12
@@ -13220,7 +13378,7 @@ numero: 180
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt180_13
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 180/13
@@ -13250,7 +13408,7 @@ numero: 182
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt182_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 182/09
@@ -13278,7 +13436,7 @@ numero: 183
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt183_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 183/09
@@ -13312,7 +13470,7 @@ numero: 184
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt184_09
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # PROTOCOLO ICMS 184/09

@@ -1,3 +1,33 @@
+<<<DOC confaz/convenio/convenio-205-2017.md>>>
+---
+documento: "CONVÊNIO ICMS 205/17"
+tipo: convenio
+numero: 205
+ano: 2017
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV205_17
+extraido_em: "2026-12-17"
+---
+
+# CONVÊNIO ICMS 205/17
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## CONVÊNIO ICMS 205/17, DE 15 DE DEZEMBRO DE 2017
+
+Publicado no DOU de 19.12.17, pelo Despacho 175/17.
+
+Altera o Convênio ICMS 52/17, que dispõe sobre as normas gerais a serem aplicadas aos regimes de substituição tributária e de antecipação do ICMS com encerramento de tributação, relativos às operações subsequentes, instituídos por convênios ou protocolos firmados entres os Estados e o Distrito Federal.
+
+O Conselho Nacional de Política Fazendária - CONFAZ, na sua 167ª Reunião Ordinária, realizada em Vitória, ES, no dia 15 de dezembro de 2017, considerando o disposto nos arts. 6º a 10 da Lei Complementar nº 87, de 13 de setembro de 1996, nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), na alínea “a” do inciso XIII do § 1º, nos §§ 7º e 8º do art. 13, no art. 21-B e nos §§ 12 a 14 do art. 26, todos da Lei Complementar nº 123, de 14 de dezembro de 2006 e no Convênio ICMS 52/17, de 07 de abril de 2017, resolve celebrar o seguinte
+
+C O N V Ê N I O
+
+Cláusula primeira O § 11 fica incluído à cláusula décima primeira do Convênio ICMS 52/17, de 7 de abril de 2017, com a seguinte redação:
+
+“§ 11. Em se tratando de bem ou mercadoria importado, o preço praticado pelo substituto a que se refere o inciso III do caput, para efeito de apuração da base de cálculo, não poderá ser inferior ao que serviu de base de cálculo para pagamento dos Impostos de Importação (II) e sobre Produtos Industrializados (IPI).”.
+
+Cláusula segunda Este convênio entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do dia 1º de janeiro de 2018.
 <<<DOC confaz/convenio/convenio-205-2021.md>>>
 ---
 documento: "CONVÊNIO ICMS 205/21"
@@ -6,7 +36,7 @@ numero: 205
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV205_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 205/21
@@ -38,7 +68,7 @@ numero: 206
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV206_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 206/23
@@ -130,7 +160,7 @@ numero: 207
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV207_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 207/21
@@ -162,7 +192,7 @@ numero: 208
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV208_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 208/17
@@ -192,7 +222,7 @@ numero: 208
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV208_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 208/23
@@ -224,7 +254,7 @@ numero: 210
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV210_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 210/17
@@ -273,7 +303,7 @@ numero: 210
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV210_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 210/19
@@ -305,7 +335,7 @@ numero: 210
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV210_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 210/23
@@ -519,7 +549,7 @@ numero: 211
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV211_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 211/17
@@ -565,7 +595,7 @@ numero: 211
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV211_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 211/19
@@ -664,7 +694,7 @@ numero: 212
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV212_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 212/17
@@ -708,7 +738,7 @@ numero: 212
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV212_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 212/19
@@ -742,7 +772,7 @@ numero: 212
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV212_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 212/23
@@ -794,7 +824,7 @@ numero: 213
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV213_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 213/17
@@ -890,7 +920,7 @@ numero: 213
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV213_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 213/21
@@ -942,7 +972,7 @@ numero: 213
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV213_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 213/23
@@ -1024,7 +1054,7 @@ numero: 214
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV214_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 214/17
@@ -1054,7 +1084,7 @@ numero: 214
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV214_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 214/23
@@ -1120,7 +1150,7 @@ numero: 215
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV215_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 215 /17
@@ -1150,7 +1180,7 @@ numero: 216
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV216_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 216/17
@@ -1223,7 +1253,7 @@ numero: 216
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV216_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 216/19
@@ -1255,7 +1285,7 @@ numero: 217
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV217_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 217/17
@@ -1287,7 +1317,7 @@ numero: 217
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV217_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 217/23
@@ -1425,7 +1455,7 @@ numero: 218
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV218_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 218/21
@@ -1560,7 +1590,7 @@ numero: 218
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV218_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 218/23
@@ -1592,7 +1622,7 @@ numero: 219
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV219_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 219/23
@@ -1638,7 +1668,7 @@ numero: 220
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV220_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 220/19
@@ -1758,7 +1788,7 @@ numero: 223
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV223_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 223/21
@@ -1790,7 +1820,7 @@ numero: 224
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV224_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 224/19
@@ -1830,7 +1860,7 @@ numero: 224
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV224_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 224/21
@@ -1952,7 +1982,7 @@ numero: 225
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV225_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 225/21
@@ -1992,7 +2022,7 @@ numero: 225
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV225_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 225/23
@@ -2022,7 +2052,7 @@ numero: 226
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV226_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 226/21
@@ -2056,7 +2086,7 @@ numero: 226
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2023/CV226_23
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 226/23
@@ -2602,7 +2632,7 @@ numero: 228
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV228_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 228/17
@@ -2632,7 +2662,7 @@ numero: 228
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV228_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 228/19
@@ -2728,7 +2758,7 @@ numero: 228
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV228_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 228/21
@@ -2762,7 +2792,7 @@ numero: 230
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV230_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 230/17
@@ -2794,7 +2824,7 @@ numero: 230
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV230_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 230/21
@@ -2826,7 +2856,7 @@ numero: 231
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV231_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 231/17
@@ -2856,7 +2886,7 @@ numero: 232
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV232_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 232/17
@@ -2888,7 +2918,7 @@ numero: 234
 ano: 2017
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2017/CV234_17
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 234/17
@@ -3039,7 +3069,7 @@ numero: 234
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV234_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 234/19
@@ -3069,7 +3099,7 @@ numero: 235
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV235_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 235/19
@@ -3099,7 +3129,7 @@ numero: 236
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV236_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 236/19
@@ -3129,7 +3159,7 @@ numero: 236
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2021/CV236_21
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # CONVÊNIO ICMS 236/21
@@ -3235,7 +3265,7 @@ numero: 240
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/convenios/2019/CV240_19
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 ---
 
 # Convênio ICMS 240/19

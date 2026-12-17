@@ -8,7 +8,7 @@ ementa: "Dá nova redação ao Anexo 4.11 do Anexo 4.0 do Regulamento do ICMS, a
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=43995779-7094-4957-9dd8-6a59e601c9d7
 atualizado_na_fonte: "2026-10-09 16:08:08"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.11, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -539,7 +539,7 @@ ementa: "Acrescenta dispositivos ao ANEXO 1.3 do RICMS/03 - diferimento do lanç
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=34b87d0c-878e-4946-b216-997ed423cebf
 atualizado_na_fonte: "2026-10-09 16:08:00"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -623,7 +623,7 @@ ementa: "Altera dispositivos do Anexo 1.3 do RICMS/03, acrescidos pelo Decreto n
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=fa1f9006-1dfb-44f4-b601-93723dc98ba1
 atualizado_na_fonte: "2026-10-09 16:07:44"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -670,7 +670,7 @@ ementa: "Prorroga dispositivos do RICMS/03 que concedem benefícios fiscais."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ed774339-4978-414a-8812-a56b43f528ae
 atualizado_na_fonte: "2026-10-09 16:07:26"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -709,7 +709,7 @@ ementa: "Altera anexo do Regulamento do ICMS, com fulcro no Ajuste SINIEF nº 03
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7dad3ee0-8f93-46fc-b273-b70ca265ba46
 atualizado_na_fonte: "2026-10-09 16:07:18"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 2.0, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -753,7 +753,7 @@ ementa: "Acrescenta o art. 19 ao Anexo 1.2 do RICMS/03"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e0dfa2c5-5666-4b4a-8a2b-6a22f01022bc
 atualizado_na_fonte: "2026-10-09 16:07:12"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -906,7 +906,7 @@ ementa: "Acrescenta dispositivos ao RICMS/03, com fulcro no Convênio SINIEF nº
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b2f9423e-88ce-4aa8-8920-80fcdf04d70d
 atualizado_na_fonte: "2026-10-09 16:07:05"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -992,7 +992,7 @@ ementa: "Inclui o Anexo 4.41 ao RICMS/03 - substituição tributária nas opera�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d22fab9c-281e-4391-80c7-6cd995e114e3
 atualizado_na_fonte: "2026-10-09 16:06:44"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.41, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1408,7 +1408,7 @@ ementa: "Acrescenta dispositivo ao RICMS/03, que concede isenção do ICMS no re
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8c635228-6a9a-40da-a898-9047df2fd41a
 atualizado_na_fonte: "2026-10-09 16:05:37"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1453,7 +1453,7 @@ ementa: "Acrescenta dispositivo ao RICMS/03 - redução da base de cálculo do I
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c8fef4ea-3f4a-43fc-80fa-f674d32cbb55
 atualizado_na_fonte: "2026-10-09 16:05:19"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -1543,7 +1543,7 @@ ementa: "Acrescenta o art. 15 ao Anexo 1.3 do RICMS/03, que dispõe sobre o dife
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8aac6a37-1a67-43b8-bc13-6a0e874ee94f
 atualizado_na_fonte: "2026-10-09 16:05:11"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1598,7 +1598,7 @@ ementa: "Acrescenta itens ao Anexo único do inciso XXIII do art. 1º do Anexo 1
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e09ca5cc-9be0-41b2-abce-9b3e8c3aa2e4
 atualizado_na_fonte: "2026-10-09 16:05:05"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1691,7 +1691,7 @@ ementa: "Altera dispositivos do Regulamento do ICMS/03 - concessão de regime es
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2d32e7d3-089b-49f2-9aa0-d9e842b0d322
 atualizado_na_fonte: "2026-10-09 16:04:58"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 6.0, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1762,7 +1762,7 @@ ementa: "Altera o Anexo 18 incluído ao Regulamento do ICMS pelo Decreto nº 23.
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2958d59c-572f-4bbe-b6a0-d67ca73ffc24
 atualizado_na_fonte: "2026-10-09 16:04:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 18, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1810,7 +1810,7 @@ ementa: "Altera o Anexo 4.15 do RICMS/03, que dispõe sobre a substituição tri
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0631fab5-e7ae-4548-b523-f80d37b5cfd3
 atualizado_na_fonte: "2026-10-09 16:04:43"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.15, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1853,7 +1853,7 @@ ementa: "Altera o Anexo 4.13 do RICMS/03, que dispõe sobre a substituição tri
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=51c4cb34-d1b4-422f-aecf-4cfc0cd18a2d
 atualizado_na_fonte: "2026-10-09 16:04:36"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.13, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -1897,7 +1897,7 @@ ementa: "Revoga dispositivo do Regulamento do ICMS - regime de substituição tr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0b470bf5-cf18-442e-838c-f4704500d921
 atualizado_na_fonte: "2026-10-09 16:04:23"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.11, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1936,7 +1936,7 @@ ementa: "Altera o Decreto nº 19.140/02, integrante do Anexo 3.0 do RICMS/03"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e3f70696-be76-4e27-87c0-4576043777b3
 atualizado_na_fonte: "2026-10-09 16:04:16"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 3.0, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2020,7 +2020,7 @@ ementa: "Altera o Anexo 6.0 do Regulamento do ICMS - concessão de regime especi
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=cfaea3a3-c612-40cd-89a4-9b28691febea
 atualizado_na_fonte: "2026-10-09 16:04:10"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 6.0, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -2090,7 +2090,7 @@ ementa: "Acrescenta dispositivo ao RICMS/03"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a75cf456-864e-4580-a753-54597dc4058c
 atualizado_na_fonte: "2026-10-09 16:03:51"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2141,7 +2141,7 @@ ementa: "Acrescenta o Título II ao Anexo 3.0 incluído ao RICMS/03 pelo Decreto
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a9cc8721-70b7-405c-b4a5-988708bdc23f
 atualizado_na_fonte: "2026-10-09 16:03:44"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 3.0, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2216,7 +2216,7 @@ ementa: "Acrescenta dispositivo ao RICMS - vedação a fruição de créditos pr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a9e50bdd-d7ba-4f70-ba7e-093fa35161f4
 atualizado_na_fonte: "2026-10-09 16:03:29"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2258,7 +2258,7 @@ ementa: "Inclui o Anexo 30 ao Regulamento do ICMS, aprovado pelo Decreto n° 19.
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=abeeb9ae-e1fe-43c9-b312-02328ecb31af
 atualizado_na_fonte: "2026-10-09 16:03:19"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 30, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -2315,7 +2315,7 @@ ementa: "Altera dispositivo do RICMS/03, que concede isenção do ICMS nas opera
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a84737e6-20af-48c3-a30e-0058831bf346
 atualizado_na_fonte: "2026-10-09 16:03:06"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2373,7 +2373,7 @@ ementa: "Altera o Anexo 4.7 do RICMS/03, que dispõe sobre a substituição trib
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3cc1dc38-57f5-4185-9178-d90fa47c1e1d
 atualizado_na_fonte: "2026-10-09 16:02:54"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.7, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2416,7 +2416,7 @@ ementa: "Altera o Anexo 6.0 do RICMS, que dispõe sobre concessão de regime esp
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=02c36d4f-aaf5-4bb5-b696-61ebf34e1085
 atualizado_na_fonte: "2026-10-09 16:02:35"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 6.0, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2475,6 +2475,313 @@ Todo território nacional (STFC Local, LDN e LDI)”
 Art. 3º Este Decreto entra em vigor na data de sua publicação, produzindo efeitos a partir da data da publicação do Convênio ICMS nº 34/08, de 04 de abril de 2008, no Diário Oficial da União.
 
 PALÁCIO DO GOVERNO DO ESTADO DO MARANHÃO, EM SÃO LUÍS, 19 DE AGOSTO DE 2008, 187º DA INDEPENDÊNCIAE 120º DA REPÚBLICA.
+<<<DOC normas/decreto/decreto-24513-2008-19230.md>>>
+---
+documento: "DECRETO Nº 24.513 DE 04 DE SETEMBRO DE 2008"
+tipo: decreto
+numero: 24513
+data: "2008-09-04"
+ementa: "Aprova o Regulamento do Fundo Maranhense de Combate à Pobreza -FUMACOP e do Conselho de Políticas de Inclusão Social - CPIS, e dá outras providências."
+orgao: SEFAZ-MA
+fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3f105e06-4fde-4978-8bfb-5a5d606c01bd
+atualizado_na_fonte: "2026-10-09 15:37:48"
+extraido_em: "2026-12-17"
+remete_a: "nada (norma autônoma)"
+situacao: "autônoma (sem revogação identificada)"
+percentual_tachado: 0.0
+---
+
+# DECRETO Nº 24.513 DE 04 DE SETEMBRO DE 2008
+
+_Aprova o Regulamento do Fundo Maranhense de Combate à Pobreza -FUMACOP e do Conselho de Políticas de Inclusão Social - CPIS, e dá outras providências._
+
+**Data:** 2008-09-04  
+**Remete a:** nada (norma autônoma)  
+**Situação:** autônoma (sem revogação identificada)
+
+> Norma autônoma: não cita o RICMS, anexo nem o CTE e vale por si. A situação vem só das anotações do PDF e das revogações feitas por normas da base; confirme a vigência antes de aplicar.
+
+> Convenção: `~~texto~~` = tachado no PDF oficial (revogado/alterado). `<!-- p. N -->` = página do PDF.
+<!-- p. 1 -->
+DECRETO Nº 24.513 DE 04 DE SETEMBRO DE 2008 (DOE 04.09.08)
+
+Aprova o Regulamento do Fundo Maranhense de Combate à Pobreza -FUMACOP e do Conselho de Políticas de Inclusão Social - CPIS, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DO MARANHÃO, no uso das atribuições que lhe conferem os incisos III e V da Constituição Estadual e a Lei Estadual nº 8.205, de 22 de dezembro de 2004, com as alterações dadas pela Lei nº 8.697, de 30 de outubro de 2007, e pela Lei nº 8.840, de 15 de julho de 2008, e o disposto no art. 5º do Decreto nº 21.725, de 29 de novembro de 2005,
+
+DECRETA
+
+Art. 1º Fica aprovado o Regulamento do Fundo Maranhense de Combate à Pobreza - FUMACOP e do Conselho de Políticas de Inclusão Social - CPIS, que com este se publica.
+
+Art. 2º Este Decreto entra em vigor na data de sua publicação.
+Art. 3º Fica revogado o Decreto nº 22.149, de 31 de maio de 2006.
+PALÁCIO DO GOVERNO DO ESTADO DO MARANHÃO, EM SÃO LUÍS, 04 DE SETEMBRO DE 2008, 187º DA INDEPENDÊNCIA E 120º DA REPÚBLICA.
+
+REGULAMENTO DO FUNDO MARANHENSE DE COMBATE
+
+À POBREZA E DO CONSELHO DE POLÍTICAS DE
+
+INCLUSÃO SOCIAL
+
+CAPÍTULO I DA FINALIDADE
+
+Art. 1º O Fundo Maranhense de Combate à Pobreza -FUMACOP, instituído no âmbito do Poder Executivo Estadual, pela Lei nº 8.205, de 22 de dezembro de 2004, tem por finalidade, viabilizar para a população maranhense o acesso a níveis dignos de subsistência.
+
+Art. 2º O produto das Receitas do Fundo serão aplicados em programas e ações de:
+
+I - nutrição;
+II - habitação;
+III - educação;
+IV - saúde;
+V - reforço de renda familiar;
+VI - geração de trabalho, emprego e renda;
+
+<!-- p. 2 -->
+VII - outros programas de relevante interesse social dirigidos para melhoria da qualidade de vida.
+
+
+Art. 3º As ações de combate à pobreza obedecerão as seguintes diretrizes:
+
+I - atenção integral para superação da pobreza e redução das desigualdades sociais;
+
+II - acesso de pessoas, famílias e comunidades a oportunidades de desenvolvimento integral;
+
+III - fortalecimento de oportunidades econômicas e de inserção de pessoas na faixa economicamente ativa no setor produtivo;
+
+IV - combate aos mecanismos de geração de pobreza e de desigualdades.
+
+CAPÍTULO II DOS RECURSOS DO FUMACOP
+
+Art. 4º Constituem receitas do FUMACOP:
+I - o adicional de dois pontos percentuais na alíquota do Imposto de Circulação de Mercadoria e Serviços - ICMS, incidente sobre os produtos e serviços de que trata o art. 5º da Lei nº 8.205, de 22 de dezembro de 2004, e o disposto no Decreto nº 21.725, de 29 de novembro de 2005;
+
+II - receitas decorrentes das aplicações financeiras e de suas disponibilidades;
+
+III - recursos provenientes de dotações orçamentárias;
+
+IV - doações, auxílios, subvenções e legados de qualquer natureza, de pessoas físicas ou jurídicas do País ou do exterior;
+
+V - outras receitas que lhe vierem a ser destinadas.
+Parágrafo único. As doações ao FUMACOP poderão ser feitas por pessoas físicas ou jurídicas, nacionais ou estrangeiras, instaladas no País ou no exterior, cujas instruções para recebimento do objeto da doação serão expedidas pelo gestor do Fundo.
+
+Art. 5º As disponibilidades do FUMACOP poderão ser objeto de aplicação financeira em:
+
+I - títulos públicos da União e do Estado;
+II - depósitos especiais, remunerados e disponíveis para imediata movimentação, cujos recursos somente poderão ser destinados à concessão de crédito
+
+<!-- p. 3 -->
+no âmbito de programas de geração de trabalho, emprego e renda instituídos ou autorizados pelo Conselho de Políticas de Inclusão Social - CPIS;
+
+III - ações de empresas da União e do Estado;
+IV - fundos de investimentos destinados ao fomento do empreendedorismo no Estado, podendo contemplar o financiamento de microcrédito, de micro e pequenas empresas e de projetos de economia solidária, nos termos disciplinados pelo CPIS.
+
+§ 1º Somente poderá ser objeto das aplicações financeiras relacionadas nos incisos II a IV deste artigo, o excedente à Reserva Mínima para Desembolso do FUMACOP - RMD estabelecida pelo CPIS.
+
+§ 2º A Reserva de que trata o parágrafo anterior será mantida aplicada em títulos públicos da União e do Estado, somente podendo ser utilizada depois de resgatados os saldos das aplicações financeiras de que tratam os incisos II a IV deste artigo, exceto na hipótese de resgate com perda de capital aplicado, quando, com as devidas justificativas, poderá ser utilizada primeiramente parte da Reserva até que seja possível o resgate sem a perda de capital aplicado, destinando-se o valor resgatado à recomposição da Reserva.
+
+§ 3º Quando da aplicação financeira das disponibilidades do FUMACOP, poderão ser utilizadas estratégias com outras modalidades de aplicações não previstas nos incisos deste artigo a fim de proteger posições detidas à vista, até o limite destas posições.
+
+Art. 6º O saldo positivo do FUMACOP apurado em balanço, em cada exercício financeiro, será transferido para o exercício seguinte a crédito do Fundo.
+
+Art. 7º Os recursos do Fundo serão recolhidos em conta específica do FUMACOP, em instituição financeira autorizada pela Secretaria de Estado do Planejamento e Orçamento - SEPLAN.
+
+Art. 8º O FUMACOP terá contabilidade própria, com escrituração geral independente da contabilidade da Secretaria de Estado do Planejamento e Orçamento.
+
+Parágrafo único. A execução orçamentária e financeira do FUMACOP observará as normas da Contabilidade Pública, da gestão orçamentária e financeira do Governo do Estado e de licitações e contratos da Administração Pública, e estará sujeita ao controle dos órgãos de controle interno e externo do Poder Executivo.
+
+Art. 9º As despesas com o FUMACOP correrão à conta das dotações orçamentárias consignadas anualmente nos órgãos e entidades para os programas, projetos e atividades que estejam alinhados com os objetivos do Fundo.
+
+Art. 10. Os recursos do FUMACOP serão transferidos da Secretaria de Planejamento e Orçamento direto para as Secretarias Setoriais e Entidades responsáveis pela implementação das ações planejadas consoante solicitação da Superintendência de Planejamento e Gestão do FUMACOP.
+
+<!-- p. 4 -->
+Parágrafo único. Com exceção das despesas de pessoal, os recursos do FUMACOP poderão ser destinados ao pagamento de despesas com a sua gestão e despesas com a implantação, administração e operação dos programas e ações do Fundo.
+
+Art. 11. Os recursos somente serão repassados às Secretarias de Estado e Entidades para execução das ações após autorização da Superintendência de Planejamento e Gestão do FUMACOP, obedecendo aos limites previamente definidos na Programação Financeira de Desembolso e prestação de contas da última parcela recebida por cada projeto.
+
+Parágrafo único. A prestação de contas das duas últimas parcelas será apresentada até sessenta dias do seu recebimento.
+
+CAPÍTULO III DO ÓRGÃO GESTOR DO FUMACOP
+
+Art. 12. A gestão orçamentária e financeira do Fundo será executada pela Secretaria de Estado do Planejamento e Orçamento - SEPLAN, observadas as deliberações do Conselho de Políticas de Inclusão Social - CPIS.
+
+§ 1º Compete ao órgão gestor do FUMACOP:
+I - planejar, coordenar e controlar a execução das atividades orçamentárias, financeiras, patrimoniais, técnicas e operacionais de gestão do FUMACOP;
+
+II - submeter, à deliberação do CPIS, a proposta de revisão do Plano Plurianual quanto aos programas e ações custeados com recursos do Fundo;
+
+III - submeter, à deliberação do CPIS, a proposta de diretrizes orçamentárias relativas ao Fundo, para compor o Projeto de Lei das Diretrizes Orçamentárias do Governo do Estado para cada exercício;
+
+IV - elaborar a proposta orçamentária do Fundo e submetê-la à deliberação do CPIS, para compor o Projeto de Lei Orçamentária Anual do Governo do Estado;
+
+V - elaborar Programação Financeira de Desembolso do FUMACOP e submetê-la à deliberação do CPIS;
+
+VI - elaborar Plano de Aplicações Financeiras do FUMACOP para cada exercício e submetê-lo à deliberação do CPIS;
+
+VII - submeter, à deliberação do CPIS, as contas do Fundo, antes do encaminhamento aos órgãos de controle interno e externo;
+
+<!-- p. 5 -->
+VIII - sistematizar arquivo das normas aplicáveis à gestão dos recursos do FUMACOP, bem como propor alterações nas que estejam em vigor e a edição de novas;
+
+IX - prover e manter Sistema Integrado de Gestão do FUMACOP - SISFUMACOP;
+
+X - manter e fazer manter em boa ordem e disponível para consulta toda a documentação dos registros contábeis e demonstrativos gerenciais relativos à gestão do FUMACOP;
+
+XI - atender às diligências dos órgãos de controle interno e externo, quanto aos aspectos de sua competência na gestão do FUMACOP.
+
+§ 2º A Secretaria de Estado do Planejamento e Orçamento executará as competências de gestão do Fundo, por meio da Superintendência de Planejamento e Gestão do Fundo Maranhense de Combate à Pobreza - SUPLAG.
+
+§ 3º A SUPLAG será responsável pela análise e monitoramento da execução dos programas, projetos e atividades através das suas Supervisões, utilizando Sistema Integrado de Gestão do FUMACOP.
+
+§ 4º São atribuições do Gestor do FUMACOP:
+I - representar o Fundo em todos os atos jurídicos em que o mesmo for parte;
+
+II - firmar contratos e celebrar instrumentos de cooperação técnica e financeira;
+
+III - expedir instruções normativas e orientações necessárias à implementação, manutenção e modernização dos processos de segregação e de apresentação de contas do Fundo;
+
+IV - apresentar ao CPIS relatórios, demonstrativos contábeis e financeiros, e outras informações quando solicitadas;
+
+V - articular-se com outros órgãos e instituições do Estado para o melhor funcionamento da gestão do FUMACOP;
+
+VI - cumprir e fazer cumprir a legislação em vigor e as deliberações do CPIS.
+
+
+CAPÍTULO IV DA PRESTAÇÃO DE CONTAS
+
+Art. 13. As entidades conveniadas com as Secretarias de Estado prestarão contas da aplicação de recursos originados do FUMACOP diretamente às respectivas Secretarias na forma das condições por estas estabelecidas.
+
+<!-- p. 6 -->
+Art. 14. As Secretarias de Estado prestarão contas à Superintendência de Planejamento e Gestão do FUMACOP através de ofício assinado pelo titular, informando detalhamento à aplicação dos recursos, na conformidade com o plano operacional aprovado e declarando expressamente que os documentos comprobatórios das despesas estão à disposição dos órgãos da administração pública e da Superintendência de Planejamento e Gestão do FUMACOP quando exigido.
+
+Parágrafo único. O FUMACOP terá prestação de contas em separado do processo de contas da SEPLAN e das Unidades Executoras que utilizarem recursos do Fundo, sendo os encaminhamentos aos órgãos de controle interno e externo do Poder Executivo, também separados.
+
+
+CAPÍTULO V DAS SANÇÕES
+
+Art. 15. Será suspenso o recurso financeiro advindo do Fundo, quando:
+I - a prestação de contas for apresentada fora do prazo estabelecido;
+II - existir pendências na prestação de contas;
+III - houver irregularidade técnica constatada pela Superintendência de Planejamento e Gestão do Fundo durante o monitoramento do projeto.
+
+Art. 16. Sem prejuízo da aplicação das penalidades cabíveis, será rejeitada a prestação de contas e devolvidos os respectivos recursos, quando comprovada com documento objeto de fraude ou de simulação.
+
+Art. 17. A devolução dos recursos ao FUMACOP será efetuada, devidamente corrigida, até trinta dias após o prazo fixado para sua regularização.
+
+Art. 18. As sanções previstas neste Decreto não excluem as demais sanções cabíveis nas esferas administrativas, cível e penal e serão aplicadas pelo Conselho de Políticas de Inclusão Social.
+
+CAPÍTULO VI DO CONSELHO DE POLÍTICAS DE INCLUSÃO SOCIAL
+
+Art. 19. O Conselho de Políticas de Inclusão Social - CPIS, criado pela Lei nº 8.205, de 22 de dezembro de 2004, com as alterações dadas pela Lei nº 8.697, de 30 de outubro de 2007, é órgão superior de deliberação colegiada, no âmbito do FUMACOP.
+
+Art. 20. O CPIS tem a seguinte composição:
+I - Secretário de Estado do Planejamento e Orçamento, como Presidente;
+II - Secretário de Estado do Desenvolvimento Social;
+III - Secretário de Estado do Trabalho e da Economia Solidária;
+
+<!-- p. 7 -->
+IV - Secretário de Estado da Agricultura, Pecuária e Desenvolvimento Rural;
+
+V - Secretário de Estado da Fazenda;
+VI - Secretário de Estado da Ciência e Tecnologia, Ensino Superior e Desenvolvimento Tecnológico;
+
+VII - Secretário de Estado da Saúde;
+VIII - Secretário de Estado da Educação;
+IX - três representantes da sociedade civil, todos com mandato de 2 (dois) anos, vedada a recondução.
+
+§ 1º Os membros titulares e suplentes do CPIS serão nomeados pelo Governador do Estado e não serão remunerados, sendo suas participações consideradas atividades relevantes.
+
+§ 2º Os representantes titulares e suplentes de que trata o inciso IX deste artigo, serão escolhidos entre os representantes da sociedade civil junto aos Conselhos Estaduais.
+
+§ 3º O mandato dos membros do CPIS, titulares e suplentes, de que trata o inciso IX deste artigo, em curso na data de publicação deste Decreto, terá sua duração assegurada conforme previsto à época da respectiva designação.
+
+Art. 21. Compete ao Conselho de Políticas de Inclusão Social - CPIS:
+I - formular políticas e diretrizes, avaliar programas e ações governamentais voltadas para a redução da pobreza e das desigualdades sociais, que orientarão as aplicações dos recursos do FUMACOP;
+
+II - disciplinar as aplicações financeiras do FUMACOP de que trata o artigo 3º deste Decreto;
+
+III - estabelecer metodologia de definição da linha de pobreza e área geográfica onde as ações financiadas pelo Fundo devam ser concentradas;
+
+IV - deliberar sobre as propostas de Revisão do Plano Plurianual, de Diretrizes Orçamentárias e do Orçamento Anual, do Fundo, para compor os respectivos projetos de lei do Governo do Estado;
+
+V - deliberar sobre a Programação Financeira de Desembolso - PFD do FUMACOP;
+
+VI - deliberar sobre o Plano de Aplicações Financeiras – PAD do FUMACOP para cada exercício;
+
+<!-- p. 8 -->
+VII - deliberar sobre as contas relativas à gestão do FUMACOP, antes do encaminhamento aos órgãos de controle interno e externo;
+
+VIII - supervisionar a administração do Fundo, podendo solicitar informações sobre quaisquer atos, sem prejuízo das competências dos órgãos de controle interno e externo;
+
+IX - dirimir dúvidas quanto à aplicação das normas regulamentares relativas ao FUMACOP, nas matérias de sua competência;
+
+X - propor critérios para o parcelamento do recolhimento dos débitos em atraso, observando como remuneração mínima ao FUMACOP, o principal acrescido de atualização monetária;
+
+XI - promover a realização de verificações periódicas ou especiais e solicitar à Secretaria Executiva providências no sentido da realização de auditoria pelo órgão competente, nas instituições que executem atividades custeadas com recursos do FUMACOP;
+
+XII - aprovar o seu regimento interno e alterações posteriores;
+XIII - interagir com outros órgãos e instituições para continuidade, melhoria e efetividade dos programas, ações e gestão do FUMACOP.
+
+Art. 22. São atribuições do Presidente do Conselho de Políticas de Inclusão Social:
+
+I - representar o Fundo em todos os atos jurídicos em que o mesmo for parte;
+
+II - firmar contratos e celebrar instrumentos de cooperação técnica e financeira;
+
+III - divulgar, no Diário Oficial do Estado, todas as decisões proferidas pelo Conselho, bem como as contas do FUMACOP e os respectivos pareceres emitidos;
+
+IV - convocar os membros do Conselho para as reuniões ordinárias e extraordinárias;
+
+V - presidir e coordenar os trabalhos do Conselho, promovendo as medidas necessárias à consecução de suas finalidades;
+
+VI - dirimir as questões de ordem;
+VII - encaminhar as recomendações do Conselho de Políticas de Inclusão Social, à Secretaria de Estado do Planejamento e Orçamento - SEPLAN, órgão gestor de FUMACOP;
+
+VIII - representar o Conselho;
+
+<!-- p. 9 -->
+IX - zelar pelo cumprimento da legislação em vigor.
+Art. 23. São atribuições dos Conselheiros:
+I - comparecer às reuniões ordinárias e extraordinárias;
+II - realizar os trabalhos de competência do Conselho de Políticas de Inclusão Social, bem como sugerir normas e procedimentos para o seu bom desempenho e funcionamento;
+
+III - representar o Conselho quando designado por seu Presidente.
+Art. 24. A Superintendência de Planejamento e Gestão do Fundo Maranhense de Combate à Pobreza - SUPLAG, integrante da estrutura da SEPLAN, funcionará como Secretaria Executiva do Conselho de Políticas de Inclusão Social - CPIS.
+
+Parágrafo único. O Superintendente de Planejamento e Gestão do FUMACOP será o Secretário Executivo do CPIS e o Supervisor de Planejamento, Monitoramento e Avaliação, seu eventual substituto.
+
+Art. 25. Compete à Secretaria Executiva do CPIS:
+I - prover os serviços de secretaria nas reuniões do Conselho, organizando as pautas de reuniões, expedindo as convocações e notificações necessárias;
+
+II - elaborar e dar publicidade às atas e resoluções;
+III - gerenciar, distribuir e controlar o fluxo de documentos e informações do Conselho;
+
+IV - organizar e manter o arquivamento da documentação do Conselho;
+V - encaminhar, aos Conselheiros, cópia das Atas das reuniões plenárias realizadas;
+
+VI - desempenhar outras atribuições que lhe forem determinadas.
+Art. 26. O Secretário-Executivo do CPIS, e na sua ausência o seu substituto, poderá se manifestar nas reuniões plenárias do Conselho, sem direito a voto.
+
+CAPÍTULO VII DAS REUNIÕES PLENÁRIAS
+
+Art. 27. O CPIS reunir-se-á, ordinariamente, uma vez por quadrimestre, e extraordinariamente, por solicitação de seu Presidente ou de dois terços dos seus membros.
+
+<!-- p. 10 -->
+§ 1º A convocação para as reuniões ordinárias será feita com antecedência mínima de dez dias da data marcada.
+
+§ 2º As reuniões do CPIS serão realizadas com a presença de, no mínimo, seis Conselheiros.
+
+§ 3º Na ausência do Presidente, a reunião será presidida pelo Secretário de Estado do Desenvolvimento Social.
+
+§ 4º Terá direito a voz e voto, assim como assinar freqüência e outros documentos, o Conselheiro Titular e na sua ausência, o seu suplente.
+
+§ 5º As deliberações do CPIS serão aprovadas por maioria simples dos Conselheiros presentes na reunião, observada durante a votação a manutenção da presença mínima de que trata o § 2º deste artigo.
+
+§ 6º O Presidente proferirá voto de qualidade nos casos de empate na votação.
+
+CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS
+Art. 28. O presente Regulamento poderá ser alterado ou revisto mediante proposta subscrita pela maioria absoluta dos Conselheiros do CPIS.
+
+Art. 29. Este Regulamento entra em vigor na data de sua publicação.
 <<<DOC normas/decreto/decreto-24515-2008-19231.md>>>
 ---
 documento: "DECRETO Nº 24.515 DE 05 DE SETEMBRO DE 2008"
@@ -2485,7 +2792,7 @@ ementa: "Concede isenção do ICMS na comercialização do produto que indica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8635385a-3dd7-4eac-aeab-faf2bf9fb774
 atualizado_na_fonte: "2026-10-09 15:37:29"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2530,7 +2837,7 @@ ementa: "Concede parcelamento, em caráter excepcional, de débitos fiscais rela
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3e42b036-3b99-466b-a0a6-3d7b65f477ca
 atualizado_na_fonte: "2026-10-09 15:37:03"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2597,7 +2904,7 @@ ementa: "Acrescenta dispositivos ao Anexo 1.2 e ao Anexo 1.4 do RICMS/03"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9a273a29-396b-4969-aeed-b61d9b24a8a6
 atualizado_na_fonte: "2026-10-09 15:31:34"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2738,7 +3045,7 @@ ementa: "Dispõe sobre a opção do Estado do Maranhão aos sublimites de que tr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=217981d0-9d31-4c06-9b9e-4487121b7253
 atualizado_na_fonte: "2026-10-09 15:31:17"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2779,7 +3086,7 @@ ementa: "Restabelece o prazo para opção do contribuinte de aderir ao Programa 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8ffd837f-a2a1-4671-b454-ca2470341cb9
 atualizado_na_fonte: "2026-10-09 15:30:53"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2824,7 +3131,7 @@ ementa: "Prorroga prazo referente ao Decreto nº 22.518, de 06 de outubro de 200
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0b0f4faa-cfa6-452f-978f-b3a3e2b75a15
 atualizado_na_fonte: "2026-10-09 15:30:47"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2865,7 +3172,7 @@ ementa: "Dá nova redação a dispositivo do Anexo 1.1 do RICMS/03, acrescido pe
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7e64a67c-8702-4218-9783-c25773921110
 atualizado_na_fonte: "2026-10-09 15:30:40"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -2908,7 +3215,7 @@ ementa: "Dá nova redação a dispositivos do Decreto nº 23.806/08, que com ful
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=82888920-185f-45b2-aacb-466e76372720
 atualizado_na_fonte: "2026-10-09 15:30:25"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3009,7 +3316,7 @@ ementa: "Prorroga dispositivos do RICMS/03, que dispõem sobre prazo de concess�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=91b95a0e-b169-4426-8c6a-41783dbc3fc2
 atualizado_na_fonte: "2026-10-09 15:30:06"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3048,7 +3355,7 @@ ementa: "Acrescenta produtos a dispositivos do RICMS/03, que dispõem sobre a co
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d8657d9e-de90-4293-bbd8-cdda9cf2b9ab
 atualizado_na_fonte: "2026-10-09 15:29:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3093,7 +3400,7 @@ ementa: "Acrescenta dispositivos ao RICMS/03 - redução de base de cálculo do 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d726782c-e82d-4c07-8c59-6864c80a344e
 atualizado_na_fonte: "2026-10-09 15:29:05"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -3191,7 +3498,7 @@ ementa: "Acrescenta o art. 16 ao Anexo 1.3 do RICMS/03, que dispõe sobre o dife
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ac88e167-db61-40b7-ab55-aea92617c7da
 atualizado_na_fonte: "2026-10-09 15:28:31"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3246,7 +3553,7 @@ ementa: "Altera o anexo 5.36 do Regulamento do ICMS, com fulcro no Ajuste SINIEF
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8c91f61a-1de4-4517-8ef7-1abd97de57c5
 atualizado_na_fonte: "2026-10-09 15:26:16"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 5.36, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -3293,7 +3600,7 @@ ementa: "Revoga dispositivo do Anexo 1.1 do RICMS/03, que dispõe sobre a conces
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8049ab6c-22a9-4903-a508-aaafd8538319
 atualizado_na_fonte: "2026-10-09 15:26:07"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3330,7 +3637,7 @@ ementa: "Revoga dispositivo do RICMS/03, que dispõe sobre a concessão de isen�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3f509592-d90c-4893-9324-dca1692bd7a8
 atualizado_na_fonte: "2026-10-09 15:25:47"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3369,7 +3676,7 @@ ementa: "Prorroga dispositivos do RICMS/03 - concessão da redução da base de 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=80938c1e-50b0-4173-a74c-6dbd795f0004
 atualizado_na_fonte: "2026-10-09 15:25:40"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3408,7 +3715,7 @@ ementa: "Acrescenta dispositivo ao RICMS/03 - concessão de isenção do ICMS na
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f0f5879a-1cf8-4013-a10d-6537fdf6ba7a
 atualizado_na_fonte: "2026-10-09 15:25:33"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3454,7 +3761,7 @@ ementa: "Acrescenta dispositivos ao RICMS/03 - concessão de isenção do ICMS n
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=04724aa5-8ab8-4cf1-a903-547957a245dd
 atualizado_na_fonte: "2026-10-09 15:25:20"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3522,7 +3829,7 @@ ementa: "Altera o Decreto nº 19.140/02, integrante do Anexo 3.0 do RICMS/03 - r
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=35400b87-d10b-4cd1-bee8-42d14cad9b39
 atualizado_na_fonte: "2026-10-09 15:25:12"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 3.0, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3572,7 +3879,7 @@ ementa: "Altera dispositivo do RICMS/03 -concessão de regime especial, na área
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=fff71504-aef0-4f89-8909-3b38b6883aaf
 atualizado_na_fonte: "2026-10-09 15:25:04"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -3638,7 +3945,7 @@ ementa: "Altera dispositivo do RICMS/03 - concessão de isenção do ICMS nas op
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c6abdcff-65a8-4627-82c0-a2ce828a2d44
 atualizado_na_fonte: "2026-10-09 15:24:49"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3753,7 +4060,7 @@ ementa: "Acrescenta dispositivos ao RICMS/ 03, que dispõe sobre a concessão de
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=07bf30f5-5360-456b-afac-67e6573d0209
 atualizado_na_fonte: "2026-10-09 15:24:43"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3833,7 +4140,7 @@ ementa: "Acrescenta itens a dispositivo do Anexo 1.2 do RICMS/03, que concede is
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6bd6b4e1-e8e2-4867-9477-d3a13961229b
 atualizado_na_fonte: "2026-10-09 15:24:37"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3934,7 +4241,7 @@ ementa: "Altera dispositivo do Anexo 1.2 do RICMS/03 - concessão de isenção d
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9eb3ab1c-5b4d-4cc2-8094-92022717ecca
 atualizado_na_fonte: "2026-10-09 15:24:30"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -3992,7 +4299,7 @@ ementa: "Altera dispositivo do RICMS/03, que dispõe sobre a concessão de isen�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ee0505b6-6b22-4720-80ab-4b7318bd000c
 atualizado_na_fonte: "2026-10-09 15:21:17"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -4037,7 +4344,7 @@ ementa: "Altera o anexo 26 do Regulamento do ICMS, com fulcro no Ajuste SINIEF n
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8e21d4a8-4d13-435a-b97e-f87b47fc8e32
 atualizado_na_fonte: "2026-10-09 15:21:10"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 26, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -4295,7 +4602,7 @@ ementa: "Altera os anexos dos arts. 4º e 5º do Anexo 1.4 do RICMS/03, que conc
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=5deaaa11-b286-4e37-a97f-9d91d3503626
 atualizado_na_fonte: "2026-10-09 15:21:03"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -6621,7 +6928,7 @@ ementa: "Inclui o Anexo 33 ao RICMS, aprovado pelo Decreto nº 19.714/2003 que d
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=23695335-0ba8-47ed-ab56-f541af43ad7f
 atualizado_na_fonte: "2026-10-09 15:20:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 33, RICMS, CTE"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -6844,7 +7151,7 @@ ementa: "Dispõe sobre concessão de parcelamento de débitos fiscais de que tra
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=73c2428f-ad3e-438f-9a36-ef90589dda37
 atualizado_na_fonte: "2026-10-09 15:19:46"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6931,7 +7238,7 @@ ementa: "Estabelece percentual de redução do Imposto sobre a Propriedade de Ve
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1a7fa02c-3370-4338-976f-529d076f4300
 atualizado_na_fonte: "2026-10-09 15:19:36"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6974,7 +7281,7 @@ ementa: "Acrescenta dispositivo ao Regulamento do ICMS, aprovado pelo Decreto n�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=64db564c-210c-4017-8c1b-0bba187538dd
 atualizado_na_fonte: "2026-10-09 15:19:22"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7025,7 +7332,7 @@ ementa: "Altera dispositivo do Anexo 1.3 do RICMS/03 - diferimento do lançament
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=cd3bbe7f-fe37-4445-abd4-3c287b0b7acf
 atualizado_na_fonte: "2026-10-09 15:19:09"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7081,7 +7388,7 @@ ementa: "Altera dispositivos do Decreto nº 25.091,00000 de 16 de janeiro de 200
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d899b5fc-018f-4b63-8f6c-a99943f330a4
 atualizado_na_fonte: "2026-10-09 15:18:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7138,7 +7445,7 @@ ementa: "Dá nova redação a dispositivo do Anexo 1.1 do RICMS/03 - concessão 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=331bd40d-d7d4-43f2-b0ac-ed113fd9bc53
 atualizado_na_fonte: "2026-10-09 15:18:26"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7183,7 +7490,7 @@ ementa: "Altera dispositivos do Anexo 4.11 incluído ao RICMS/03, pelo Decreto n
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=05999c04-2c8d-4e3c-aece-377b891c5be3
 atualizado_na_fonte: "2026-10-09 15:13:28"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.11, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -7239,7 +7546,7 @@ ementa: "Altera o Anexo 19 do RICMS/03 - normas e procedimentos relativos à an�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=212a5ccc-a3d0-41a5-8b9c-aa17abcd96b8
 atualizado_na_fonte: "2026-10-09 15:13:05"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 19, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7292,7 +7599,7 @@ ementa: "Altera dispositivos do Anexo 4.19 do RICMS/03, que dispõe sobre substi
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e125265e-bd9a-4b4d-865a-cf196aacb0d1
 atualizado_na_fonte: "2026-10-09 15:12:56"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.19, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7445,7 +7752,7 @@ ementa: "Inclui o Anexo 32 ao Regulamento do ICMS, aprovado pelo Decreto n° 19.
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9f6b3704-3bae-4085-9f62-6051550e44b4
 atualizado_na_fonte: "2026-10-09 15:12:35"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 32, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7499,7 +7806,7 @@ ementa: "Altera o Anexo 9.4 do RICMS/03, com fulcro no Protocolo ICMS nº 10/03,
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=772485bd-b69d-42e3-8245-78b80353e839
 atualizado_na_fonte: "2026-10-09 15:12:18"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 9.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7593,7 +7900,7 @@ ementa: "Altera dispositivo do RICMS/03 - dispõe sobre a concessão de isençã
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c6041eec-61bb-4ea2-8647-c0ae3b3351f6
 atualizado_na_fonte: "2026-10-09 15:12:08"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -8067,7 +8374,7 @@ ementa: "Inclui o Anexo 31 ao RICMS, aprovado pelo Decreto n° 19.714/2003 - dis
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6b09d6e6-b335-47aa-8589-98929803a088
 atualizado_na_fonte: "2026-10-09 15:11:16"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 31, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -8310,7 +8617,7 @@ ementa: "Altera anexo do Anexo 4.31 do RICMS/03 - procedimentos para o controle 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4e05c678-8306-44a7-ae48-ebf42e48c49e
 atualizado_na_fonte: "2026-10-09 15:11:07"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.31, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -8551,7 +8858,7 @@ ementa: "Acrescenta o parágrafo único ao art. 4º do anexo 9.5 do Regulamento 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0ea20de8-a8ef-4f62-bb15-50de1aa684ff
 atualizado_na_fonte: "2026-10-09 15:09:47"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 9.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -8594,7 +8901,7 @@ ementa: "Dá nova redação a dispositivo do Decreto nº 20.685/2004, que trata 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=585d6a1c-e72f-4831-b864-822c5c599960
 atualizado_na_fonte: "2026-10-09 15:09:37"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8635,7 +8942,7 @@ ementa: "Renomeia dispositivo do Decreto nº 24.630/08, que dispõe sobre a redu
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a8fdb3c0-d09e-4ab2-82ea-891e25243cb3
 atualizado_na_fonte: "2026-10-09 15:09:29"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8674,7 +8981,7 @@ ementa: "Acrescenta produtos a dispositivos do RICMS/03, que dispõem sobre aa c
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c802a443-3745-43f0-b96b-13c8df59cdc2
 atualizado_na_fonte: "2026-10-09 15:09:05"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -8723,7 +9030,7 @@ ementa: "AAltera dispositivo do Anexo 8.3 do Regulamento do ICMS/03 - Decreto n�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e54ac71a-7244-4a6c-809a-d5db77dbca79
 atualizado_na_fonte: "2026-10-09 15:08:46"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 8.3, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8776,7 +9083,7 @@ ementa: "Altera dispositivos do Anexo 4.11 do RICMS/03 - regime de substituiçã
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=200af92b-c14d-49b1-9538-84a48fc5e086
 atualizado_na_fonte: "2026-10-09 15:08:29"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.11, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -9014,7 +9321,7 @@ ementa: "Altera dispositivos do Anexo 4.11 do RICMS/03 - regime de substituiçã
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=214be25f-79c6-4a1c-9589-b9a6a5df4b2a
 atualizado_na_fonte: "2026-10-09 15:05:40"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.11, Anexo 31, Anexo 35, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -9181,7 +9488,7 @@ ementa: "Altera anexo do RICMS/03, que dispõe sobre o Formulário de Segurança
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=33233a69-d339-4c80-ab27-fd73152a66ce
 atualizado_na_fonte: "2026-10-09 15:04:49"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 31, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -9242,7 +9549,7 @@ ementa: "Inclui o Anexo 35 ao Regulamento do ICMS, aprovado pelo Decreto nº 19.
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c4662fd7-3f9f-434a-87d5-83253c2b6c8b
 atualizado_na_fonte: "2026-10-09 15:04:41"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 35, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -9291,7 +9598,7 @@ ementa: "Acrescenta a alínea j ao inciso II do art. 28 do Regulamento do ICMS, 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9d81c8e4-8110-488c-9829-4dbe3fbfbe77
 atualizado_na_fonte: "2026-10-09 15:03:15"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -9340,7 +9647,7 @@ ementa: "Prorroga prazo de incentivo para regularização de débitos fiscais, c
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b370e2d7-b54b-484d-9b09-06268543e7fe
 atualizado_na_fonte: "2026-10-09 15:03:06"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9381,7 +9688,7 @@ ementa: "Dá nova redação a dispositivos constantes do Anexo 1.2, do Anexo 1.0
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=5fbfe432-f919-4216-a87a-7c66ce451226
 atualizado_na_fonte: "2026-10-09 15:02:58"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -9426,7 +9733,7 @@ ementa: "Retifica as redações dos dispositivos dos Decretos nºs 25.121/2009, 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=bebcb8bd-42c4-4b93-a780-8d6801def5bf
 atualizado_na_fonte: "2026-10-09 15:02:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, Anexo 4.11, Anexo 4.37, Anexo 31, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9479,7 +9786,7 @@ ementa: "Acrescenta dispositivos aos Anexos 1.3 e 1.4 do RICMS/03, que dispõem 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0f5c78ed-b141-4d92-b46c-579926a25de7
 atualizado_na_fonte: "2026-10-09 15:02:43"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -9567,7 +9874,7 @@ ementa: "Altera o art. 294 do Regulamento do RICMS, aprovado pelo Decreto nº 19
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2b659104-e625-498d-abde-13edaaeed6cd
 atualizado_na_fonte: "2026-10-09 15:02:23"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -9620,7 +9927,7 @@ ementa: "Regulamenta a Lei nº 8.616, de 05 de junho de 2007 e dá outras provid
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4422d958-2886-4134-b929-5a605bcd8069
 atualizado_na_fonte: "2026-10-09 14:59:34"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9769,7 +10076,7 @@ ementa: "Prorroga prazo para pagamento do ICMS relativo às operações com bens
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9e6edb50-8e3d-4632-a70f-4b61e8f438ab
 atualizado_na_fonte: "2026-10-09 14:59:17"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9877,7 +10184,7 @@ ementa: "Altera dispositivos do RICMS/03, que concedem, na forma do Convênio IC
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d4b22f44-4192-4bfd-92bd-81bc41edc66b
 atualizado_na_fonte: "2026-10-09 14:59:00"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10007,7 +10314,7 @@ ementa: "Concede incentivo para regularização de débitos fiscais, com reduç�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b7950e08-4746-4cb1-8f58-6591bef2f295
 atualizado_na_fonte: "2026-10-09 14:58:47"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -10129,7 +10436,7 @@ ementa: "Altera dispositivos do RICMS/03 que concedem, na forma do Convênio ICM
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3b3ef350-e721-4f56-becb-bb2f35c6904d
 atualizado_na_fonte: "2026-10-09 14:57:48"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10256,7 +10563,7 @@ ementa: "Altera e revoga dispositivos do Regulamento do ICMS, aprovado pelo Decr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=aee1c542-4ecb-41b4-8ba2-d03f675f8e76
 atualizado_na_fonte: "2026-10-09 14:57:41"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10301,7 +10608,7 @@ ementa: "Convalida procedimentos e dispõe sobre prazo para entrega de relatóri
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=bdeab9c6-2f31-47e2-8a64-e21bafd6267f
 atualizado_na_fonte: "2026-10-09 14:56:57"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -10354,7 +10661,7 @@ ementa: "Prorroga dispositivos do RICMS/03, que dispõem sobre prazo de concess�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=5ef3d178-5381-46e6-90d8-34356c3a7037
 atualizado_na_fonte: "2026-10-09 14:56:45"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -10393,7 +10700,7 @@ ementa: "Acrescenta dispositivos ao Anexo 1.5 do Regulamento do ICMS - RICMS, qu
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4b3b8160-4b8e-4928-9488-1121b4c3e4f0
 atualizado_na_fonte: "2026-10-09 14:56:25"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10448,7 +10755,7 @@ ementa: "Acrescenta o Anexo 3.3 ao RICMS, aprovado pelo Decreto 19.714/2003, que
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f93a0e1a-efe3-4afe-ab5e-cc28ce971957
 atualizado_na_fonte: "2026-10-09 14:56:09"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 3.3, RICMS, CTE"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10867,7 +11174,7 @@ ementa: "Dá nova redação a dispositivo do Anexo 1.5 do RICMS/03, que concede 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9c58d7ee-2241-47a8-bcfb-bcbed83037fc
 atualizado_na_fonte: "2026-10-09 14:53:41"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10916,7 +11223,7 @@ ementa: "Acrescenta dispositivos ao Anexo 1.5 do Regulamento do ICMS - RICMS, qu
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=da43395e-17f8-4c44-bd1c-1989506441ea
 atualizado_na_fonte: "2026-10-09 14:53:32"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -10971,7 +11278,7 @@ ementa: "Inclui o art. 55-A no RICMS, aprovado pelo Decreto nº 19.714/2003 e re
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e76f46ac-b5d4-46e9-a647-bca027f8ba72
 atualizado_na_fonte: "2026-10-09 14:51:04"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11032,7 +11339,7 @@ ementa: "Acrescenta dispositivos ao Anexo 1.3 do Regulamento do ICMS - RICMS/03 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6d3cdad5-929f-45f8-a39a-5e2a8257281a
 atualizado_na_fonte: "2026-10-09 14:50:55"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -11116,7 +11423,7 @@ ementa: "Dispõe sobre o diferimento nas operações com leite fresco destinado 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e1777191-3228-4769-8123-91d4d709efd7
 atualizado_na_fonte: "2026-10-09 14:50:37"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -11166,7 +11473,7 @@ ementa: "Altera dispositivos do Anexo 1.2 do Regulamento do ICMS que concede ise
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3b2eab2b-19f2-4142-9417-37541f8e1c64
 atualizado_na_fonte: "2026-10-09 14:50:30"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11210,7 +11517,7 @@ ementa: "Dá nova redação a dispositivos do Anexo 1.4 do Regulamento do ICMS -
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=88f63525-4a5a-447a-80eb-2a8f1d532ba0
 atualizado_na_fonte: "2026-10-09 14:50:21"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11253,7 +11560,7 @@ ementa: "Altera o Anexo 4.23 do Regulamento do ICMS, que disciplina as operaçõ
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=bd7f93fc-2105-43a8-a541-e04306659938
 atualizado_na_fonte: "2026-10-09 14:50:13"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.23, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11323,7 +11630,7 @@ ementa: "Dá nova redação ao art. 6º do Anexo 1.4 do Regulamento do ICMS, que
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=01a570cf-e054-4e5e-aa0d-11988b142e1a
 atualizado_na_fonte: "2026-10-09 14:50:06"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11411,7 +11718,7 @@ ementa: "Autoriza a emissão de documentos fiscais em operações simbólicas co
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7ca4f109-5f52-44ca-ab9b-10e7cc7a8447
 atualizado_na_fonte: "2026-10-09 14:49:55"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -11473,7 +11780,7 @@ ementa: "Inclui o Anexo 36 ao RICMS/03 que estabelece disciplina em relação as
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=dd3e44bf-de33-4647-a8df-dd0cefd6289e
 atualizado_na_fonte: "2026-10-09 14:49:45"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 36, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11551,7 +11858,7 @@ ementa: "Acrescenta dispositivo ao Anexo 1.2 do RICMS/03 - Copa das Confederaç�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1b331321-bad6-4651-8862-a936b5016235
 atualizado_na_fonte: "2026-10-09 14:49:35"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11624,7 +11931,7 @@ ementa: "Acrescenta o Anexo 34 ao Regulamento do ICMS que dispõe sobre os proce
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d2e741fd-980f-490f-bc58-d07fb536e64f
 atualizado_na_fonte: "2026-10-09 14:49:29"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 34, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11718,7 +12025,7 @@ ementa: "Acrescenta dispositivos ao Regulamento do ICMS aprovado pelo Decreto n�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=89f20cdd-07c3-41d8-a012-d41dc8f439a7
 atualizado_na_fonte: "2026-10-09 14:49:22"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11778,7 +12085,7 @@ ementa: "Inclui o Anexo 36 no RICMS/2003, que dispõe sobre as operações com g
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0088f67b-a561-4739-b2e5-0d3fdc3a8256
 atualizado_na_fonte: "2026-10-09 14:40:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, Anexo 4.4, Anexo 36, RICMS"
 situacao: "PARCIALMENTE REVOGADA"
 percentual_tachado: 0.0
@@ -11865,7 +12172,7 @@ ementa: "Altera e acrescenta dispositivos do Anexo 1.5 do RICMS/03, que trata do
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=943eb4b4-9e38-498d-9b54-a9b8582b3b18
 atualizado_na_fonte: "2026-10-09 14:40:29"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -11923,7 +12230,7 @@ ementa: "Acrescenta dispositivos ao art. 1º do anexo 1.1 do RICMS/03, que conce
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b8db9a9a-3684-4973-83e9-75a17e9abd81
 atualizado_na_fonte: "2026-10-09 14:40:17"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -12221,7 +12528,7 @@ ementa: "Acrescenta o Anexo 4.31 ao RICMS que estabelece procedimentos para o co
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0acfcad0-fb11-4033-a102-b5d02c953ba7
 atualizado_na_fonte: "2026-10-09 14:40:06"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.31, RICMS"
 situacao: "alteradora com dispositivos próprios"
 percentual_tachado: 0.0
@@ -12408,7 +12715,7 @@ ementa: "Altera dispositivos do Anexo 1.2 do RICMS/03, que concedem isenção do
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f48b251e-b478-4331-8ebb-71ff6293e585
 atualizado_na_fonte: "2026-10-09 14:39:58"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -13823,7 +14130,7 @@ ementa: "Inclui anexos ao RICMS, aprovado pelo Decreto nº 19.714/2003, que disp
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f54ebb91-25f1-42ce-8b7f-9f88fc47e51f
 atualizado_na_fonte: "2026-10-09 14:39:49"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.42, Anexo 4.42.1, Anexo 4.42.2, Anexo 4.42.3, Anexo 4.42.4, Anexo 4.42.5, Anexo 4.42.6, Anexo 4.42.7, Anexo 4.42.8, Anexo 4.42.9, Anexo 4.42.10, Anexo 4.42.11, Anexo 4.42.12, Anexo 4.42.13, Anexo 4.42.14, RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -15939,7 +16246,7 @@ ementa: "Suspende os efeitos do Decreto no 26.258/2009, que incluiu anexos ao RI
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6f773814-a470-4039-8762-591472e7580b
 atualizado_na_fonte: "2026-10-09 14:39:21"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -15982,7 +16289,7 @@ ementa: "Altera o anexo 26 do RICMS/03 que dispõe sobre obrigatoriedade da util
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c2e86fb0-feb9-41ed-b342-70ae7ed312c6
 atualizado_na_fonte: "2026-10-09 14:39:10"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 26, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -17315,7 +17622,7 @@ ementa: "Prorroga dispositivos do RICMS/03, que dispõem sobre o prazo de conces
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2f193ada-41dd-4a71-be32-6fbad66690b2
 atualizado_na_fonte: "2026-10-09 14:38:53"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -17356,7 +17663,7 @@ ementa: "Concede às distribuidoras de energia elétrica diferimento do lançame
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=82d77876-a75c-4796-ac96-e73209879581
 atualizado_na_fonte: "2026-10-09 14:38:37"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -17414,7 +17721,7 @@ ementa: "Revigora o Anexo 4.4 do RICMS/2003 (Da substituição tributária nas o
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=326ddc5d-7019-4771-97b1-2d6d2810a20f
 atualizado_na_fonte: "2026-10-09 14:38:04"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.4, RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -17542,7 +17849,7 @@ ementa: "Altera o art. 512 do Regulamento do ICMS."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=66af4238-b176-4276-b7e1-f069f1376a00
 atualizado_na_fonte: "2026-10-09 14:37:43"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -17589,7 +17896,7 @@ ementa: "Altera dispositivo do anexo 1.1, do RICMS/03, que concede isenção do 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=062e110e-690d-4b05-a3be-991ebdeecaa4
 atualizado_na_fonte: "2026-10-09 14:37:36"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18189,7 +18496,7 @@ ementa: "Altera dispositivos do Regulamento do ICMS, aprovado pelo Decreto nº 1
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=abacd655-e675-4c55-a5be-b4913c9d0c7d
 atualizado_na_fonte: "2026-10-09 14:37:22"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18263,7 +18570,7 @@ ementa: "Altera dispositivos do Anexo 1.3 do RICMS/2003 (inclui extrato seco e q
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=cb61f864-3603-426e-9f24-d7a3553d5219
 atualizado_na_fonte: "2026-10-09 14:37:02"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18311,7 +18618,7 @@ ementa: "Regulamenta o parcelamento de débitos do IPVA, nos termos do art. 96, 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b03647da-4621-4057-8a19-0ce3f1658f9c
 atualizado_na_fonte: "2026-10-09 14:36:52"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -18378,7 +18685,7 @@ ementa: "Altera os Anexos 1.2, 1.4, 4.11 e 4.19 do Regulamento do ICMS, aprovado
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=dd4e0292-1cde-411b-9757-8434d1b0a061
 atualizado_na_fonte: "2026-10-09 14:36:38"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.2, Anexo 1.4, Anexo 4.11, Anexo 4.19, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18452,7 +18759,7 @@ ementa: "Altera o Anexo 4.38 do RICMS, aprovado pelo Decreto nº 19.714/2003, qu
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=258ffdf8-caa4-46ad-a682-18455d885982
 atualizado_na_fonte: "2026-10-09 14:36:27"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.38, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18516,7 +18823,7 @@ ementa: "Altera o Anexo 1.1 e o Anexo 1.2 do RICMS, aprovado pelo Decreto 19.714
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2a68ee55-c821-4d16-af91-958279428bfb
 atualizado_na_fonte: "2026-10-09 14:36:15"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, Anexo 1.2, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18607,7 +18914,7 @@ ementa: "Altera a redação do inciso V do § 1º do art. 145 do RICMS, aprovado
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c9373721-da1d-4e3c-9ebf-6e1e5344da3f
 atualizado_na_fonte: "2026-10-09 14:33:28"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18654,7 +18961,7 @@ ementa: "Concede incentivo para regularização de débitos fiscais, com reduç�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=963f0a11-8275-4263-b286-7f5984e4ea4c
 atualizado_na_fonte: "2026-10-09 14:32:40"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -18707,7 +19014,7 @@ ementa: "Altera e acrescenta dispositivos ao Anexo1.5 do RICMS (Do Crédito Pres
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=be67c5fd-0abb-4f83-b116-4a1765a31d91
 atualizado_na_fonte: "2026-10-09 14:31:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS, CTE"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -18758,7 +19065,7 @@ ementa: "Regulamenta a Participação nos Resultados, instituída pela Lei n. 9.
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e4907795-e490-4be2-89d8-c95faa5a456b
 atualizado_na_fonte: "2026-10-09 14:31:39"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -18834,7 +19141,7 @@ ementa: "Denuncia os Protocolos ICMS nºs 120/09 a 133/09 e alterações, firmad
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8ce7b99d-57f9-4021-b351-d7ad847f31f6
 atualizado_na_fonte: "2026-10-09 14:31:31"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -18879,7 +19186,7 @@ ementa: "Aprova o Regulamento do Programa de Incentivo às Atividades Industriai
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a461756c-713c-43d9-a0dd-5173e820767b
 atualizado_na_fonte: "2026-10-09 14:31:08"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19102,7 +19409,7 @@ ementa: "Revoga os Decretos nºs 26.258/2009 e 26.471/2010, nas condições que 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a6b1bb1f-f8e6-4b5f-a055-b8532ae2aa44
 atualizado_na_fonte: "2026-10-09 14:30:37"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19176,7 +19483,7 @@ ementa: "Altera dispositivo do Anexo 1.3 do RICMS/2003."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7212fdd5-10a2-4ddf-bb2a-3530e3733118
 atualizado_na_fonte: "2026-10-09 14:30:28"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -19225,7 +19532,7 @@ ementa: "Acrescenta o Anexo 38 ao Regulamento do ICMS, aprovado pelo Decreto no 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=d6d6ecb3-c1eb-4448-a98d-0054dbfc2099
 atualizado_na_fonte: "2026-10-09 14:30:13"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, Anexo 38, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -19306,7 +19613,7 @@ ementa: "Reconhece a isenção do ICMS na comercialização de sanduíches denom
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6c9a38ac-bc7c-427d-b1a4-c1ff28ca7c9b
 atualizado_na_fonte: "2026-10-09 14:29:57"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19350,7 +19657,7 @@ ementa: "Prorroga prazo referente à substituição de programas aplicativos em 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1f167a30-f515-4bee-a5d4-d89d63503561
 atualizado_na_fonte: "2026-10-09 14:29:33"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 3.3, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19389,7 +19696,7 @@ ementa: "Dispõe sobre adoção do Estado do Maranhão ao limite máximo de rece
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=68e83e94-d0d0-4fef-9e1a-edb2aba2d541
 atualizado_na_fonte: "2026-10-09 14:28:55"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19430,7 +19737,7 @@ ementa: "Altera dispositivos do Anexo 9.5 do Regulamento do ICMS, que trata da t
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e751ff7f-2d12-4316-b1e9-970cd1fbe879
 atualizado_na_fonte: "2026-10-09 14:28:46"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 9.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -19479,7 +19786,7 @@ ementa: "Altera dispositivos do Anexo 1.5 do RICMS/03, que trata do crédito pre
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=347d27fa-e0fe-46d0-9934-adabab92cfee
 atualizado_na_fonte: "2026-10-09 14:28:32"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -19528,7 +19835,7 @@ ementa: "Altera o dispositivo do Regulamento do ICMS, aprovado pelo Decreto nº 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=5de14b24-37b8-4fb2-b5dc-eb3157c948ef
 atualizado_na_fonte: "2026-10-09 14:28:23"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -19573,7 +19880,7 @@ ementa: "Dispõe sobre a obrigatoriedade de apresentação da DIEF pelas empresa
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8b48da4d-a614-4ed5-b9dd-3669fc0d857b
 atualizado_na_fonte: "2026-10-09 14:25:19"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19625,7 +19932,7 @@ ementa: "Convalida aquisições realizadas por órgãos da Administração Públ
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1301ef9c-5f4e-4e88-836f-4a9238ff38ac
 atualizado_na_fonte: "2026-10-09 14:24:51"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19670,7 +19977,7 @@ ementa: "Prorroga a obrigatoriedade da Nota Fiscal Eletrônica - NF-e nas aquisi
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9ab9db17-70f2-4732-9e5c-e0c2137d33a2
 atualizado_na_fonte: "2026-10-09 14:24:31"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19715,7 +20022,7 @@ ementa: "Estabelece procedimentos para inscrição de créditos tributários e n
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=64cfc46c-dfc7-4814-a0c3-fe94cff92c0a
 atualizado_na_fonte: "2026-10-09 14:24:22"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19785,7 +20092,7 @@ ementa: "Regulamenta a Lei no 9.027/2009, que instituiu sistemática de tributa�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1958c8bf-25cc-42b8-8e6a-96bce6608721
 atualizado_na_fonte: "2026-10-09 14:17:11"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -19944,7 +20251,7 @@ ementa: "Altera dispositivos do Regulamento do ICMS que dispõem sobre regras de
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=02731f01-f43f-42ee-b5d8-9c302fd82b37
 atualizado_na_fonte: "2026-10-09 14:08:19"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -20008,7 +20315,7 @@ ementa: "Dispõe sobre a exigência do ICMS nas operações interestaduais que d
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=574a4517-673e-435d-9a2d-a1187d50f826
 atualizado_na_fonte: "2026-10-09 14:07:58"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 95.4
@@ -20086,7 +20393,7 @@ ementa: "Dá nova redação ao Anexo 8.7 do Regulamento do ICMS, que dispõe sob
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=545ad9bb-5c5d-4c82-bf3f-11080aabcb31
 atualizado_na_fonte: "2026-10-09 14:06:46"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 8.7, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -20214,7 +20521,7 @@ ementa: "Regulamenta a Lei 9.436/2011, que dispõe sobre a concessão de incenti
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f0f0b581-6917-4a13-9edc-b090d693eaf6
 atualizado_na_fonte: "2026-10-09 14:06:07"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "PARCIALMENTE REVOGADA"
 percentual_tachado: 18.9
@@ -20549,7 +20856,7 @@ ementa: "Regulamenta a Lei 9.437/2011, que dispõe sobre a concessão de incenti
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=34829c3f-a5dd-42d3-9e64-1c321b9f17cf
 atualizado_na_fonte: "2026-11-17 08:54:31"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "PARCIALMENTE REVOGADA"
 percentual_tachado: 15.1
@@ -20924,7 +21231,7 @@ ementa: "Regulamenta a Lei no 9.120/2010, que institui o Programa de Estímulo �
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=de8fa720-d01a-4f82-82c4-f600a10b1a0a
 atualizado_na_fonte: "2026-10-09 14:05:27"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21100,7 +21407,7 @@ ementa: "Regulamenta a aplicação de penalidades relativas à violação do dir
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=43ff832d-1836-4af4-8a87-b95085d4ea70
 atualizado_na_fonte: "2026-10-09 14:05:21"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21300,7 +21607,7 @@ ementa: "Dispõe sobre a opção do Estado do Maranhão pelo sublimite de receit
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=bb2ba584-7f08-41b9-891e-cba65686cf68
 atualizado_na_fonte: "2026-10-09 14:05:09"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21343,7 +21650,7 @@ ementa: "Revoga o Anexo 4.24 do Anexo 4.0 do Regulamento do ICMS-RICMS, aprovado
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=75b102de-2723-4391-963c-e1ce4edf0518
 atualizado_na_fonte: "2026-10-09 14:05:00"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.24, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -21388,7 +21695,7 @@ ementa: "Revoga dispositivos dos Anexos 1.3 e 1.5 do Anexo 1.0 do Regulamento do
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=450e2498-8850-47f5-af16-e10eb709cf51
 atualizado_na_fonte: "2026-10-09 14:04:52"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, Anexo 1.5, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21431,7 +21738,7 @@ ementa: "Dispõe sobre diferimento do ICMS nas operações com leite fresco dest
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9c22adf5-e0fb-4824-8842-40061b0b6381
 atualizado_na_fonte: "2026-10-09 14:04:12"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21483,7 +21790,7 @@ ementa: "Altera dispositivos do Regulamento do ICMS que tratam do diferimento e 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7e634f5b-5c1e-40aa-88db-00bda0c2b1e6
 atualizado_na_fonte: "2026-10-09 14:04:01"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, Anexo 1.5, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -21567,7 +21874,7 @@ ementa: "Revoga a Seção IV do Capítulo VIII do Regulamento do ICMS/2003, que 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=109b4fe0-cb5b-47c7-85ee-8b1b13e93e1d
 atualizado_na_fonte: "2026-10-09 14:03:30"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21606,7 +21913,7 @@ ementa: "Altera dispositivos do Anexo 1.3 do RICMS que tratam do diferimento do 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f0717326-162a-409b-9e3c-63c3ab4b474d
 atualizado_na_fonte: "2026-10-09 14:02:55"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -21679,7 +21986,7 @@ ementa: "Revoga dispositivos do Anexo 8.7 do RICMS, que dispões sobre a regulam
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c722e53a-e1be-4ef9-b8ae-c971f1af0b9c
 atualizado_na_fonte: "2026-10-09 14:02:41"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 8.7, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21719,7 +22026,7 @@ ementa: "Acrescenta dispositivo ao Anexo 1.3 do RICMS, que dispõe sobre o difer
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=41c14dfc-0c22-43ed-aff6-712fa8810026
 atualizado_na_fonte: "2026-10-09 14:02:04"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -21767,7 +22074,7 @@ ementa: "Dispõe sobre a denúncia do Protocolo ICMS 110/2008"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0f49504b-71ca-44a3-b2fb-a9a8794fc98a
 atualizado_na_fonte: "2026-10-09 14:01:54"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21809,7 +22116,7 @@ ementa: "Revigora normas do Anexo 8.7 do RICMS que dispõem sobre a apresentaç�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1aae1a43-6c43-4d03-8b22-61c1a216f733
 atualizado_na_fonte: "2026-10-09 13:59:47"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 8.7, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -21872,7 +22179,7 @@ ementa: "Revigora, com nova redação, o Anexo 4.24 do Regulamento do ICMS, apro
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=cdc19194-3150-47dd-9731-6ca295d18fca
 atualizado_na_fonte: "2026-10-09 13:59:10"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.24, RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -22113,7 +22420,7 @@ ementa: "Dispõe sobre a opção do Estado do Maranhão pelo sublimite de receit
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=267486aa-152c-4a52-b8cb-5086abb5c6fe
 atualizado_na_fonte: "2026-10-09 13:58:55"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -22154,7 +22461,7 @@ ementa: "Regulamenta a Lei 9.437, de 15 de agosto de 2011, que dispõe sobre a c
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c2b407d1-bfe7-4597-a688-5130223c9f2b
 atualizado_na_fonte: "2026-10-09 13:58:15"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 7.4
@@ -22386,7 +22693,7 @@ ementa: "Altera dispositivos do Decreto 27.730/2011"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=595d855f-b38f-4bd7-8ac7-50f18225d9f5
 atualizado_na_fonte: "2026-10-09 13:55:02"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -22460,7 +22767,7 @@ ementa: "Altera dispositivos do Decreto 27.731/2011"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2b8e1a40-70e1-4f3a-9a88-fdbb3b5ac5d3
 atualizado_na_fonte: "2026-10-09 13:54:50"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -22531,7 +22838,7 @@ ementa: "Modifica dispositivos do Anexo 4.24 do Regulamento do ICMS, aprovado pe
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7d3e1a2f-6fa0-4359-b222-ec80a580d007
 atualizado_na_fonte: "2026-10-09 13:54:13"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.24, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -22586,7 +22893,7 @@ ementa: "Altera o Anexo 1.1 do Regulamento do ICMS, aprovado pelo Decreto nº 19
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e28c3994-e3f7-45a6-a666-40d1a794b828
 atualizado_na_fonte: "2026-10-09 13:48:47"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -22654,7 +22961,7 @@ ementa: "Altera o Anexo 1.4 do Regulamento do ICMS, aprovado pelo Decreto nº 19
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=5d4ea563-90ec-4314-a367-4f55e8676c3b
 atualizado_na_fonte: "2026-10-09 13:48:30"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -22694,7 +23001,7 @@ ementa: "Dispõe sobre a denúncia do Protocolo ICMS 21/11"
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f40d8422-2b35-4fb7-9a32-855c3a5c33fb
 atualizado_na_fonte: "2026-10-09 13:48:14"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -22737,7 +23044,7 @@ ementa: "Altera o Anexo 1.4 do Regulamento do ICMS, aprovado pelo Decreto 19.714
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c5cf75e4-9cd2-46d1-880d-60b5b879f528
 atualizado_na_fonte: "2026-10-09 13:47:23"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -22803,7 +23110,7 @@ ementa: "Dispõe sobre a opção do Estado do Maranhão pelo sublimite de receit
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=fee1d33c-9491-4cad-9e43-8f9c550116f5
 atualizado_na_fonte: "2026-10-09 13:41:22"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -22847,7 +23154,7 @@ ementa: "Altera os Decretos nºs 27.730 e 27.731,de 18 de outubro de 2011."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=92afaa63-b522-4978-bc65-b73e63c6b72b
 atualizado_na_fonte: "2026-10-09 13:40:10"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -22949,7 +23256,7 @@ ementa: "Altera o inciso III do art. 18 do Anexo 1.3 do Regulamento do ICMS, apr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=481756f3-ca0a-465a-9bbc-e736e7711393
 atualizado_na_fonte: "2026-10-09 13:40:00"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "PARCIALMENTE REVOGADA"
 percentual_tachado: 0.0
@@ -23002,7 +23309,7 @@ ementa: "Regulamenta o inciso II do parágrafo único do art.2º da Lei 8.616/20
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1fe58424-697f-49c7-b27d-abf7ec5b9c69
 atualizado_na_fonte: "2026-10-09 13:39:44"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -23053,7 +23360,7 @@ ementa: "Regulamenta a Lei 9.126, de 16 de março de 2010, que concede incentivo
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b0e0a82a-7275-4ff4-b395-56499be2b028
 atualizado_na_fonte: "2026-10-09 13:39:19"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -23143,7 +23450,7 @@ ementa: "Aprova o modelo da Representação Fiscal para Fins Penais e dá outras
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=85d98f16-1f3c-42e4-9212-7b8311995b18
 atualizado_na_fonte: "2026-10-09 13:38:02"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -23430,7 +23737,7 @@ ementa: "Altera o anexo 1.4 do Regulamento do ICMS aprovado pelo Decreto 9.714/2
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=296aa772-7db2-4246-8ccd-bbd324e72269
 atualizado_na_fonte: "2026-10-09 13:38:10"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -23503,7 +23810,7 @@ ementa: "Altera o Anexo 1.4 do Regulamento do ICMS, aprovado pelo Decreto nº 19
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=bdadc5c1-df82-445e-b21d-5b8100a8e002
 atualizado_na_fonte: "2026-10-09 13:37:12"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0
@@ -23533,7 +23840,7 @@ ementa: "Regulamenta o pagamento do ITCD, nos termos do art. 113 da Lei nº 7.79
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=fe8c5864-9d6c-49e5-96f6-8c67610d3ce7
 atualizado_na_fonte: "2026-10-09 13:37:04"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -23655,7 +23962,7 @@ ementa: "Altera dispositivo no Anexo 1.3 do RICMS que dispõe sobre o diferiment
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ef1952e0-0ed5-4958-a637-e1830a71c443
 atualizado_na_fonte: "2026-10-09 13:36:25"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -23713,7 +24020,7 @@ ementa: "Altera o Anexo 4.11 do Regulamento do ICMS, aprovado pelo Decreto nº 1
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9d1c1454-083b-4a18-8577-ad41c3df2f0f
 atualizado_na_fonte: "2026-10-09 13:36:14"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 4.11, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -23769,7 +24076,7 @@ ementa: "Altera dispositivos do Regulamento do ICMS, aprovado pelo Decreto nº 1
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b0cced0d-0466-4927-a79f-5e395953505b
 atualizado_na_fonte: "2026-10-09 13:35:42"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -23829,7 +24136,7 @@ ementa: "Altera o anexo 1.4 do Regulamento do ICMS, aprovado pelo Decreto nº 19
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a2d7964d-232a-4234-a6dd-ac73b018888c
 atualizado_na_fonte: "2026-10-09 13:35:28"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.1, Anexo 1.4, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -23899,7 +24206,7 @@ ementa: "Revoga o inciso IV do art. 18 do Anexo 1.3 do RICMS, introduzido pelo D
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=03a6ec6f-748d-4a2c-80a8-043bbfc35d4f
 atualizado_na_fonte: "2026-10-09 13:33:20"
-extraido_em: "2026-12-13"
+extraido_em: "2026-12-17"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -23932,292 +24239,6 @@ Art. 2º Fica revogado o inciso IV do art. 18 do Anexo 1.3 do RICMS, introduzido
 
 Art. 3º Este Decreto entra em vigor na data de sua publicação.
 PALÁCIO DO GOVERNO DO ESTADO DO MARANHÃO, EM SÃO LUÍS, 9 DE JULHO DE 2015, 194º DA INDEPENDÊNCIA E 127º DA REPÚBLICA.
-
-FLÁVIO DINO Governador do Estado do Maranhão
-
-MARCELO TAVARES SILVA
-
-Secretário-Chefe da Casa Civil
-
-MARCELLUS RIBEIRO ALVES
-
-Secretário de Estado da Fazenda
-<<<DOC normas/decreto/decreto-30989-2015-19516.md>>>
----
-documento: "DECRETO Nº 30.989 , DE 31 DE JULHO DE 2015"
-tipo: decreto
-numero: 30989
-data: "2015-07-31"
-ementa: "Regulamenta a Lei nº 10.279, de 10 de julho de 2015, que institui o Programa de Estímulo à Cidadania Tributária do Estado do Maranhão ('NOTA LEGAL')."
-orgao: SEFAZ-MA
-fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=47c8608e-58f1-4984-bd96-491cf1d68005
-atualizado_na_fonte: "2026-10-09 13:33:01"
-extraido_em: "2026-12-13"
-remete_a: "CTE"
-situacao: "vigente (sem revogação identificada)"
-percentual_tachado: 10.8
----
-
-# DECRETO Nº 30.989 , DE 31 DE JULHO DE 2015
-
-_Regulamenta a Lei nº 10.279, de 10 de julho de 2015, que institui o Programa de Estímulo à Cidadania Tributária do Estado do Maranhão ("NOTA LEGAL")._
-
-**Data:** 2015-07-31  
-**Remete a:** CTE  
-**Situação:** vigente (sem revogação identificada)
-
-> Convenção: `~~texto~~` = tachado no PDF oficial (revogado/alterado). `<!-- p. N -->` = página do PDF.
-<!-- p. 1 -->
-ESTADO DO MARANHÃO
-
-DECRETO Nº 30.989, DE 31 DE JULHO DE 2015.
-
-D.O.E.: 03/09/15
-
-Regulamenta a Lei nº 10.279, de 10 de julho de
-
-2015, que institui o Programa de Estímulo à Cidadania Tributária do Estado do Maranhão ("NOTA LEGAL").
-ALTERAÇÕES: DECRETOS Nº 31.064/15; 31.288/15; 35.799/20; 38.956/24;
-
-O GOVERNADOR DO ESTADO DO MARANHÃO, usando das atribuições que lhe são conferidas pelos incisos III e V do art. 64 da Constituição Federal,
-
-
-DECRETA:
-
-Art. 1º O Programa de Estímulo à Cidadania Tributária do Estado do Maranhão ("NOTA LEGAL"), instituído pela Lei nº 10.279, de 10 de julho de 2015, com o objetivo de incentivar os adquirentes de mercadorias, bens e serviços de transporte interestadual e intermunicipal a exigirem do fornecedor a entrega de documento fiscal hábil, será implementado conforme o disposto neste Decreto.
-
-Art. 2º A pessoa natural ou jurídica que adquirir mercadorias, bens ou serviços de transporte interestadual e intermunicipal de estabelecimento fornecedor que seja contribuinte do imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação - ICMS deste Estado fará jus ao recebimento de créditos do Tesouro do Estado, de que trata o art. 3º deste Decreto.
-
-§ 1º Os créditos previstos no caput somente serão concedidos se:
-
-I - o fornecedor emitir um dos seguintes documentos, condicionados aos registros na Declaração de Informações Econômico-Fiscais - DIEF:
-
-a) cupom fiscal, emitido por equipamento Emissor de Cupom Fiscal-ECF;
-
-b) nota fiscal de venda a consumidor (série D) - Modelo 2;
-
-c) nota fiscal modelo 1 ou 1-A;
-
-d) nota fiscal eletrônica - NF-e, modelo 55;
-
-<!-- p. 2 -->
-ESTADO DO MARANHÃO
-
-e) nota fiscal de serviço de transporte - modelo 7;
-
-f) Conhecimento de Transporte de Cargas - (Modelos: 8, 9, 10, 11 e 57);
-
-g) nota fiscal eletrônica a consumidor final - NFC-e, Modelo 65. AC Dec. nº
-
-31.288/2015.
-
-II - o adquirente, inscrito no Cadastro de Pessoas Físicas do Ministério da Fazenda (CPF/MF) ou no Cadastro Nacional da Pessoa Jurídica (CNPJ/MF) for:
-
-a) pessoa física;
-
-b) entidade de direito privado sem fins lucrativos, comprovada pelo estatuto e pela ata de sua criação e posteriores alterações;
-
-c) condomínio edilício (residencial ou comercial), comprovado mediante documento de constituição;
-
-d) Micro Empreendedor Individual - MEI.
-
-§ 2º Os créditos previstos no caput não serão concedidos:
-
-I - na hipótese de aquisição não sujeitas à tributação pelo ICMS ou que estejam desoneradas desse imposto;
-
-II - na hipótese de aquisição de mercadorias sujeitas ao regime de substituição tributária ou de antecipação tributária sem operação subsequente;
-
-III- nas operações de fornecimento de energia elétrica, gás canalizado ou de prestação de serviço de comunicação;
-
-IV - se o adquirente for:
-
-a) contribuinte do ICMS, exceto o Micro Empreendedor Individual - MEI;
-
-b) órgão da administração pública direta da União, dos Estados e dos Municípios, bem como suas autarquias, fundações instituídas e mantidas pelo Poder Público, empresas públicas, sociedades de economia mista e demais entidades controladas direta ou indiretamente pela União, pelos Estados ou pelos Municípios.
-
-<!-- p. 3 -->
-ESTADO DO MARANHÃO
-
-V - na hipótese do documento emitido pelo fornecedor:
-
-a) não ser documento fiscal hábil, assim entendido, além daqueles previstos na legislação tributária, o documento que não contenha o número de inscrição do consumidor no Cadastro de Pessoas Físicas - CPF ou no Cadastro Nacional de Pessoas Jurídicas - CNPJ, quando por ele solicitado;
-
-b) ter sido emitido mediante fraude, dolo ou simulação, e outras formas que possam comprometer a idoneidade do documento.
-
-VI - se o fornecedor estiver com inscrição baixada ou cancelada perante o Cadastro de Contribuintes do ICMS do Estado do Maranhão.
-
-§ 3º Os registros na DIEF previstos no inciso I do § 1º deste artigo deverão ser realizados documento por documento.
-
-§ 4º No equipamento Emissor de Cupom Fiscal homologado com base no Convênio ICMS nº 156/94, o CPF/CNPJ do adquirente deverá ser indicado no campo destinado a mensagens promocionais.
-
-§ 5º O CPF/CNPJ do adquirente deverá ser indicado na Nota Fiscal do Consumidor, série D, modelo 2 e essa informação deverá ser registrada em anexo próprio da DIEF.
-
-Art. 3º Os créditos referidos no art. 2º deste Decreto serão concedidos da seguinte forma:
-
-I - o montante correspondente a 2% (dois por cento) do valor do ICMS da operação própria destacado na nota fiscal será atribuído aos adquirentes de mercadorias, bens ou serviços de transporte interestadual e intermunicipal;
-
-II - o montante correspondente a 3% (três por cento) do valor do ICMS da operação própria destacado na nota fiscal será atribuído exclusivamente aos adquirentes de mercadorias em comércio varejista de gêneros alimentícios, comércio varejista de autopeças e restaurantes.
-
-§ 1º Excetuam-se do "comércio varejista de gêneros alimentícios" de que trata o inciso II do art. 3º deste Decreto, os estabelecimentos com Equipamentos Emissores de Cupons Fiscais (ECF) autorizados pela SEFAZ. Os adquirentes de mercadorias nesses estabelecimentos permanecem na faixa de crédito prevista no inciso I do art. 3º deste Decreto.
-
-§ 2º Para fins de cálculo do crédito, a ser realizado na forma do artigo 3º desta Lei, o valor máximo a ser considerado na Nota Fiscal é de R$ 8.000,00 (oito mil reais), por operação.
-
-§ 3º Para fins de cálculo do valor dos créditos a serem concedidos aos adquirentes na
-
-<!-- p. 4 -->
-ESTADO DO MARANHÃO
-
-forma do artigo 3º deste Decreto, será considerado o mês de referência em que ocorrerem as operações ou prestações.
-
-§ 4º O limite financeiro global máximo a ser suportado, anualmente, pela Fazenda Pública com todas as despesas do Programa Nota Legal é de 0,4% (quatro décimos por cento) da arrecadação tributária do Estado no ano anterior.
-
-III - o montante correspondente a 15% (quinze por cento) do valor do ICMS da operação própria destacado em nota fiscal aos adquirentes de mercadorias, bens ou serviços de transporte interestadual e intermunicipal, será atribuído exclusivamente às entidades maranhenses de assistência social, sem fins lucrativos, reconhecidas como de utilidade pública estadual e devidamente cadastradas na SEFAZ, na forma do art. 6º, § 3º deste Decreto.
-
-AC – Dec. 35.799/20
-§ 5º As entidades previstas no inciso III deste artigo receberão, por mês, o valor máximo de R$ 15.000,00 (quinze mil reais), cada.
-
-AC – Dec. 35.799/20
-§ 6º Na hipótese de as entidades previstas no inciso III deste artigo acumularem, em um mês, crédito superior a R$15.000,00 (quinze mil reais),o valor excedente será distribuído, igualmente, entre as demais entidades cadastradas que, no mesmo período, não ultrapassarem o valor R$ 5.000,00 (cinco mil reais) em créditos do Programa.
-
-AC – Dec. 35.799/20
-Art. 4º Atendidas as condições previstas neste Decreto, a SEFAZ poderá redefinir, a qualquer tempo, os percentuais de que trata o art. 3º, bem como os valores constantes no art. 7º, inclusive em razão da atividade econômica preponderante, do regime de apuração do imposto, do porte econômico do fornecedor ou da região geográfica de sua localização.
-
-Art. 5º A pessoa natural ou jurídica com direito aos créditos a que se refere o art. 2º deste Decreto, poderá transferir seus créditos para entidade maranhense de assistência social, sem fins lucrativos, reconhecida como de utilidade pública estadual, previamente cadastrada na SEFAZ.
-
-Art. 6º Atendidas as condições previstas neste Decreto, a SEFAZ instituirá por meio de Portaria:
-
-I - sistema de cupons para participação em sorteio de prêmios, observando-se o disposto na legislação federal, para consumidor final que seja pessoa natural, condomínio edilício, entidade de direito privado sem fins lucrativos, não incluída no cadastro de contribuintes do ICMS;
-
-II - sistema de cupons para troca por ingressos para eventos culturais e esportivos, com a finalidade de incentivar essas atividades no Estado.
-
-<!-- p. 5 -->
-ESTADO DO MARANHÃO
-
-§ 1º A cada R$ 50,00 (cinquenta reais) em compras registradas em documentos fiscais hábeis, o adquirente fará jus a um cupom numerado para concorrer, gratuitamente, a sorteio a que se refere o inciso I do caput deste artigo, na forma disciplinada em Portaria, pela Secretaria de Estado da Fazenda.
-
-§ 2º Caso o valor de R$ 50,00 (cinquenta reais) não seja atingido, será atribuído um cupom para cada lote de 05 (cinco) documentos fiscais, de qualquer valor, utilizados na aquisição de mercadorias, bens e serviços, desde que atendidas as condições previstas no § 1º do art. 2º deste Decreto.
-
-§ 3º Poderão participar do benefício de que trata o inciso II do caput o condomínio edilício, a entidade maranhense de assistência social sem fins lucrativos, considerada de utilidade pública estadual, previamente cadastrada na SEFAZ desde que indicada como favorecida por beneficiário pelo crédito do Tesouro relativo à aquisição de mercadorias, bens ou serviços de transporte intermunicipal e interestadual e o MEI, desde que o documento fiscal cumpra o previsto no inciso I do § 1º do art. 2º.
-
-§ 4º Compete à Secretaria de Desenvolvimento Social – SEDES receber, analisar e efetuar o cadastramento de entidades maranhenses de assistência social, sem fins lucrativos, que desejarem constar no cadastro da SEFAZ, para fins do disposto neste Decreto.
-
-§ 5º O disposto no inciso I do art. 6º não se aplica ao MEI.
-
-Art. 7º A pessoa natural ou jurídica que receber os créditos a que se refere o art. 2º deste Decreto, na forma e nas condições estabelecidas pela SEFAZ, poderá:
-
-I - utilizar os créditos para abater até 50% (cinquenta por cento) do valor do débito do imposto sobre a Propriedade de Veículos Automotores - IPVA do exercício seguinte;
-
-II - utilizar os créditos para recarga de aparelhos de telefonia celular modalidade prépago, a partir de R$ 5,00 (cinco reais);
-
-III - solicitar depósito dos créditos em sua conta corrente ou poupança, mantida em instituição do Sistema Financeiro Nacional;
-
-IV - utilizar os créditos para aquisição de vale-transporte eletrônico e meia-passagem eletrônica para uso no transporte coletivo urbano de passageiros.
-
-(AC – Decreto nº 31.288/2015)
-
-§ 1º A Secretaria de Estado da Fazenda poderá autorizar, mediante disciplinamento, a utilização dos créditos para outras finalidades além das que estão descritas neste Decreto;
-
-<!-- p. 6 -->
-ESTADO DO MARANHÃO
-
-§ 2º O depósito a que se refere o inciso III do caput somente poderá ser efetuado se o valor a ser creditado for igual ou superior a R$ 25,00 (vinte e cinco reais);
-
-§ 3º Os créditos que não forem utilizados no prazo de 02 (dois) anos, contado da data em que tiverem sido disponibilizados pela Secretaria de Estado da Fazenda, não serão mais passíveis de utilização pelos respectivos beneficiários;
-
-§ 4º A pessoa natural ou jurídica que estiver inadimplente com o Estado do Maranhão, em relação às obrigações pecuniárias de natureza tributária ou não tributária, somente poderá utilizar seus créditos para abater as dívidas causadoras da citada inadimplência, enquanto permanecer nessa situação;
-
-~~§ 5º Os créditos relativos às aquisições ocorridas nos meses de janeiro a junho poderão ser utilizados a partir do mês de agosto do mesmo ano-calendário e os relativos às aquisições nos meses de julho a dezembro, a partir do mês de fevereiro do ano-calendário seguinte;~~
-
-
-§ 5º Mensalmente a SEFAZ realizará o levantamento dos créditos acumulados em favor de usuário que adquirir mercadorias, bens e serviços de transporte interestadual e intermunicipal de estabelecimento contribuinte do ICMS, que exigir do fornecedor a entrega de documento fiscal hábil, os quais poderão ser utilizados a partir do mês seguinte à sua apuração.
-NR – Decreto nº 31.288/2015.
-
-§ 6º A SEFAZ estabelecerá cronograma para a disponibilização, utilização, transferência ou depósito dos créditos previstos neste Decreto;
-
-§ 7º Os créditos não utilizados na forma do § 2º deste artigo, serão depositados em conta especial no Banco do Brasil, a crédito do Fundo de Fortalecimento da Administração Tributária – FUNAT;
-
-§ 8º Os prêmios pela participação no Programa, na forma autorizada por este Decreto, consistirão em créditos do Tesouro do Estado, cupons para sorteio em dinheiro e para obtenção de ingressos para assistir competições esportivas e eventos culturais;
-
-§ 9º o disposto no inciso IV somente se aplica aos municípios que abastecem os cartões do vale-transporte e da meia-passagem de forma eletrônica.
-
-(AC – Decreto nº 31.288/2015)
-
-§ 10 O disposto no inciso IV não se aplica à prestação de serviço de transporte de que trata a Lei nº 10.258, de 12 de junho de 2015.
-
-(AC – Decreto nº 31.288/2015)
-
-~~Art. 8º~~ ~~Compete à SEFAZ fiscalizar os atos relativos à concessão e utilização dos~~
-
-<!-- p. 7 -->
-ESTADO DO MARANHÃO
-
-~~créditos previstos no art. 2º, bem como a realização do sorteio e incentivos a que se referem os incisos do art. 6º deste Decreto, com o objetivo de assegurar o cumprimento do disposto na lei instituidora do Programa e a proteção ao erário.~~
-
-~~§ 1º No exercício da competência prevista no caput deste artigo, a SEFAZ poderá, dentre outras providências:~~
-
-I ~~- suspender a concessão e utilização do crédito previsto no art. 2º, a participação no sorteio a que se refere o inciso I do art. 6 º e a concessão de cupons prevista no inciso II do artigo anteriormente citado, quando houver indícios de irregularidades;~~
-
-II ~~- cancelar os benefícios mencionados nos incisos I e II do art. 7º, se comprovada a ocorrência de irregularidades, após regular processo administrativo, conforme disciplina a ser estabelecida pela SEFAZ;~~
-
-III ~~- se ao final do processo administrativo, não se confirmar a ocorrência de irregularidades, serão restabelecidos os benefícios referidos nos incisos I e II do art. 7º, retroagindo o direito aos mesmos à data de início do referido processo administrativo, salvo em relação à participação em sorteio, a qual ficará prejudicada se não mais houver o certame em razão do encerramento da promoção.~~
-
-~~§ 2º Fica estabelecida a multa de R$ 300,00, prevista no art. 80, XI, "a" da Lei nº 7.799/2002, para o estabelecimento que se negar a afixar, ou afixar em local não visível ao público, peça publicitária explicativa do Programa Nota Legal produzida pela SEFAZ, por dificultar a ação fiscalizadora pela quebra do princípio da transparência, na forma disciplinada em Portaria.~~
-
-~~§ 3º Compete, ainda, à SEFAZ disciplinar os atos necessários e complementares à execução do disposto neste Decreto.~~
-
-Art. 8º Compete à Secretaria de Estado da Fazenda - SEFAZ, à Secretaria Extraordinária de Política para as Comunidades – SEC em parceria com a Secretaria Extraordinária de Representação Social – SRS, monitorar, e fiscalizar os atos relativos à concessão e utilização dos créditos previstos no art. 2º, com o objetivo de assegurar o cumprimento do disposto na lei instituidora do Programa e a proteção ao erário.
-
-§ 1º No exercício da competência prevista no caput deste artigo, a Secretaria de Estado da Fazenda/SEFAZ, poderá, dentre outras providências:
-
-I - suspender a concessão e utilização do crédito previsto no art. 2º, a participação no sorteio a que se refere o inciso I do art. 6 º e a concessão de cupons prevista no inciso II do artigo anteriormente citado, quando houver indícios de irregularidades;
-
-<!-- p. 8 -->
-ESTADO DO MARANHÃO
-
-II - cancelar os benefícios mencionados nos incisos I e II do art. 7º, se comprovada a ocorrência de irregularidades, após regular processo administrativo, conforme disciplina a ser estabelecida pela Secretaria de Estado da Fazenda/SEFAZ, pela Secretaria Extraordinária de Política para as Comunidades – SEC e pela Secretaria Extraordinária de Representação Social – SRS;
-
-III - se ao final do processo administrativo, não se confirmar a ocorrência de Irregularidades, serão restabelecidos os benefícios referidos nos incisos I e II do art. 7º, retroagindo o direito aos mesmos à data de início do referido processo administrativo, salvo em relação à participação em sorteio, a qual ficará prejudicada se não mais houver o certame em razão do encerramento da promoção.
-
-§2º Fica estabelecida a multa de R$ 750,00, prevista no art. 80, IX, da Lei nº 7.799 de 19 de dezembro de 2002, para o estabelecimento que se negar a afixar, ou afixar em local não visível ao público, peça publicitária explicativa do Programa Nota Legal produzida pela SEFAZ, por dificultar a ação fiscalizadora pela quebra do princípio da transparência, na forma disciplinada em Portaria”.
-
-§ 3º Compete, ainda, à Secretaria de Estado da Fazenda/SEFAZ, à Secretaria Extraordinária de Política para as Comunidades – SEC em parceria com a Secretaria Extraordinária de Representação Social – SRS disciplinar os atos necessários e complementares à execução do disposto neste Decreto”.
-
-(Art. 8º e §§ - NR Dec. 38.956/24)
-
-§4º Compete à Secretaria de Estado da Fazenda- SEFAZ a realização do sorteio e incentivos a que se referem os incisos do art. 6º deste Decreto.
-
-(§ 4º - AC Dec. 38.956/24)
-
-
-Art. 9º A SEFAZ, em parceria com a Secretaria de Estado de Comunicação Social - SECOM e outros órgãos do Poder Executivo, promoverá campanhas de educação fiscal com o objetivo de informar, esclarecer e orientar a população sobre:
-
-I - o direito e o dever de exigir que o fornecedor cumpra suas obrigações tributárias e emita documento fiscal válido a cada operação ou prestação;
-
-II - o exercício do direito de que trata o art. 2º deste Decreto;
-
-III - os meios disponíveis para verificar se o fornecedor está adimplente com suas obrigações tributárias perante o Estado do Maranhão;
-
-IV - a verificação da geração do crédito relativo a determinada aquisição e do seu saldo de créditos;
-
-V - documentos fiscais e equipamentos a eles relativos.
-
-<!-- p. 9 -->
-ESTADO DO MARANHÃO
-
-§ 1º O estabelecimento fornecedor obriga-se a informar ao consumidor a possibilidade de solicitar a indicação do CPF ou CNPJ no documento fiscal relativo à operação, a ser fornecida em caráter opcional, a critério exclusivo do consumidor.
-
-§ 2º O descumprimento ao disposto no § 1º e aos demais deveres estabelecidos neste Decreto, por parte dos estabelecimentos comerciais e prestadores de serviço, caracteriza infração aos direitos dos consumidores, implicando aplicação de sanções administrativas previstas na Lei 8.078/90 - Código de Defesa do Consumidor, sem prejuízo da sanção prevista no § 2º do artigo 8º deste Decreto, quando for o caso.
-
-Art. 10. A SEFAZ divulgará e disponibilizará, por meio da internet, informações e estatísticas do Programa.
-
-Art. 11. Os créditos concedidos pelo Tesouro do Estado bem como os recursos destinados ao sorteio de prêmios poderão ser contabilizados pelo Poder Executivo à conta da receita do ICMS.
-
-Art. 12. Este Decreto entra em vigor na data de sua publicação, produzindo seus efeitos a partir do primeiro dia do primeiro mês subsequente à sua publicação.
-
-PALÁCIO DO GOVERNO DO ESTADO DO MARANHÃO, EM SÃO LUÍS, 31 DE JULHO DE 2015, 194º DA INDEPENDÊNCIA E 127º DA REPÚBLICA.
-
-<!-- p. 10 -->
-ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
 
 FLÁVIO DINO Governador do Estado do Maranhão
 

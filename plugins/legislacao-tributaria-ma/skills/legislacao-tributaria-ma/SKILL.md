@@ -21,12 +21,17 @@ Esta skill traz o **texto integral** das normas, extraído das fontes oficiais:
   ao RICMS, a um anexo ou ao CTE (ex.: Portaria nº 410/2025 – GABIN, que regulamenta o credenciamento do Anexo 4.24), e as
   **autônomas** de ICMS, que valem por si sem citar o RICMS (ex.: Decreto nº 20.498/2004, redução de base de cálculo de veículos
   novos). Ficam fora as administrativas (repasses, códigos de receita, licitações…) e as tabelas de valores de referência.
+- **Leis estaduais tributárias** além do CTE (pasta `normas/lei/`, cerca de 50): FUMACOP (Lei 8.205/2004), saldo credor de
+  exportação, incentivos (cultura, esporte, MAIS EMPRESAS, PROMARANHÃO, centros de distribuição, avicultura, refinaria,
+  siderurgia, grãos), Nota Legal, parcelamentos e REFIS, DT-e, Código de Defesa do Contribuinte. O portal da SEFAZ não publica
+  leis: o texto vem do **Legisla da Casa Civil** (consolidado, com as redações revogadas tachadas) ou, quando a lei não está lá,
+  do **PDF da Assembleia Legislativa** (lei como publicada: **pode não ter as alterações posteriores**; o cabeçalho avisa).
 - **CONFAZ**: os convênios ICMS, protocolos ICMS e ajustes SINIEF **citados** nesses documentos; as normas que **alteram, aderem,
   denunciam ou revogam** essas normas (citadas no cabeçalho e nas notas de alteração delas, ex.: o Prot. ICMS 50/16, que alterou o 41/08);
   e todas as do ano corrente. O texto das normas citadas já vem **consolidado** pelo CONFAZ, com as alterações incorporadas e as notas
   "Nova redação dada… pelo Prot. X"; a norma alteradora serve para conferir o texto original da alteração e suas regras de vigência.
 
-Os documentos (6.070 nesta edição: 143 da SEFAZ-MA, 2.324 normas complementares, 3.590 do CONFAZ) ficam agrupados em poucos arquivos `dados/*.md`, cada um começando por uma linha
+Os documentos (6.132 nesta edição: 143 da SEFAZ-MA, 2.377 normas complementares, 3.599 do CONFAZ) ficam agrupados em poucos arquivos `dados/*.md`, cada um começando por uma linha
 `<<<DOC caminho>>>`. Use sempre `scripts/buscar.py`, que separa os documentos e busca/lê cada um pelo seu caminho. `INDICE.md` (na raiz da skill) lista todos os documentos, com descrição,
 situação (vigente/parcial/revogado), data de atualização na fonte e caminho.
 
@@ -75,7 +80,10 @@ Rode os comandos a partir da pasta da skill (onde está este `SKILL.md`). No Win
      situação vem só das anotações do PDF e das revogações por outras normas da base. *autônoma anterior ao RICMS/2003 (vigência
      não verificada)*: confira se não foi revogada ou absorvida antes de aplicar.
    - *Nota de curadoria* no cabeçalho: informação conferida fora do portal (ex.: alteração por decreto que o portal não publica).
-     Normas que o portal não publica podem vir de outra fonte (ex.: LegisWeb); o cabeçalho avisa e traz o link.
+     Normas que o portal não publica podem vir de outra fonte (ex.: LegisWeb, Legisla da Casa Civil, Assembleia Legislativa);
+     o cabeçalho avisa e traz o link.
+   - *Leis estaduais*: a lei prevalece sobre o decreto que a regulamenta; cite a lei e o decreto. Lei de **parcelamento/REFIS**
+     tem prazo de adesão: diga que o prazo pode ter vencido ou sido prorrogado e confira antes de afirmar que está aberto.
    - sem etiqueta: nenhuma revogação identificada. **Não é garantia de vigência**, porque a detecção é automática e conservadora.
 5. **Siga as remissões.** Se o texto maranhense remete a um convênio ("Conv. ICMS 142/18", "Protocolo ICMS 41/08"), leia
    `confaz/<tipo>/<tipo>-NNN-AAAA.md` (ex.: `confaz/convenio/convenio-142-2018.md`, `confaz/protocolo/protocolo-041-2008.md`).
@@ -200,6 +208,7 @@ dados/*.md                      os documentos agrupados (lidos pelo buscar.py):
     catalogo/normas.md          catálogo de todas as normas complementares (data, ementa, remete a, situação)
     catalogo/confaz.md          catálogo de todas as normas do CONFAZ (ementa, situação, onde é citada)
     normas/<tipo>/*.md          portarias, resoluções, decretos e instruções normativas que remetem ao RICMS/anexos/CTE
+    normas/lei/*.md             leis estaduais tributárias fora do CTE (Legisla/STC ou Assembleia Legislativa)
     confaz/convenio/*.md        convênios ICMS (citados, suas alteradoras e os do ano corrente)
     confaz/protocolo/*.md       protocolos ICMS (citados, seus alteradores e os do ano corrente)
     confaz/ajuste/*.md          ajustes SINIEF (citados e seus alteradores)
