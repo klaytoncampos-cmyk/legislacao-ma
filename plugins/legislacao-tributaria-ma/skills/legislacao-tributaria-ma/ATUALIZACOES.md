@@ -1,5 +1,16 @@
 # Registro de atualizações da base
 
+## 2026-12-18 10:07
+
+- SEFAZ norma complementar NOVA: **PORTARIA Nº 466, DE 10 DE DEZEMBRO DE 2026**: Altera a Portaria nº 410-GABIN, de 03 de dezembro de 2025, que dispõe sobre os requisitos e procedimentos para credenciamento de estabelecimentos atacadistas de
+- SEFAZ norma complementar NOVA: **PORTARIA Nº 463, DE 10 DE DEZEMBRO DE 2026**: Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA, relativo ao exercício de 2027, e dá outras prov
+- CONFAZ citado e baixado: protocolo 31/1992
+- CONFAZ citado e baixado: protocolo 13/2007
+- CONFAZ citado e baixado: protocolo 9/2008
+- CONFAZ citado e baixado: protocolo 17/2008
+- CONFAZ citado e baixado: protocolo 98/2008
+- CONFAZ NOVO: protocolo 162/2026: "> PROTOCOLO ICMS Nº 162, DE 17 DE DEZEMBRO DE 2026 Publicado no DOU de 18.12.2026 Prorroga e altera as disposições do Protocolo ICMS nº 5, de 26 de janeiro de 2018, que dispõe sob
+
 ## 2026-12-17 17:30
 
 - Inclusão manual: **normas gerais nacionais** (pasta `normas/nacional/`), com texto compilado do Planalto: **CTN** (Lei 5.172/1966), **LC 87/1996** (Lei Kandir, já com a LC 190/2022), **LC 24/1975** e **LC 123/2006** (Simples Nacional). Ficam fora do cruzamento de revogações com as normas do Maranhão e vêm na busca depois das normas maranhenses.

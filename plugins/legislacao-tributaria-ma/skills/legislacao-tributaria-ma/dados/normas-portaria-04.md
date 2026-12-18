@@ -8,7 +8,7 @@ ementa: "Dispõe sobre a dispensa da emissão e impressão do comprovante de pag
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8547eed2-6d43-4452-a8e2-f8114d6f4f8c
 atualizado_na_fonte: "2026-10-27 18:31:40"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -111,7 +111,7 @@ ementa: "Determina a exclusão, para fins de apuração do Valor Adicionado Fisc
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=09935b40-39f9-4d20-be45-57918fdd8024
 atualizado_na_fonte: "2026-10-13 09:09:19"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -179,7 +179,7 @@ ementa: "Dispõe sobre os procedimentos a serem adotados, em caráter provisóri
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=65c1a24f-24a5-41b2-9d2d-28b0d53e6099
 atualizado_na_fonte: "2026-10-14 08:44:24"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -262,7 +262,7 @@ ementa: "Dispõe sobre os requisitos e procedimentos para credenciamento de cont
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e6115fa5-09fe-4a26-a7fc-063dbf419d63
 atualizado_na_fonte: "2026-10-22 10:07:18"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 4.24, RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -408,7 +408,7 @@ ementa: "Dispõe sobre a suspensão/cancelamento de benefícios fiscais de empre
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=5bfea00c-e43d-4f38-96d3-1dcf27cfc93c
 atualizado_na_fonte: "2026-10-20 08:22:33"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -599,7 +599,7 @@ ementa: "Altera a Portaria nº 175/2018 – GABIN, que dispõe sobre os critéri
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=a549f3ef-beef-4df7-a30a-6bf080d0659a
 atualizado_na_fonte: "2026-10-15 09:59:19"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -650,7 +650,7 @@ ementa: "Revoga os regimes especiais de tributação que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3f777afc-282f-4bfb-8976-1b479480139b
 atualizado_na_fonte: "2026-10-27 18:31:32"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -700,7 +700,7 @@ ementa: "Altera o Anexo III da Portaria 535/2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=9437e4f2-3832-4777-831f-837ea78c22ef
 atualizado_na_fonte: "2026-10-19 09:27:59"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -780,7 +780,7 @@ ementa: "Aprovar procedimento operacional padrão POP para concessão do de Ince
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1556c761-ee9d-44b3-baad-a81b7a96bdef
 atualizado_na_fonte: "2026-10-28 14:40:47"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -910,7 +910,7 @@ ementa: "Revoga os regimes especiais de tributação que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=210cd9b6-902d-4675-8067-df5ddf52b654
 atualizado_na_fonte: "2026-10-27 18:31:25"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -958,7 +958,7 @@ ementa: "Revoga os regimes especiais de tributação que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2ac3c262-fca2-44be-a3be-6d86a541df69
 atualizado_na_fonte: "2026-10-27 18:31:18"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1004,7 +1004,7 @@ ementa: "Dispõe sobre os requisitos e os procedimentos para o credenciamento pr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ac6e4f62-03ff-473f-9feb-1b462805c9e8
 atualizado_na_fonte: "2026-10-09 18:39:29"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 4.14, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1093,7 +1093,7 @@ ementa: "Revoga os regimes especiais de tributação que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=58d814a9-f0c9-4154-93e3-18fb5fad0c42
 atualizado_na_fonte: "2026-10-27 18:31:11"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1141,7 +1141,7 @@ ementa: "Modifica a Portaria nº 410-GABIN, de 03 de dezembro de 2025, que disp�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=722179fa-06fa-4164-8e8e-e24fb7a80cd1
 atualizado_na_fonte: "2026-10-29 08:49:58"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 4.24, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1217,7 +1217,7 @@ ementa: "Fixa valores e estabelece prazos para o pagamento do IPVA, relativo ao 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c2602d40-4777-41f7-8104-9b2d04783157
 atualizado_na_fonte: "2026-10-28 14:12:30"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1309,7 +1309,7 @@ ementa: "Institui o Laboratório de Inovação em Planejamento Fiscal, Fiscaliza
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ce171ce4-9b0a-4475-8365-34bced645ca8
 atualizado_na_fonte: "2026-11-13 08:37:33"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1573,7 +1573,7 @@ ementa: "Disciplina o Plantão Fiscal de orientação tributária, de pedidos de
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c0281a17-e458-4b50-a549-51f28bff70f9
 atualizado_na_fonte: "2026-10-15 10:01:47"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1707,7 +1707,7 @@ ementa: "Dispõe sobre os requisitos e procedimentos para credenciamento de empr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8e171a34-c154-410a-a986-9d7aeb81f407
 atualizado_na_fonte: "2026-10-15 10:02:05"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.3, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1813,7 +1813,7 @@ ementa: "Revoga os Regimes Especiais que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2d0f1c8c-ff63-4353-aad5-ced6f00fc6aa
 atualizado_na_fonte: "2026-10-27 18:30:58"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1868,7 +1868,7 @@ ementa: "Revoga os Regime Especial que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4a5c020c-09a1-4b4e-985d-6c2a1fa16dab
 atualizado_na_fonte: "2026-10-27 18:30:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1926,7 +1926,7 @@ ementa: "Dispõe sobre a complementação da alíquota do ICMS, relativa às ope
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3a8cbcf2-5e63-43b9-85bd-bca6ee083871
 atualizado_na_fonte: "2026-10-27 18:30:45"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 84.8
@@ -3807,7 +3807,7 @@ ementa: "A organização do Programa de Estímulo à Cidadania Tributária do Es
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f69c2688-4b90-48c7-bbee-58c7f7161885
 atualizado_na_fonte: "2026-10-27 18:30:34"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4324,7 +4324,7 @@ ementa: "Aprovar procedimento operacional padrão para concessão do regime espe
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3f53ccce-6d7b-4aaf-b1b6-f3e3f71485f5
 atualizado_na_fonte: "2026-10-27 11:42:32"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4671,7 +4671,7 @@ ementa: "Revoga a Portaria nº 538/2015 - GABIN, de 18 de novembro de 2015, que 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3508b7e8-c790-4c15-a6c7-55c089c389a8
 atualizado_na_fonte: "2026-10-21 10:02:42"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4715,7 +4715,7 @@ ementa: "Revoga os Regimes Especiais que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f4e72790-98f0-4670-8a76-83b75a1ea9fe
 atualizado_na_fonte: "2026-10-27 18:30:02"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4769,7 +4769,7 @@ ementa: "Altera o Anexo Único da Portaria 390/15, que dispõe sobre a complemen
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7df31904-c199-468d-9382-6201867c62ff
 atualizado_na_fonte: "2026-10-19 10:58:29"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5048,7 +5048,7 @@ ementa: "Dispõe sobre a vedação de restrição cadastral e fiscal dos débito
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7c8e900c-d1d9-4dfa-83b2-99ec668ccf14
 atualizado_na_fonte: "2026-10-13 11:34:22"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5094,7 +5094,7 @@ ementa: "Altera o Anexo III da Portaria 535/2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=bd8bd9b2-a665-4b1f-add8-43dbe3cf04a3
 atualizado_na_fonte: "2026-10-21 10:02:19"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5177,7 +5177,7 @@ ementa: "Dispõe sobre a fixação de critérios eletrônicos para identificaç�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4ead593d-964f-46ed-846b-4cf3c6120c27
 atualizado_na_fonte: "2026-10-27 08:37:50"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5257,7 +5257,7 @@ ementa: "Dispensar os contribuintes vinculados aos CNPJ raiz, relacionados no an
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=533abb72-7540-4760-a37c-970c10ce548f
 atualizado_na_fonte: "2026-10-19 09:36:50"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5425,7 +5425,7 @@ ementa: "Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Pr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=80868e3f-257a-4f72-a746-324c8eada030
 atualizado_na_fonte: "2026-10-09 16:26:27"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5507,7 +5507,7 @@ ementa: "Prorrogar até 27 de setembro de 2021, o prazo para os contribuintes do
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1c7eafd4-2c33-4cc2-9881-ad976c325789
 atualizado_na_fonte: "2026-10-19 09:37:12"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5554,7 +5554,7 @@ ementa: "Revoga os Regimes Especiais que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f70a6516-1883-4021-b9bf-ddb825eced3f
 atualizado_na_fonte: "2026-10-19 10:57:27"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5600,7 +5600,7 @@ ementa: "Ficam expressamente revogados os Regimes Especiais nº 02/2014 e 19/201
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e599ddbc-cc09-4c51-94a1-1e2996a5093b
 atualizado_na_fonte: "2026-10-19 10:57:06"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5646,7 +5646,7 @@ ementa: "Considerando que, somente no mês de junho do corrente ano, a Declaraç
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ab6554f8-67e4-430d-82ed-cb12f294240b
 atualizado_na_fonte: "2026-10-28 14:59:55"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5701,7 +5701,7 @@ ementa: "Aprova o Manual de Orientação da Escrituração Fiscal Digital-EFD."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7356e680-7979-4559-8c66-66a9ee8432b6
 atualizado_na_fonte: "2026-10-09 16:27:33"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5760,7 +5760,7 @@ ementa: "Fica revogado o Regime Especial nº 03/2014, de 16 de outubro de 2014."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2fd12711-ea62-4d3f-93e4-846d18861948
 atualizado_na_fonte: "2026-10-19 10:56:41"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5806,7 +5806,7 @@ ementa: "Dispõe sobre os requisitos e procedimentos para credenciamento de cont
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=88a016ef-0f39-40cb-8e59-aa4b6ebf9499
 atualizado_na_fonte: "2026-11-09 09:40:34"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 4.24, RICMS"
 situacao: "PARCIALMENTE REVOGADA"
 percentual_tachado: 17.0
@@ -6016,7 +6016,7 @@ ementa: "Divulgar os índices de participação dos municípios maranhenses, pro
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6ec23c57-3b9f-46b9-9a6e-2e4bb7f94e4a
 atualizado_na_fonte: "2026-10-28 14:59:49"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6063,7 +6063,7 @@ ementa: "Revoga os Regime Especial que especifica."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e0224a7f-7185-42d6-ada7-04b8f02b04a6
 atualizado_na_fonte: "2026-10-27 18:19:08"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6111,7 +6111,7 @@ ementa: "Fica revogado o Regime Especial n° 16/2013."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=329b18c4-5398-44e8-bf30-faada6df623d
 atualizado_na_fonte: "2026-10-19 10:54:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6157,7 +6157,7 @@ ementa: "Alterar o Anexo Único da Portaria nº 84 – GABIN, de 05 de março de
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ca56264d-2ef0-4c97-bf8b-426ef225a6a9
 atualizado_na_fonte: "2026-10-27 17:41:09"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6281,7 +6281,7 @@ ementa: "Altera o Anexo III da Portaria 535/2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=44cf9ccc-7b8d-4d12-a666-0b97ce3de076
 atualizado_na_fonte: "2026-10-27 14:31:35"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6361,7 +6361,7 @@ ementa: "Dispõe sobre os requisitos e procedimentos para credenciamento de empr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=56bb10f0-8636-421f-92e1-e1056397d7a8
 atualizado_na_fonte: "2026-10-09 18:46:23"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6471,7 +6471,7 @@ ementa: "Fica revogado o Regime Especial n° 15/2012."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=72c151b6-c0d4-4bbc-a041-f99861c6e572
 atualizado_na_fonte: "2026-10-19 10:54:30"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6517,7 +6517,7 @@ ementa: "Outras hipóteses de suspensão de ofício de inscrição cadastral de 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8d4c4eed-2205-4153-b14f-0cf499cc2495
 atualizado_na_fonte: "2026-10-28 14:59:39"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6591,7 +6591,7 @@ ementa: "Fixa valores e estabelece prazos para o pagamento do IPVA, relativo ao 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=478cf30d-5f88-407b-a083-2c409f92a9a2
 atualizado_na_fonte: "2026-10-27 17:40:47"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6755,7 +6755,7 @@ ementa: "Disciplina os procedimentos que devem ser adotados pelas microempresas 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=7a58659a-3343-4116-97f8-2b93c1c913a1
 atualizado_na_fonte: "2026-10-15 10:06:39"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6859,7 +6859,7 @@ ementa: "Ficam dispensados da emissão e impressão do comprovante de pagamento 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=14913274-3188-4c77-a0f0-afd425463316
 atualizado_na_fonte: "2026-10-28 14:39:58"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6907,7 +6907,7 @@ ementa: "Dispõe sobre a vedação de restrição cadastral e fiscal dos débito
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=01ed1801-5697-475f-ac6e-38deb8003505
 atualizado_na_fonte: "2026-10-13 11:37:04"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6950,7 +6950,7 @@ ementa: "Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Pr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=813efe5d-187f-4494-91e8-27171f7d0c76
 atualizado_na_fonte: "2026-10-19 10:29:57"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7028,7 +7028,7 @@ ementa: "Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Pr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1d2c06ef-6fb2-4db7-8646-e4b8e9afe0c6
 atualizado_na_fonte: "2026-10-19 10:22:56"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7105,7 +7105,7 @@ ementa: "Dispõe sobre a mudança da situação da empresa em início de ativida
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=07539e25-bca3-485b-b17c-df411036daa3
 atualizado_na_fonte: "2026-10-27 18:18:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "PARCIALMENTE REVOGADA"
 percentual_tachado: 18.2
@@ -7231,7 +7231,7 @@ ementa: "Altera o Anexo III da Portaria 535/2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3f65952d-00dc-4382-8b31-ba17fafb9f28
 atualizado_na_fonte: "2026-10-19 09:41:12"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7311,7 +7311,7 @@ ementa: "Prorrogar, excepcionalmente, até 26 de dezembro de 2018, o prazo para 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=319487f5-1eb2-4c0d-8c9b-837dc7a0494a
 atualizado_na_fonte: "2026-10-27 17:40:10"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7359,7 +7359,7 @@ ementa: "Ficam expressamente revogados os Regimes Especiais a seguir."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=fd5c7bb8-817b-4730-92a9-28e2694296f7
 atualizado_na_fonte: "2026-10-19 10:28:46"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7417,7 +7417,7 @@ ementa: "Aprova a relação das empresas que operam com o comércio exterior, lo
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=33a7bc10-92d2-45be-91ea-3d7ba8f1a284
 atualizado_na_fonte: "2026-10-27 09:25:43"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7460,7 +7460,7 @@ ementa: "Autorizar a inscrição no Cadastro de Contribuinte deste Estado do Ins
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0470d671-629f-4a6e-8623-8986c608ad4c
 atualizado_na_fonte: "2026-10-27 18:18:30"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7504,7 +7504,7 @@ ementa: "Prorrogar, para 20 de janeiro de 2012, o prazo de entrega dos arquivos 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=ce448f82-d2c0-4249-b83d-83bd9ab48a2f
 atualizado_na_fonte: "2026-10-28 14:39:30"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 18, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7554,7 +7554,7 @@ ementa: "Dispõe sobre o Sistema de Arrecadação do Estado do Maranhão."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f0affcec-3891-4b97-82bf-a85493d0a30d
 atualizado_na_fonte: "2026-10-09 18:48:45"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7940,7 +7940,7 @@ ementa: "Dispõe sobre limites de alçada para autorização de pagamento de req
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=63a705d8-e352-47dd-8b70-947a679bd11b
 atualizado_na_fonte: "2026-10-19 09:42:44"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 6.6
@@ -8012,7 +8012,7 @@ ementa: "Dispõe sobre a concessão de crédito presumido de ICMS, nas opera- ç
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0da140f3-675c-41ef-a55c-bef7affd84b6
 atualizado_na_fonte: "2026-10-15 10:15:37"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8076,7 +8076,7 @@ ementa: "Alterar o valor de referência para fins de cobrança de ICMS do produt
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=cb03376e-f111-4d45-8f3d-37a5d864a335
 atualizado_na_fonte: "2026-10-27 18:18:21"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8133,7 +8133,7 @@ ementa: "Alterar o valor de referência para fins de cobrança de ICMS do produt
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=80e614fc-e11a-476b-a05f-c70a827e1e0d
 atualizado_na_fonte: "2026-10-27 18:18:12"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8190,7 +8190,7 @@ ementa: "Dispõe sobre o Sistema de Arrecadação do Estado e dá outras provid�
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=673b71db-e85f-4a1c-92bf-b15e52362170
 atualizado_na_fonte: "2026-10-13 14:13:53"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8554,7 +8554,7 @@ ementa: "Alterar o valor de referência para fins de cobrança de ICMS do produt
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=417d03bd-13b6-4739-861a-c61ee1c2b18d
 atualizado_na_fonte: "2026-10-22 09:48:13"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8611,7 +8611,7 @@ ementa: "Alterar o valor de referência para fins de cobrança de ICMS do produt
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0d66cf58-0d43-46e4-9882-e20bf6d2f491
 atualizado_na_fonte: "2026-10-28 11:38:50"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8670,7 +8670,7 @@ ementa: "Dispõe sobre critérios para a utilização do crédito presumido prev
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=4c28b53f-239a-4ac3-8896-7dd8110138b0
 atualizado_na_fonte: "2026-10-15 10:17:17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.5, RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8804,6 +8804,84 @@ DÊ-SE CIÊNCIA, PUBLIQUE-SE E CUMPRA-SE.
 SECRETARIA DE ESTADO DA FAZENDA, em São Luís, 16 de outubro de 2023.
 
 MARCELLUS RIBEIRO ALVES Secretário de Estado da Fazenda
+<<<DOC normas/portaria/portaria-463-2026-25333.md>>>
+---
+documento: "PORTARIA Nº 463, DE 10 DE DEZEMBRO DE 2026"
+tipo: portaria
+numero: 463
+data: "2026-12-10"
+ementa: "Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA, relativo ao exercício de 2027, e dá outras providências."
+orgao: SEFAZ-MA
+fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0da9703f-6d38-4706-bc72-5ad1fee7da71
+atualizado_na_fonte: "2026-12-18 09:00:38"
+extraido_em: "2026-12-18"
+remete_a: "CTE"
+situacao: "vigente (sem revogação identificada)"
+percentual_tachado: 0.0
+---
+
+# PORTARIA Nº 463, DE 10 DE DEZEMBRO DE 2026
+
+_Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA, relativo ao exercício de 2027, e dá outras providências._
+
+**Data:** 2026-12-10  
+**Remete a:** CTE  
+**Situação:** vigente (sem revogação identificada)
+
+> Convenção: `~~texto~~` = tachado no PDF oficial (revogado/alterado). `<!-- p. N -->` = página do PDF.
+<!-- p. 1 -->
+ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
+
+PORTARIA N º 463/2026 - GABIN SÃO LUÍS, 10 DE DEZEMBRO DE 2026.
+DOE n° 221, de 10.12.26
+
+Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Propriedade de Veículos Automotores - IPVA, relativo ao exercício de 2027, e dá outras providências.
+
+O SECRETÁRIO DE ESTADO DA FAZENDA, no uso de suas atribuições e tendo em vista o que dispõem os artigos 95 e 96 da Lei nº 7.799, de 19 de dezembro de 2002 e o parágrafo único do artigo 19 e artigo 20 do Decreto nº 20.685, de 23 de julho de 2004,
+
+R E S O L V E:
+
+Art. 1º Fixar os valores do Imposto sobre a Propriedade de Veículos Automotores – IPVA para o exercício de 2027, constantes da tabela do Anexo Único desta Portaria, referente a veículos automotores terrestres usados.
+
+Parágrafo único. Os valores do IPVA referidos no caput deste artigo foram calculados com base nos preços dos veículos obtidos mediante pesquisa aplicada pela Fundação Instituto de Pesquisas Econômicas - FIPE.
+
+Art. 2º Estabelecer que o pagamento do tributo, referente aos veículos terrestres usados, obedecerá aos seguintes prazos:
+
+Final de placa
+
+Cota Única 1ª Cota 2ª Cota 3ª Cota Início da fiscalização 1 e 2 26/02/2027 05/03/2027 02/04/2027 07/05/2027 07/06/2027 3 e 4 26/02/2027 12/03/2027 09/04/2027 14/05/2027 14/06/2027 5 e 6 26/02/2027 19/03/2027 16/04/2027 21/05/2027 21/06/2027 7 e 8 26/02/2027 29/03/2027 23/04/2027 28/05/2027 28/06/2027 9 e 0 26/02/2027 31/03/2027 30/04/2027 31/05/2027 01/07/2027
+
+<!-- p. 2 -->
+ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
+
+Parágrafo Único. A data de início da fiscalização a que se refere o quadro acima não alcança os veículos credenciados pelo DETRAN/MA, na condição de veículos de aprendizagem de propriedade de Centro de Formação de Condutores, cuja exigência para efeito de permanência, renovação ou de credenciamento novo poderá se dar, a critério do DETRAN/MA, desde a data de vencimento da 3ª cota, conforme o dígito final das placas.
+
+Art. 3º Vedar o parcelamento de valores iguais ou inferiores a R$ 100,00 (cem reais), bem como o parcelamento de valores relativos ao primeiro emplacamento.
+
+Art. 4º Conceder desconto de 10% (dez por cento) para pagamento antecipado do IPVA, apenas em cota única, até 26 de fevereiro de 2027.
+
+Art. 5º Estabelecer que o pagamento do IPVA dar-se-á:
+I – em cota única;
+II – de forma parcelada, em três cotas iguais e sucessivas, de acordo com as datas de vencimento acima estabelecidas, observado os seguintes critérios:
+
+a) caso haja atraso no pagamento das referidas cotas, estas poderão ser quitadas com acréscimo de multa e juros moratórios calculados a partir do vencimento das mesmas.
+
+b) as cotas deverão ser quitadas em ordem crescente, de forma que o pagamento da segunda cota fique condicionado ao pagamento da primeira, e assim sucessivamente.
+
+Art. 6º As marcas/modelos que não constem na tabela do Anexo Único serão incluídas durante o exercício de 2027, juntamente com o valor do respectivo imposto, com base na mesma metodologia descrita no Parágrafo Único do Art. 1º.
+
+Art. 7º Esta Portaria será publicada no Diário Oficial do Estado, e produzirá seus efeitos a partir de 1º de janeiro de 2027.
+
+DÊ-SE CIÊNCIA, PUBLIQUE-SE E CUMPRA-SE.
+SECRETARIA DE ESTADO DA FAZENDA DO MARANHÃO, em São Luís, 10 de dezembro de 2026.
+
+
+MARCELLUS RIBEIRO ALVES
+
+Secretário de Estado da Fazenda
+
+<!-- p. 3 -->
+ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
 <<<DOC normas/portaria/portaria-464-2004-12569.md>>>
 ---
 documento: "PORTARIA Nº 464, DE 29 DE JULHO DE 2004"
@@ -8814,7 +8892,7 @@ ementa: "Divulga os índices provisórios de participação dos municípios mara
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=98aeb340-c462-4488-be30-8d104be904a8
 atualizado_na_fonte: "2026-10-27 09:25:17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8849,6 +8927,87 @@ SECRETARIA DE ESTADO DA FAZENDA, SÃO LUIS, 29 DE JULHO DE 2004.
 
 
 JOSÉ DE JESUS DO ROSÁRIO AZZOLINI Secretário de Estado da Fazenda CEGAT /UNINF / JLCS
+<<<DOC normas/portaria/portaria-466-2026-25334.md>>>
+---
+documento: "PORTARIA Nº 466, DE 10 DE DEZEMBRO DE 2026"
+tipo: portaria
+numero: 466
+data: "2026-12-10"
+ementa: "Altera a Portaria nº 410-GABIN, de 03 de dezembro de 2025, que dispõe sobre os requisitos e procedimentos para credenciamento de estabelecimentos atacadistas de produtos farmacêuticos, de que trata o Anexo 4.24 do RICMS."
+orgao: SEFAZ-MA
+fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c5bd8153-18ea-4421-9138-090ac0e144fe
+atualizado_na_fonte: "2026-12-18 09:02:01"
+extraido_em: "2026-12-18"
+remete_a: "Anexo 4.24, RICMS"
+situacao: "vigente (sem revogação identificada)"
+percentual_tachado: 0.0
+---
+
+# PORTARIA Nº 466, DE 10 DE DEZEMBRO DE 2026
+
+_Altera a Portaria nº 410-GABIN, de 03 de dezembro de 2025, que dispõe sobre os requisitos e procedimentos para credenciamento de estabelecimentos atacadistas de produtos farmacêuticos, de que trata o Anexo 4.24 do RICMS._
+
+**Data:** 2026-12-10  
+**Remete a:** Anexo 4.24, RICMS  
+**Situação:** vigente (sem revogação identificada)
+
+> Convenção: `~~texto~~` = tachado no PDF oficial (revogado/alterado). `<!-- p. N -->` = página do PDF.
+<!-- p. 1 -->
+ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
+
+PORTARIA Nº 466/2026 – GABIN, DE 10 DE DEZEMBRO DE 2026.
+OE n° 222, de 11.12.26
+
+Altera a Portaria nº 410-GABIN, de 03 de dezembro de 2025, que dispõe sobre os requisitos e procedimentos para credenciamento de estabelecimentos atacadistas de produtos farmacêuticos, de que trata o Anexo 4.24 do RICMS.
+
+O SECRETÁRIO DE ESTADO DA FAZENDA, no uso de suas atribuições legais, conferidas pelo art. 69, inciso II, da Constituição Estadual, e considerando o disposto no Anexo 4.24 do Regulamento do ICMS, SEI 2026.16101.06593.
+
+RESOLVE:
+
+Art. 1º Os dispositivos abaixo relacionados da Portaria nº 410-GABIN, de 03 de dezembro de 2025, passam a vigorar com a seguinte redação:
+
+I – os incisos VI e VII e os §§ 1º e 2º do art. 3º:
+
+“Art. 3º………………………………………………………
+VI – em suas operações, o montante das saídas dos produtos relacionados nos itens I, II, III, VII, VIII, IX, XII, XIII, XVII, XVIII e XIX da Tabela I do Anexo 4.24 do RICMS, quando comparado ao montante das saídas de todos os produtos constantes da referida Tabela, não atinja o percentual mínimo de 40% (quarenta por cento), tomando-se como base de aferição cada ano-calendário e considerando-se somente os valores acumulados durante os meses de vigência do benefício; (NR)
+VII – em suas operações, o valor das saídas dos produtos relacionados na Tabela I do Anexo 4.24 do RICMS, inclusive aquelas destinadas a estabelecimentos do mesmo grupo econômico, não apresente agregação mínima de 30% (trinta por cento) sobre o custo das respectivas mercadorias, considerando-se, para fins de apuração, o conjunto dessas operações em cada
+
+<!-- p. 2 -->
+ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
+
+ano-calendário e somente os valores acumulados durante os meses de vigência do benefício; (NR)
+§ 1º Nos casos de contribuintes solicitantes de credenciamento ou de renovação que não tenham atendido a um ou a ambos os requisitos previstos nos incisos VI e VII do caput nos últimos 3 (três) meses de atividade, o credenciamento poderá ser concedido, excepcionalmente e uma única vez, pelo prazo estabelecido no § 1º do art. 5º desta Portaria, desde que atendidos os demais requisitos previstos na legislação.
+§ 2º Encerrado o prazo de credenciamento excepcional de que trata o § 1º deste artigo, a renovação ficará condicionada à apresentação do respectivo pedido, observados os prazos estabelecidos no § 7º deste artigo, e à comprovação do cumprimento da totalidade dos requisitos previstos na legislação, considerando-se, para fins de aferição dos percentuais estabelecidos nos incisos VI e VII do caput, as operações realizadas durante o período de vigência do credenciamento excepcional.” (NR)
+
+Art. 2º Ficam acrescentados os §§ 9º, 10, 11 e 12 ao art. 3º da Portaria nº 410- GABIN, de 03 de dezembro de 2025, com a seguinte redação:
+
+“Art.……………………………………………………
+§ 9º Para fins de aferição dos percentuais previstos nos incisos VI e VII do caput, serão computadas as saídas correspondentes a operações tributáveis pelo ICMS, incluídas, exclusivamente para fins de apuração dos referidos percentuais, as transferências de mercadorias entre estabelecimentos, ainda que não sujeitas à incidência do imposto.
+§ 10. Para fins de apuração do percentual de agregação previsto no inciso VII do caput, será considerado o custo correspondente às mercadorias objeto das saídas computadas na forma do § 9º deste artigo, inclusive aquelas objeto de transferência, assegurada a correspondência entre os valores das saídas e os respectivos custos.
+§ 11. Para fins de apuração dos percentuais previstos nos incisos VI e VII do caput, deverão ser excluídos os valores correspondentes às operações canceladas e deduzidos os valores relativos às devoluções de mercadorias, observada, quando aplicável, a correspondente adequação dos respectivos custos.
+
+<!-- p. 3 -->
+ESTADO DO MARANHÃO SECRETARIA DE ESTADO DA FAZENDA
+
+§ 12. O credenciamento excepcional previsto no § 1º deste artigo não será concedido ao contribuinte que já tenha usufruído de credenciamento excepcional decorrente do não atendimento dos requisitos previstos nos incisos VI ou VII do caput, inclusive aquele concedido com fundamento na redação anterior dos §§ 1º e 2º deste artigo.”
+
+Art. 3º Os critérios de aferição dos percentuais previstos nos incisos VI e VII do art. 3º da Portaria nº 410-GABIN, de 03 de dezembro de 2025, com as alterações introduzidas por esta Portaria, serão aplicados:
+
+I – às operações realizadas a partir de 1º de janeiro de 2026, observados os respectivos períodos de vigência do benefício;
+
+II – aos pedidos de credenciamento e de renovação pendentes de decisão administrativa na data de publicação desta Portaria;
+
+III – aos pedidos de credenciamento e de renovação apresentados a partir da data de publicação desta Portaria.
+
+Parágrafo único. A aplicação do disposto neste artigo não implica a reabertura automática de processos administrativos definitivamente decididos anteriormente à publicação desta Portaria.
+
+Art. 4º Esta Portaria entra em vigor na data de sua publicação.
+DÊ-SE CIÊNCIA, PUBLIQUE-SE E CUMPRA-SE.
+SECRETARIA DE ESTADO DA FAZENDA DO MARANHÃO, EM SÃO LUÍS, 10 DE DEZEMBRO DE 2026.
+
+MARCELLUS RIBEIRO ALVES
+
+Secretário de Estado da Fazenda
 <<<DOC normas/portaria/portaria-470-2011-13474.md>>>
 ---
 documento: "PORTARIA Nº 470, DE 31 DE AGOSTO DE 2011"
@@ -8859,7 +9018,7 @@ ementa: "A organização do Programa de Estímulo à Cidadania Fiscal do Estado 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=b719c7d8-e056-4396-a8a6-9aa929907ac3
 atualizado_na_fonte: "2026-10-28 14:39:17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9398,7 +9557,7 @@ ementa: "Prorrogar, excepcionalmente, até 27 de outubro de 2017, o prazo para o
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=eeb23e20-15c5-4624-bfee-b5045ea76e16
 atualizado_na_fonte: "2026-10-22 09:45:20"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9445,7 +9604,7 @@ ementa: "Altera o Anexo III da Portaria 535/2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=3a1c3cf6-7fd6-44de-ae32-bb6fd3224994
 atualizado_na_fonte: "2026-10-19 09:56:33"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9525,7 +9684,7 @@ ementa: "Os incisos I e II do art. 2º da portaria Nº 423/GABIN de 18 de setemb
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2f40e1d8-5ddb-4fa3-be80-d1c06393cd23
 atualizado_na_fonte: "2026-10-28 14:58:52"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9575,7 +9734,7 @@ ementa: "Dispõe sobre o acesso ao banco de dados, especificamente para consulta
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=844ccb14-3f04-4aba-801d-30cfaa0de154
 atualizado_na_fonte: "2026-10-27 09:22:19"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9643,7 +9802,7 @@ ementa: "Aprova o Procedimento Operacional Padrão (POP) que dispõe sobre a reg
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=93f0fc37-3ef4-421e-8ba5-f90489e1670a
 atualizado_na_fonte: "2026-10-28 14:58:44"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9693,7 +9852,7 @@ ementa: "Altera o Anexo Único da Portaria 390/15, que dispõe sobre a complemen
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=f919d4fa-4309-43d2-a3cf-27a7dd6f774f
 atualizado_na_fonte: "2026-10-27 18:17:30"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9834,7 +9993,7 @@ ementa: "Alterar o valor de referência para fins de cobrança de ICMS do produt
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=11c2a62a-cd56-4a0e-a7b3-628062897a80
 atualizado_na_fonte: "2026-10-27 18:17:04"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9890,7 +10049,7 @@ ementa: "Excluir do regime de antecipação do imposto previsto nos incisos III,
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0ef3aade-56d3-41f9-b117-03b939373575
 atualizado_na_fonte: "2026-10-28 14:58:35"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -9953,7 +10112,7 @@ ementa: "Definir, com base no § 6°, do artigo 66 da Lei nº 7.799, de 19 de de
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=1825f6eb-7ffa-49de-97d9-598c406aead2
 atualizado_na_fonte: "2026-10-28 14:39:00"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 3.3, RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -10007,7 +10166,7 @@ ementa: "Aprova o Procedimento Operacional Padrão - POP nº. 1/2019."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=8e1365a9-0ef5-4958-b212-e619b26cebdf
 atualizado_na_fonte: "2026-10-14 09:00:05"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -10381,7 +10540,7 @@ ementa: "Dispõe sobre regras complementares à outorga de crédito de ICMS nas 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=18a4fbd1-c9cc-4af0-90f8-b8d7c8ee77b3
 atualizado_na_fonte: "2026-10-21 09:39:40"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 4.11, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -10510,7 +10669,7 @@ ementa: "Altera o Anexo III da Portaria 535/2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=594cabd7-3a0d-42ff-94b9-a7d8ea06e19f
 atualizado_na_fonte: "2026-10-14 09:01:22"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -10584,7 +10743,7 @@ ementa: "Dispensar os contribuintes vinculados aos CNPJ raiz, relacionados no an
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=278e5744-7b64-49cc-99b5-8944a86a0a91
 atualizado_na_fonte: "2026-10-19 09:57:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -13683,7 +13842,7 @@ ementa: "Alterar a medida de referência para fins de cobrança de ICMS do produ
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=c4291a0c-f205-4332-8667-7ffe0920b2cc
 atualizado_na_fonte: "2026-10-27 18:14:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -13732,7 +13891,7 @@ ementa: "Os valores do Imposto sobre a Propriedade de Veículos Automotores – 
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=43f50204-4466-487e-8136-3a16acec37e9
 atualizado_na_fonte: "2026-10-28 10:24:12"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -13811,7 +13970,7 @@ ementa: "Dispõe sobre a criação da Unidade de Auditoria e Monitoramento Espec
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=6ae200de-2071-4da8-a908-551c22c7d235
 atualizado_na_fonte: "2026-10-22 09:43:14"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -13892,7 +14051,7 @@ ementa: "Deverá ser cobrado antecipadamente na primeira unidade fazendária des
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=96a90703-931a-415e-a3d8-4c8ab666447e
 atualizado_na_fonte: "2026-10-28 14:38:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 4.32, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -13946,7 +14105,7 @@ ementa: "Deverá ser cobrado antecipadamente na primeira unidade fazendária des
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=09be636d-f8a0-4f5b-82b0-c97e77a86eb4
 atualizado_na_fonte: "2026-10-28 14:38:44"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -13996,7 +14155,7 @@ ementa: "Dispõe sobre a concessão de crédito presumido de ICMS, nas operaçõ
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=958fca1c-ab0d-481b-829a-8f88f7af5b85
 atualizado_na_fonte: "2026-10-15 10:38:51"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.5, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14069,7 +14228,7 @@ ementa: "Alterar o percentual do crédito a glosar dos produtos abaixo especific
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e9dc4d6e-d685-49fb-951f-93dee6a8d398
 atualizado_na_fonte: "2026-10-28 14:38:30"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14124,7 +14283,7 @@ ementa: "Prorrogar, excepcionalmente, até 31 de outubro de 2017, o prazo para o
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0ba468ed-1e6f-4aa9-8161-c7b5754894b5
 atualizado_na_fonte: "2026-10-22 09:42:31"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14171,7 +14330,7 @@ ementa: "Altera o Anexo III da Portaria 535/ 2015 - GABIN."
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=0cdd1c7b-9fab-426a-98fc-1819348d874f
 atualizado_na_fonte: "2026-10-21 09:36:07"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.4, RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14248,7 +14407,7 @@ ementa: "Fixa valores e estabelece prazos para o pagamento do Imposto sobre a Pr
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=605fa924-96a2-438e-953a-72f9dffb412a
 atualizado_na_fonte: "2026-10-09 18:57:39"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14327,7 +14486,7 @@ ementa: "Dispõe sobre os requisitos e procedimentos para credenciamento de cont
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=2bb1b874-e31c-48bd-812b-4407abd2e48f
 atualizado_na_fonte: "2026-10-22 09:40:03"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14385,7 +14544,7 @@ ementa: "Dispõe sobre prazo para recadastramento de contribuintes produtores ru
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=584ea88f-c7f2-4b82-a359-767fad272862
 atualizado_na_fonte: "2026-10-15 10:40:40"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14447,7 +14606,7 @@ ementa: "Dispõe sobre os requisitos e procedimentos concernentes ao credenciame
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=e392a827-cfad-403e-82fd-bfe2723456e8
 atualizado_na_fonte: "2026-10-22 09:39:18"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -14551,7 +14710,7 @@ ementa: "Dispõe sobre a cobrança complementar do Imposto sobre Operações Rel
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=73f61b9c-0b1a-4c67-a687-9d904672817b
 atualizado_na_fonte: "2026-10-28 14:57:52"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -14654,7 +14813,7 @@ ementa: "Institui o Sistema de Fiscalização e Monitoramento do Agronegócio �
 orgao: SEFAZ-MA
 fonte: https://portal-sgc.sefaz.ma.gov.br/sgc/api/portal/arquivos/public/identificador?identificador=fae7c837-dcb8-40ec-b821-9370b0b7fb2a
 atualizado_na_fonte: "2026-10-15 10:57:58"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "Anexo 1.3, Anexo 1.5, RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0

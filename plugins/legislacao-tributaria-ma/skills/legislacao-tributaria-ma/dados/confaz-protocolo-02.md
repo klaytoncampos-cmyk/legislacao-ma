@@ -1,3 +1,443 @@
+<<<DOC confaz/protocolo/protocolo-019-2006.md>>>
+---
+documento: "PROTOCOLO ICMS 19/06"
+tipo: protocolo
+numero: 19
+ano: 2006
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt019_06
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/06
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 19/06
+
+Publicado no DOU de 14.07.06.
+
+Altera o Protocolo ICMS 10/03, que cria Sistema de Controle Interestadual de Mercadorias em Trânsito(SCIMT) e institui o Passe Fiscal Interestadual (PFI).
+
+Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, Sergipe e Tocantins,
+
+neste ato representados pelos respectivos Secretários de Fazenda, Finanças ou Tributação, tendo em vista o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n º 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira
+
+O Protocolo ICMS 10/03 , de 9 de abril de 2003, fica acrescido dos dispositivos a seguir indicados com as seguintes redações:
+
+I – o § 4º à cláusula segunda:
+
+"§ 4º O Passe Fiscal Interestadual poderá ser emitido pelo contribuinte, desde que autorizado pela unidade federada signatária de sua localização.";
+
+II – o item 18 e seus subitens ao Anexo II:
+
+"18. SOLVENTES:
+
+| | NCM | PRODUTO |
+| 18.1. | 2707.10.00 | Benzol (benzenos); |
+| 18.2 | 2707.20.00 | Tolenol (tolueno); |
+| 18.3. | 2707.30.00 | Xilol (xilenos); |
+| 18.4 | 2707.40.00 | Naftaleno; |
+| 18.5 | 2707.50.00 | Outras misturas de hidrocarbonetos aromáticos que destilam, incluídas as perdas, uma fração superior ou igual a 65% , em volume, a 250°C, segundo o método ASTM D 86; |
+| 18.6 | 2710.11.10 | Hexano comercial; |
+| 18.7 | 2710.11.30 | Aguarrás mineral ("white spirit"); |
+| 18.8 | 2710.11.49 | Outras naftas; |
+| 18.9 | 2710.19.19 | Outros querosenes; |
+| 18.10 | 2901.10.00 | Hidrocarbonetos acíclicos saturados; |
+| 18.11 | 2902.11.00 | Cicloexano; |
+| 18.12 | 2902.19 | Outros hidrocarbonetos cíclicos, ciclânicos, ciclênicos, cicloterpênicos; |
+| 18.13 | 2902.20.00 | Benzeno; |
+| 18.14 | 2902.30.00 | Tolueno; |
+| 18.15 | 2902.4 | Xilenos; |
+| 18.16 | 3814.00.00 | Solventes e diluentes orgânicos compostos, não especificados nem compreendidos em outras posições. |
+
+".
+
+Cláusula segunda
+
+Nos termos do inciso IV do § 2º da cláusula segunda do Protocolo ICMS 10/03 , as unidades federadas signatárias resolvem implementar o controle do produto constante do item 18 do Anexo II a partir de 1º de setembro de 2006.
+
+Cláusula terceira
+
+Ficam estendidas ao Estado de Tocantins as disposições contidas no Protocolo ICMS 10/03 .
+
+Cláusula quarta
+
+Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
+
+Cuiabá, MT, 7 de julho de 2006.
+<<<DOC confaz/protocolo/protocolo-019-2009.md>>>
+---
+documento: "PROTOCOLO ICMS 19/09"
+tipo: protocolo
+numero: 19
+ano: 2009
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt019_09
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/09
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 19, DE 3 DE ABRIL DE 2009
+
+· Publicado no DOU de 16.04.09, pelo Despacho 88/09 .
+
+Dispõe sobre a cessão, sem ônus, pelo Estado de Pernambuco, de cópia do “Sistema e-Fisco”, de sua propriedade, para ser exclusivamente utilizado, aperfeiçoado, reproduzido e distribuído no âmbito do Governo do Estado do Mato Grosso do Sul.
+
+Os Estados de Pernambuco e do Mato Grosso do Sul , neste ato representados pelos seus Secretários de Fazenda, presentes à 133ª reunião ordinária do Conselho Nacional de Política Fazendária, realizada na cidade de Teresina – PI, no dia 3 de abril de 2009, tendo em vista o disposto no art. 199 da Lei nº 5.172, de 25 de outubro de 1966, Código Tributário Nacional, e o disposto no Protocolo ICMS 16/2005, de 1º de julho de 2005,
+
+Considerando o ambiente nacional de discussão normativa e operacional para integração das administrações tributárias nas esferas de competência federal, estadual e municipal;
+
+Considerando a adoção, pelos órgãos signatários, de soluções com abordagens convergentes quanto ao escopo dos projetos e abrangência do universo de contribuintes envolvidos;
+
+Considerando a comprovada eficiência e resultados obtidos pela Secretaria da Fazenda do Estado de Pernambuco no desenvolvimento do Sistema e-Fisco, para adequar-se facilmente aos diversos projetos nacionais de integração das bases de dados e sistemas tributários, construído com tecnologia WEB, proporcionando facilidade de navegação para o usuário e maior integração com as modernas tecnologias existentes no mercado, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Estado de Pernambuco compromete-se a ceder ao Estado do Mato Grosso do Sul, sem ônus, o “Sistema e-Fisco”, de sua propriedade, para livre uso, reprodução ou modificação, no âmbito do Governo do Estado de Mato Grosso do Sul, observadas as disposições do Protocolo ICMS 16/2005 , de 1º de julho de 2005.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
+<<<DOC confaz/protocolo/protocolo-019-2010.md>>>
+---
+documento: "PROTOCOLO ICMS 19/10"
+tipo: protocolo
+numero: 19
+ano: 2010
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt019_10
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/10
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 19 , DE 20 DE JANEIRO DE 2010
+
+· Publicado no DOU de 27.01.10, pelo Despacho 70/10 .
+
+Altera o Protocolo ICMS 128/09, que dispõe sobre a substituição tributária nas operações com instrumentos musicais.
+
+Os Estados de Minas Gerais e do Maranhão , neste ato representados pelos seus respectivos Secretários de Fazenda, em Brasília, no dia 20 de janeiro de 2010, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996, e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O Anexo Único do Protocolo ICMS 128/09 passa a vigorar com a seguinte redação:
+
+“ANEXO ÚNICO
+
+| CÓDIGO NCM/SH | DESCRIÇÃO | MVA (%) ORIGINAL | |
+| 92.01 | Pianos, mesmo automáticos; cravos e outros instrumentos de cordas, com teclado | 25,73 | |
+| 92.02 | Outros instrumentos musicais de cordas (por exemplo: guitarras (violões), violinos, harpas) | 35,10 | |
+| 92.05 | Outros instrumentos musicais de sopro (por exemplo: clarinetes, trompetes, gaitas de foles) | 43,88 | |
+| 9206.00.00 | Instrumentos musicais de percussão (por exemplo: tambores, caixas, xilofones, pratos, castanholas, maracás) | 32,47 | |
+| 92.07 | Instrumentos musicais cujo som é produzido ou deva ser amplificado por meios elétricos (por exemplo: órgãos, guitarras, acordeões) | 36,52 | |
+| 92.09 | Partes (mecanismos de caixas de música, por exemplo) e acessórios (por exemplo, cartões, discos e rolos para instrumentos mecânicos) de instrumentos musicais; metrônomos e diapasões de todos os tipos. | 35,39 | |
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos, a partir da data prevista em decreto do Poder Executivo.
+<<<DOC confaz/protocolo/protocolo-019-2011.md>>>
+---
+documento: "PROTOCOLO ICMS 19/11"
+tipo: protocolo
+numero: 19
+ano: 2011
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt019_11
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/11
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 19, DE 1º DE ABRIL DE 2011
+
+· Publicado no DOU de 07.04.11, pelo Despacho 50/11 .
+
+Altera o Protocolo ICMS 42/09 que estabelece a obrigatoriedade da utilização da Nota Fiscal Eletrônica (NF-e) em substituição à Nota Fiscal, modelo 1 ou 1-A, pelo critério de CNAE e operações com os destinatários que especifica.
+
+Os Estados do Acre, Amazonas, Alagoas, Amapá, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e Distrito Federal, neste ato representados pelos seus respectivos Secretários de Fazenda e Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no § 2º da Cláusula Primeira do Ajuste SINIEF 07/05, de 30 de setembro de 2005, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Ficam acrescentados os §§ 3º e 4º à cláusula segunda do Protocolo ICMS 42/09 , de 03 de julho de 2009, com a seguinte redação:
+
+“§ 3º O disposto no inciso I do caput desta cláusula somente se aplica nas operações internas destinadas à Empresa Brasileira de Correios e Telégrafos a partir de 1º de agosto de 2011.”;
+
+“§ 4º O disposto no inciso I do caput desta cláusula somente se aplica nas operações internas destinadas aos Estados do Amapá, Minas Gerais, Pernambuco e o Distrito Federal à partir de 1º de outubro de 2011.”.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, retroagindo seus efeitos a 1º de abril de 2011.
+<<<DOC confaz/protocolo/protocolo-019-2013.md>>>
+---
+documento: "PROTOCOLO ICMS 19/13"
+tipo: protocolo
+numero: 19
+ano: 2013
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt019_13
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/13
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 19, DE 24 DE JANEIRO DE 2013
+
+· Publicado no DOU de 05.02.13 pelo Despacho 19/13 .
+
+Altera o Protocolo ICMS 103/12, que dispõe sobre a substituição tributária nas operações com bebidas quentes.
+
+Os Estados do Espírito Santo, Minas Gerais, Paraná, Rio Grande do Sul e Santa Catarina , neste ato representados pelos seus respectivos Secretários de Fazenda,considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, e o disposto nos Convênios ICMS 81/93 , de 10 de setembro de 1993, e 70/97 , de 25 de julho de 1997, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira No Protocolo ICMS 103/12 , de16 de agosto de 2012, ficam acrescentados os §§ 3º e 4º à cláusula segunda, conforme segue:
+
+"§ 3º Em substituição ao disposto no inciso I, o disposto neste Protocolo não se aplica às operações entre estabelecimentos de empresas interdependentes e às transferências, que destinem mercadorias a estabelecimento de contribuinte localizado nos Estados do Paraná oudo Rio Grande do Sul, exceto se o destinatário for exclusivamente varejista.
+
+§ 4º Para fins do disposto nesta cláusula, consideram-se estabelecimentos de empresas interdependentes quando:
+
+a) uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges e filhos menores, for titular de mais de 50% (cinqüenta por cento) do capital da outra;
+
+b) uma delas tiver participação na outra de 15% (quinze por cento) ou mais do capital social, por si, seus sócios ou acionistas, bem assim por intermédio de parentes destes até o segundo grau e respectivos cônjuges, se a participação societária for de pessoa física (Lei federal 4.502/64, art. 42, I, e Lei federal 7.798/89, art. 9°);
+
+c) uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio com funções de gerência, ainda que exercidas sob outra denominação (Lei federal 4.502/64, art. 42, II);
+
+d) uma tiver vendido ou consignado à outra, no ano anterior, mais de 20% (vinte por cento), no caso de distribuição com exclusividade em determinada área do território nacional, e mais de 50% (cinqüenta por cento), nos demais casos, do seu volume de vendas (Lei federal 4.502/64, art. 42, III);
+
+e) uma delas, por qualquer forma ou título, for a única adquirente, de um ou de mais de um dos produtos da outra, ainda quando a exclusividade se refira à padronagem, marca ou tipo do produto (Lei federal 4.502/64, art. 42, parágrafo único, I);
+
+f) uma vender à outra, mediante contrato de participação ou ajuste semelhante, produto que tenha fabricado ou importado (Lei federal 4.502/64, art. 42, parágrafo único, II).”
+
+Cláusula segunda Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em Decreto do Poder Executivo.
+<<<DOC confaz/protocolo/protocolo-019-2020.md>>>
+---
+documento: "PROTOCOLO ICMS 19/20"
+tipo: protocolo
+numero: 19
+ano: 2020
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt019_20
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/20
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 19/20, DE 31 DE JULHO DE 2020
+
+Publicado no DOU de 03.08.2020, pelo Despacho 31/20.
+
+Altera o Protocolo ICM 11/85, dispõe sobre a substituição tributária nas operações com cimento de qualquer espécie.
+
+Os Estados do Acre, Alagoas, Amapá, Bahia, Ceará, Espírito Santos, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e Tocantins e o Distrito Federal, neste ato representados por seus respectivos Secretários de Fazenda, Finanças, Receita, Economia ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, e o disposto no Convênio ICMS 142/18, de 14 de dezembro de 2018, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Fica alterado o inciso I do § 1º da cláusula quarta do Protocolo ICM 11/85, de 27 de junho de 1985, que passa a vigorar com a seguinte redação:
+
+“I - a prevista na legislação interna dos Estados de Mato Grosso, Paraná, Rio Grande do Sul, Santa Catarina, São Paulo e Sergipe nas operações destinadas àqueles Estados;”
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/protocolo/protocolo-019-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 19/26"
+tipo: protocolo
+numero: 19
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt019_26
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 19/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 19, DE 23 DE FEVEREIRO DE 2026
+
+Publicado no DOU de 24.02.26, pelo Despacho 10/26.
+
+Revoga o Protocolo ICMS nº 55, de 11 de agosto de 2011, que dispõe sobre a substituição tributária nas operações com cosméticos, perfumaria, artigos de higiene pessoal e de toucador.
+
+Os Estados de Amapá e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira O Protocolo ICMS nº 55, de 11 de agosto de 2011, publicado no Diário Oficial da União de 18 de agosto de 2011, fica revogado.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de abril de 2026.
+
+Amapá - Jesus de Nazaré Almeida Vidal, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-020-1989.md>>>
+---
+documento: "PROTOCOLO ICMS 20/89"
+tipo: protocolo
+numero: 20
+ano: 1989
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1989/pt020_89
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 20/89
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 20/89
+
+· Publicado no DOU de 06.06.89.
+
+Dispõe sobre a adesão do Estado do Acre ao Protocolo ICM 11/85, de 27.06.85, e dá outras providências.
+
+Os Estados do Acre, Alagoas, Bahia, Ceará, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraíba, Paraná, Rio de Janeiro, Rio Grande do Sul, Santa Catarina, São Paulo, Sergipe e Rondônia, neste ato representados pelos respectivos Secretários de Fazenda ou Finanças, reunidos em Brasília, DF, no dia 29 de maio de 1989, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira Ficam estendidas ao Estado do Acre as disposições do Protocolo ICM 11/85 , de 27 de junho de 1985 alterado pelos Protocolos ICM 09/86, de 15 de julho de 1986, 09/87, de 30 de junho de 1987, 22/87, de 8 de dezembro de 1987 e 08/88, de 29 de março de 1988.
+
+Cláusula segunda A cláusula quinta do Protocolo ICM 11/85 passa a ter a seguinte redação:
+
+"Cláusula quinta O imposto retido pelo contribuinte substituto será recolhido até o 15º (décimo quinto) dia do mês subseqüente ao da saída da mercadoria, em banco oficial estadual, signatário do Convênio patrocinado pela Associação Brasileira de Bancos Comerciais Estaduais.
+
+Parágrafo único. O recolhimento em favor do Estado de Mato Grosso do Sul será feito nos bancos por ele credenciados."
+
+Cláusula terceira Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de julho de 1989.
+
+Brasília, DF, 29 de maio de 1989.
+<<<DOC confaz/protocolo/protocolo-020-1996.md>>>
+---
+documento: "PROTOCOLO ICMS 20/96"
+tipo: protocolo
+numero: 20
+ano: 1996
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1996/pt020_96
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 20/96
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 20/96
+
+Publicado no DOU de 02.10.96
+
+Dispõe sobre a exclusão do Estado de Santa Catarina dos Protocolos ICM 15/85 e 19/85, que tratam da substituição tributária nas operações com filme fotográfico e cinematográfico e "slide" e com disco fonográfico e fita virgem ou gravada, respectivamente.
+
+Os Estados de Alagoas, Amazonas, Ceará, Mato Grosso do Sul, Pará Paraíba, Pernambuco, Rio Grande do Norte, Rio de Janeiro, Santa Catarina e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, Finanças ou Tributação, reunidos em Gramado, RS, no dia 13 de setembro de 1996, considerando o disposto no parágrafo único do artigo 25 do Anexo único ao Convênio ICM 66/88 , de 14 de dezembro de 1988, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira
+
+Fica o Estado de Santa Catarina excluído dos Protocolos ICM 15/85 e 19/85 , de 25 de julho de 1985.
+
+Cláusula segunda
+
+Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 1996.
+
+Gramado, RS, 13 de setembro de 1996.
+<<<DOC confaz/protocolo/protocolo-020-1998.md>>>
+---
+documento: "PROTOCOLO ICMS 20/98"
+tipo: protocolo
+numero: 20
+ano: 1998
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt020_98
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 20/98
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 20/98
+
+Publicação DOU de 24.06.98.
+
+Dispõe sobre a adesão do Estado de Minas Gerais as disposições do Protocolo ICM 19/85, que instituiu o regime de substituição tributária para operações com disco fonográfico, fita virgem ou gravada.
+
+Os Estados do Acre, Alagoas. Amazonas, Bahia, Ceará, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, São Paulo, Sergipe e o Distrito Federal, neste ato representados pelos seus respectivos Secretários de Fazenda, Finanças ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira
+
+Ficam estendidas ao Estado de Minas Gerais as disposições dos Protocolos ICM 19/85 , de 25 de julho de 1985.
+
+Cláusula segunda
+
+Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de julho de 1998.
+
+Brasília, DF, 11 de maio de 1998.
+<<<DOC confaz/protocolo/protocolo-020-2004.md>>>
+---
+documento: "PROTOCOLO ICMS 20/04"
+tipo: protocolo
+numero: 20
+ano: 2004
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt020_04
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 20/04
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 20/04
+
+Publicado no DOU de 06.05.04.
+
+Ver Prot. ICMS
+
+53/06 .
+
+Esclarece a abrangência do Protocolo ICMS 46/00.
+
+Os Secretários de Fazenda, Finanças ou Tributação dos Estados de Alagoas, Bahia, Ceará, Maranhão, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe,
+
+reunidos na cidade de Recife, PE, no dia 16 de abril de 2004, tendo em vista o disposto nos artigos 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e
+
+Considerando que a celebração do Protocolo ICMS 46/00 foi realizada com a motivação e concordância dos estabelecimentos moageiros em harmonizar a cobrança do ICMS substituição tributária nas operações com trigo em grão, e exclusivamente farinha de trigo e seus derivados;
+
+Considerando que na elaboração do Protocolo ICMS 46/00 foi considerado o rendimento de 75% (setenta e cinco por cento) relativo à farinha de trigo obtida na moagem do trigo em grão;
+
+Considerando a correspondência da Associação de Moinhos de Trigo do N/NE do Brasil datada de 13/04/2004 e endereçada à Secretaria da Fazenda do Estado do Ceará;
+
+Considerando a necessidade de esclarecer a abrangência do disposto no Protocolo ICMS 46/00, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira
+
+A carga tributária resultante da cobrança do ICMS sobre o trigo em grão de que trata o Protocolo ICMS 46/00 , corresponde exclusivamente às operações com este produto e às operações subseqüentes com farinha de trigo e seus derivados.
+
+Cláusula segunda
+
+Considera-se para efeito da carga tributária de que trata a cláusula anterior, que o processo de moagem do trigo em grão resulta em um percentual de obtenção, em volume, de 75% (setenta e cinco por cento) de farinha de trigo.
+
+Parágrafo único A sistemática de tributação de que trata o
+
+Protocolo ICMS 46/00 não alcança o percentual restante de 25% (vinte e cinco por cento) relativo ao farelo resultante da moagem do trigo em grão.
+
+Cláusula terceira
+
+Este protocolo entra em vigor na data de sua publicação.
+
+Recife, PE, 16 abril de 2004.
 <<<DOC confaz/protocolo/protocolo-020-2005.md>>>
 ---
 documento: "PROTOCOLO ICMS 20/05"
@@ -6,7 +446,7 @@ numero: 20
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt020_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 20/05
@@ -261,7 +701,7 @@ numero: 20
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt020_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 20/10
@@ -305,7 +745,7 @@ numero: 20
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt020_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 20/13
@@ -552,7 +992,7 @@ numero: 20
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt020_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 20/19
@@ -586,7 +1026,7 @@ numero: 20
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt020_20
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 20/20
@@ -618,7 +1058,7 @@ numero: 20
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt020_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 20/26
@@ -648,7 +1088,7 @@ numero: 21
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt021_92
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/92
@@ -684,7 +1124,7 @@ numero: 21
 ano: 1996
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1996/pt021_96
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/96
@@ -718,7 +1158,7 @@ numero: 21
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt021_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/00
@@ -752,7 +1192,7 @@ numero: 21
 ano: 2003
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2003/pt021_03
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/03
@@ -844,7 +1284,7 @@ numero: 21
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt021_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/05
@@ -874,7 +1314,7 @@ numero: 21
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt021_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/10
@@ -939,7 +1379,7 @@ numero: 21
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt021_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/19
@@ -971,7 +1411,7 @@ numero: 21
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt021_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 21/26
@@ -1001,7 +1441,7 @@ numero: 22
 ano: 1987
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1987/pt022_87
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 22/87
@@ -1171,7 +1611,7 @@ numero: 22
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt022_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 22/08
@@ -1347,7 +1787,7 @@ numero: 22
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt022_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 22/10
@@ -1424,7 +1864,7 @@ numero: 22
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt022_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 22/11
@@ -1573,7 +2013,7 @@ numero: 22
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt022_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 22/13
@@ -1601,7 +2041,7 @@ numero: 22
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt022_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 22/26
@@ -1631,7 +2071,7 @@ numero: 23
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt023_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 23/00
@@ -1665,7 +2105,7 @@ numero: 23
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt023_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 23/05
@@ -1695,7 +2135,7 @@ numero: 23
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt023_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 23/10
@@ -1723,7 +2163,7 @@ numero: 23
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt023_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 23/14
@@ -1906,7 +2346,7 @@ numero: 23
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt023_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 23/16
@@ -1990,7 +2430,7 @@ numero: 23
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt023_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 23/26
@@ -2020,7 +2460,7 @@ numero: 24
 ano: 1997
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1997/pt024_97
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/97
@@ -2252,7 +2692,7 @@ numero: 24
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt024_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/99
@@ -2288,7 +2728,7 @@ numero: 24
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt024_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/00
@@ -2322,7 +2762,7 @@ numero: 24
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt024_04
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/04
@@ -2356,7 +2796,7 @@ numero: 24
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt024_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/05
@@ -2392,7 +2832,7 @@ numero: 24
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt024_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/08
@@ -2470,7 +2910,7 @@ numero: 24
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt024_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/12
@@ -2500,7 +2940,7 @@ numero: 24
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt024_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 24/26
@@ -2530,7 +2970,7 @@ numero: 25
 ano: 1985
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt025_85
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 25/85
@@ -2642,7 +3082,7 @@ numero: 25
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt025_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/99
@@ -2676,7 +3116,7 @@ numero: 25
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt025_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/00
@@ -2710,7 +3150,7 @@ numero: 25
 ano: 2001
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2001/pt025_01
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/01
@@ -2744,7 +3184,7 @@ numero: 25
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt025_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/08
@@ -2836,7 +3276,7 @@ numero: 25
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt025_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/11
@@ -3130,7 +3570,7 @@ numero: 25
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt025_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/21
@@ -3160,7 +3600,7 @@ numero: 25
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt025_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 25/26
@@ -3190,7 +3630,7 @@ numero: 26
 ano: 1985
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt026_85
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 26/85
@@ -3278,7 +3718,7 @@ numero: 26
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt026_92
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/92
@@ -3324,7 +3764,7 @@ numero: 26
 ano: 1997
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1997/pt026_97
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/97
@@ -3362,7 +3802,7 @@ numero: 26
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt026_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/99
@@ -3396,7 +3836,7 @@ numero: 26
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt026_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/00
@@ -3430,7 +3870,7 @@ numero: 26
 ano: 2001
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2001/pt026_01
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/01
@@ -3472,7 +3912,7 @@ numero: 26
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt026_04
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/04
@@ -3659,7 +4099,7 @@ numero: 26
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt026_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/05
@@ -3681,7 +4121,7 @@ numero: 26
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt026_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/06
@@ -3727,7 +4167,7 @@ numero: 26
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt026_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/07
@@ -3763,7 +4203,7 @@ numero: 26
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt026_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/08
@@ -3805,7 +4245,7 @@ numero: 26
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt026_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/13
@@ -3930,7 +4370,7 @@ numero: 26
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt026_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/14
@@ -4078,7 +4518,7 @@ numero: 26
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt026_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/19
@@ -4108,7 +4548,7 @@ numero: 26
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt026_20
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/20
@@ -4177,7 +4617,7 @@ numero: 26
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt026_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 26/26
@@ -4215,7 +4655,7 @@ numero: 27
 ano: 1985
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt027_85
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 27/85
@@ -4278,7 +4718,7 @@ numero: 27
 ano: 1996
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1996/pt027_96
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/96
@@ -4316,7 +4756,7 @@ numero: 27
 ano: 1997
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1997/pt027_97
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/97
@@ -4350,7 +4790,7 @@ numero: 27
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt027_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/98
@@ -4386,7 +4826,7 @@ numero: 27
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt027_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/99
@@ -4420,7 +4860,7 @@ numero: 27
 ano: 2001
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2001/pt027_01
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/01
@@ -4462,7 +4902,7 @@ numero: 27
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt027_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/05
@@ -4500,7 +4940,7 @@ numero: 27
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt027_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/06
@@ -4616,7 +5056,7 @@ numero: 27
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt027_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/07
@@ -4652,7 +5092,7 @@ numero: 27
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt027_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/09
@@ -5019,7 +5459,7 @@ numero: 27
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt027_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/13
@@ -5123,7 +5563,7 @@ numero: 27
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt027_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/16
@@ -5165,7 +5605,7 @@ numero: 27
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt027_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/19
@@ -5206,7 +5646,7 @@ numero: 27
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt027_20
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/20
@@ -5242,7 +5682,7 @@ numero: 27
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/pt027_24
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/24
@@ -5424,7 +5864,7 @@ numero: 27
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt027_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 27/26
@@ -5454,7 +5894,7 @@ numero: 28
 ano: 1985
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt028_85
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 28/85
@@ -5515,7 +5955,7 @@ numero: 28
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt028_91
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/91
@@ -5549,7 +5989,7 @@ numero: 28
 ano: 1997
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1997/pt028_97
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/97
@@ -5587,7 +6027,7 @@ numero: 28
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt028_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/98
@@ -5621,7 +6061,7 @@ numero: 28
 ano: 2002
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2002/pt028_02
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/02
@@ -5675,7 +6115,7 @@ numero: 28
 ano: 2003
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2003/pt028_03
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/03
@@ -5711,7 +6151,7 @@ numero: 28
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt028_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/07
@@ -5747,7 +6187,7 @@ numero: 28
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt028_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/09
@@ -6625,7 +7065,7 @@ numero: 28
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt028_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/14
@@ -6798,7 +7238,7 @@ numero: 28
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt028_20
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/20
@@ -6834,7 +7274,7 @@ numero: 28
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt028_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 28/26
@@ -6864,7 +7304,7 @@ numero: 29
 ano: 1996
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1996/pt029_96
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/96
@@ -6900,7 +7340,7 @@ numero: 29
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt029_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/98
@@ -6934,7 +7374,7 @@ numero: 29
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt029_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/99
@@ -6968,7 +7408,7 @@ numero: 29
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt029_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/06
@@ -7006,7 +7446,7 @@ numero: 29
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt029_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/07
@@ -7042,7 +7482,7 @@ numero: 29
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt029_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/08
@@ -7124,7 +7564,7 @@ numero: 29
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt029_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/09
@@ -7388,7 +7828,7 @@ numero: 29
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt029_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/13
@@ -7500,7 +7940,7 @@ numero: 29
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt029_20
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/20
@@ -7530,7 +7970,7 @@ numero: 29
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt029_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/21
@@ -7560,7 +8000,7 @@ numero: 29
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt029_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 29/26
@@ -7597,7 +8037,7 @@ numero: 30
 ano: 1997
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1997/pt030_97
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/97
@@ -7647,7 +8087,7 @@ numero: 30
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt030_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/98
@@ -7681,7 +8121,7 @@ numero: 30
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt030_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/99
@@ -7715,7 +8155,7 @@ numero: 30
 ano: 2003
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2003/pt030_03
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/03
@@ -7749,7 +8189,7 @@ numero: 30
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt030_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/06
@@ -7787,7 +8227,7 @@ numero: 30
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt030_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/07
@@ -7841,7 +8281,7 @@ numero: 30
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt030_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/14
@@ -7949,7 +8389,7 @@ numero: 30
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt030_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/16
@@ -7979,7 +8419,7 @@ numero: 30
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt030_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/19
@@ -8019,7 +8459,7 @@ numero: 30
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt030_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/21
@@ -8049,7 +8489,7 @@ numero: 30
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2023/pt030_23
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/23
@@ -8079,7 +8519,7 @@ numero: 30
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt030_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 30/26
@@ -8129,7 +8569,7 @@ numero: 31
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt031_91
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/91
@@ -8183,6 +8623,156 @@ Cláusula segunda
 Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, para produzir efeito a partir de 1º de outubro de 1991.
 
 Brasília, DF, 26 de setembro de 1991.
+<<<DOC confaz/protocolo/protocolo-031-1992.md>>>
+---
+documento: "PROTOCOLO ICMS 31/92"
+tipo: protocolo
+numero: 31
+ano: 1992
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt031_92
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 31/92
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 31/92
+
+Publicado no DOU de 06.08.92.
+
+Alterado pelo Prot. ICMS
+
+43/92 .
+
+Adesão do MT, pelo Prot. ICMS
+
+41/92 , efeitos a partir de01.11.92.
+
+Adesão do DF, pelo Prot. ICMS
+
+48/92 , efeitos a partir de 01.01.93.
+
+Adesão do TO, pelo Prot. ICMS
+
+11/93 , efeitos a partir de 01.06.93.
+
+Adesão de GO, pelo Prot. ICMS
+
+27/93 , efeitos a partir de 01.10.93.
+
+Adesão do CE, pelo Prot. ICMS
+
+36/93 , efeitos a partir de 01.01.94.
+
+Adesão do RS, pelo Prot. ICMS
+
+37/93 , efeitos a partir de 01.02.94.
+
+Dispõe sobre a substituição tributária nas operações com tintas em geral.
+
+Os Estados de Mato Grosso do Sul, Minas Gerais, Paraná, Rio de Janeiro, Rio Grande do Sul, Santa Catarina e São Paulo, neste ato representados pelos respectivos Secretários de Fazenda ou Finanças, tendo em vista o disposto no parágrafo único do artigo 25 do Anexo Único ao Convênio ICM 66/88 , de 14 de dezembro de 1988, conjugado com as disposições do artigo 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Nova redação dada ao caput da cláusula primeira pelo Protocolo ICMS 43/92, efeitos a partir de 01.10.92.
+
+Cláusula primeira
+
+Nas operações interestaduais com tintas e vernizes, classificados nas posições 3208, 3209 e 3210, exceto o produto classificado na posição 3210.00.0300, da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado - NBM/SH, realizadas por estabelecimento industrial ou importador com destino a contribuintes estabelecidos no Estado de Mato Grosso do Sul, fica atribuída ao estabelecimento industrial ou importador, na qualidade de sujeito passivo por substituição, a responsabilidade pela retenção e recolhimento do ICMS devido pelas subseqüentes saídas, realizadas por estabelecimento atacadista ou varejista.
+
+Redação original
+
+, efeitos até 30.09.92.
+
+Cláusula primeira Nas operações interestaduais com tintas e vernizes, classificados nas posições 3208 e 3209 da Nomenclatura Brasileira de Mercadorias - Sistema Harmonizado (NBM/SH), realizadas por estabelecimento industrial ou importador com destino a contribuintes estabelecidos no Estado de Mato Grosso do Sul, fica atribuída ao estabelecimento industrial ou importador, na qualidade de sujeito passivo por substituição, a responsabilidade pela retenção e recolhimento do ICMS devido pelas subseqüentes saídas, realizadas por estabelecimento atacadista ou varejista.
+
+Nova redação dada ao § 1º pelo Protocolo ICMS 43/92, efeitos a partir de 01.10.92.
+
+§ 1º O disposto nesta cláusula aplica-se também aos solventes, massa corrida, massa plástica (3214.10.0200); cera de polir (3404), massa de polir (3405), xadrez pó e assemelhados (2821, 3204 e 3206), piche (2706), carbolineum (2707), vedapren (2715), vedacit (3823.40.0100) e demais vedantes;
+
+Redação original
+
+, efeitos até 30.09.92.
+
+§ 1º O disposto nesta cláusula aplica-se também aos solventes, massa corrida e seladores.
+
+§ 2º Quando a saída interestadual for realizada por estabelecimento atacadista, distribuidor do fabricante, o Fisco do Estado destinatário da mercadoria poderá credenciar aquele como sujeito passivo por substituição.
+
+Cláusula segunda
+
+O regime de que trata este Protocolo não se aplica:
+
+I - à transferência de mercadorias entre estabelecimentos da empresa industrial ou importadora;
+
+II - às operações entre sujeitos passivos por substituição, industrial ou importador.
+
+Parágrafo único. Na hipótese desta cláusula, a substituição tributária caberá ao estabelecimento destinatário que promova a saída da mercadoria para estabelecimento de pessoa diversa.
+
+Cláusula terceira
+
+O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas, no Estado de destinação da mercadoria, sobre o preço máximo de venda a varejo fixado pela autoridade competente ou pelo próprio industrial ou importador, deduzindo-se, do valor obtido, o imposto devido pelas suas próprias operações.
+
+Nova redação dada ao parágrafo único pelo Protocolo ICMS 43/92, efeitos a partir de 01.10.92.
+
+Parágrafo único. Na hipótese de não haver preço máximo fixado nos termos do disposto no caput , a base de cálculo para a retenção será o montante formado pelo preço praticado pelo industrial, importador, depósito ou atacadista, incluídos o frete e/ou carreto até o estabelecimento varejista, IPI e demais despesas debitadas ao estabelecimento destinatário, adicionada, ainda, a parcela de quarenta por cento sobre o referido montante."
+
+Redação original
+
+, efeitos até 30.09.92.
+
+Parágrafo único. Na hipótese de não haver preço máximo fixado nos termos do disposto no caput , a base de cálculo para a retenção será o montante formado pelo preço praticado pelo industrial importador, depósito ou atacadista, incluídos o frete e/ou carreto até o estabelecimento varejista, IPI e demais despesas debitadas ao estabelecimento destinatário, adicionada, ainda, a parcela de sessenta por cento sobre o referido montante.
+
+Cláusula quarta
+
+O imposto retido pelo sujeito passivo por substituição será recolhido em banco oficial estadual signatário do Convênio patrocinado pela Associação Brasileira de Bancos Comerciais Estaduais, até o dia nove do mês subseqüente ao da remessa da mercadoria, mediante a Guia Nacional de Recolhimento de Tributos Estaduais.
+
+Parágrafo único. O imposto poderá também ser recolhido até o dia quinze do mês subseqüente ao da remessa da mercadoria, desde que com o valor monetariamente atualizado, na forma que dispuser a legislação do Estado de Mato Grosso do Sul.
+
+Cláusula quinta
+
+Por ocasião da saída da mercadoria, o sujeito passivo por substituição emitirá Nota Fiscal que contenha, além das indicações exigidas na legislação, o valor que serviu de base de cálculo para a retenção e o valor do imposto retido.
+
+Cláusula sexta
+
+O Estado de Mato Groso do Sul poderá atribuir ao sujeito passivo por substituição número de inscrição e código de atividade econômica, no seu Cadastro de Contribuintes.
+
+Parágrafo único. Para os fins previstos no caput , o sujeito passivo por substituição remeterá à Secretaria de Fazenda do Estado de destinação da mercadoria:
+
+I - requerimento solicitando sua inscrição no Cadastro de Contribuintes do Estado;
+
+II - cópia do instrumento constitutivo da empresa;
+
+III - cópia do documento de inscrição no Cadastro de Contribuintes do Ministério da Economia, Fazenda e Planejamento (CGC);
+
+IV - certidão negativa de débito de natureza tributária para com o Estado onde for sediado.
+
+Cláusula sétima
+
+O sujeito passivo por substituição informará à Secretaria de Fazenda ou Finanças do Estado de destinação da mercadoria, até o dia quinze de cada mês, o montante das operações abrangidas por este Protocolo, efetuadas no mês anterior, contendo os seguintes elementos:
+
+I - nome e número de inscrição estadual do destinatário;
+
+II - número e valor da Nota Fiscal; e
+
+III - valor do imposto retido.
+
+Parágrafo único. O Estado de destinação da mercadoria poderá instituir documento próprio para a apresentação das informações a que se refere esta cláusula.
+
+Cláusula oitava
+
+Constituem parcelas do crédito tributário do Estado de Mato Grosso do Sul os valores correspondentes ao imposto retido, à atualização monetária, às multas e aos demais acréscimos legais.
+
+Cláusula nona
+
+A fiscalização do sujeito passivo por substituição poderá ser exercida pelo Fisco do estado de destinação da mercadoria, mediante credenciamento prévio na Secretaria de Fazenda ou Finanças do estado do estabelecimento do remetente.
+
+Cláusula décima
+
+Este Protocolo entra em vigor na data da publicação no Diário Oficial da União, aplicando-se às operações efetuadas a partir de 1º de setembro de 1992.
+
+Brasília, DF, 30 de julho de 1992.
 <<<DOC confaz/protocolo/protocolo-031-1999.md>>>
 ---
 documento: "PROTOCOLO ICMS 31/99"
@@ -8191,7 +8781,7 @@ numero: 31
 ano: 1999
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1999/pt031_99
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/99
@@ -8237,7 +8827,7 @@ numero: 31
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt031_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/00
@@ -8271,7 +8861,7 @@ numero: 31
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt031_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/05
@@ -8309,7 +8899,7 @@ numero: 31
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt031_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/06
@@ -8345,7 +8935,7 @@ numero: 31
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt031_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/08
@@ -8373,7 +8963,7 @@ numero: 31
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt031_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/09
@@ -8930,7 +9520,7 @@ numero: 31
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt031_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/21
@@ -8958,7 +9548,7 @@ numero: 31
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt031_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 31/26
@@ -8990,7 +9580,7 @@ numero: 32
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt032_92
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/92
@@ -9200,7 +9790,7 @@ numero: 32
 ano: 1997
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1997/pt032_97
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/97
@@ -9234,7 +9824,7 @@ numero: 32
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt032_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/00
@@ -9268,7 +9858,7 @@ numero: 32
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt032_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/06
@@ -9304,7 +9894,7 @@ numero: 32
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt032_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/07
@@ -9374,7 +9964,7 @@ numero: 32
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt032_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/08
@@ -9402,7 +9992,7 @@ numero: 32
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt032_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/09
@@ -10004,7 +10594,7 @@ numero: 32
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt032_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/14
@@ -10243,7 +10833,7 @@ numero: 32
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/PT032_24
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/24
@@ -10283,7 +10873,7 @@ numero: 32
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt032_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 32/26
@@ -10319,7 +10909,7 @@ numero: 33
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt033_91
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/91
@@ -10451,7 +11041,7 @@ numero: 33
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt033_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/00
@@ -10485,7 +11075,7 @@ numero: 33
 ano: 2003
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2003/pt033_03
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/03
@@ -10951,7 +11541,7 @@ numero: 33
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt033_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/08
@@ -10979,7 +11569,7 @@ numero: 33
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt033_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/09
@@ -11434,7 +12024,7 @@ numero: 33
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt033_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/11
@@ -11464,7 +12054,7 @@ numero: 33
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt033_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/14
@@ -11613,7 +12203,7 @@ numero: 33
 ano: 2020
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2020/pt033_20
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/20
@@ -11647,7 +12237,7 @@ numero: 33
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt033_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/21
@@ -11677,7 +12267,7 @@ numero: 33
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2023/pt033_23
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/23
@@ -11714,7 +12304,7 @@ numero: 33
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/PT033_24
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/24
@@ -11744,7 +12334,7 @@ numero: 33
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt033_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 33/26
@@ -11776,7 +12366,7 @@ numero: 34
 ano: 1985
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt034_85
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 34/85
@@ -11810,7 +12400,7 @@ numero: 34
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt034_92
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/92
@@ -11844,7 +12434,7 @@ numero: 34
 ano: 2000
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2000/pt034_00
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/00
@@ -11878,7 +12468,7 @@ numero: 34
 ano: 2001
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2001/pt034_01
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/01
@@ -11912,7 +12502,7 @@ numero: 34
 ano: 2003
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2003/pt034_03
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/03
@@ -11946,7 +12536,7 @@ numero: 34
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt034_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/06
@@ -11994,7 +12584,7 @@ numero: 34
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt034_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/08
@@ -12022,7 +12612,7 @@ numero: 34
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt034_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/14
@@ -12258,7 +12848,7 @@ numero: 34
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt034_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/16
@@ -12295,7 +12885,7 @@ numero: 34
 ano: 2024
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2024/PT034_24
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/24
@@ -12325,7 +12915,7 @@ numero: 34
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt034_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 34/26
@@ -12357,7 +12947,7 @@ numero: 35
 ano: 1993
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1993/pt035_93
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/93
@@ -12393,7 +12983,7 @@ numero: 35
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt035_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/98
@@ -12427,7 +13017,7 @@ numero: 35
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt035_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/06
@@ -12465,7 +13055,7 @@ numero: 35
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt035_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/08
@@ -12493,7 +13083,7 @@ numero: 35
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt035_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/13
@@ -12537,7 +13127,7 @@ numero: 35
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt035_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/16
@@ -12583,7 +13173,7 @@ numero: 35
 ano: 2023
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2023/pt035_23
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/23
@@ -12623,7 +13213,7 @@ numero: 35
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt035_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 35/26
@@ -12661,7 +13251,7 @@ numero: 36
 ano: 1992
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1992/pt036_92
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/92
@@ -12695,7 +13285,7 @@ numero: 36
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt036_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/98
@@ -12729,7 +13319,7 @@ numero: 36
 ano: 2004
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2004/pt036_04
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/04
@@ -12927,7 +13517,7 @@ numero: 36
 ano: 2005
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt036_05
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/05
@@ -12971,7 +13561,7 @@ numero: 36
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt036_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/06
@@ -13005,7 +13595,7 @@ numero: 36
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt036_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/09
@@ -13493,7 +14083,7 @@ numero: 36
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt036_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/11
@@ -13525,7 +14115,7 @@ numero: 36
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt036_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/16
@@ -13555,7 +14145,7 @@ numero: 36
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt036_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 36/26
@@ -13607,7 +14197,7 @@ numero: 37
 ano: 1985
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt037_85
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICM 37/85
@@ -13727,7 +14317,7 @@ numero: 37
 ano: 1998
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt037_98
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 37/98
@@ -13761,7 +14351,7 @@ numero: 37
 ano: 2001
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2001/pt037_01
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 37/01
@@ -13797,7 +14387,7 @@ numero: 37
 ano: 2006
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2006/pt037_06
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 37/06
@@ -13831,7 +14421,7 @@ numero: 37
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt037_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 37/11
@@ -13853,1469 +14443,3 @@ Cláusula primeira O depositário do Recinto Alfandegado em que ocorrer o despac
 Parágrafo único. A verificação prevista no caput dependerá da disponibilidade de sistema próprio e de prévio cadastro do Recinto Alfandegado pela Secretaria da Fazenda, a qual fornecerá senha para o acesso ao site.
 
 Cláusula segunda O presente protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de maio de 2011.
-<<<DOC confaz/protocolo/protocolo-037-2013.md>>>
----
-documento: "PROTOCOLO ICMS 37/13"
-tipo: protocolo
-numero: 37
-ano: 2013
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/protocolo-icms-37-13
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 37/13
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 37, DE 5 DE ABRIL DE 2013
-
-Publicado no DOU de 10.04.13 pelo Despacho 72/13
-
-Retificação no DOU de 26.06.13.
-
-Adesão de GO e RR, partir de 16.08.13, pelo Prot. ICMS 79/13.
-
-Adesão do AP, a partir de 01.02.14, pelo Prot. ICMS 165/13.
-
-Alterado pelos Prots. ICMS 08/14 e 106/14.
-
-Termo Descritivo Funcional emitido: Despachos 235/14, 236/14, 64/17, 65/17.
-
-Adesão BA e SP, a partir 01.05.14, pelo Prot. ICMS 08/14.
-
-Vide Despacho 58/14, que convoca os fabricantes de ECF para celebração de contrato de depósito dos documentos guardados na SE/CONFAZ.
-
-Adesão do TO, a partir de 17.04.17, pelo Prot ICMS 06/17.
-
-Exclusão do MA e MS, a partir de 01.10.19, pelo Prot. ICMS 75/19.
-
-Dispõe sobre a análise funcional de equipamento Emissor de Cupom Fiscal - ECF.
-
-Os Estados do Espírito Santo, Maranhão, Mato Grosso do Sul, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Santa Catarina e o Distrito Federal, neste ato representados pelos respectivos Secretários de Estado de Fazenda, reunidos, considerando o disposto nos art. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), na Lei Complementar n° 123/06 e considerando ainda o disposto no Convênio ICMS 137/06, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira A aprovação de ECF a ser utilizado como meio de controle fiscal depende de análise da sua conformidade ao que dispõe a legislação tributária de regência, que será realizada por grupo de trabalho composto por Auditores Fiscais e Fiscais de Rendas dos Estados signatários.
-
-§ 1° A análise de que trata o caput será realizada por representantes de, no mínimo, 2 (dois) dos Estados signatários.
-
-§ 2° O Estado que constatar qualquer tipo de irregularidade em ECF deverá comunicar aos demais Estados signatários.
-
-Cláusula segunda Constituem-se tarefas do grupo de trabalho:
-
-I - efetuar a análise do ECF relativamente ao atendimento da legislação tributária;
-
-II - apreciar, solicitar esclarecimentos e propor novos testes em decorrência de relatório ou Certificado de Conformidade de Hardware à Legislação emitido por órgão técnico credenciado na COTEPE/ICMS para efetuar análise de hardware do ECF;
-
-III - propor o aperfeiçoamento dos procedimentos relativos às rotinas de trabalho;
-
-IV - estabelecer, nos termos da legislação, requisitos técnicos das rotinas de verificação de software e hardware;
-
-> Nova redação dada à cláusula terceira pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-Cláusula terceira O pedido de análise funcional do ECF deverá ser feito, pelo fabricante ou importador, ao Coordenador Geral.
-
-> Redação original, efeitos até 31.01.15.
-
-~~Cláusula terceira O pedido de análise funcional do ECF deverá ser feito, pelo fabricante ou importador, a cada uma das unidades federadas signatárias, na forma e condições estabelecidas nas respectivas legislações.~~
-
-Cláusula quarta Somente será analisado o ECF que tenha sido previamente aprovado por órgão técnico credenciado, mediante emissão de Certificado de Conformidade de Hardware à Legislação, publicado no Diário Oficial da União por meio do Despacho do Secretário Executivo da COTEPE/ICMS.
-
-Cláusula quinta A análise do ECF será realizada em reunião do grupo de trabalho, sob a coordenação operacional da Secretaria de Estado da Fazenda que a sediar, preferencialmente em sistema de rodízio.
-
-§ 1º O grupo de trabalho somente se reunirá se o pedido de análise funcional:
-
-I - tiver sido feito em todas as unidades federadas signatárias;
-
-II - tiver atendido a forma e as condições estabelecidas nas respectivas legislações, quando for o caso.
-
-§ 2º O grupo de trabalho, ao final da reunião, deverá emitir relatório circunstanciado da análise, e, caso o ECF tenha sido aprovado, elaborar o correspondente Termo Descritivo Funcional (TDF), que fará parte do relatório.
-
-§ 3º Os procedimentos de análise funcional serão estabelecidosem Ato Normativo, conforme Anexo Único.
-
-Cláusula sexta Cada unidade federada signatária, relativamente ao ECF aprovado pelo grupo de trabalho e após o recebimento do Termo Descritivo Funcional (TDF), adotará as providências previstas nas respectivas legislações para que o equipamento possa ser autorizado para uso como meio de controle fiscal no respectivo território.
-
-Cláusula sétima Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União e terá vigência por prazo indeterminado, podendo ser denunciado por qualquer dos signatários, desde que os demais sejam cientificados com antecedência mínima de 60 (sessenta) dias.
-
-Local, UF, dd de mm de 2013.
-
-## ANEXO ÚNICO
-
-## (PROTOCOLO ICMS 37/13)
-
-## ATO NORMATIVO
-
-Dispõe sobre a análise funcional de equipamento Emissor de Cupom Fiscal - ECF e dá outras providências.
-
-> Nova redação dada ao preâmbulo do Anexo Único pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-Os representantes dos Estados do Amapá, Bahia, Espírito Santo, Goiás, Maranhão, Mato Grosso do Sul, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Roraima, Santa Catarina, São Paulo, Tocantins e o Distrito Federal, signatários do Protocolo ICMS 37/13, de 5 de abril de 2013, R E S O L V E M :
-
-> Redação original, efeitos até 31.01.15.
-
-~~Os representantes dos Estados do Espírito Santo, Maranhão, Mato Grosso do Sul, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Santa Catarina e o Distrito Federal signatários do Protocolo ICMS 37/13, de 5 de abril de 2013, R E S O L V E M :~~
-
-## CAPÍTULO I
-
-## DAS DEFINIÇÕES
-
-## Seção I
-
-## Das Atividades e Competências
-
-Cláusula primeira As atividades previstas neste Protocolo serão coordenadas por um Coordenador Geral, por um Coordenador Geral Adjunto e por Coordenadores Operacionais.
-
-§ 1º Compete ao Coordenador Geral:
-
-> Nova redação dada ao inciso I do § 1º da cláusula primeira do Anexo Único pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-I - receber, do fabricante ou importador do ECF, os pedidos de análise funcional, com a devida publicação do Despacho do Secretário Executivo do CONFAZ referente ao Certificado de Conformidade de Hardware à Legislação;
-
-> Redação original, efeitos até 31.01.15.
-
-~~I - receber, do fabricante ou importador do ECF, os pedidos de análise funcional, com a devida comprovação de seu recebimento em todos os Estados signatários e da publicação do Despacho do Secretário Executivo do CONFAZ referente ao Certificado de Conformidade de Hardware à Legislação;~~
-
-II - instruir o fabricante ou importador sobre os procedimentos previstos neste Protocolo e informar a documentação e material a ser apresentada para análise funcional;
-
-III - organizar e distribuir os pedidos de que trata o inciso I entre os grupos de trabalho;
-
-IV - convocar os grupos de trabalhos responsáveis pela execução da análise funcional estabelecendo com as unidades federadas o local e período de realização;
-
-V - prestar orientação aos grupos de trabalhos, quando solicitado;
-
-VI - encaminhar, para as unidades federadas e para a Secretaria Executiva do CONFAZ, para os efeitos previstos nos parágrafos da cláusula décima segunda do Convênio ICMS 137/06, de 15 de dezembro de 2006, o Termo Descritivo Funcional a que se refere o inciso V do § 3º desta cláusula ou o Despacho de Indeferimento a que se refere o § 2º da cláusula décima quinta e o relatório da análise funcional.
-
-VII - prestar esclarecimentos à COTEPE/ICMS a respeito das atividades realizadas no âmbito deste Protocolo, quando solicitados;
-
-VIII - atribuir número ao Termo Descritivo Funcional emitido nos termos deste Protocolo.
-
-IX - Receber os arquivos DLL (Dynamic Link Library) e demais arquivos auxiliares previstos no Art. 3º do ATO COTEPE ICMS 10/09, acompanhado de declaração do fabricante constando que os novos arquivos DLL (Dynamic Link Library) e demais arquivos auxiliares foram testados e são compatíveis com todos os equipamentos atendidos pela DLL substituída e encaminhar à Secretaria Executiva do CONFAZ, para publicação de Despacho conforme modelo constante no “MODELO I”.
-
-> Nova redação dada ao § 2º da cláusula primeira do Anexo Único pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-§ 2º Compete ao Coordenador Geral Adjunto praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Coordenador Geral e efetuar o controle e a manutenção da tabela que contém os códigos nacionais de identificação de equipamento ECF (CNIEE) previstos no Ato COTEPE/ICMS 25/04, de 08 de junho de 2004 e no Convênio ICMS 09/09, de 03 de abril de 2009.
-
-> Redação original, efeitos até 31.01.15.
-
-~~§ 2º Compete ao Coordenador Geral Adjunto praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Coordenador Geral.~~
-
-§ 3º Compete ao Coordenador Operacional:
-
-I - disponibilizar infra-estrutura para a realização da análise funcional;
-
-II - participar das atividades de análise funcional;
-
-III - remeter, no final do período de análise funcional, o relatório das atividades realizadas ao Coordenador Geral;
-
-IV - remeter, após concluída a análise funcional do ECF, desde que não constatada desconformidade com a legislação pertinente, Termo Descritivo Funcional do ECF ao Coordenador Geral.
-
-V - convocar o grupo de trabalho para continuação da análise funcional nas hipóteses previstas no inciso II da cláusula décima primeira e na cláusula décima segunda, estabelecendo com as unidades federadas o local e período de realização.
-
-§ 4º A coordenação geral e a adjunta serão exercidas por representantes de unidades federadas distintas, indicados no “MODELO II”, pelo prazo de um ano, prorrogável uma única vez por igual período, escolhidos pelas unidades federadas signatárias.
-
-§ 5º A coordenação operacional será exercida pelo representante da unidade federada que sediar os trabalhos de análise funcional.
-
-Cláusula segunda O equipamento Emissor de Cupom Fiscal - ECF somente poderá ser autorizado para uso nas unidades federadas, após a emissão de Termo Descritivo Funcional em conformidade com as disposições deste protocolo.
-
-Cláusula terceira Para a emissão do Termo Descritivo Funcional a que se refere a cláusula segunda, o ECF, inclusive o que utilize o mesmo hardware e software básico de ECF de fabricante distinto, será submetido à:
-
-I - a análise funcional inicial, no caso de novo modelo de ECF;
-
-II - análise funcional de revisão no caso de ECF já aprovado que sofrer alteração apenas no software básico, implicando tal alteração em modificação da identificação da versão desse software básico, desde que sejam mantidos:
-
-a) a compatibilidade do software básico aprovado anteriormente;
-
-b) o formato de gravação da Memória Fiscal e da Memória de Fita Detalhe;
-
-III - análise funcional de revisão, no caso de ECF já aprovado que sofrer alteração no hardware, desde que sejam mantidos:
-
-a) a compatibilidade do software básico aprovado anteriormente;
-
-b) o formato de gravação da Memória Fiscal e da Memória de Fita Detalhe;
-
-c) os esquemas elétricos da Placa Controladora Fiscal, da Memória Fiscal e da Memória de Fita Detalhe, sendo permitida a substituição, adição ou supressão de componente eletrônico que não seja circuito integrado, admitindo-se:
-
-1. asubstituição do dispositivo de armazenamento do Software Básico por outro de mesmo tipo, desde que não afete os esquemas elétricos e leiaute de circuito impresso da Placa Controladora Fiscal;
-
-2. em relação à Memória Fiscal, à Memória de Fita Detalhe e à Memória de Trabalho, o dispositivo de armazenamento de dados poderá variar em quantidade, capacidade de armazenamento, ou tipo, desde que seja mantido compatibilizado o esquema elétrico e o leiaute de circuito impresso da placa onde esteja montado.
-
-d) a programação de dispositivo lógico programável da Placa Controladora Fiscal, da Memória Fiscal e da Memória de Fita Detalhe;
-
-e) a forma externa do gabinete, exceto alterações em tampas da rebobinadeira e do mecanismo impressor.
-
-f) a quantidade de receptáculos adicionais, da MF ou MFD.
-
-§ 1º A análise estrutural inicial e a análise estrutural de revisão serão realizadas por órgão técnico credenciado pela COTEPE/ICMS, observando-se as disposições do Conv. ICMS 137/06.
-
-§ 2º A análise funcional inicial e a análise funcional de revisão serão realizadas por grupo de trabalho designado pelo Coordenador Geral em conformidade com o disposto no inciso III do § 1º da cláusula primeira.
-
-§ 3º Na análise funcional inicial serão observados os requisitos estabelecidos na legislação vigente na data da solicitação da análise estrutural junto ao órgão técnico credenciado.
-
-§ 4º Na análise funcional de revisão serão observados os requisitos previstos na legislação vigente à época da análise inicial do ECF, não podendo ser exigidos outros requisitos, ressalvado o disposto nos §§ 8° e 9° e na cláusula quarta, e que a alteração:
-
-I - contemple exclusivamente correção de erro no software básico do ECF;
-
-II - não incorpore novas exigências, inovações técnicas, requisitos ou especificações decorrentes de alterações introduzidas na legislação pertinente.
-
-§ 5º Entende-se por compatibilidade de software básico, para fins do disposto nas alíneas “a” dos incisos II e III, respectivamente, do caput desta cláusula, a capacidade:
-
-I - do software básico analisado anteriormente ser integralmente executado com o uso do hardware alterado;
-
-II - do novo software básico ser integralmente executado com o uso do hardware anteriormente utilizado.
-
-§ 6º A alteração de equipamento ECF obriga a adoção dos mesmos procedimentos para todos os ECF com o mesmo hardware e software básico, inclusive de fabricante distinto, devendo o pedido de análise funcional de revisão ser protocolado no prazo de 30 (trinta) dias contado da data de emissão do Termo Descritivo Funcional do ECF original.
-
-§ 7º Para efeitos desta cláusula entende-se por hardware, o equipamento físico do ECF e os dispositivos a ele diretamente relacionados, independente de cor, logotipos e caracteres que o identifique.
-
-§ 8° Após o prazo de 5 (cinco) anos, contados da publicação do Termo Descritivo Funcional inicial, será exigido novo modelo de ECF, que implemente os requisitos e exigências introduzidas na legislação pertinente após a data da solicitação da análise estrutural inicial no órgão técnico.
-
-§ 9° O prazo previsto no § 8° aplica-se ao Termo Descritivo Funcional ou Ato de Registro já publicados, sendo que o termo inicial de contagem se dará a partir de 1º de janeiro de 2008.
-
-§ 10. Fica dispensada a análise funcional de revisão do software básico na hipótese de análise estrutural de revisão exclusivamente para alteração do hardware, sem alteração do software básico publicado no último Termo Descritivo Funcional, desde que:
-
-I - esta condição seja atestada em Certificado de Conformidade de Hardware à Legislação emitido pelo órgão técnico credenciado;
-
-II - o fabricante encaminhe cópia do Certificado de Conformidade de Hardware à Legislação ao Coordenador Geral, no prazo de dez dias contados da data de publicação do despacho de registro do respectivo certificado.
-
-> Acrescido o § 11 à cláusula terceira do Anexo Único pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-§ 11. A critério da Unidade Federada, o prazo previsto no § 8º poderá ser tratado de forma diferenciada em sua legislação.
-
-Cláusula quarta Ocorrendo alteração no software básico do ECF, o fabricante ou importador deverá:
-
-I - no caso de ECF aprovado com base no Convênio ICMS 85/01, de 28 de setembro de 2001, realizar os ajustes necessários para adequação e atendimento ao disposto no Ato COTEPE/ICMS 43/04, de 23 de novembro de 2004;
-
-II - no caso de ECF aprovado com base no Convênio ICMS 156/94, de 7 de dezembro de 1994, contemplar nas alterações efetuadas:
-
-a) a implementação do sistema de gravação de dados na Memória Fiscal por meio de “lógica negativa”;
-
-b) a emissão de Comprovante Não-Fiscal, exceto no caso de ECF que imprima exclusivamente Cupom Fiscal para registro de prestação de serviço de transporte de passageiro;
-
-c) a impressão no Cupom Fiscal do símbolo indicativo de acumulação do valor do item no Totalizador Geral;
-
-d) a impressão nos documentos fiscais do valor codificado correspondente ao acumulado no Totalizador Geral, sendo dispensada a gravação dos símbolos de codificação na Memória Fiscal;
-
-e) a implementação de rotina de reconhecimento de senha gerada pelo fabricante ou importador do ECF, que habilite a gravação dos dados relativos às inscrições municipal, estadual e no CNPJ, conforme especificado na cláusula décima primeira do Convênio ICMS 09/09, de 03 de abril de 2009;
-
-f) a implementação de rotina destinada a possibilitar a emissão do comprovante de pagamento efetuado por meio de cartão de crédito ou de débito.
-
-§ 1º A falta de atendimento ao disposto no inciso I desta cláusula caracteriza-se como desconformidade para os efeitos previstos nas cláusulas vigésima e vigésima quarta.
-
-§ 2º Não sendo atendido o disposto em qualquer alínea do inciso II desta cláusula, o fabricante ou importador deverá declarar no Termo Descritivo Funcional a impossibilidade técnica de implementar os requisitos exigidos, hipótese em que o ECF será analisado exclusivamente para atualização de versão de software básico dos equipamentos de mesma marca e modelo já autorizados para uso pelas unidades federadas.
-
-## Seção II
-
-## Do Vale-Equipamento
-
-Cláusula quinta Vale-Equipamento é o documento emitido pelo fabricante ou importador de ECF em conformidade com o “MODELO XI”, contendo a indicação de tipo, marca e modelo de ECF para o qual foi emitido Termo Descritivo Funcional em decorrência de análise funcional inicial, de análise funcional de revisão de software e hardware e de análise funcional de revisão de software.
-
-> Revogado o § 1º da cláusula quinta do Anexo único pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-§ 1° REVOGADO
-
-> Redação original, efeitos até 31.01.15.
-
-~~§ 1º O Vale-Equipamento será fornecido pelo fabricante ou importador do ECF às unidades federadas, quando solicitadas por estas e nos termos estabelecidos em sua legislação, e poderá ser trocado por um ECF de tipo, marca e modelo nele indicado, junto ao próprio fabricante ou importador do ECF ou a qualquer estabelecimento revendedor do ECF, para verificação e utilização pela unidade federada, que observará a conformidade do equipamento produzido com o Termo Descritivo Funcional emitido.~~
-
-§ 2º Concluída a verificação a que se refere o parágrafo anterior, o ECF será entregue ao respectivo fabricante ou importador que deverá fornecer novo Vale-Equipamento para um ECF do mesmo tipo, marca e modelo.
-
-§ 3° Na hipótese de troca do Vale-Equipamento junto a estabelecimento revendedor, o fabricante ou importador deverá ressarci-lo financeiramente ou substituir o vale por outro ECF, no prazo de 5 (cinco) dias úteis, contado da data da retirada do ECF.
-
-## CAPÍTULO II
-
-## DA ANÁLISE FUNCIONAL
-
-## Seção I
-
-## Dos Procedimentos Comuns da Análise Funcional
-
-Cláusula sexta A análise funcional será realizada por grupo de trabalho designado pelo Coordenador Geral, em conformidade com o disposto no inciso III do § 1º da cláusula primeira, composta por no mínimo dois representantes de unidades federadas distintas e contemplará aspectos do software básico referentes a procedimentos fiscais previstos na legislação pertinente e, quando for o caso, do programa aplicativo, ressalvado o disposto no parágrafo único.
-
-Parágrafo único A análise funcional de ECF que utilize o mesmo hardware e software básico de ECF de fabricante distinto será realizada, mediante a comparação binária com o software básico do ECF original, pelo Coordenador Operacional da análise ou, em caso de impedimento, outro representante de unidade federada que, preferencialmente, tenha participado da análise do ECF original.
-
-Cláusula sétima O fabricante ou importador deverá encaminhar pedido de análise funcional ao Coordenador Geral acompanhado de:
-
-I - Certificado de Conformidade de Hardware à Legislação, emitido por órgão técnico credenciado, impresso em papel e em arquivo eletrônico com parecer conclusivo de aprovação, observado o disposto no § 2º desta cláusula;
-
-II - cópia reprográfica da publicação do despacho previsto no parágrafo único da cláusula décima primeira do Convênio ICMS 137/06;
-
-> Revogado o inciso III da cláusula sétima do Anexo único pelo Prot. ICMS 106/14, efeitos a partir de 01.02.15.
-
-III - REVOGADO
-
-> Redação original, efeitos até 31.01.15.
-
-~~III - comprovação de ter solicitado o pedido de análise em todas as unidades federadas signatárias deste Protocolo.~~
-
-§ 1º O pedido de análise funcional deverá indicar:
-
-I - o objeto: análise funcional inicial, análise funcional de revisão de software ou análise funcional de revisão de software e hardware;
-
-II - tratando-se de análise funcional de revisão, a indicação do motivo da revisão e a descrição detalhada das alterações implementadas e dos erros corrigidos, se for o caso;
-
-III - a marca, o modelo, o tipo e a versão do software básico do ECF;
-
-IV - a versão anterior do software básico do ECF, no caso de análise de revisão;
-
-V - a marca, o modelo e a versão do software básico de ECF de fabricante distinto, no caso de pedido relativo a ECF com o mesmo hardware e software básico de ECF já analisado.
-
-§ 2º Será dispensada a apresentação de Certificado de Conformidade de Hardware à Legislação, no caso de:
-
-I - pedido de análise funcional de revisão de software de ECF produzido com base no Convênio ICMS 156/94, de 7 de dezembro de 1994, que não tenha sido objeto de análise realizada por órgão técnico credenciado;
-
-II - pedido de análise funcional de revisão de software, desde que não tenha ocorrido nenhuma alteração no hardware do ECF.
-
-Cláusula oitava A realização da análise funcional obedecerá à ordem de protocolo do pedido na Secretaria de Estado da Fazenda do Coordenador Geral, ressalvado o disposto nos §§ 2º e 3º desta cláusula.
-
-§ 1º Perderá a preferência e passará a ser considerado o último na ordem dos protocolos então vigentes, o fabricante ou importador que:
-
-I - em qualquer caso, não apresentar a documentação exigida, caso seu pedido não tenha sido indeferido nos termos da cláusula décima.
-
-II - ou por qualquer motivo solicitar o cancelamento de análise já convocada, exceto no caso de análise de revisão de software ou análise de revisão de software e hardware, com o objetivo exclusivo de correção do parque instalado.
-
-§ 2º Terá prioridade sobre as análises ainda não agendadas a análise de revisão para correção de erro que cause prejuízo aos controles fiscais.
-
-§ 3º Não será realizada a análise funcional quando o fabricante ou importador se encontrar em situação de omissão junto a qualquer unidade federada signatária deste Protocolo, quanto ao envio mensal do arquivo eletrônico contendo a relação de todos os equipamentos ECF movimentados no mês anterior, devendo a unidade federada comunicar o fato ao Coordenador Geral.
-
-§ 4º A análise funcional de revisão de equipamento produzido com base no Convênio ICMS 156/94, de 7 de dezembro de 1994, somente será realizada com objetivo exclusivo de correção do parque instalado por determinação do Fisco e desde que contemple o disposto nos incisos I e II da cláusula quarta.
-
-§ 5º Em qualquer caso, a análise funcional inicial de equipamento desenvolvido em conformidade com o Convênio ICMS 09/09 terá prioridade sobre as demais análises.
-
-Cláusula nona O fabricante ou importador deverá ser representado durante a análise funcional por procurador legalmente constituído e técnico que possua conhecimento sobre as rotinas existentes no software básico, seu código fonte e as características de hardware do equipamento.
-
-Cláusula décima O pedido de análise funcional será indeferido quando o fabricante ou importador não apresentar qualquer documento ou material exigido para a realização da análise ou quando ocorrer o encerramento das análises previstas nas cláusulas décima quinta, vigésima e vigésima quarta.
-
-§ 1º O grupo de trabalho encaminhará relatório ao Coordenador Geral, sugerindo indeferimento do pedido de análise, indicando os documentos e/ou materiais não apresentados ou os motivos que ocasionaram o seu encerramento.
-
-§ 2º O Coordenador Geral encaminhará à Secretaria Executiva do CONFAZ, para publicação, Despacho de Indeferimento de Pedido de Análise Funcional de ECF, conforme “MODELO III”, no caso de análise funcional inicial ou de revisão de software e hardware, ou no “MODELO IV”, no caso de analise funcional de revisão de software.
-
-§ 3º A publicação do Despacho de Indeferimento de Pedido de Análise Funcional de ECF, no caso de análise funcional inicial ou de revisão de software e hardware, torna nulo, para todos os efeitos, o respectivo Certificado de Conformidade de Hardware à Legislação e o seu registro na Secretaria na Secretaria Executiva do CONFAZ previsto no parágrafo único da cláusula décima primeira do Convênio ICMS 137/06, de 15 de dezembro de 2006, exceto no caso de análise de revisão de software e hardware com o objetivo exclusivo de correção do parque instalado.
-
-§ 4º Na hipótese prevista no parágrafo anterior para novo pedido de analise funcional do mesmo modelo deverá ser apresentado novo Certificado de Conformidade de Hardware à Legislação emitido por Órgão Técnico credenciado, em cuja análise deverá ser observada a legislação vigente na data de protocolo do novo pedido de análise hardware, exceto no caso de análise de revisão de software e hardware, com o objetivo exclusivo de correção do parque instalado.
-
-§ 5º A falta de conclusão da análise funcional motivada pelo fabricante, em qualquer fase do processo, bem como os erros e não conformidades constatadas, conforme cláusulas décima quinta, vigésima e vigésima quarta, acarretarão o indeferimento do pedido de análise funcional, sendo observado o disposto nos §§ 1º a 4º desta cláusula.
-
-Cláusula décima primeira Sendo constatado erro ou desconformidade durante a realização da análise funcional, o grupo de trabalho, a seu critério, poderá determinar:
-
-I - a interrupção da análise, desde que:
-
-a) o fabricante ou importador implemente as correções necessárias de modo a possibilitar a continuação da análise no período programado para a sua realização;
-
-b) as correções necessárias não impliquem em alterações no hardware do ECF;
-
-II - a suspensão da análise, que será continuada no prazo máximo de 90 (noventa) dias, exceto no caso do § 2º desta cláusula, preferencialmente pelo mesmo grupo de trabalho que a iniciou em data e local estabelecidos pelo Coordenador Operacional e consignada no relatório da análise, hipótese em que será observado o disposto:
-
-a) na cláusula décima quarta no caso de análise funcional inicial;
-
-b) na cláusula décima nona no caso de análise funcional de revisão de software;
-
-c) na cláusula vigésima terceira no caso de análise funcional de revisão de software e hardware;.
-
-III - o encerramento do processo de análise funcional, hipótese em que será observado o disposto:
-
-a) na cláusula décima quinta no caso de análise funcional inicial;
-
-b) na cláusula vigésima no caso de análise funcional de revisão de software;
-
-c) na cláusula vigésima quarta no caso de análise funcional de revisão de software e hardware.
-
-§ 1º A suspensão prevista no inciso II poderá ser aplicada somente uma vez em cada pedido de análise.
-
-§ 2º No caso de erro ou desconformidade cujo ajuste implique em modificação no hardware do ECF e sendo aplicada a suspensão prevista no inciso II, a análise funcional ficará suspensa até que o fabricante ou importador apresente novo Certificado de Conformidade de Hardware à Legislação para o mesmo equipamento, devendo o representante do fabricante ou importador apresentar declaração conforme “MODELO V”.
-
-Cláusula décima segunda Na hipótese de não ser concluída a análise funcional no período programado para sua realização, a análise será paralisada e continuada no prazo máximo de 90 (noventa) dias, pelo mesmo grupo de trabalho que a iniciou, em data e local estabelecidos pelo Coordenador Operacional e consignada no relatório da análise, hipótese em que será observado o disposto:
-
-a) na cláusula décima quarta no caso de análise funcional inicial;
-
-b) na cláusula décima nona no caso de análise funcional de revisão de software;
-
-c) na cláusula vigésima terceira no caso de análise funcional de revisão de software e hardware.
-
-Parágrafo único. A paralisação prevista nesta cláusula poderá ser aplicada somente duas vezes em cada pedido de análise.
-
-## Seção II
-
-## Dos Procedimentos Específicos da Análise Funcional Inicial
-
-Cláusula décima terceira O fabricante ou importador deverá apresentar para a análise funcional inicial, juntamente com o ECF a ser analisado:
-
-I - o ECF utilizado na análise estrutural inicial, identificado como ECF(A);
-
-II - o Termo de Entrega de ECF, relativo ao ECF a que se refere o inciso I, lavrado pelo órgão técnico que realizou a análise estrutural inicial;
-
-III - o envelope de segurança contendo a documentação técnica do ECF, lacrado pelo órgão técnico que realizou a analise estrutural inicial, identificado como Env. (A);
-
-IV - o Termo de Entrega de Documentos, relativo ao envelope de segurança a que se refere o inciso III, lavrado pelo órgão técnico que realizou a análise estrutural inicial;
-
-V - dispositivos de hardware, placas, componentes e mecanismos de impressão sobressalentes que compõem o equipamento objeto da análise, para substituição em caso de dano durante os testes;
-
-VI - suprimentos necessários aos testes de funcionamento do equipamento, tais como bobinas e dispositivos de impressão;
-
-VII - os seguintes materiais, exceto quando se tratar de ECF que utilize o mesmo hardware e software básico de ECF de fabricante distinto já analisado:
-
-a) dois Módulos Fiscais Blindados com capacidade de armazenamento da Memória de Fita Detalhe ocupada com todos os tipos de documentos emitidos pelo ECF de forma aleatória sendo:
-
-1. um deles com capacidade ocupada entre 96,90 (noventa e seis inteiros e noventa centésimos por cento) e 96,99 % (noventa e seis inteiros e noventa e nove centésimos por cento);
-
-2. outro com capacidade ocupada entre 99,90 % (noventa e nove inteiros e noventa centésimos por cento) e 99,99 % (noventa e nove inteiros e noventa e nove centésimos por cento);
-
-b) no mínimo, seis Módulos Fiscais Blindados,em Modo Não Iniciado(MNI);
-
-c) dois Módulos Fiscais Blindados, com a capacidade de armazenamento da Memória Fiscal ocupada, sendo:
-
-1. um deles apresentando conteúdo do indicador de número de reduções restantes igual a 68 (sessenta e oito) Reduções Z;
-
-2. outro apresentando conteúdo do indicador de número de reduções restantes igual a 5 (cinco) Reduções Z;
-
-VIII - outros componentes necessários à implementação do ambiente de testes.
-
-§ 3º O grupo de trabalho não poderá remover os lacres aplicados no envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A).
-
-§ 4º Na hipótese de alteração no conteúdo de qualquer documento ou material relativo ao ECF em decorrência da análise funcional inicial, o documento ou material deverá ser acondicionado em novo envelope identificado como Env.(A1), em conjunto com o envelope de segurança identificado como Env.(A) antes da realização dos procedimentos estabelecidos na cláusula décima sexta.
-
-Cláusula décima quarta Ocorrendo a suspensão ou a paralisação da análise funcional inicial, o grupo de trabalho deverá devolver ao fabricante ou importador o ECF analisado, o ECF identificado como ECF(A), o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A) e os materiais e dispositivos apresentados para a realização da análise, além de elaborar relatório descrevendo as atividades realizadas e as ocorrências constatadas, fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Parágrafo único Para a continuação da análise o fabricante ou importador deverá reapresentar o ECF, documentos, envelope de segurança e demais materiais a que se refere esta cláusula, observado o disposto no § 4º da cláusula décima terceira.
-
-Cláusula décima quinta Ocorrendo o encerramento da análise funcional inicial por se ter constatado erro ou desconformidade, o grupo de trabalho deverá devolver ao fabricante ou importador o ECF analisado, o ECF identificado como ECF(A), o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A) e os materiais e dispositivos apresentados para a realização da análise, além de elaborar relatório descrevendo os erros e desconformidades constatadas fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Cláusula décima sexta Concluída a análise funcional inicial, não sendo constatados erros ou desconformidades, o grupo de trabalho deverá:
-
-I - emitir Termo Descritivo Funcional, numerado seqüencialmente, conforme “MODELO VI”, para os efeitos previstos na cláusula segunda;
-
-II - celebrar Contrato de Depósito, nos termos do Código Civil, conforme “MODELO VII” , com o fabricante ou importador do ECF para que este assuma a guarda na condição de depositário fiel dos seguintes materiais:
-
-a) o ECF identificado como ECF(A);
-
-b) o envelope de segurança contendo os arquivos e programas fontes e os demais documentos e materiais relativos ao ECF analisado, identificado como:
-
-1. Env.(A) lacrado pelo órgão técnico que realizou a análise estrutural; ou
-
-2. Env.(A1) lacrado pelo fabricante ou importador do ECF na presença do grupo de trabalho, caso tenha sido necessário o procedimento previsto no § 4º da cláusula décima terceira;
-
-III - devolver ao fabricante ou importador os demais materiais e dispositivos apresentados para a realização da análise.
-
-## Seção III
-
-## Dos Procedimentos Específicos da Análise Funcional de Revisão de Software dos Equipamentos Desenvolvidos sob a Égide do Conv. ICMS 85/01, Analisados Anteriormente nos Termos do Protocolo ICMS 41/06.
-
-Cláusula décima sétima O fabricante ou importador deverá apresentar para a análise funcional de revisão de software:
-
-I - o ECF de mesmo modelo já analisado, a que se refere a alínea “a” do inciso II da cláusula décima sexta, identificado como ECF(B) lacrado e acompanhado do respectivo Contrato de Depósito;
-
-II - um ECF com a nova versão do software básico, sem a resina de fixação do dispositivo de armazenamento da Memória Fiscal ou qualquer outra resina aplicada no hardware, identificado como ECF(B1);
-
-III - envelope de segurança identificado como Env.(A), lacrado pelo fabricante ou importador ao final da análise estrutural do hardware, contendo:
-
-a) mídia óptica gravada com os programas fontes correspondentes à nova versão do software básico, contendo etiqueta rubricada pelo representante legal do fabricante ou importador que identifique os arquivos fontes nela gravados;
-
-b) mídia óptica gravada com os seguintes documentos e elementos correspondentes à nova versão do software básico do ECF, em português, contendo etiqueta rubricada pelo representante legal do fabricante ou importador que identifique os arquivos eletrônicos nela gravados:
-
-1. listagem do software básico, expressa em formato hexadecimal, denominada “LISTAGEM SB - HEXADECIMAL.htm ou .pdf”;
-
-2. demais documentos e elementos apresentados na análise estrutural de hardware, que tenham sofrido alteração em seu conteúdo decorrente da alteração realizada no software básico;
-
-c) os seguintes documentos pertinentes ao ECF, impressos em papel, em português:
-
-1. um modelo de cada documento que possa ser emitido pelo ECF, com registro de todas as operações passíveis de serem realizadas, impresso em bobina de papel indicada no manual de operação do equipamento;
-
-2. declaração, conforme “MODELO VIII”, assinadas por representante legal do fabricante ou importador com firma reconhecida, de que o ECF não possui recursos que permitam o seu funcionamento em desacordo com a legislação pertinente e de que os programas-fonte a que se refere a alínea “a” do inciso III do “caput” desta cláusula, correspondem com fidelidade ao software básico do ECF apresentado para análise;
-
-3. declaração assinada por representante legal do fabricante ou importador, com firma reconhecida, relacionando o material que está sendo apresentado;
-
-d) o arquivo da nova versão do software básico no formato binário gravado em dispositivo de memória de mesmo tipo do utilizado no ECF;
-
-IV - mídia óptica gravada com os documentos e elementos apresentados na análise estrutural de hardware correspondentes à nova versão do software básico do ECF, contendo etiqueta rubricada pelo representante legal do fabricante ou importador que identifique os arquivos eletrônicos nela gravados;
-
-V - dispositivo que permita ao equipamento leitor acesso direto ao conteúdo da Memória Fiscal do ECF;
-
-VI - dispositivos de hardware, placas, componentes e mecanismos de impressão sobressalentes que compõem o equipamento objeto da análise, para substituição em caso de dano durante os testes;
-
-VII - suprimentos necessários aos testes de funcionamento do equipamento, tais como bobinas e dispositivos de impressão;
-
-VIII - os seguintes materiais, no caso de ECF desenvolvido em conformidade com o disposto nos Convênios ICMS 85/01, de 28 de setembro de 2001 e 09/09, de 03 abril de 2009, exceto quando se tratar de ECF que utilize o mesmo hardware e software básico de ECF de fabricante distinto já analisado:
-
-a) um dispositivo de Memória de Fita-detalhe, se for o caso, com sua capacidade de armazenamento total ocupada com todos os tipos de documentos emitidos pelo ECF de forma aleatória, entre 99,5% (noventa e nove inteiros e cinco décimos por cento) e 99,8% (noventa e nove inteiros e oito décimos por cento);
-
-b) seis dispositivos não inicializados de Memória de Fitadetalhe, se for o caso;
-
-c) seis dispositivos não inicializados de Memória Fiscal;
-
-d) dois dispositivos de Memória Fiscal inicializados, apresentando conteúdo do indicador de número de reduções restantes igual a 70 (setenta);
-
-e) dois dispositivos de armazenamento de software básico gravados com indicação de versão diferente da apresentada para análise;
-
-f) dois dispositivos de armazenamento de software básico gravados com indicação de versão diferente da apresentada para análise e diferentes daquela prevista na alínea “e”;
-
-g) dois dispositivos de Memória Fiscal inicializados, somente com a gravação do número da inscrição municipal;
-
-h) dois dispositivos de Memória Fiscal inicializados, somente com a gravação do número do CNPJ;
-
-i) um equipamento scanner com capacidade de leitura da imagem codificada impressa no documento Redução Z, acompanhado dos acessórios e programas aplicativos necessários ao seu funcionamento;
-
-j) um equipamento leitor e programador compatível com o dispositivo de armazenamento do software básico e da Memória Fiscal.
-
-IX - outros componentes necessários à implementação do ambiente de testes.
-
-§ 1º Para a execução de testes e verificações durante a análise funcional de revisão de software, o grupo de trabalho removerá os lacres aplicados no ECF de mesmo modelo já analisado, a que se refere a alínea “a” do inciso II da cláusula décima sexta, identificado como ECF(B), após a conferência da identificação dos lacres no respectivo Contrato de Depósito.
-
-§ 2º O grupo de trabalho não poderá remover os lacres aplicados no envelope de segurança que contém os programas fontes, identificado como Env.(A).
-
-§ 3º Os arquivos eletrônicos previstos nas alíneas “a” e “b” do inciso III e no inciso IV, ambos do caput desta cláusula deverão ser autenticados por algoritmo com função hash de padrão internacional, denominado MD5 (Message Digest-5) gerando uma chave de 32 caracteres para cada arquivo autenticado, as quais deverão ser relacionadas no Termo de Autenticação de Arquivos Eletrônicos, conforme “MODELO IX”.
-
-§ 4º Na hipótese de alteração no conteúdo de qualquer documento ou material relativo ao ECF em decorrência da análise funcional de revisão de software, o documento ou material deverá ser acondicionado em novo envelope identificado como Env.(A1), onde também será inserido o envelope de segurança identificado como Env.(A) antes da realização dos procedimentos estabelecidos na cláusula vigésima.
-
-§ 5º Para verificação do atendimento ao disposto no § 5º da cláusula terceira o grupo de trabalho deverá executar testes verificando no mínimo a impressão das leituras da MF e MFD a geração de arquivos eletrônicos previstosem Atos COTEPE/ICMS.
-
-Cláusula décima oitava Ocorrendo a suspensão ou a paralisação da análise funcional de revisão de software o grupo de trabalho deverá:
-
-I - devolver ao fabricante ou importador:
-
-a) o ECF de mesmo modelo já analisado, identificado como ECF(B) lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-b) o ECF com a nova versão do software básico, identificado como ECF(B1), lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-c) o envelope de segurança que contém os programas fontes, identificado como Env.(A), lacrado;
-
-d) os demais documentos, materiais e dispositivos apresentados para a realização da análise;
-
-II - elaborar relatório descrevendo as atividades realizadas e as ocorrências constatadas, fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Parágrafo único. Para a continuação da análise o fabricante ou importador deverá reapresentar os ECF, documentos, envelopes de segurança e demais materiais a que se referem as alíneas “a” a “d” do inciso I desta cláusula, observado o disposto no § 4º da cláusula décima sétima.
-
-Cláusula décima nona Ocorrendo o encerramento da análise funcional de revisão de software por se ter constatado erro ou desconformidade, o grupo de trabalho deverá:
-
-I - devolver ao fabricante ou importador:
-
-a) o ECF de mesmo modelo já analisado, identificado como ECF(B) lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-b) o ECF com a nova versão do software básico, identificado como ECF(B1) utilizado durante a análise;
-
-c) o envelope de segurança que contém os programas fontes, identificado como Env.(A), lacrado;
-
-d) os demais documentos, materiais e dispositivos apresentados para a realização da análise;
-
-II - elaborar relatório descrevendo os erros e desconformidades constatadas, fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Cláusula vigésima Concluída a análise funcional de revisão de software, não sendo constatados erros ou desconformidades, o grupo de trabalho deverá:
-
-I - emitir Termo Descritivo Funcional, numerado seqüencialmente, conforme “MODELO VI”, para os efeitos previstos na cláusula segunda;
-
-II - celebrar Contrato de Depósito, nos termos do Código Civil, conforme “MODELO VII”, com o fabricante ou importador do ECF para que este assuma a guarda na condição de depositário fiel dos seguintes materiais:
-
-a) o ECF com a nova versão do software básico, identificado como ECF(B1) lacrado pelo grupo de trabalho;
-
-b) o envelope de segurança identificado como Env.(A) contendo os programas fontes e os demais documentos e materiais relativos ao ECF analisado, lacrado pelo fabricante ou importador do ECF;
-
-III - devolver ao fabricante ou importador:
-
-a) o ECF de mesmo modelo já analisado, identificado como ECF(B) lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-b) os demais documentos, materiais e dispositivos apresentados para a realização da análise.
-
-## Seção IV
-
-## Dos Procedimentos Específicos da Análise Funcional de Revisão de Software e Hardware dos Equipamentos Desenvolvidos sob a Égide do Conv. ICMS 85/01, Analisados Anteriormente nos Termos do Protocolo ICMS 41/06.
-
-Cláusula vigésima primeira O fabricante ou importador deverá apresentar para a análise funcional de revisão de software e hardware:
-
-I - o ECF de mesmo modelo com a última versão analisada, que passou a ser identificado como ECF(C), lacrado pelo órgão técnico que realizou a análise estrutural de revisão e os respectivos Contrato de Depósito e Termo de Substituição de Lacres;
-
-II - os 2 (dois) ECF com a nova versão, utilizados na análise estrutural de revisão, lacrados pelo órgão técnico que realizou a referida análise, sendo identificados como:
-
-a) ECF(A), o ECF com as resinas aplicadas no hardware;
-
-b) ECF(B), o ECF sem as resinas aplicadas no hardware;
-
-III - o Termo de Entrega de ECF relativo aos ECF a que se refere o inciso II, lavrado pelo órgão técnico que realizou a análise estrutural de revisão;
-
-IV - os 2 (dois) envelopes de segurança contendo a documentação técnica do ECF, lacrados pelo órgão técnico que realizou a analise estrutural de revisão;
-
-V - o Termo de Entrega de Documentos relativo aos envelopes de segurança a que se refere o inciso anterior, lavrado pelo órgão técnico que realizou a análise estrutural de revisão;
-
-VI - dispositivos de hardware, placas, componentes e mecanismos de impressão sobressalentes que compõem o equipamento objeto da análise, para substituição em caso de dano durante os testes;
-
-VII - suprimentos necessários aos testes de funcionamento do equipamento, tais como bobinas e dispositivos de impressão;
-
-VIII - os seguintes materiais, no caso de ECF desenvolvido em conformidade com o disposto nos Convênios ICMS 85/01, de 28 de setembro de 2001 e 09/09, de 03 de abril de 2009, exceto quando se tratar de ECF que utilize o mesmo hardware e software básico de ECF de fabricante distinto já analisado:
-
-a) um dispositivo de Memória de Fita-detalhe, com sua capacidade de armazenamento total ocupada com todos os tipos de documentos emitidos pelo ECF de forma aleatória, entre 99,5% (noventa e nove inteiros e cinco décimos por cento) e 99,8% (noventa e nove inteiros e oito décimos por cento);
-
-b) seis dispositivos não inicializados de Memória de Fita-detalhe, se for o caso;
-
-c) seis dispositivos não inicializados de Memória Fiscal;
-
-d) dois dispositivos de Memória Fiscal inicializados, apresentando conteúdo do indicador de número de reduções restantes igual a 70 (setenta);
-
-e) dois dispositivos de armazenamento de software básico gravados com indicação de versão diferente da apresentada para análise;
-
-f) dois dispositivos de armazenamento de software básico gravados com indicação de versão diferente da apresentada para análise e diferentes daquela prevista na alínea “e”;
-
-g) dois dispositivos de Memória Fiscal inicializados somente com a gravação do número da inscrição municipal;
-
-h) dois dispositivos de Memória Fiscal inicializados somente com a gravação do número do CNPJ.
-
-i) um equipamento scanner com capacidade de leitura da imagem codificada impressa no documento Redução Z, acompanhado dos acessórios e programas aplicativos necessários ao seu funcionamento;
-
-j) um equipamento leitor e programador compatível com o dispositivo de armazenamento do software básico e da Memória Fiscal.
-
-IX - outros componentes necessários à implementação do ambiente de testes.
-
-§ 1º Para a execução de testes e verificações durante a análise funcional de revisão de software e hardware, o grupo de trabalho removerá os lacres aplicados pelo órgão técnico que realizou a análise estrutural de revisão:
-
-I - do ECF de mesmo modelo com a última versão analisada, identificado como ECF(C);
-
-II - do ECF com a nova versão, que não contém resina aplicada no hardware, identificado como ECF(B);
-
-III - do envelope de segurança que não contém os arquivos e programas fontes, identificado como Env.(B).
-
-§ 2º O grupo de trabalho não poderá remover os lacres aplicados no ECF que contém resinas aplicadas no hardware, identificado como ECF(A).
-
-§ 3º O grupo de trabalho não poderá remover os lacres aplicados no envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A).
-
-§ 4º Na hipótese de alteração no conteúdo de qualquer documento ou material relativo ao ECF em decorrência da análise funcional de revisão de software e hardware, o documento ou material deverá ser acondicionado em novo envelope identificado como Env.(A1), onde também será inserido o envelope de segurança identificado como Env.(A) antes da realização dos procedimentos estabelecidos na cláusula vigésima quarta.
-
-§ 5º Para verificação do atendimento ao disposto no § 5º da cláusula terceira o grupo de trabalho deverá executar testes verificando no mínimo a impressão das leituras da MF e MFD a geração de arquivos eletrônicos previstosem Atos COTEPE/ICMS.
-
-Cláusula vigésima segunda Ocorrendo a suspensão ou a paralisação da análise funcional de revisão de software e hardware, o grupo de trabalho deverá:
-
-I - devolver ao fabricante ou importador:
-
-a) o ECF com a nova versão, identificado como ECF(A) lacrado pelo órgão técnico que realizou a análise estrutural de revisão;
-
-b) o ECF com a nova versão do software básico, identificado como ECF(B), lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-c) o ECF de mesmo modelo com a última versão analisada, identificado como ECF(C), lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-d) o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A), lacrado;
-
-e) o envelope de segurança que não contém os arquivos e programas fontes, identificado como Env.(B);
-
-f) os demais materiais e dispositivos apresentados para a realização da análise;
-
-II - elaborar relatório descrevendo as atividades realizadas e as ocorrências constatadas, fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Parágrafo único Para a continuação da análise o fabricante ou importador deverá reapresentar os ECF, documentos, envelopes de segurança e demais materiais a que se referem as alíneas “a” a “f” do inciso I desta cláusula, observado o disposto no § 4º da cláusula vigésima primeira.
-
-Cláusula vigésima terceira Ocorrendo o encerramento da análise funcional de revisão de software e hardware por se ter constatado erro ou desconformidade, o grupo de trabalho deverá:
-
-I - devolver ao fabricante ou importador:
-
-a) o ECF de mesmo modelo já analisado, identificado como ECF(C) lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-b) os dois ECF com a nova versão do software básico, identificados como ECF(A) e ECF(B);
-
-c) os demais documentos, envelopes de segurança, materiais e dispositivos apresentados para a realização da análise, devendo o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A), ser devolvido lacrado;
-
-II - elaborar relatório descrevendo os erros e desconformidades constatadas fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Cláusula vigésima quarta Concluída a análise funcional de revisão de software e hardware, não sendo constatados erros ou desconformidades, o grupo de trabalho deverá:
-
-I - emitir Termo Descritivo Funcional, numerado seqüencialmente, conforme “MODELO VI”, para os efeitos previstos na cláusula segunda;
-
-II - celebrar Contrato de Depósito, nos termos do Código Civil, conforme “MODELO VII”, com o fabricante ou importador do ECF para que este assuma a guarda na condição de depositário fiel dos seguintes materiais:
-
-a) os ECF utilizados na análise, identificados como ECF(A) e ECF(B) lacrados pelo órgão técnico que realizou a análise estrutural ou pelo grupo de trabalho;
-
-b) o envelope de segurança contendo os arquivos e programas fontes e os demais documentos e materiais relativos ao ECF analisado, identificado como:
-
-1. Env.(A) lacrado pelo órgão técnico que realizou a análise estrutural; ou
-
-2. Env.(A1) lacrado pelo fabricante ou importador do ECF na presença do grupo de trabalho, caso tenha sido necessário o procedimento previsto no § 4º da cláusula vigésima primeira;
-
-III - devolver ao fabricante ou importador:
-
-a) o ECF de mesmo modelo já analisado, identificado como ECF(C) lacrado e acompanhado de Termo de Substituição de Lacres, conforme “MODELO X”;
-
-b) o envelope de segurança que não contém os arquivos e programas fontes, identificado como Env.(B), cujo conteúdo foi utilizado durante a análise;
-
-c) os demais materiais e dispositivos apresentados para a realização da análise.
-
-## Seção V
-
-## Dos Procedimentos Específicos da Análise Funcional de Revisão de Software de ECF sob a Égide do Convênio ICMS 09/09
-
-Cláusula vigésima quinta O fabricante ou importador deverá apresentar para a análise funcional de revisão de software:
-
-I - um ECF com a nova versão do software básico;
-
-II - envelope de segurança identificado como Env.(A), lacrado pelo fabricante ou importador ao final da análise estrutural do hardware, contendo:
-
-a) mídia óptica ou dispositivo de memória do tipo pendrive gravado com os programas fontes correspondentes à nova versão do software básico;
-
-b) mídia óptica ou dispositivo de memória do tipo pendrive gravado com os documentos em português e elementos correspondentes à nova versão do software básico do ECF, que tenham sofrido alteração em seu conteúdo decorrente da alteração realizada no software básico;
-
-c) os seguintes documentos pertinentes ao ECF, impressos em papel, em português:
-
-1. um modelo de cada documento que possa ser emitido pelo ECF, com registro de todas as operações passíveis de serem realizadas, impresso em bobina de papel indicada no manual de operação do equipamento;
-
-2. declaração, conforme “MODELO VIII”, assinada por representante legal do fabricante ou importador com firma reconhecida, de que o ECF não possui recursos que permitam o seu funcionamento em desacordo com a legislação pertinente e de que os programas-fonte a que se refere a alínea “a” do inciso III do “caput” desta cláusula, correspondem com fidelidade ao software básico do ECF apresentado para análise;
-
-3. declaração assinada por representante legal do fabricante ou importador, com firma reconhecida, relacionando o material que está sendo apresentado;
-
-d) o arquivo da nova versão do software básico e do software do bootloader no formato binário gravado em mídia óptica ou dispositivo de memória do tipo pendrive;
-
-III - mídia óptica ou dispositivo de memória do tipo pendrive gravado com os documentos e elementos apresentados durante a análise estrutural do hardware, correspondentes à nova versão do software básico do ECF;
-
-IV - dispositivos de hardware, placas, componentes e mecanismos de impressão sobressalentes que compõem o equipamento objeto da análise, para substituição em caso de dano durante os testes;
-
-V - suprimentos necessários aos testes de funcionamento do equipamento, tais como bobinas e dispositivos de impressão;
-
-VI - os seguintes materiais, exceto quando se tratar de ECF que utilize o mesmo hardware e software básico de ECF de fabricante distinto já analisado:
-
-a) dois Módulos Fiscais Blindados com capacidade de armazenamento da Memória de Fita Detalhe ocupada com todos os tipos de documentos emitidos pelo ECF de forma aleatória sendo:
-
-1. um deles com capacidade ocupada entre 96,90 (noventa e seis inteiros e noventa centésimos por cento) e 96,99 % (noventa e seis inteiros e noventa e nove centésimos por cento);
-
-2. outro com capacidade ocupada entre 99,90 % (noventa e nove inteiros e noventa centésimos por cento) e 99,99 % (noventa e nove inteiros e noventa e nove centésimos por cento);
-
-b) no mínimo, seis Módulos Fiscais Blindados,em Modo Não Iniciado(MNI);
-
-c) dois Módulos Fiscais Blindados, com a capacidade de armazenamento da Memória Fiscal ocupada, sendo:
-
-1. um deles apresentando conteúdo do indicador de número de reduções restantes igual a 68 (sessenta e oito) Reduções Z;
-
-2. outro apresentando conteúdo do indicador de número de reduções restantes igual a 5 (cinco) Reduções Z;
-
-VII - outros componentes necessários à implementação do ambiente de testes.
-
-§ 1º O grupo de trabalho não poderá remover os lacres aplicados no envelope de segurança que contém os programas fontes, identificado como Env.(A).
-
-§ 2º Os arquivos eletrônicos previstos nas alíneas “a” e “b” do inciso II e no inciso III, ambos do caput desta cláusula deverão ser autenticados por algoritmo com função hash de padrão internacional, denominado MD5 (Message Digest-5) gerando uma chave de 32 caracteres para cada arquivo autenticado, as quais deverão ser relacionadas no Termo de Autenticação de Arquivos Eletrônicos, conforme “MODELO IX”.
-
-§ 3º Na hipótese de alteração no conteúdo de qualquer documento ou material relativo ao ECF em decorrência da análise funcional de revisão de software, o documento ou material deverá ser acondicionado em novo envelope identificado como Env.(A1), onde também será inserido o envelope de segurança identificado como Env.(A) antes da realização dos procedimentos estabelecidos na cláusula vigésima sexta.
-
-§ 4º Para verificação do atendimento ao disposto no § 5º da cláusula terceira o grupo de trabalho deverá executar testes verificando no mínimo a impressão das leituras da MF e MFD a geração de arquivos eletrônicos previstosem Atos COTEPE/ICMS.
-
-Cláusula vigésima sexta Ocorrendo a suspensão ou a paralisação da análise funcional de revisão de software, o grupo de trabalho deverá devolver ao fabricante ou importador o ECF analisado, o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A) e os materiais e dispositivos apresentados para a realização da análise, além de elaborar relatório descrevendo as atividades realizadas e as ocorrências constatadas, fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Parágrafo único Para a continuação da análise o fabricante ou importador deverá reapresentar o ECF, documentos, envelope de segurança e demais materiais a que se refere esta cláusula, observado o disposto no § 3º da cláusula vigésima quinta.
-
-Cláusula vigésima sétima Ocorrendo o encerramento da análise funcional inicial por se ter constatado erro ou desconformidade, o grupo de trabalho deverá devolver ao fabricante ou importador o ECF analisado, o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A) e os materiais e dispositivos apresentados para a realização da análise, além de elaborar relatório descrevendo os erros e desconformidades constatadas fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Cláusula vigésima oitava Concluída a análise funcional inicial, não sendo constatados erros ou desconformidades, o grupo de trabalho deverá:
-
-I - emitir Termo Descritivo Funcional, numerado seqüencialmente, conforme “MODELO VI”, para os efeitos previstos na cláusula segunda;
-
-II - celebrar Contrato de Depósito, nos termos do Código Civil, conforme “MODELO VII”, com o fabricante ou importador do ECF para que este assuma a guarda na condição de depositário fiel do envelope de segurança identificado como Env.(A) ou Env.(A1), se for o caso, contendo os programas fontes e os demais documentos e materiais relativos ao ECF analisado, lacrado pelo fabricante ou importador do ECF;
-
-III - devolver ao fabricante ou importador os demais materiais e dispositivos apresentados para a realização da análise.
-
-## Seção VI
-
-## Dos Procedimentos Específicos da Análise Funcional de Revisão de Software e Hardware de ECF sob a Égide do Convênio ICMS 09/09
-
-Cláusula vigésima nona O fabricante ou importador deverá apresentar para a análise funcional de revisão de software e hardware:
-
-I - o ECF com a nova versão, utilizado na análise estrutural de revisão, sendo identificado como ECF(A);
-
-II - o Termo de Entrega de ECF relativo ao ECF a que se refere o inciso I, lavrado pelo órgão técnico que realizou a análise estrutural de revisão;
-
-III - o envelope de segurança contendo a documentação técnica do ECF, lacrado pelo órgão técnico que realizou a analise estrutural de revisão;
-
-IV - o Termo de Entrega de Documentos relativo ao envelope de segurança a que se refere o inciso anterior, lavrado pelo órgão técnico que realizou a análise estrutural de revisão;
-
-V - dispositivos de hardware, placas, componentes e mecanismos de impressão sobressalentes que compõem o equipamento objeto da análise, para substituição em caso de dano durante os testes;
-
-VI - suprimentos necessários aos testes de funcionamento do equipamento, tais como bobinas e dispositivos de impressão;
-
-VII - os seguintes materiais, exceto quando se tratar de ECF que utilize o mesmo hardware e software básico de ECF de fabricante distinto já analisado:
-
-a) dois Módulos Fiscais Blindados com capacidade de armazenamento da Memória de Fita Detalhe ocupada com todos os tipos de documentos emitidos pelo ECF de forma aleatória sendo:
-
-1. um deles com capacidade ocupada entre 96,90 (noventa e seis inteiros e noventa centésimos por cento) e 96,99 % (noventa e seis inteiros e noventa e nove centésimos por cento);
-
-2. outro com capacidade ocupada entre 99,90 % (noventa e nove inteiros e noventa centésimos por cento) e 99,99 % (noventa e nove inteiros e noventa e nove centésimos por cento);
-
-b) no mínimo, seis Módulos Fiscais Blindados,em Modo Não Iniciado(MNI);
-
-c) dois Módulos Fiscais Blindados, com a capacidade de armazenamento da Memória Fiscal ocupada, sendo:
-
-1. um deles apresentando conteúdo do indicador de número de reduções restantes igual a 68 (sessenta e oito) Reduções Z;
-
-2. outro apresentando conteúdo do indicador de número de reduções restantes igual a 5 (cinco) Reduções Z;
-
-VIII - outros componentes necessários à implementação do ambiente de testes.
-
-§ 1º O grupo de trabalho não poderá remover os lacres aplicados no envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A).
-
-§ 2º Na hipótese de alteração no conteúdo de qualquer documento ou material relativo ao ECF em decorrência da análise funcional de revisão de software e hardware, o documento ou material deverá ser acondicionado em novo envelope identificado como Env.(A1), onde também será inserido o envelope de segurança identificado como Env.(A) antes da realização dos procedimentos estabelecidos na cláusula trigésima primeira.
-
-§ 3º Para verificação do atendimento ao disposto no § 5º da cláusula terceira o grupo de trabalho funcional deverá executar testes verificando no mínimo a impressão das leituras da MF e MFD a geração de arquivos eletrônicos previstosem Atos COTEPE/ICMS.
-
-Cláusula trigésima Ocorrendo a suspensão ou a paralisação da análise funcional inicial, o grupo de trabalho deverá devolver ao fabricante ou importador o ECF analisado, o ECF identificado como ECF(A), o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A) e os materiais e dispositivos apresentados para a realização da análise, além de elaborar relatório descrevendo as atividades realizadas e as ocorrências constatadas, fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Parágrafo único Para a continuação da análise o fabricante ou importador deverá reapresentar o ECF, documentos, envelope de segurança e demais materiais a que se referem esta cláusula, observado o disposto no § 2º da cláusula vigésima nona.
-
-Cláusula trigésima primeira Ocorrendo o encerramento da análise funcional de revisão de software e hardware por se ter constatado erro ou desconformidade, o grupo de trabalho deverá devolver ao fabricante ou importador o ECF analisado, o ECF identificado como ECF(A), o envelope de segurança que contém os arquivos e programas fontes, identificado como Env.(A) e os materiais e dispositivos apresentados para a realização da análise, além de elaborar relatório descrevendo os erros e desconformidades constatadas fornecendo cópia aos integrantes do grupo de trabalho e ao fabricante ou importador.
-
-Cláusula trigésima segunda Concluída a análise funcional inicial, não sendo constatados erros ou desconformidades, o grupo de trabalho deverá:
-
-I - emitir Termo Descritivo Funcional, numerado seqüencialmente, conforme “MODELO VI”, para os efeitos previstos na cláusula segunda;
-
-II - celebrar Contrato de Depósito, nos termos do Código Civil, conforme “MODELO VII”, com o fabricante ou importador do ECF para que este assuma a guarda na condição de depositário fiel dos seguintes materiais:
-
-a) o ECF identificado como ECF(A);
-
-b) o envelope de segurança contendo os arquivos e programas fontes e os demais documentos e materiais relativos ao ECF analisado, identificado como:
-
-1. Env.(A) lacrado pelo órgão técnico que realizou a análise estrutural; ou
-
-2. Env.(A1) lacrado pelo fabricante ou importador do ECF na presença do grupo de trabalho, caso tenha sido necessário o procedimento previsto no § 2º da cláusula vigésima nona;
-
-III - devolver ao fabricante ou importador os demais materiais e dispositivos apresentados para a realização da análise.
-
-> Acrescida a cláusula trigésima segunda-A ao Anexo Único pelo Prot. ICMS 08/14, efeitos a partir de 01.05.14.
-
-Cláusula trigésima segunda-A O disposto neste protocolo aplica-se ao Estado de São Paulo apenas em relação às disposições pertinentes às revisões de modelos de ECF, fabricados sob a égide do Convênio ICMS 85/01, de 28 de setembro de 2001.
-
-Cláusula trigésima terceira Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
-
-## MODELO I
-
-## DESPACHO DO SECRETÁRIO-EXECUTIVO
-
-Em XX de XXXXXX de 20XX
-
-<Fabricante> - Identificação eletrônica de arquivos do eECFc.
-
-Nº XX - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, em conformidade com o disposto no inciso I do art. 3º do Ato COTEPE/ICMS nº 10/09, de 19 de março de 2009, divulga a identificação eletrônica por meio do código MD-5 (Message Digest-5) dos arquivos DLL (Dynamic Link Library) e demais arquivos auxiliares necessários ao funcionamento do programa eECFc com os equipamentos ECF da marca <marca>, CNPJ nº <CNPJ>, aprovado nos termos do Protocolo ICMS xx/13, ficando cancelado o Despacho nº XX, de XX de XXXX de XXXX:
-
-| NOME | DATA | AUTENTICAÇÃO ELETRÔNICA (CÓDIGO MD-5) |
-
-> Nova redação dada ao Modelo II do Anexo Único pelo Prot. ICMS 08/14, efeitos a partir de 11.04.14.
-
-## MODELO II
-
-## INDICAÇÃO DO COORDENADOR GERAL E DO COORDENADOR GERAL ADJUNTO
-
-COORDENAÇÃO GERAL: Reinaldo Prado de Albuquerque Mello (SEFAZ-MS)
-
-COORDENAÇÃO GERAL ADJUNTA: José Galvone Scarpati Jr. (SEFAZ-ES)
-
-> Redação original, efeitos até 10.04.14.
-
-~~MODELO II~~
-
-~~INDICAÇÃO DO COORDENADOR GERAL E DO COORDENADOR GERAL ADJUNTO~~
-
-~~COORDENAÇÃO GERAL: Felipe Letsch - (SEFAZ/SC)~~
-
-~~COORDENAÇÃO GERAL ADJUNTA: José Galvone Scarpati Jr. (SEFAZ-ES)~~
-
-## MODELO III
-
-## DESPACHO DO SECRETÁRIO-EXECUTIVO
-
-Em XX de XXXXX de 20XX
-
-Indeferimento de Pedido de Analise Funcional de ECF.
-
-Nº XX - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, em conformidade com o disposto no § 2º da cláusula décima segunda do Convênio ICMS 137, de 15 de dezembro de 2006, comunica o indeferimento do pedido de analise funcional inicial ou de revisão de software e hardware do equipamento Emissor de Cupom Fiscal marca xxxxxxxxx modelo xxxxxxxxx, e nos termos do disposto no § 2º da cláusula décima do Anexo Único do Protocolo ICMS XX/13, de XX de XXXXXXX de 2013, cancela o Registro ECF SE/CONFAZ nº XXX/XX a que se refere o Despacho nº XX, de xx de xxxxx de xxxx.
-
-## MODELO IV
-
-## DESPACHO DO SECRETÁRIO-EXECUTIVO
-
-Em XX de XXXXX de 20XX
-
-Indeferimento de Pedido de Analise Funcional de ECF.
-
-Nº XX - O Secretário Executivo do Conselho Nacional de Política Fazendária - CONFAZ, em conformidade com o disposto no § 2º da cláusula décima segunda do Convênio ICMS 137, de 15 de dezembro de 2006, e no § 2º da cláusula décima do Anexo Único do Protocolo ICMS 37/13, de 5 de abril de 2013, comunica o indeferimento do pedido de analise funcional de revisão de software do equipamento Emissor de Cupom Fiscal marca xxxxxxxxx modelo xxxxxxxxx versão XX.XX.XX.
-
-## MODELO V
-
-## DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
-
-| Identificação do Fabricante ou Importador |
-| Razão social: |
-| CNPJ: | Inscrição Estadual: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Identificação do Representante Legal do Fabricante ou Importador |
-| Nome: |
-| CPF: | Cargo: |
-| Identificação do Equipamento ECF Analisado |
-| Tipo: | Marca: | Modelo: | Versão: |
-| Identificação do Equipamento ECF de mesmo Software e Hardware (OEM) |
-| Tipo: | Marca: | Modelo: | Versão: |
-| Identificação do Órgão Técnico Credenciado |
-| Denominação: |
-| CNPJ: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| O fabricante ou importador acima identificado declara, nos termos do § 2º da cláusula décima primeira do Anexo Único do Protocolo ICMS 37/13, que durante os procedimentos de análise funcional foi constatado erro ou desconformidade cujo ajuste implicará em modificação no hardware do ECF. |
-| Assinatura: |
-| Representantes do Protocolo ICMS 37/13 na Análise Funcional |
-| Coordenador Operacional |
-| Nome: | UF: |
-| Analisadores |
-| Nome: | UF: |
-| Nome: | UF: |
-| Nome: | UF: |
-| Nome: | UF: |
-| Nome: | UF: |
-| Ajuste necessário |
-| Local e data da análise: Assinatura do Coordenador Operacional: |
-
-## MODELO VI
-
-## TERMO DESCRITIVO FUNCIONAL
-
-Os representantes das unidades federadas signatárias do Protocolo ICMS 37/13 mediante realização de análise funcional do equipamento ECF abaixo identificado emitem o presente Termo Descritivo Funcional para os efeitos previstos no mencionado protocolo e no Convênio ICMS 137/06.
-
-1. TERMO DESCRITIVO FUNCIONAL:
-
-| NÚMERO | DATA DA EMISSÃO | FINALIDADE (Análise Inicial ou de Revisão) | LEGISLAÇÃO APLICÁVEL | CERTIFICADO DE CONFORMIDADE DE HARDWARE À LEGISLAÇÃO (quando exigível) (número e órgão técnico emitente) |
-
-2. IDENTIFICAÇÃO DO EQUIPAMENTO E DO SOFTWARE BÁSICO:
-
-| EQUIPAMENTO | SOFTWARE BÁSICO |
-| TIPO | MARCA | MODELO | VERSÃO | CHECKSUM | DISPOSITIVO |
-| O CÓDIGO NACIONAL DE IDENTIFICAÇÃO DE EQUIPAMENTO ECF (CNIEE) PARA ESTE MODELO E VERSÃO DE SOFTWARE BÁSICO É: XX.XX.XX |
-
-2.1. IDENTIFICAÇÃO E CODIFICAÇÃO DO NÚMERO DE FABRICAÇÃO DO EQUIPAMENTO:
-
-| FORMATAÇAO GERAL: FFMMAALLLLLLLLLLLLLL | |
-| FF (COD. FABRICANTE): | |
-| MM (MODELO): | |
-| AA | ANO DE FABRICAÇÃO DO EQUIPAMENTO |
-| LLLLLLLLLLLLLL | Caracteres seqüenciais livres atribuídos pelo fabricante |
-
-3. IDENTIFICAÇÃO DO FABRICANTE:
-
-| RAZÃO SOCIAL | CNPJ | INSCRIÇÃO ESTADUAL (NO ESTADO DE LOCALIZAÇÃO) |
-
-4. OPERAÇÕES DE CANCELAMENTOS:
-
-| CANCELAMENTOS |
-| ITEM | CUPOM EMITIDO | CUPOM EM EMISSÃO | OPERAÇÃO ACRESC. ITEM | OPERAÇAO DESCONTO ITEM | OPERAÇÃO ACRESC. SUBTOTAL | OPERAÇÃO DESCONTO SUBTOTAL |
-| ICMS | ISSQN | ICMS | ISSQN | ICMS | ISSQN | ICMS | ISSQN | ISSQN | ICMS | ISSQN | ICMS | ICMS | ISSQN |
-
-5. OPERAÇÕES DE ACRÉSCIMOS E DESCONTOS:
-
-| ACRÉSCIMOS | DESCONTOS |
-| ITEM | SUBTOTAL | ITEM | SUBTOTAL |
-| ICMS | ISSQN | ICMS | ISSQN | ICMS | ISSQN | ICMS | ISSQN |
-
-6. TOTALIZADORES:
-
-| DENOMINAÇÃO | QTDE | IDENTIFICAÇÃO TEXTUAL |
-| Totalizador Geral | | |
-| Venda Bruta Diária | | |
-| Cancelamento de ICMS | | |
-| Cancelamento de ISSQN | | |
-| Desconto ICMS | | |
-| Desconto ISSQN | | |
-| Geral de ISSQN | | |
-| Venda Líquida Diária | | |
-| Acréscimo ICMS | | |
-| Acréscimo ISSQN | | |
-| Isento do ICMS | | |
-| Substituição Tributária do ICMS | | |
-| Não Incidência do ICMS | | |
-| Tributados, programáveis para o ICMS ou para o ISSQN | | |
-| Meios de pagamento | | |
-| Comprovante Não Fiscal Não-Vinculado | | |
-| Relatório Gerencial | | |
-| Isento do ISSQN | | |
-| Substituição Tributária do ISSQN | | |
-| Não Incidência do ISSQN | | |
-| Cancelamento Não Fiscal | | |
-| Acréscimo Não Fiscal | | |
-| Desconto Não Fiscal | | |
-
-7. CONTADORES:
-
-| DENOMINAÇÃO | SIGLA | IDENTIFICAÇÃO TEXTUAL |
-| Contador de Reinício de Operação | | |
-| Contador de Reduções Z | | |
-| Contador de Ordem de Operação | | |
-| Contador Geral de Operação Não-Fiscal | | |
-| Contador de Cupom Fiscal | | |
-| Contador Geral de Relatório Gerencial | | |
-| Contador Geral de Operação Não-Fiscal Cancelada | | |
-| Contador de Cupom Fiscal Cancelado | | |
-| Contadores Específicos de Operações Não-Fiscais | | |
-| Contadores Específicos de Relatórios Gerenciais | | |
-| Contador de Comprovante de Crédito ou Débito | | |
-| Contador de Fita-detalhe | | |
-
-8. INDICADORES:
-
-| DENOMINAÇÃO | SIGLA | IDENTIFICAÇÃO TEXTUAL |
-| Número de Ordem Seqüencial do ECF | | |
-| Número de Comprovantes de Crédito ou Débito Não Emitidos | | |
-| Tempo Emitindo Documento Fiscal | | |
-| Tempo Operacional | | |
-| Operador | | |
-| Loja | | |
-
-9. SIMBOLO INDICADOR DE ACUMULAÇÃO DE VALOR NO TOTALIZADOR GERAL (GT):
-
-| SÍMBOLO | | LOCAL DE IMPRESSÃO NO CUPOM FISCAL: | |
-
-10. CARACTERÍSTICAS DO EQUIPAMENTO CONFERIDAS PELO HARDWARE:
-
-10.1. SISTEMA DE LACRAÇÃO:
-
-| QTDE DE LACRES | LOCAL DE INSTALAÇÃO |
-| EXTERNO | |
-| INTERNO | |
-
-10.2. PLAQUETA DE IDENTIFICAÇÃO:
-
-| MATERIAL | FIXAÇÃO | LOCALIZAÇÃO |
-
-10.3. MECANISMO IMPRESSOR:
-
-| MARCA | MODELO | TIPO | COLUNAS | ALIMENTAÇÃO DE PAPEL |
-| Observação: | |
-
-INSERIR QUADRO PARA MFB
-
-10.4. MEMÓRIA FISCAL:
-
-| TIPO DE DISPOSITIVO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL |
-| Observação: |
-
-10.5. MEMÓRIA DE FITA DETALHE:
-
-| TIPO DE DISPOSITIVO | IDENTIFICAÇÃO | CAPACIDADE | RECEPTÁCULO ADICIONAL | TIPO DE FIXAÇÃO |
-| Observação: |
-
-10.6. PORTAS:
-
-10.6.1. PLACA CONTROLADORA FISCAL:
-
-| IDENT. | LOCAL | FUNÇÃO |
-| CN1 | | |
-| CN2 | | |
-| CN3 | | |
-| CN4 | | |
-| CN5 | | |
-| J1 | | |
-| J2 | | |
-| J3 | | |
-| J4 | | |
-
-11. DISPOSIÇÕES GERAIS:
-
-| <Declaração a que se refere o § 2º da cláusula quarta do Anexo Único do Protocolo ICMS 37/13, se for o caso> |
-
-12. REPRESENTANTES DAS UNIDADES FEDERADAS SIGNATÁRIAS DO PROTOCOLO ICMS XX/13 INTEGRANTES DO GRUPO DE TRABALHO:
-
-| COORDENADOR OPERACIONAL |
-| NOME: | UF: |
-| DEMAIS INTEGRANTES DO GRUPO DE TRABALHO |
-| NOME: | UF: |
-| NOME: | UF: |
-| NOME: | UF: |
-| NOME: | UF: |
-| NOME: | UF: |
-
-13. REPRESENTANTES DO FABRICANTE NA ANÁLISE FUNCIONAL:
-
-| NOME: CPF: CARGO OU FUNÇÃO: LOCAL E DATA DA ANÁLISE: ASSINATURA DO COORDENADOR OPERACIONAL: |
-
-## MODELO VII
-
-## CONTRATO DE DEPÓSITO
-
-Por este instrumento, em conformidade com o disposto no Código Civil e no inciso II das cláusulas décima sexta, vigésima e vigésima quarta, do Anexo Único do Protocolo ICMS 37/13, os representantes das unidades federadas signatárias do mencionado Protocolo, doravante denominados de “depositantes”, neste ato representados pelo Coordenador Operacional, Sr. <NOME> Matricula funcional <Nº> e CPF <Nº>, exercendo suas funções na <SECRETARIA>, localizada na <ENDEREÇO COMPLETO> e a empresa <FABRICANTE>, localizada na <ENDEREÇO COMPLETO>, doravante denominada de “depositário”, neste ato representado por <NOME>, Carteira de Identidade <Nº> e CPF <Nº>, residente e domiciliado na <ENDEREÇO COMPLETO>, celebram o presente CONTRATO DE DEPÓSITO dos equipamentos Emissores de Cupom Fiscal (ECF) marca <MARCA>, modelo <MODELO>, versão <VERSÃO>, número de fabricação <NÚMERO A>, lacrado com os lacres números <NUMEROS DOS LACRES ECF A> e número de fabricação <NÚMERO B>, lacrado com os lacres números <NUMEROS DOS LACRES ECF B> e do envelope de segurança identificado pelo número <NÚMERO> contendo os documentos previstos para a análise estrutural de hardware, mediante as seguintes cláusulas:
-
-Cláusula primeira O envelope de segurança que contém a documentação técnica do ECF atende às especificações estabelecidas para a análise estrutural de hardware e está sendo depositado devidamente lacrado por meio de seu próprio sistema de fechamento e lacração;
-
-Cláusula segunda Os equipamentos ECF estão sendo depositados devidamente lacrados por meio da aplicação dos lacres acima identificados no sistema de lacração próprio do equipamento descritoem seu Termo Descritivo Funcional;
-
-Cláusula terceira O depositário deverá manter o envelope de segurança e o equipamento ECF lacrados, conservando-os no estado em que os recebeu;
-
-Cláusula quarta Nas hipóteses previstas no Protocolo ICMS 37/13, o envelope de segurança e o equipamento ECF serão abertos exclusivamente na presença de representantes do depositário e dos depositantes;
-
-Cláusula quinta Se o envelope de segurança ou o equipamento ECF se perderem por motivo de força maior, conforme disposto no art. 636 do Código Civil, o depositário deverá solicitar nova análise funcional do equipamento, suspendendo-se novas autorizações de uso do equipamento até a realização da referida análise;
-
-Cláusula sexta O envelope de segurança e o equipamento ECF somente poderão ser mantidos em depósito de terceiros mediante expressa autorização do depositante, exceto no caso de uso de cofre localizado em instituição bancaria autorizada pelo Banco Central do Brasil;
-
-Cláusula sétima No caso de realização da análise estrutural de revisão, o depositante deverá comunicar ao Coordenador Geral do Protocolo ICMS 37/13 o nome do órgão técnico que fará a análise e a data da remoção dos lacres e abertura do equipamento.
-
-Cláusula oitava Os custos com o depósito de que trata este contrato serão suportados exclusivamente pelo depositário.
-
-<Local e data:>
-
-<Identificação e assinaturas dos representantes do depositante e do depositário>
-
-## MODELO VIII
-
-DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
-
-| Identificação do Fabricante ou Importador |
-| Razão social: |
-| CNPJ: | Inscrição Estadual: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Identificação do Representante Legal do Fabricante ou Importador |
-| Nome: |
-| CPF: | Cargo: |
-| Identificação do Equipamento ECF Analisado |
-| Tipo: | Marca: | Modelo: | Versão: |
-| Identificação do Equipamento ECF de mesmo Software e Hardware (OEM) |
-| Tipo: | Marca: | Modelo: | Versão: |
-| Identificação do Órgão Técnico Credenciado que emitiu o Certificado de Conformidade de Hardware, quando for o caso |
-| Denominação: |
-| CNPJ: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Chave Pública da DLL do programa aplicativo eECFc previsto no Ato COTEPE/ICMS 17/04 (preencher somente no caso de ECF sob a égide dos Convênios ICMS 156/94 ou 85/01): |
-| O fabricante ou importador declara, para todos os fins de direito e sob as penas da lei: a) que o equipamento acima identificado foi fabricado observando as regras previstas na legislação pertinente; b) que o ECF não possui recursos ou funções que possibilitem seu funcionamento em desacordo com a legislação tributária; c) que os programas-fonte e as rotinas apresentadas na análise estrutural inicial e o programas-fonte a que se refere a alínea “a” do inciso III do “caput” da cláusula décima sétima do Anexo Único do Protocolo ICMS 37/13, correspondem com fidelidade ao software básico do ECF apresentado para análise; d) que as informações prestadas são a expressão da verdade, que dispõe dos elementos comprobatórios, e que assume o compromisso de mantê-los à disposição das autoridades competentes enquanto houver equipamento em uso no mercado. |
-| Local e data: Assinatura: |
-| Reconhecimento da firma. |
-
-## MODELO IX
-
-TERMO DE AUTENTICAÇÃO DE ARQUIVOS ELETRÔNICOS
-
-| Identificação do Fabricante ou Importador |
-| Razão social: |
-| CNPJ: | Inscrição Estadual: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Identificação do Representante Legal do Fabricante ou Importador |
-| Nome: |
-| CPF: | Cargo: |
-| Identificação do Equipamento ECF Analisado |
-| Tipo: | Marca: | Modelo: | Versão: |
-| Identificação do Equipamento ECF de mesmo Software e Hardware (OEM) |
-| Tipo: | Marca: | Modelo: | Versão: |
-| Identificação do Órgão Técnico Credenciado que emitiu o Certificado de Conformidade de Hardware, quando for o caso |
-| Denominação: |
-| CNPJ: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| O fabricante ou importador declara que efetuou a autenticação eletrônica utilizando algoritmo com função hash de padrão internacional, denominado MD5 (Message Digest-5) dos arquivos eletrônicos apresentados para a análise estrutural inicial, no caso de análise funcional inicial, ou dos arquivos eletrônicos previstos nas alíneas “a” e “b” do inciso III e no inciso IV do caput da décima sétima do Anexo Único do Protocolo ICMS 37/13, no caso de análise funcional de revisão de software, e que a referida autenticação gerou uma chave de 32 caracteres para cada arquivo autenticado, conforme abaixo relacionado: <RELACIONAR O NOME DE CADA ARQUIVO ELETRÔNICO AUTENTICADO E O RESPECTIVO CÓDIGO MD-5> |
-| Local e data: Assinatura: |
-| Reconhecimento da firma. |
-
-## MODELO X
-
-TERMO DE SUBSTITUIÇÃO DE LACRES
-
-| Identificação do Fabricante ou Importador |
-| Razão social: |
-| CNPJ: | Inscrição Estadual: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Identificação dos Equipamentos ECF e dos Lacres Removidos e Aplicados |
-| Marca: ....................................... Modelo: ............................................ Versão: .................................. Nº de fabricação:................................................ Nºs dos lacres removidos do ECF: ........................... ................................................................................................................................................................ Nºs dos lacres aplicados no ECF: .......................................................................................................... ................................................................................................................................................................ |
-| Identificação do Órgão Técnico Credenciado que efetuou a substituição dos lacres |
-| Denominação: |
-| CNPJ: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Coordenador Operacional da Análise Funcional que efetuou a substituição dos lacres |
-| Nome: |
-| Matricula Funcional: | UF: |
-| O Coordenador Operacional da Análise Funcional declara que o grupo de trabalho efetuou a substituição dos lacres aplicados no equipamento ECF acima identificado conforme descrito neste documento. |
-| Local: | Data: |
-| Assinatura do Coordenador Operacional: |
-
-## MODELO XI
-
-VALE-EQUIPAMENTO EMISSOR DE CUPOM FISCAL
-
-| Identificação do Fabricante ou Importador |
-| Razão social: |
-| CNPJ: | Inscrição Estadual: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| Identificação do Representante Legal do Fabricante ou Importador |
-| Nome: |
-| CPF: | Cargo: |
-| Identificação do Equipamento ECF |
-| Tipo: | Marca: | Modelo: |
-| O fabricante ou importador acima identificado autoriza a Secretaria de Estado da Fazenda do Estado ......................................................, a trocar este Vale-equipamento por um equipamento ECF de marca e modelo acima identificados nos termos do disposto na cláusula quinta do Anexo Único do Protocolo ICMS 37/13 e obriga-se a entregar outro equipamento ECF novo de mesma marca e modelo ao estabelecimento onde a troca foi efetuada ou a ressarci-lo financeiramente, caso a troca tenha sido efetuada junto a estabelecimento revendedor. |
-| Local e data: Assinatura: |
-| Identificação do estabelecimento onde a troca foi efetuada |
-| Razão social: |
-| CNPJ: | Inscrição Estadual: |
-| Endereço: | Nº: |
-| Bairro: | Município: | UF: |
-| A autoridade fiscal abaixo identificada declara que recebeu o equipamento de mesmo tipo, marca e modelo a que se refere este Vale-equipamento, com o seguinte número de fabricação: ............................... |
-| Nome: |
-| Matrícula: | CPF: |
-| Cargo: |
-| Local e data: Assinatura: |
-
-RETIFICAÇÃO
-
-Publicada no DOU de 26.06.13.
-
-No Anexo Único do Protocolo ICMS 37 de 05 de abril de 2013, publicado no DOU de 10 de abril de 2013, Seção 1, páginas23 a31,
-
-onde se lê: “... Rio de Janeiro, Santa Catarina e o Distrito Federal ...",
-
-leia-se: “... Rio de Janeiro, Rio Grande do Norte, Santa Catarina e o Distrito Federal ...".
-<<<DOC confaz/protocolo/protocolo-037-2025.md>>>
----
-documento: "PROTOCOLO ICMS 37/25"
-tipo: protocolo
-numero: 37
-ano: 2025
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2025/pt037_25
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 37/25
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS Nº 37, DE 26 DE SETEMBRO DE 2025
-
-Publicado no DOU de 29.09.25, pelo Despacho 31/25.
-
-Altera o Protocolo ICMS nº 11, de 21 de maio de 1991, que dispõe sobre a substituição tributária nas operações com cerveja, refrigerantes, água mineral ou potável e gelo.
-
-Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal, neste ato representados por seus Secretários de Fazenda, Economia, Finanças, Planejamento ou Tributação, tendo em vista o disposto no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, conjugado com as disposições do art. 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
-
-PROTOCOLO
-
-Cláusula primeira O parágrafo único da cláusula quarta-A do Protocolo ICMS nº 11, de 21 de maio de 1991, publicado no Diário Oficial da União de 23 de maio de 1991, passa a vigorar com a seguinte redação:
-
-“Parágrafo único. Nas operações destinadas aos Estados de Alagoas e Rio de Janeiro, não se aplica a base de cálculo prevista no “caput”, quando o valor da operação própria do sujeito passivo por substituição for igual ou superior a percentual do preço médio ponderado a consumidor final estabelecido na legislação interna do Estado de Alagoas e do Rio de Janeiro.”.
-
-Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
-
-Acre – José Amarísio Freitas de Souza, Alagoas – Renata dos Santos, Amapá – Jesus de Nazaré Almeida Vidal, Amazonas – Alex Del Giglio, Bahia – Manoel Vitório da Silva Filho, Ceará – Fabrízio Gomes Santos, Distrito Federal –Daniel Izaias de Carvalho, Espírito Santo – Benicio Suzana Costa, Goiás – Francisco Sérvulo Freire Nogueira, Maranhão – Marcellus Ribeiro Alves, Mato Grosso – Rogério Luiz Gallo, Mato Grosso do Sul – Flávio César Mendes de Oliveira, Minas Gerais – Luiz Claudio Fernandes Lourenço Gomes, Pará – René de Oliveira e Sousa Júnior, Paraíba – Marialvo Laureano dos Santos Filho, Paraná – Norberto Anacleto Ortigara, Pernambuco – Wilson José de Paula, Piauí – Emílio Joaquim de Oliveira Junior, Rio de Janeiro – Juliano Pasqual, Rio Grande do Norte – Carlos Eduardo Xavier, Rio Grande do Sul – Pricilla Maria Santana, Rondônia – Luis Fernando Pereira da Silva, Roraima – Manoel Sueide Freitas, Santa Catarina – Cleverson Siewert, São Paulo – Samuel Yoshiaki Oliveira Kinoshita, Sergipe – Sarah Tarsila Araujo Andreozzi, Tocantins – Jairo Soares Mariano.
-<<<DOC confaz/protocolo/protocolo-037-2026.md>>>
----
-documento: "PROTOCOLO ICMS 37/26"
-tipo: protocolo
-numero: 37
-ano: 2026
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt037_26
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 37/26
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS Nº 37, DE 16 DE ABRIL DE 2026
-
-Publicado no DOU de 17.04.26, pelo Despacho 19/26.
-
-Prorroga e altera as disposições do Protocolo ICMS nº 76, de 30 de setembro de 2011, que dispõe sobre as operações realizadas por estabelecimentos industriais localizados na Zona Franca de Manaus por meio de armazém geral localizado no Município de Ipojuca - PE.
-
-Os Estados de Amazonas e Pernambuco, neste ato representados por seus Secretários de Fazenda, tendo em vista o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), resolvem celebrar o seguinte
-
-PROTOCOLO
-
-Cláusula primeira As disposições contidas no Protocolo ICMS n° 76, de 30 de setembro de 2011, publicado no Diário Oficial da União de 7 de outubro de 2011, ficam prorrogadas até 31 de dezembro de 2032.
-
-Cláusula segunda Os dispositivos a seguir indicados do Protocolo ICMS nº 76/11 passam a vigorar com as seguintes redações:
-
-I – o “caput” da cláusula segunda:
-
-“Cláusula segunda As remessas dos produtos industrializados na Zona Franca de Manaus, para depósito no armazém geral localizado em Ipojuca - PE, e destinados à comercialização em qualquer ponto do território nacional ou à exportação para o exterior, poderão ser efetuadas com suspensão do ICMS, observadas as disposições contidas neste protocolo.”;
-
-II – o “caput” da cláusula décima primeira:
-
-“Cláusula décima primeira Os Estados signatários poderão disciplinar outras formas de fiscalização e controle das mercadorias depositadas no armazém geral em Ipojuca - PE.”;
-
-III – o “caput” da cláusula décima segunda:
-
-“Cláusula décima segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos até 31 de dezembro de 2032.”.
-
-Cláusula terceira Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União.
-
-Amazonas - Alex Del Giglio, Pernambuco - Flávio Martins Sodre da Mota.
-<<<DOC confaz/protocolo/protocolo-038-1985.md>>>
----
-documento: "PROTOCOLO ICM 38/85"
-tipo: protocolo
-numero: 38
-ano: 1985
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1985/pt038_85
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICM 38/85
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICM 38/85
-
-Publicado no DOU de 17.12.85.
-
-Dispõe sobre a adesão do Estado do Rio Grande do Norte ao Protocolo ICM 15/85 a 19/85.
-
-Os Estados do Amazonas, Mato Grosso do Sul, Rio de Janeiro, Rio Grande do Norte, Santa Catarina e São Paulo neste ato representados pelos respectivos Secretários de Fazenda ou Finanças, reunidos em Brasília, DF, no dia 11 de dezembro de 1985, e tendo em vista o disposto no § 4º do artigo 6º, do Decreto-lei nº 406, de 31 de dezembro de 1968, acrescentado pela Lei Complementar nº 44, de 7 de dezembro de 1983, resolvem celebrar o seguinte
-
-PROTOCOLO
-
-Cláusula primeira Ficam estendidas ao Estado de Rio Grande do Norte as disposições previstas nos Protocolos ICM 15/85, 16/85, 17/85, 18/85 e 19/85, de 25 de junho de 1985.
-
-Cláusula segunda Este Protocolo entrará em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de novembro de 1985.
-
-Brasília, DF, 11 de dezembro de 1985.
-<<<DOC confaz/protocolo/protocolo-038-1998.md>>>
----
-documento: "PROTOCOLO ICMS 38/98"
-tipo: protocolo
-numero: 38
-ano: 1998
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1998/pt038_98
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 38/98
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 38/98
-
-Publicado no DOU de 17.12.98
-
-Dispõe sobre a adesão do Estado do Paraná às disposições do Protocolo ICM 19/85 que instituiu o regime de substituição tributária nas operações com disco fonográfico, fita virgem ou gravada.
-
-Os Estados do Acre, Alagoas, Amazonas, Bahia, Ceará, Espírito Santo, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, São Paulo, Sergipe e o Distrito Federal, neste ato representados pelos seus Secretários de Fazenda, Finanças ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1996) e 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte:
-
-PROTOCOLO
-
-Cláusula primeira
-
-Ficam estendidas ao Estado do Paraná as disposições do Protocolo ICM 19/85 , de 25 de julho de 1985.
-
-Cláusula segunda
-
-Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de fevereiro de 1999.
-
-Ouro Preto, MG, 11 de dezembro de 1998
-<<<DOC confaz/protocolo/protocolo-038-2005.md>>>
----
-documento: "PROTOCOLO ICMS 38/05"
-tipo: protocolo
-numero: 38
-ano: 2005
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2005/pt038_05
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 38/05
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 38/05
-
-Publicado no DOU de 10.10.05.
-
-Exclui o Estado da Bahia das disposições do Protocolo ICMS 26/04, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
-
-O Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Distrito Federal, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rondônia, Roraima, Sergipe e Tocantins, neste ato representados pelos Secretários de Fazenda, Finanças ou Tributação e Gerente de Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no art. 9 ° da Lei Complementar n ° 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira
-
-Fica o Estado da Bahia excluído das disposições previstas no Protocolo ICMS 26/04 , de 18 de junho de 2004.
-
-Cláusula segunda
-
-Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 2005.
-
-Manaus, AM, 30 de setembro de 2005.
-<<<DOC confaz/protocolo/protocolo-038-2011.md>>>
----
-documento: "PROTOCOLO ICMS 38/11"
-tipo: protocolo
-numero: 38
-ano: 2011
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt038_11
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 38/11
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 38, DE 8 DE JULHO DE 2011
-
-· Publicado no DOU de 15.07.11, pelo Despacho 119/11 .
-
-Altera o Protocolo ICMS 20/05, de 11 de julho de 2005, que dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorvete em máquina.
-
-Os Estados de Alagoas, Amapá, Amazonas, Bahia, Espírito Santo, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Roraima, Rondônia, Santa Catarina, São Paulo, Sergipe, Tocantins e do Distrito Federal, neste ato representado pelos seus respectivos Secretários de Fazenda, em Brasília, no dia 1º de abril de 2011, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996 e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte
-
-## P R O T O C O L O
-
-Cláusula primeira A cláusula segunda do Protocolo ICMS 20/05 , de 11 de julho de 2005, passa a vigorar com a seguinte redação:
-
-“Cláusula segunda O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas, no Estado de destinação da mercadoria, sobre o preço máximo ou único de venda a ser praticado pelo contribuinte substituído, fixado por autoridade competente ou, na falta deste, o preço final a consumidor sugerido pelo fabricante ou importador, deduzindo-se o imposto devido pelas suas próprias operações.
-
-§ 1º Inexistindo o valor de que trata o caput, a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, incluídos os valores correspondentes a frete, seguro, impostos, contribuições e outros encargos transferíveis ou cobrados do destinatário, ainda que por terceiros, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula:
-
-“MVA ajustada = [(1+ MVA ST original) x (1 - ALQ inter) / (1- ALQ intra)] -1”, onde:
-
-I - “MVA ST original” corresponde às seguintes margens de valor agregado:
-
-a) de 70% (setenta por cento) para os produtos indicados no inciso I do § 1º da cláusula primeira;
-
-b) de 328% (trezentos e vinte e oito por cento) para os produtos indicados no inciso II do § 1º da cláusula primeira;
-
-II -“ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;
-
-III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias listadas no § 1º da cláusula primeira.
-
-§ 2º Na impossibilidade de inclusão do valor do frete, seguro ou outro encargo na composição da base de cálculo, o recolhimento do imposto correspondente a essas parcelas será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado previstos nesta cláusula.
-
-§ 3º Na hipótese de adoção da base de cálculo prevista no caput:
-
-I - o fabricante ou importador fica responsável por enviar diretamente, ou através de suas entidades representativas, ao setor responsável das Secretarias de Fazenda das unidades federadas signatárias, as tabelas atualizadas de preço sugerido praticado pelo varejo, em meio eletrônico, contendo no mínimo a codificação do produto, descrição comercial e o valor unitário, no prazo de 10 dias após alteração nos preços.
-
-II – quando o valor da operação própria do substituto for igual ou superior a 80% (oitenta por cento) do preço sugerido pelo fabricante ou importador, a base de cálculo do imposto será a prevista no § 1º desta cláusula.
-
-§ 4º Ficam as unidades federadas autorizadas a condicionar a utilização da base de cálculo referida no § 3º desta cláusula à homologação prévia por suas Secretarias de Fazenda, nos termos da legislação estadual.”.
-
-Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do 1º dia do segundo mês subseqüente ao da publicação.
-<<<DOC confaz/protocolo/protocolo-038-2015.md>>>
----
-documento: "PROTOCOLO ICMS 38/15"
-tipo: protocolo
-numero: 38
-ano: 2015
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT038_15
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 38/15
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 38, DE 13 DE MAIO DE 2015
-
-Publicado no DOU de 14.05.15, pelo Despacho 91/15.
-
-Altera o Protocolo ICMS 5/14, que concede tratamento diferenciado na prestação de serviço de transporte e na armazenagem de Etanol Anidro Combustível - EAC no sistema dutoviário.
-
-Os Estados de Goiás, Minas Gerais, Rio de Janeiro e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda e Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira Os seguintes dispositivos da cláusula primeira do Protocolo ICMS 5/14, de 21 de março de 2014, passam a vigorar com a seguinte redação:
-
-I - o §1º:
-
-"§ 1º O tratamento diferenciado previsto no caput desta cláusula aplica-se aos estabelecimentos, situados nas unidades federadas participantes desse Protocolo, dos contribuintes relacionados em ato COTEPE/ICMS que sejam depositantes, adquirentes, remetentes e destinatários de EAC, bem como os prestadores de serviços de transporte e depositários que operem no sistema dutoviário de etanol.”;
-
-II - o §2º:
-
-“§ 2º A fruição do tratamento diferenciado de que trata este protocolo fica condicionada à apresentação, pelos prestadores de serviços de transporte que operarem no sistema dutoviário, de sistema de controle de movimentação de EAC, a ser disponibilizado por meio da internet aos estados signatários, conforme definido em ato COTEPE/ICMS, sem prejuízo dos demais documentos exigidos.”.
-
-Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.

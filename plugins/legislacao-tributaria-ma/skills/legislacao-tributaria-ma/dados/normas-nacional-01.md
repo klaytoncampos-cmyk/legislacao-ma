@@ -8,7 +8,7 @@ ementa: "Dispõe sobre os convênios para a concessão de isenções do imposto 
 orgao: União (norma geral nacional)
 fonte: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp24.htm
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma geral nacional)"
 situacao: "norma geral nacional (texto compilado do Planalto)"
 percentual_tachado: 0.0
@@ -128,7 +128,7 @@ ementa: "Dispõe sobre o imposto dos Estados e do Distrito Federal sobre operaç
 orgao: União (norma geral nacional)
 fonte: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma geral nacional)"
 situacao: "norma geral nacional (texto compilado do Planalto)"
 percentual_tachado: 39.2
@@ -1548,7 +1548,7 @@ ementa: "Institui o Estatuto Nacional da Microempresa e da Empresa de Pequeno Po
 orgao: União (norma geral nacional)
 fonte: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma geral nacional)"
 situacao: "norma geral nacional (texto compilado do Planalto)"
 percentual_tachado: 22.6
@@ -7672,7 +7672,7 @@ ementa: "Dispõe sobre o Sistema Tributário Nacional e institui normas gerais d
 orgao: União (norma geral nacional)
 fonte: https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma geral nacional)"
 situacao: "norma geral nacional (texto compilado do Planalto)"
 percentual_tachado: 0.1

@@ -1,3 +1,1452 @@
+<<<DOC confaz/protocolo/protocolo-055-2011.md>>>
+---
+documento: "PROTOCOLO ICMS 55/11"
+tipo: protocolo
+numero: 55
+ano: 2011
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt055_11
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 55/11
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## REVOGADO
+
+## PROTOCOLO ICMS 55, DE 11 DE AGOSTO DE 2011
+
+Publicado no DOU de 18.08.11, pelo Despacho 147/11 .
+
+Retificação no DOU de 24.11.11.
+
+Alterado pelo Prot. ICMS 15/14 , 15/16 e 79/18.
+
+Revogado pelo Prot. ICMS 19/26, efeitos a partir de 01.04.26.
+
+Dispõe sobre a substituição tributária nas operações com cosméticos, perfumaria, artigos de higiene pessoal e de toucador.
+
+Os Estados do Amapá e de São Paulo , neste ato representados pelos seus respectivos Secretários de Receita e Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996 e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas ao Estado do Amapá, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações subseqüentes.
+
+Parágrafo único O disposto no “caput” aplica-se também à diferença entre a alíquota interna e a interestadual sobre a base de cálculo da operação própria, incluídos, quando for o caso, os valores de frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, na hipótese de entrada decorrente de operação interestadual, em estabelecimento de contribuinte, de mercadoria destinada a uso ou consumo.
+
+Cláusula segunda O disposto neste protocolo não se aplica:
+
+I - às transferências promovidas pelo industrial para outro estabelecimento da mesma pessoa jurídica, exceto varejista;
+
+II - às operações que destinem mercadorias a estabelecimento industrial para emprego em processo de industrialização como matéria-prima, produto intermediário ou material de embalagem;
+
+III - às operações que destinem mercadorias a sujeito passivo por substituição, que seja fabricante da mesma mercadoria ou de outra relacionada no Anexo Único deste Protocolo;
+
+IV - às operações interestaduais promovidas por contribuinte varejista com destino a estabelecimento de contribuinte localizado no Estado de São Paulo;
+
+V - às operações interestaduais destinadas a contribuinte detentor de regime especial de tributação que lhe atribua a responsabilidade pela retenção e recolhimento do ICMS devido por substituição tributária pelas saídas de mercadorias que promover.
+
+§ 1º Na hipótese desta cláusula, a sujeição passiva por substituição tributária caberá ao estabelecimento destinatário, devendo tal circunstância ser indicada no campo "Informações Complementares" do respectivo documento fiscal.
+
+§ 2º Na hipótese de saída interestadual em transferência com destino a estabelecimento distribuidor, atacadista ou depósito localizado no Amapá, o disposto no inciso I somente se aplica se o estabelecimento destinatário operar exclusivamente com mercadorias recebidas em transferência do remetente.
+
+Cláusula terceira A base de cálculo do imposto, para os fins de substituição tributária, será o valor correspondente ao preço a consumidor constante na legislação do Estado de destino da mercadoria para suas operações internas com produto mencionado no Anexo Único deste Protocolo.
+
+§ 1º Em substituição ao valor de que trata o “caput”, a legislação do Estado de destino da mercadoria poderá fixar a base de cálculo do imposto como sendo o preço praticado pelo remetente, incluídos os valores correspondentes a frete, seguro, impostos, contribuições e outros encargos transferíveis ou cobrados do destinatário, ainda que por terceiros, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula
+
+MVA ajustada = [(1+ MVA ST original) x (1 - ALQ inter) / (1- ALQ intra)]-1”, onde:
+
+I - “MVA ST original” é a margem de valor agregado prevista na legislação do Estado do destinatário para suas operações internas com produto mencionado no Anexo Único deste Protocolo.
+
+II -“ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;
+
+III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias listadas no Anexo Único.
+
+§ 2º Na hipótese de a “ALQ intra” ser inferior à “ALQ inter”, deverá ser aplicada a “MVA – ST original”, sem o ajuste previsto no § 1º.
+
+§ 3º Na impossibilidade de inclusão do valor do frete, seguro ou outro encargo na composição da base de cálculo, o recolhimento do imposto correspondente a essas parcelas será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado previstos nesta cláusula.
+
+Cláusula quarta Nas operações interestaduais realizadas entre estabelecimentos de empresas interdependentes, o remetente deverá adotar como MVA-original o percentual de 177,19%.
+
+§ 1° Para fins do disposto no “caput” desta cláusula, consideram-se estabelecimentos de empresas interdependentes quando:
+
+a) uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges e filhos menores, for titular de mais de 50% (cinqüenta por cento) do capital da outra;
+
+b) uma delas tiver participação na outra de 15% (quinze por cento) ou mais do capital social, por si, seus sócios ou acionistas, bem assim por intermédio de parentes destes até o segundo grau e respectivos cônjuges, se a participação societária for de pessoa física (Lei federal nº 4.502/64, art. 42, I, e Lei federal nº 7.798/89, art. 9°);
+
+c) uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio com funções de gerência, ainda que exercidas sob outra denominação (Lei federal nº 4.502/64, art. 42, II);
+
+d) uma tiver vendido ou consignado à outra, no ano anterior, mais de 20% (vinte por cento), no caso de distribuição com exclusividade em determinada área do território nacional, e mais de 50% (cinqüenta por cento), nos demais casos, do seu volume de vendas (Lei federal nº 4.502/64, art. 42, III);
+
+e) uma delas, por qualquer forma ou título, for a única adquirente, de um ou de mais de um dos produtos da outra, ainda quando a exclusividade se refira à padronagem, marca ou tipo do produto (Lei federal nº 4.502/64, art. 42, parágrafo único, I);
+
+f) uma vender à outra, mediante contrato de participação ou ajuste semelhante, produto que tenha fabricado ou importado (Lei federal nº 4.502/64, art. 42, parágrafo único, II);
+
+g) uma delas promover transporte de mercadoria utilizando veículos da outra, sendo ambas contribuintes do setor de cosméticos.
+
+§ 2º Na hipótese do “caput” desta cláusula, a unidade federada de destino poderá determinar que a retenção e o recolhimento do imposto devido por substituição tributária sejam efetuados pelo estabelecimento destinatário interdependente em relação às saídas subseqüentes que promover.
+
+§ 3° Não caracteriza a interdependência referida nas alíneas “d” e “e” do § 1° a venda de matéria-prima ou produto intermediário, destinados exclusivamente à industrialização de produtos do comprador.
+
+Cláusula quinta O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas a consumidor final na unidade federada de destino, sobre a base de cálculo prevista neste protocolo, deduzindo-se, do valor obtido, o imposto devido pela operação própria do remetente, desde que corretamente destacado no documento fiscal.
+
+Parágrafo único. Na hipótese de remetente optante pelo regime tributário diferenciado e favorecido de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, o valor a ser deduzido a título de operação própria observará o disposto na regulamentação do Comitê Gestor do Simples Nacional.
+
+Cláusula sexta As mercadorias sujeitas ao regime de substituição tributária de que trata este protocolo serão objeto de emissão de documento fiscal específico, não podendo conter outras mercadorias.
+
+> Nova redação dada à cláusula sétima pelo Prot. ICMS 15/16, efeitos a partir de 01.06.16.
+
+Cláusula sétima O imposto retido pelo sujeito passivo por substituição não optante pelo regime tributário diferenciado e favorecido de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, regularmente inscrito no cadastro de contribuintes na unidade federada de destino será recolhido até o dia 9 (nove) do mês subsequente ao da remessa da mercadoria ou em prazo mais favorável previsto na legislação da unidade federada de destino da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, na forma do Convênio ICMS 81/93, de 10 de setembro de 1993, ou outro documento de arrecadação autorizado na legislação da unidade federada destinatária.
+
+> Redação Anterior, efeitos de 11.08.11 até 31.05.16:
+
+~~Cláusula sétima O imposto retido pelo sujeito passivo por substituição regularmente inscrito no cadastro de contribuintes na unidade federada de destino será recolhido até o dia 9 (nove) do mês subsequente ao da remessa da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, na forma do Convênio ICMS 81/93 , de 10 de setembro de 1993, ou outro documento de arrecadação autorizado na legislação da unidade federada destinatária.~~
+
+Cláusula oitava O disposto neste protocolo fica condicionado a que as operações internas com as mercadorias mencionadas no Anexo Único, estejam submetidas à substituição tributária pela legislação da unidade federada de destino, observando as mesmas regras de definição de base de cálculo .
+
+Cláusula nona Os Estados signatários acordam em adequar as margens de valor agregado ajustadas para equalizar a carga tributária em razão da diferença entre a efetiva tributação da operação própria e a alíquota interna na unidade federada destinatária, com relação às entradas de mercadorias provenientes de outras unidades da Federação.
+
+Cláusula décima O estabelecimento que efetuar a retenção do imposto remeterá à Secretaria de Fazenda do Estado de origem o arquivo digital previsto no Convênio ICMS nº 57, de 28 de junho de 1995 , até o dia 15 (quinze) do mês subseqüente, com todas as informações de operações interestaduais realizadas com o Estado de destino no mês imediatamente anterior, devendo aquela Secretaria disponibilizar ao fisco de destino o referido arquivo até o último dia do mês de entrega do arquivo.
+
+§ 1º O arquivo previsto nesta cláusula poderá ser substituído por listagem em meio magnético, a critério do fisco de destino.
+
+§ 2º Fica dispensado da obrigação de que trata esta cláusula o estabelecimento que estiver cumprindo regularmente a obrigação relativa à emissão de Nota Fiscal Eletrônica, nos termos do Ajuste SINIEF nº 7, de 30 de setembro de 2005 , e do Protocolo ICMS nº 10, de 18 de abril de 2007 .
+
+Cláusula décima primeira Este protocolo poderá ser denunciado, em conjunto ou isoladamente, pelos signatários, desde que comunicado com antecedência mínima de 30 (trinta) dias.
+
+Cláusula décima segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de setembro de 2011.
+
+> Nova redação dada ao ANEXO ÚNICO pelo Prot. ICMS 15/16, efeitos a partir de 01.06.14.
+
+## ANEXO ÚNICO
+
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| 1.0 | 20.001.00 | 1211.90.90 | Henna (embalagens de conteúdo inferior ou igual a 200 g) |
+| 2.0 | 20.002.00 | 2712.10.00 | Vaselina |
+| 3.0 | 20.003.00 | 2814.20.00 | Amoníaco em solução aquosa (amônia) |
+| 4.0 | 20.004.00 | 2847.00.00 | Peróxido de hidrogênio, em embalagens de conteúdo inferior ou igual a 500 ml. |
+| 5.0 | 20.005.00 | 3006.70.00 | Lubrificação íntima |
+| 6.0 | 20.006.00 | 3301 | Óleos essenciais (desterpenados ou não), incluídos os chamados "concretos" ou "absolutos"; resinóides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo inferior ou igual a 500 ml. |
+| 7.0 | 20.007.00 | 3303.00.10 | Perfumes (extratos) |
+| 8.0 | 20.008.00 | 3303.00.20 | Águas-de-colônia |
+| 9.0 | 20.009.00 | 3304.10.00 | Produtos de maquilagem para os lábios |
+| 10.0 | 20.010.00 | 3304.20.10 | Sombra, delineador, lápis para sobrancelhas e rímel. |
+| 11.0 | 20.011.00 | 3304.20.90 | Outros produtos de maquilagem para os olhos |
+| 12.0 | 20.012.00 | 3304.30.00 | Preparações para manicuros e pedicuros, incluindo removedores de esmalte à base de acetona. |
+> Nova redação dada ao item 13 pelo Prot. ICMS 79/18, efeitos a partir de 01.02.2019.
+| 13.0 | 20.013.00 | 3304.91.00 | Pós, incluídos os compactos |
+| Redação anterior dada pelo Prot. ICMS 15/16, efeitos até 31.01.2019. |
+~~| 13.0 | 20.013.00 | 3304.91.00 | Pós, incluídos os compactos, para maquilagem. |~~
+| 14.0 | 20.014.00 | 3304.99.10 | Cremes de beleza, cremes nutritivos e loções tônicas. |
+| 15.0 | 20.015.00 | 3304.99.90 | Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele, exceto as preparações solares e antisolares. |
+| 16.0 | 20.016.00 | 3304.99.90 | Preparações solares e antisolares |
+| 17.0 | 20.017.00 | 3305.10.00 | Xampus para o cabelo |
+| 18.0 | 20.018.00 | 3305.20.00 | Preparações para ondulação ou alisamento, permanentes, dos cabelos. |
+| 19.0 | 20.019.00 | 3305.30.00 | Laquês para o cabelo |
+| 20.0 | 20.020.00 | 3305.90.00 | Outras preparações capilares, incluindo máscaras e finalizadores. |
+| 21.0 | 20.021.00 | 3305.90.00 | Condicionadores |
+| 22.0 | 20.022.00 | 3305.90.00 | Tintura para o cabelo |
+| 23.0 | 20.023.00 | 3306.10.00 | Dentifrícios |
+| 24.0 | 20.024.00 | 3306.20.00 | Fios utilizados para limpar os espaços interdentais (fios dentais) |
+| 25.0 | 20.025.00 | 3306.90.00 | Outras preparações para higiene bucal ou dentária |
+| 26.0 | 20.026.00 | 3307.10.00 | Preparações para barbear (antes, durante ou após). |
+| 27.0 | 20.027.00 | 3307.20.10 | Desodorantes (desodorizantes) corporais líquidos |
+| 28.0 | 20.028.00 | 3307.20.10 | Antiperspirantes líquidos |
+| 29.0 | 20.029.00 | 3307.20.90 | Outros desodorantes (desodorizantes) corporais |
+| 30.0 | 20.030.00 | 3307.20.90 | Outros antiperspirantes |
+| 31.0 | 20.031.00 | 3307.30.00 | Sais perfumados e outras preparações para banhos |
+| 32.0 | 20.032.00 | 3307.90.00 | Outros produtos de perfumaria ou de toucador preparados |
+| 33.0 | 20.033.00 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais |
+| 34.0 | 20.034.00 | 3401.11.90 | Sabões de toucador em barras, pedaços ou figuras moldados. |
+| 35.0 | 20.035.00 | 3401.19.00 | Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados, inclusive lenços umedecidos. |
+| 36.0 | 20.036.00 | 3401.20.10 | Sabões de toucador sob outras formas |
+| 37.0 | 20.037.00 | 3401.30.00 | Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão. |
+| 38.0 | 20.038.00 | 4014.90.10 | Bolsa para gelo ou para água quente |
+| 39.0 | 20.039.00 | 4014.90.90 | Chupetas e bicos para mamadeiras e para chupetas, de borracha. |
+| 40.0 | 20.040.00 | 3924.90.00 3926.90.40 3926.90.90 | Chupetas e bicos para mamadeiras e para chupetas, de silicone. |
+| 41.0 | 20.041.00 | 4202.1 | Malas e maletas de toucador |
+| 42.0 | 20.042.00 | 4818.10.00 | Papel higiênico - folha simples |
+| 43.0 | 20.043.00 | 4818.10.00 | Papel higiênico - folha dupla e tripla |
+| 44.0 | 20.044.00 | 4818.20.00 | Lenços (incluídos os de maquilagem) e toalhas de mão |
+| 45.0 | 20.045.00 | 4818.20.00 | Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas |
+| 46.0 | 20.046.00 | 4818.30.00 | Toalhas e guardanapos de mesa |
+| 47.0 | 20.047.00 | 4818.90.90 | Toalhas de cozinha (papel toalha de uso doméstico) |
+| 48.0 | 20.048.00 | 9619.00.00 | Fraldas |
+| 49.0 | 20.049.00 | 9619.00.00 | Tampões higiênicos |
+| 50.0 | 20.050.00 | 9619.00.00 | Absorventes higiênicos externos |
+| 51.0 | 20.051.00 | 5601.21.90 | Hastes flexíveis (uso não medicinal) |
+| 52.0 | 20.052.00 | 5603.92.90 | Sutiã descartável, assemelhados e papel para depilação. |
+| 53.0 | 20.053.00 | 8203.20.90 | Pinças para sobrancelhas |
+| 54.0 | 20.054.00 | 8214.10.00 | Espátulas (artigos de cutelaria) |
+| 55.0 | 20.055.00 | 8214.20.00 | Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluídas as limas para unhas) |
+| 56.0 | 20.056.00 | 9025.11.10 9025.19.90 | Termômetros, inclusive o digital. |
+| 57.0 | 20.057.00 | 9603.2 | Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de aparelhos, exceto escovas de dente. |
+| 58.0 | 20.058.00 | 9603.21.00 | Escovas de dentes, incluídas as escovas para dentaduras. |
+| 59.0 | 20.059.00 | 9603.30.00 | Pincéis para aplicação de produtos cosméticos |
+| 60.0 | 20.060.00 | 9605.00.00 | Sortidos de viagem, para toucador de pessoas para costura ou para limpeza de calçado ou de roupas. |
+| 61.0 | 20.061.00 | 9615 | Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), onduladores, bobes (rolos) e artefatos semelhantes para penteados, e suas partes, exceto os classificados na posição 8516 e suas partes. |
+| 62.0 | 20.062.00 | 9616.20.00 | Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador |
+| 63.0 | 20.063.00 | 3923.30.00 3924.90.00 3924.10.00 4014.90.90 7010.20.00 | Mamadeiras |
+| 64.0 | 20.064.00 | 8212.10.20 8212.20.10 | Aparelhos e lâminas de barbear |
+
+> Redação Anterior dada ao Anexo Único pelo Prot. ICMS 15/14, efeitos a partir de 01.06.14 até 31.05.16.
+
+~~ANEXO ÚNICO~~
+
+~~| ITEM | NCM/SH | DESCRIÇÃO |~~
+~~| 1 | 1211.90.90 | Henna (embalagens de conteúdo igual ou inferior a 200g) |~~
+~~| 2 | 2712.10.00 | Vaselina |~~
+~~| 3 | 2814.20.00 | Amoníaco em solução aquosa (amônia) |~~
+~~| 4 | 2847.00.00 | Peróxido de hidrogênio (embalagens de conteúdo igual ou inferior a 500 ml |~~
+~~| 5 | 2914.1 | Soluções à base de acetona, em embalagens de conteúdo igual ou inferior a 500 ml. |~~
+~~| 6 | 3006.70.00 | Lubrificação íntima |~~
+~~| 7 | 3301 | Óleos essenciais (desterpenados ou não), incluídos os chamados "concretos" ou "absolutos"; resinóides; oleorresinas de extração; soluções concentradas de óleos essenciais em gorduras, em óleos fixos, em ceras ou em matérias análogas, obtidas por tratamento de flores através de substâncias gordas ou por maceração; subprodutos terpênicos residuais da desterpenação dos óleos essenciais; águas destiladas aromáticas e soluções aquosas de óleos essenciais, em embalagens de conteúdo igual ou inferior a 500 ml. |~~
+~~| 8 | 3303.00.10 | Perfumes (extratos) |~~
+~~| 9 | 3303.00.20 | Águas-de-colônia |~~
+~~| 10 | 3304.10.00 | Produtos de maquilagem para os lábios |~~
+~~| 11 | 3304.20.10 | Sombra, delineador, lápis para sobrancelhas e rímel. |~~
+~~| 12 | 3304.20.90 | Outros produtos de maquilagem para os olhos |~~
+~~| 13 | 3304.30.00 | Preparações para manicuros e pedicuros |~~
+~~| 14 | 3304.91.00 | Pós, incluídos os compactos, para maquilagem. |~~
+~~| 15 | 3304.99.10 | Cremes de beleza, cremes nutritivos e loções tônicas. |~~
+~~| 16 | 3304.99.90 | Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele |~~
+~~| 17 | 3305.10.00 | Xampus para o cabelo |~~
+~~| 18 | 3305.20.00 | Preparações para ondulação ou alisamento, permanentes, dos cabelos. |~~
+~~| 19 | 3305.30.00 | Laquês para o cabelo |~~
+~~| 20 | 3305.90.00 | Outras preparações capilares |~~
+~~| 21 | 3305.90.00 | Tintura para o cabelo |~~
+~~| 22 | 3306.10.00 | Dentifrícios |~~
+~~| 23 | 3306.20.00 | Fios utilizados para limpar os espaços interdentais (fio dental) |~~
+~~| 24 | 3306.90.00 | Outras preparações para higiene bucal ou dentária |~~
+~~| 25 | 3307.10.00 | Preparações para barbear (antes, durante ou após). |~~
+~~| 26 | 3307.20.10 | Desodorantes corporais e antiperspirantes, líquidos. |~~
+~~| 27 | 3307.20.90 | Outros desodorantes corporais e antiperspirantes |~~
+~~| 28 | 3307.30.00 | Sais perfumados e outras preparações para banhos |~~
+~~| 29 | 3307.90.00 | Outros produtos de perfumaria ou de toucador preparados |~~
+~~| 30 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais |~~
+~~| 31 | 3401.11.90 | Sabões de toucador em barras, pedaços ou figuras moldados. |~~
+~~| 32 | 3401.19.00 | Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados, inclusive lenços umedecidos. |~~
+~~| 33 | 3401.20.10 | Sabões de toucador sob outras formas |~~
+~~| 34 | 3401.30.00 | Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão. |~~
+~~| 35 | 4014.90.10 | Bolsa para gelo ou para água quente |~~
+~~| 36 | 4014.90.90 | Chupetas e bicos para mamadeiras e chupetas |~~
+~~| 37 | 4202.1 | Malas e maletas de toucador |~~
+~~| 38 | 4818.10.00 | Papel higiênico - folha simples |~~
+~~| 39 | 4818.10.00 | Papel higiênico - folha dupla e tripla |~~
+~~| 40 | 4818.20.00 | Lenços (incluídos os de maquilagem) e toalhas de mão |~~
+~~| 41 | 4818.20.00 | Papel toalha de uso institucional do tipo comercializado em rolos igual ou superior a 80 metros e do tipo comercializado em folhas intercaladas |~~
+~~| 42 | 4818.30.00 | Toalhas e guardanapos de mesa |~~
+~~| 43 | 4818.90.90 | Toalhas de cozinha |~~
+~~| 44 | 9619.00.00 | Fraldas |~~
+~~| 45 | 9619.00.00 | Tampões higiênicos |~~
+~~| 46 | 9619.00.00 | Absorventes higiênicos externos |~~
+~~| 47 | 5601.21.90 | Hastes flexíveis (uso não medicinal) |~~
+~~| 48 | 5603.92.90 | Sutiã descartável, assemelhados e papel para depilação. |~~
+~~| 49 | 8203.20.90 | Pinças para sobrancelhas |~~
+~~| 50 | 8214.10.00 | Espátulas (artigos de cutelaria) |~~
+~~| 51 | 8214.20.00 | Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluídas as limas para unhas) |~~
+~~| 52 | 9025.11.10 9025.19.90 | Termômetros, inclusive o digital. |~~
+~~| 53 | 9603.2 | Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de aparelhos, exceto escovas de dentes. |~~
+~~| 54 | 9603.21.00 | Escovas de dentes, incluídas as escovas para dentaduras. |~~
+~~| 55 | 9603.30.00 | Pincéis para aplicação de produtos cosméticos |~~
+~~| 56 | 9605.00.00 | Sortidos de viagem, para toucador de pessoas para costura ou para limpeza de calçado ou de roupas. |~~
+~~| 57 | 9615 | Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), onduladores, bobes (rolos) e artefatos semelhantes para penteados, e suas partes, exceto os da posição 8516 e suas partes. |~~
+~~| 58 | 9616.20.00 | Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador |~~
+~~| 59 | 3923.30.00 3924.90.00 3924.10.00 4014.90.90 7010.20.00 | Mamadeiras |~~
+
+> Redação original, efeitos até 31.05.14.
+
+~~ANEXO ÚNICO~~
+
+~~| ITEM | NBM/SH | DESCRIÇÃO |~~
+~~| 1 | 1211.90.90 | Henna (envelope em pó até 50g) |~~
+~~| 2 | 2712.10.00 | Vaselina |~~
+~~| 3 | 2814.20.00 | Amoníaco em solução aquosa (amônia) |~~
+~~| 4 | 2847.00.00 | Peróxido de hidrogênio (água oxigenada - frasco de até 100 ml) |~~
+~~| 5 | 2914.11.00 | Acetona (frasco em até 30 ml) |~~
+~~| 6 | 3006.70.00 | Lubrificação íntima |~~
+~~| 7 | 3301 | Óleos essenciais (frasco em até 10 ml) |~~
+~~| 8 | 3303.00.10 | Perfumes (extratos) |~~
+~~| 9 | 3303.00.20 | Águas-de-colônia |~~
+~~| 10 | 3304.10.00 | Produtos de maquilagem para os lábios |~~
+~~| 11 | 3304.20.10 | Sombra, delineador, lápis para sobrancelhas e rímel. |~~
+~~| 12 | 3304.20.90 | Outros produtos de maquilagem para os olhos |~~
+~~| 13 | 3304.30.00 | Preparações para manicuros e pedicuros |~~
+~~| 14 | 3304.91.00 | Pós, incluídos os compactos, para maquilagem. |~~
+~~| 15 | 3304.99.10 | Cremes de beleza, cremes nutritivos e loções tônicas. |~~
+~~| 16 | 3304.99.90 | Outros produtos de beleza ou de maquilagem preparados e preparações para conservação ou cuidados da pele |~~
+~~| 17 | 3305.10.00 | Xampus para o cabelo |~~
+~~| 18 | 3305.20.00 | Preparações para ondulação ou alisamento, permanentes, dos cabelos. |~~
+~~| 19 | 3305.30.00 | Laquês para o cabelo |~~
+~~| 20 | 3305.90.00 | Outras preparações capilares |~~
+~~| 21 | 3305.90.00 | Tintura para o cabelo |~~
+~~| 22 | 3306.10.00 | Dentifrícios |~~
+~~| 23 | 3306.20.00 | Fios utilizados para limpar os espaços interdentais (fio dental) |~~
+~~| 24 | 3306.90.00 | Outras preparações para higiene bucal ou dentária |~~
+~~| 25 | 3307.10.00 | Preparações para barbear (antes, durante ou após). |~~
+~~| 26 | 3307.20.10 | Desodorantes corporais e antiperspirantes, líquidos. |~~
+~~| 27 | 3307.20.90 | Outros desodorantes corporais e antiperspirantes |~~
+~~| 28 | 3307.30.00 | Sais perfumados e outras preparações para banhos |~~
+~~| 29 | 3307.90.00 | Outros produtos de perfumaria ou de toucador preparados |~~
+~~| 29.1 | 3307.90.00 | Soluções para lentes de contato ou para olhos artificiais |~~
+~~| 30 | 3401.11.90 | Sabões de toucador em barras, pedaços ou figuras moldados. |~~
+~~| 31 | 3401.19.00 | Outros sabões, produtos e preparações, em barras, pedaços ou figuras moldados, inclusive lenços umedecidos. |~~
+~~| 32 | 3401.20.10 | Sabões de toucador sob outras formas |~~
+~~| 33 | 3401.30.00 | Produtos e preparações orgânicos tensoativos para lavagem da pele, na forma de líquido ou de creme, acondicionados para venda a retalho, mesmo contendo sabão. |~~
+~~| 34 | 4014.90.10 | Bolsa para gelo ou para água quente |~~
+~~| 35 | 4014.90.90 | Chupetas e bicos para mamadeiras e chupetas |~~
+~~| 36 | 4202.1 | Malas e maletas de toucador |~~
+~~| 37 | 4818.10.00 | Papel higiênico - folha simples |~~
+~~| 38 | 4818.10.00 | Papel higiênico - folha dupla |~~
+~~| 39 | 4818.20.00 | Lenços (incluídos os de maquilagem) e toalhas de mão |~~
+~~| 39.1 | 4818.20.00 | Papel toalha de uso institucional do tipo comercializado em rolos acima de 100 metros e do tipo comercializado em folhas intercaladas |~~
+~~| 40 | 4818.30.00 | Toalhas e guardanapos de mesa |~~
+~~| 41 | 4818.40.10 | Fraldas |~~
+~~| 42 | 4818.40.20 | Tampões higiênicos |~~
+~~| 43 | 4818.40.90 | Absorventes higiênicos externos |~~
+~~| 44 | 5601.10.00 | Absorventes e tampões higiênicos e fraldas de fibras têxteis |~~
+~~| 45 | 5601.21.90 | Hastes flexíveis (uso não medicinal) |~~
+~~| 46 | 5603.92.90 | Sutiã descartável, assemelhados e papel para depilação. |~~
+~~| 47 | 8203.20.90 | Pinças para sobrancelhas |~~
+~~| 48 | 8214.10.00 | Espátulas (artigos de cutelaria) |~~
+~~| 49 | 8214.20.00 | Utensílios e sortidos de utensílios de manicuros ou de pedicuros (incluídas as limas para unhas) |~~
+~~| 50 | 9025.11.10 9025.19.90 | Termômetros, inclusive o digital. |~~
+~~| 51 | 9603.2 | Escovas e pincéis de barba, escovas para cabelos, para cílios ou para unhas e outras escovas de toucador de pessoas, incluídas as que sejam partes de aparelhos, exceto escovas de dentes. |~~
+~~| 52 | 9603.21.00 | Escovas de dentes |~~
+~~| 53 | 9603.30.00 | Pincéis para aplicação de produtos cosméticos |~~
+~~| 54 | 9605.00.00 | Sortidos de viagem, para toucador de pessoas para costura ou para limpeza de calçado ou de roupas. |~~
+~~| 55 | 9615 | Pentes, travessas para cabelo e artigos semelhantes; grampos (alfinetes) para cabelo; pinças (pinceguiches), onduladores, bobes (rolos) e artefatos semelhantes para penteados, e suas partes, exceto os da posição 8516 e suas partes. |~~
+~~| 56 | 9616.20.00 | Borlas ou esponjas para pós ou para aplicação de outros cosméticos ou de produtos de toucador |~~
+~~| 57 | 3923.30.00 3924.10.00, 3924.90.00, 4014.90.90, 7010.20.00 | Mamadeiras |~~
+
+RETIFICAÇÃO
+
+Publicada no DOU de 24.11.11.
+
+No Protocolo ICMS 55/11, de 11 de agosto de 2011, publicado no DOU de 18 de agosto de 2011, Seção 1, página 44:
+
+a) No parágrafo único da cláusula primeira:
+
+onde se lê: “..., quando for o caso, os valores de frete, seguro, impostos, royalties relativos a franquias e outros encargos transferíveis ou cobrados do destinatário, ...”,
+
+leia-se: “..., quando for o caso, os valores de frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário,...”;
+
+b) Na cláusula quarta:
+
+onde se lê: “...e) uma delas, por qualquer forma ou título, for a única adquirente, de um ou de mais de um dos produtos da outra, ainda quando a exclusividade se refira à padronagem, marca ou tipo do produto (Lei federal nº 4.502/64, art. 42, parágrafo único, I);
+
+f) uma tiver adquirido ou recebido em consignação da outra, no ano anterior, mais de 50% (cinquenta por cento) do seu volume total de aquisições;
+
+g) uma vender à outra, mediante contrato de participação ou ajuste semelhante, produto que tenha fabricado ou importado (Lei federal nº 4.502/64, art. 42, parágrafo único, II);
+
+h) uma delas promover transporte de mercadoria utilizando veículos da outra, sendo ambas contribuintes do setor de cosméticos.”.
+
+leia-se: “...e) uma delas, por qualquer forma ou título, for a única adquirente, de um ou de mais de um dos produtos da outra, ainda quando a exclusividade se refira à padronagem, marca ou tipo do produto (Lei federal nº 4.502/64, art. 42, parágrafo único, I);
+
+f) uma vender à outra, mediante contrato de participação ou ajuste semelhante, produto que tenha fabricado ou importado (Lei federal nº 4.502/64, art. 42, parágrafo único, II);
+
+g) uma delas promover transporte de mercadoria utilizando veículos da outra, sendo ambas contribuintes do setor de cosméticos.”.
+<<<DOC confaz/protocolo/protocolo-055-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 55/26"
+tipo: protocolo
+numero: 55
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt055_26
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 55/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 55, DE 1º DE JULHO DE 2026
+
+Publicado no DOU de 06.07.26, pelo Despacho 27/26.
+
+Altera o Protocolo ICMS nº 60, de 11 de agosto de 2011, que dispõe sobre a substituição tributária nas operações com materiais de construção e congêneres.
+
+Os Estados do Amapá, Pará e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira Os dispositivos a seguir indicados do Protocolo ICMS nº 60, de 11 de agosto de 2011, publicado no Diário Oficial da União de 18 de agosto de 2011, passam a vigorar com as seguintes redações:
+
+I – o preâmbulo:
+
+“Os Estados do Amapá, Pará e São Paulo, neste ato representados pelos seus respectivos Secretários de Receita e Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, e o disposto no Convênio ICMS nº 142, de 14 de dezembro de 2018, resolvem celebrar o seguinte”;
+
+II – o “caput” da cláusula primeira:
+
+“Cláusula primeira Nas operações interestaduais com mercadorias relacionadas no Anexo XI do Convênio ICMS nº 142, de 14 de dezembro de 2018, com exceção aos Códigos Especificadores da Substituição Tributária - CEST - 10.017.00, 10.019.00, 10.025.00 a 10.028.00, 10.030.01, 10.033.00 a 10.038.00, 10.050.00, 10.039.00, 10.058.00, 10.063.00, 10.064.00, 10.073.00 e 10.080.00, destinadas aos Estados do Amapá e do Pará, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS - relativo às operações subsequentes.”.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de agosto de 2026.
+
+Amapá - Jesus de Nazaré Almeida Vidal, Pará - René de Oliveira e Sousa Júnior, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-056-1991.md>>>
+---
+documento: "PROTOCOLO ICMS 56/91"
+tipo: protocolo
+numero: 56
+ano: 1991
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt056_91
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 56/91
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 56/91
+
+Publicado no DOU de 11.12.91.
+
+Retificação DOU de 03.01.92
+
+Dispõe sobre a adesão do Estado do Pará aos Protocolos ICM 15/85 a 19/85.
+
+Os Estados do Amazonas, Rio de Janeiro, São Paulo, Mato Grosso do Sul, Paraíba, Paraná e Pará, neste ato representados pelos respectivos Secretários de Fazenda, Finanças e Economia, reunidos em Brasília, DF, no dia 5 de dezembro de 1991, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira
+
+Ficam estendidas ao Estado do Pará as disposições previstas nos Protocolos ICM 15/85 , 16/85 , 17/85 , 18/85 e 19/85 , de 25 de julho de 1985 e alterações.
+
+Cláusula segunda
+
+Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 1992.
+
+Brasília, DF, 5 de dezembro de 1991.
+<<<DOC confaz/protocolo/protocolo-056-2007.md>>>
+---
+documento: "PROTOCOLO ICMS 56/07"
+tipo: protocolo
+numero: 56
+ano: 2007
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt056_07
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 56/07
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 56, DE 28 DE SETEMBRO DE 2007
+
+· Publicado no DOU de 08.10.07, pelo Despacho 83/07 .
+
+· Alterado pelo Protocolo ICMS 65/07 .
+
+Dispõe sobre a adesão dos Estados do Ceará e do Piauí e do Distrito Federal ao Protocolo ICMS 15/06 que dispõe sobre a substituição tributária nas operações com aguardente.
+
+Os Estados de Alagoas, Amapá,Ceará, Maranhão, Mato Grosso, Mato Grosso do Sul, Piauí e Tocantins e o Distrito Federal, neste ato representados pelos seus respectivos Secretários de Estado da Fazenda, de Receita e Controle e Gerente de Receita, reunidos em Florianópolis, SC, no dia 28 de setembro de 2007, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Ficam os Estados do Ceará e do Piauí e do Distrito Federal incluídos nas disposições contidas no Protocolo ICMS 15/06 , de 7 de julho de 2006.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos:
+
+> Nova redação dada ao inciso I da cláusula segunda pelo Protocolo ICMS 65/07, efeitos a partir de 05.11.07.
+
+I - a partir de 1º de novembro de 2007 para o Estado do Ceará;
+
+> Redação original, efeitos até 04.11.07.
+
+~~I - a partir de 1º de outubro de 2007 para o Estado do Ceará e;~~
+
+> Nova redação dada ao inciso II da cláusula segunda pelo Protocolo ICMS 65/07, efeitos a partir de 05.11.07.
+
+II - a partir de 1º de janeiro de 2008 para o Estado do Piauí e o Distrito Federal.
+
+> Redação original, efeitos até 04.11.07.
+
+~~II - a partir de 1º de novembro de 2007 para o Estado do Piauí e Distrito Federal.~~
+<<<DOC confaz/protocolo/protocolo-056-2008.md>>>
+---
+documento: "PROTOCOLO ICMS 56/08"
+tipo: protocolo
+numero: 56
+ano: 2008
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt056_08
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 56/08
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 56, DE 4 DE JULHO DE 2008
+
+## · Publicado no DOU de 24.07.08, pelo Despacho nº 56/08 .
+
+Altera o Protocolo ICMS 41/06, que dispõe sobre a análise de equipamento Emissor de Cupom Fiscal (ECF) e sobre a apuração de irregularidade no funcionamento de ECF .
+
+Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e Tocantins e o Distrito Federal , neste ato representados pelos seus respectivos Secretários de Estado da Fazenda, e de Receita e Controle, reunidos em Palmas, TO, no dia 4 de julho de 2008, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1966, considerando ainda o disposto no Convênio ICMS 137, de 15 de dezembro de 2006, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira O § 10 da cláusula terceira do Protocolo ICMS 41/06 , de 7 de julho de 2006, passa a vigorar com a seguinte redação:
+
+“§ 10 Após o prazo de 5 (cinco) anos, contados da publicação do Termo Descritivo Funcional inicial, será exigido novo modelo de ECF, que implemente os requisitos e exigências introduzidas na legislação pertinente após a data da solicitação da análise estrutural inicial no órgão técnico.”
+
+Cláusula segunda O representante Josué Romero, do MS, assume as funções de suplente 4 da Comissão Processante, em substituição a Sérgio Dias Pinetti, de SC e o representante Ricardo Yuchio Techima Iwasaki, de SP, assume as funções de suplente 6 da Comissão Processante, em substituição a Nelson Hernandes Júnior, de SP, na composição prevista no Anexo XII.
+
+Cláusula terceira O representante Marcos Antônio Araújo do Rio, do RS, assume as funções de Coordenador Geral Adjunto, em substituição a Rogério de Mello Macedo da Silva, de SC, na composição prevista no Anexo XII.
+
+Cláusula quarta O Anexo II do Protocolo ICMS 41/06, passa a vigorar com o seguinte modelo:
+
+“ANEXO II
+
+## DECLARAÇÃO DO FABRICANTE OU IMPORTADOR
+
+| Identificação do Fabricante ou Importador |
+| Razão social: |
+| CNPJ: | Inscrição Estadual: |
+| Endereço: | Nº: |
+| Bairro: | Município: | UF: |
+| Identificação do Representante Legal do Fabricante ou Importador |
+| Nome: |
+| CPF: | Cargo: |
+| Identificação do Equipamento ECF Analisado |
+| Tipo: | Marca: | Modelo: | Versão: |
+| Identificação do Equipamento ECF de mesmo Software e Hardware (OEM) |
+| Tipo: | Marca: | Modelo: | Versão: |
+| Identificação do Órgão Técnico Credenciado que emitiu o Certificado de Conformidade de Hardware, quando for o caso |
+| Denominação: |
+| CNPJ: |
+| Endereço: | Nº: |
+| Bairro: | Município: | UF: |
+| Chave Pública da DLL do programa aplicativo eECFc previsto no Ato COTEPE/ICMS 17/04: |
+| O fabricante ou importador declara, para todos os fins de direito e sob as penas da lei: a) que o equipamento acima identificado foi fabricado observando as regras previstas na legislação pertinente, especialmente no Convênio ICMS 85/01 ou 156/94, conforme o caso; b) que o ECF não possui recursos ou funções que possibilitem seu funcionamento em desacordo com a legislação tributária; c) que os programas-fonte e as rotinas a que se referem a alínea “a” e o item 7 da alínea “b”, ambas do inciso III do “caput” da cláusula sétima e os programas-fonte a que se refere a alínea “a” do inciso III do “caput” da cláusula vigésima terceira, ambas do Protocolo ICMS 41/06, correspondem com fidelidade ao software básico do ECF apresentado para análise; d) que as informações prestadas são a expressão da verdade, que dispõe dos elementos comprobatórios, e que assume o compromisso de mantê-los à disposição das autoridades competentes enquanto houver equipamento em uso no mercado. |
+| Local e data: Assinatura: |
+| Reconhecimento da firma. |
+
+”.
+
+Cláusula quinta Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
+<<<DOC confaz/protocolo/protocolo-056-2013.md>>>
+---
+documento: "PROTOCOLO ICMS 56/13"
+tipo: protocolo
+numero: 56
+ano: 2013
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt056_13
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 56/13
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 56 , DE 23 DE MAIO DE 2013
+
+· Publicado no DOU de 24.05.13, pelo Despacho 102/13 .
+
+Altera o Protocolo ICMS 26/04, que dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
+
+Os Estados do Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Distrito Federal, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande de Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e Tocantins , neste ato representados pelos seus respectivos Secretários de Fazenda, Finanças e Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte:
+
+P R O T O C O L O
+
+Cláusula primeira Os §§1º, 2º e 3º da cláusula segunda do Protocolo ICMS 26/04 , de 18 de junho de 2004, passam a vigorar com a seguinte redação.
+
+“§ 1º Na hipótese de não haver preço máximo ou sugerido de venda a varejo fixado nos termos do caput desta cláusula, a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula “MVA ajustada = [(1+MVA ST original) x (1- ALQ inter) / (1 – ALQ intra)] – 1”, onde:
+
+I - “MVA ST original” é a margem de valor agregado prevista no §2º;
+
+II - “ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;
+
+III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias de que trata a cláusula primeira.
+
+§ 2º A MVA ST original é 46%.
+
+§ 3º Na hipótese de a “ALQ intra” ser inferior à “ALQ inter”, deverá ser aplicada a “MVA ST original”.
+
+Cláusula segunda Fica acrescido o §7º ao caput da cláusula segunda do Protocolo ICMS 26/04 , com a seguinte redação:
+
+“§ 7º Na impossibilidade de inclusão do valor do frete na composição da base de cálculo, o recolhimento do imposto correspondente será efetuado pelo estabelecimento destinatário, acrescido do percentual de margem de valor agregado de que tratam os §§ 1º, 2º e 3º.”.
+
+Cláusula terceira Ficam convalidadas as aplicações, no período de 1º de janeiro de 2013 até o início de vigência deste protocolo, dos percentuais de agregação apurados nos termos da cláusula segunda do Protocolo ICMS 26/04 ora modificado.
+
+Cláusula quarta Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/protocolo/protocolo-056-2015.md>>>
+---
+documento: "PROTOCOLO ICMS 56/15"
+tipo: protocolo
+numero: 56
+ano: 2015
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT056_15
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 56/15
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 56, DE 24 DE AGOSTO DE 2015
+
+Publicado no DOU de 25.08.15, pelo Despacho 159/15.
+
+Altera o Protocolo ICMS 11/91, que dispõe sobre a substituição tributária nas operações com cerveja, refrigerantes, água mineral ou potável e gelo.
+
+Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal, neste ato representados por seus Secretários de Fazenda, Finanças ou Tributação, tendo em vista o disposto no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, conjugado com as disposições do art. 199 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), resolvem celebrar o seguinte:
+
+.
+
+P R O T O C O L O
+
+Cláusula Primeira Fica acrescentado o § 4º à cláusula quarta do Protocolo ICMS 11/91, de 21 de maio de 1991, com a seguinte redação:
+
+“4º Nas operações destinadas ao Estado da Bahia, a MVA-ST a ser aplicada é a prevista na sua legislação interna para os produtos mencionados neste protocolo.”.
+
+Cláusula Segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do 1º dia do segundo mês subsequente ao de sua publicação.
+<<<DOC confaz/protocolo/protocolo-056-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 56/26"
+tipo: protocolo
+numero: 56
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt056_26
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 56/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 56, DE 1º DE JULHO DE 2026
+
+Publicado no DOU de 06.07.26, pelo Despacho 27/26.
+
+Altera o Protocolo ICMS nº 32, de 17 de julho de 2014, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno.
+
+Os Estados do Rio de Janeiro e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira O item 71 do Anexo Único do Protocolo ICMS nº 32, de 17 de julho de 2014, publicado no Diário Oficial da União de 18 de julho de 2014, fica revogado.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de agosto de 2026.
+
+Rio de Janeiro - Guilherme Macedo Reis Mercês, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-057-1991.md>>>
+---
+documento: "PROTOCOLO ICMS 57/91"
+tipo: protocolo
+numero: 57
+ano: 1991
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt057_91
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 57/91
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 57/91
+
+Publicado no DOU de 11.12.91.
+
+Dispõe sobre a adesão do Estado de Pernambuco ao Protocolo ICM 19/85, de 25 de julho de 1985.
+
+Os Estados do Amazonas, Mato Grosso do Sul, Paraíba, Pernambuco, Rio de Janeiro e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, Economia ou Finanças, reunidos em Brasília, DF, no dia 5 de dezembro de 1991, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira
+
+Ficam estendidas ao Estado de Pernambuco as disposições estabelecidas no Protocolo ICM 19/85 , de 25 de julho de 1985.
+
+Cláusula segunda
+
+Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 1992.
+
+Brasília, DF, 5 de dezembro de 1991.
+<<<DOC confaz/protocolo/protocolo-057-2007.md>>>
+---
+documento: "PROTOCOLO ICMS 57/07"
+tipo: protocolo
+numero: 57
+ano: 2007
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt057_07
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 57/07
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 57, DE 28 DE SETEMBRO DE 2007
+
+· Publicado no DOU de 08.10.07, pelo Despacho 83/07 .
+
+· Alterado pelo Protocolo ICMS 67/07 .
+
+Dispõe sobre a adesão dos Estados do Ceará e do Piauí e do Distrito Federal ao Protocolo ICMS 14/06 que dispõe sobre a substituição tributária nas operações com bebidas quentes.
+
+Os Estados de Alagoas, Amapá, Ceará, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Piauí e Tocantins e o Distrito Federal, neste ato representados pelos seus respectivos Secretários de Estado da Fazenda, de Receita e Controle e Gerente de Receita, reunidos em Florianópolis, SC, no dia 28 de setembro de 2007, considerando o disposto nos art. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Ficam os Estados do Ceará e do Piauí e do Distrito Federal incluído nas disposições contidas no Protocolo ICMS 14/06 , de 7 de julho de 2006.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos:
+
+> Nova redação dada ao inciso I da cláusula segunda pelo Protocolo ICMS 67/07, efeitos a partir de 05.11.07.
+
+I - a partir de 1º de novembro de 2007 para o Estado do Ceará;
+
+> Redação original, efeitos até 04.11.07.
+
+~~I - a partir de 1º de outubro de 2007 para o Estado do Ceará e;~~
+
+> Nova redação dada ao inciso II da cláusula segunda pelo Protocolo ICMS 67/07, efeitos a partir de 05.11.07.
+
+II - a partir de 1º de janeiro de 2008 para o Estado do Piauí e o Distrito Federal.
+
+> Redação original, efeitos até 04.11.07.
+
+~~II - a partir de 1º de novembro de 2007 para o Estado do Piauí e Distrito Federal.~~
+<<<DOC confaz/protocolo/protocolo-057-2011.md>>>
+---
+documento: "PROTOCOLO ICMS 57/11"
+tipo: protocolo
+numero: 57
+ano: 2011
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt057_11
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 57/11
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 57, DE 11 DE AGOSTO DE 2011
+
+Publicado no DOU de 18.08.11, pelo Despacho 147/11 .
+
+Retificação no DOU de 24.11.11 e 26.12.11.
+
+Alterado pelo Prot. ICMS 14/14 , 16/16, 63/26 e 102/26.
+
+Dispõe sobre a substituição tributária nas operações com produtos eletrônicos, eletroeletrônicos e eletrodomésticos.
+
+Os Estados do Amapá e de São Paulo , neste ato representados pelos seus respectivos Secretários de Receita e Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996 e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas ao Estado do Amapá, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações subseqüentes.
+
+Parágrafo único O disposto no caput aplica-se também à diferença entre a alíquota interna e a interestadual sobre a base de cálculo da operação própria, incluídos, quando for o caso, os valores de frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, na hipótese de entrada decorrente de operação interestadual, em estabelecimento de contribuinte, de mercadoria destinada a uso ou consumo.
+
+Cláusula segunda O disposto neste protocolo não se aplica:
+
+I - às transferências promovidas pelo industrial para outro estabelecimento da mesma pessoa jurídica, exceto varejista;
+
+II - às operações que destinem mercadorias a estabelecimento industrial para emprego em processo de industrialização como matéria-prima, produto intermediário ou material de embalagem;
+
+III - às operações que destinem mercadorias a sujeito passivo por substituição, que seja fabricante da mesma mercadoria ou de outra relacionada no Anexo Único deste Protocolo;
+
+IV - às operações interestaduais destinadas a contribuinte detentor de regime especial de tributação que lhe atribua a responsabilidade pela retenção e recolhimento do ICMS devido por substituição tributária pelas saídas de mercadorias que promover.
+
+§ 1º Na hipótese desta cláusula, a sujeição passiva por substituição tributária caberá ao estabelecimento destinatário, devendo tal circunstância ser indicada no campo "Informações Complementares" do respectivo documento fiscal.
+
+§ 2º Na hipótese de saída interestadual em transferência com destino a estabelecimento distribuidor, atacadista ou depósito localizado no Amapá, o disposto no inciso I somente se aplica se o estabelecimento destinatário operar exclusivamente com mercadorias recebidas em transferência do remetente.
+
+Cláusula terceira A base de cálculo do imposto, para os fins de substituição tributária, será o valor correspondente ao preço a consumidor constante na legislação do Estado de destino da mercadoria para suas operações internas com produto mencionado no Anexo Único deste Protocolo.
+
+§ 1º Em substituição ao valor de que trata o caput , a legislação do Estado de destino da mercadoria poderá fixar a base de cálculo do imposto como sendo o preço praticado pelo remetente, incluídos os valores correspondentes a frete, seguro, impostos, contribuições e outros encargos transferíveis ou cobrados do destinatário, ainda que por terceiros, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula MVA ajustada = [(1+ MVA ST original) x (1 - ALQ inter) / (1- ALQ intra)] -1”, onde:
+
+I - “MVA ST original” é a margem de valor agregado prevista na legislação do Estado do destinatário para suas operações internas com produto mencionado no Anexo Único deste Protocolo.
+
+II -“ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;
+
+III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias listadas no Anexo Único.
+
+§ 2º Na hipótese de a “ALQ intra” ser inferior à “ALQ inter”, deverá ser aplicada a “MVA – ST original”, sem o ajuste previsto no § 1º.
+
+§ 3º Na impossibilidade de inclusão do valor do frete, seguro ou outro encargo na composição da base de cálculo, o recolhimento do imposto correspondente a essas parcelas será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado previstos nesta cláusula.
+
+Cláusula quarta O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas a consumidor final na unidade federada de destino, sobre a base de cálculo prevista neste protocolo, deduzindo-se, do valor obtido, o imposto devido pela operação própria do remetente, desde que corretamente destacado no documento fiscal.
+
+Parágrafo único. Na hipótese de remetente optante pelo regime tributário diferenciado e favorecido de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, o valor a ser deduzido a título de operação própria observará o disposto na regulamentação do Comitê Gestor do Simples Nacional.
+
+Cláusula quinta As mercadorias sujeitas ao regime de substituição tributária de que trata este protocolo serão objeto de emissão de documento fiscal específico, não podendo conter outras mercadorias.
+
+> Nova redação dada à Cláusula sexta pelo Prot. 16/16 efeitos a partir de 01.06.16
+
+Cláusula sexta O imposto retido pelo sujeito passivo por substituição não optante pelo regime tributário diferenciado e favorecido de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006, regularmente inscrito no cadastro de contribuintes na unidade federada de destino será recolhido até o dia 9 (nove) do mês subsequente ao da remessa da mercadoria ou em prazo mais favorável previsto na legislação da unidade federada de destino da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, na forma do Convênio ICMS 81/93, de 10 de setembro de 1993, ou outro documento de arrecadação autorizado na legislação da unidade federada destinatária
+
+> Redação Anterior efeitos até 31.05.16.
+
+~~Cláusula sexta O imposto retido pelo sujeito passivo por substituição regularmente inscrito no cadastro de contribuintes na unidade federada de destino será recolhido até o dia 9 (nove) do mês subseqüente ao da remessa da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, na forma do Convênio ICMS 81/93 , de 10 de setembro de 1993, ou outro documento de arrecadação autorizado na legislação da unidade federada destinatária.~~
+
+Cláusula sétima O disposto neste protocolo fica condicionado a que as operações internas com as mercadorias mencionadas no Anexo Único, estejam submetidas à substituição tributária pela legislação da unidade federada de destino, observando as mesmas regras de definição de base de cálculo.
+
+Cláusula oitava Os Estados signatários acordam em adequar as margens de valor agregado ajustadas para equalizar a carga tributária em razão da diferença entre a efetiva tributação da operação própria e a alíquota interna na unidade federada destinatária, com relação às entradas de mercadorias provenientes de outras unidades da Federação.
+
+Cláusula nona O estabelecimento que efetuar a retenção do imposto remeterá à Secretaria de Fazenda do Estado de origem o arquivo digital previsto no Convênio ICMS nº 57, de 28 de junho de 1995 , até o dia 15 (quinze) do mês subseqüente, com todas as informações de operações interestaduais realizadas com o Estado de destino no mês imediatamente anterior, devendo aquela Secretaria disponibilizar ao fisco de destino o referido arquivo até o último dia do mês de entrega do arquivo.
+
+§ 1º O arquivo previsto nesta cláusula poderá ser substituído por listagem em meio magnético, a critério do fisco de destino.
+
+§ 2º Fica dispensado da obrigação de que trata esta cláusula o estabelecimento que estiver cumprindo regularmente a obrigação relativa à emissão de Nota Fiscal Eletrônica, nos termos do Ajuste SINIEF nº 7, de 30 de setembro de 2005 , e do Protocolo ICMS nº 10, de 18 de abril de 2007 .
+
+Cláusula décima Este protocolo poderá ser denunciado, em conjunto ou isoladamente, pelos signatários, desde que comunicado com antecedência mínima de 30 (trinta) dias.
+
+Cláusula décima primeira Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de setembro de 2011.
+
+> Nova redação dada ao ANEXO ÚNICO pelo Prot. ICMS 16/16, efeitos a partir de 01.06.16.
+
+## ANEXO ÚNICO
+
+| ITEM | CEST | NCM/SH | DESCRIÇÃO |
+| 1.0 | 21.001.00 | 7321.11.00 7321.81.00 7321.90.00 | Fogões de cozinha de uso doméstico e suas partes |
+> Revogados os itens 2 a 10 Prot. ICMS 102/26, efeitos a partir de 01.10.26.
+| 2.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 2.0 | 21.002.00 | 8418.10.00 | Combinações de refrigeradores e congeladores ("freezers"), munidos de portas exteriores separadas |~~
+| 3.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 3.0 | 21.003.00 | 8418.21.00 | Refrigeradores do tipo doméstico, de compressão |~~
+| 4.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 4.0 | 21.004.00 | 8418.29.00 | Outros refrigeradores do tipo doméstico |~~
+| 5.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 5.0 | 21.005.00 | 8418.30.00 | Congeladores ("freezers") horizontais tipo arca, de capacidade não superior a 800 litros |~~
+| 6.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 6.0 | 21.006.00 | 8418.40.00 | Congeladores ("freezers") verticais tipo armário, de capacidade não superior a 900 litros |~~
+| 7.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 7.0 | 21.007.00 | 8418.50 | Outros móveis (arcas, armários, vitrines, balcões e móveis semelhantes) para a conservação e exposição de produtos, que incorporem um equipamento para a produção de frio |~~
+| 8.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 8.0 | 21.008.00 | 8418.69.9 | Mini adega e similares |~~
+| 9.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 9.0 | 21.009.00 | 8418.69.99 | Máquinas para produção de gelo |~~
+| 10.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 10.0 | 21.010.00 | 8418.99.00 | Partes dos refrigeradores, congeladores, mini adegas e similares, máquinas para produção de gelo e bebedouros descritos nos itens 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0 e 13.0. |~~
+> Item 11.0 revogado pelo Prot. ICMS 63/26, efeitos a partir de 31.08.26.
+| 11.0 | | | REVOGADO |
+> Redação anterior dada ao item 11.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+~~| 11.0 | 21.011.00 | 8421.12 | Secadoras de roupa de uso doméstico |~~
+> Item 12.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 12.0 | | | REVOGADO |
+> Redação anterior dada ao item 12.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 12.0 | 21.012.00 | 8421.19.90 | Outras secadoras de roupas e centrífugas de uso doméstico |
+> Item 13.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 13.0 | | | REVOGADO |
+> Redação anterior dada ao item 13.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 13.0 | 21.013.00 | 8418.69.31 | Bebedouros refrigerados para água |
+> Item 14.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 14.0 | | | REVOGADO |
+> Redação anterior dada ao item 14.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 14.0 | 21.014.00 | 8421.9 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens 11.0, 12.0 e 98.0 |
+> Revogado o item 15 Prot. ICMS 102/26, efeitos a partir de 01.10.26.
+| 15.0 | | | REVOGADO |
+> Redação original, efeitos até 30.09.26.
+~~| 15.0 | 21.015.00 | 8422.11.00 8422.90.10 | Máquinas de lavar louça do tipo doméstico e suas partes |~~
+| 16.0 | 21.016.00 | 8443.31 | Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede |
+| 17.0 | 21.017.00 | 8443.32 | Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede |
+| 18.0 | 21.018.00 | 8443.9 | Partes e acessórios de máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 8442; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si |
+> Item 19.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 19.0 | | | REVOGADO |
+> Redação anterior dada ao item 19.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 19.0 | 21.019.00 | 8450.11.00 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas |
+> Item 20.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 20.0 | | | REVOGADO |
+> Redação anterior dada ao item 20.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 20.0 | 21.020.00 | 8450.12.00 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado |
+> Item 21.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 21.0 | | | REVOGADO |
+> Redação anterior dada ao item 21.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 21.0 | 21.021.00 | 8450.19.00 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico |
+> Item 22.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 22.0 | | | REVOGADO |
+> Redação anterior dada ao item 22.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 22.0 | 21.022.00 | 8450.20 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade superior a 10 kg, em peso de roupa seca |
+| 23.0 | 21.023.00 | 8450.90 | Partes de máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico |
+> Item 24.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 24.0 | | | REVOGADO |
+> Redação anterior dada ao item 24.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 24.0 | 21.024.00 | 8451.21.00 | Máquinas de secar de uso doméstico de capacidade não superior a 10 kg, em peso de roupa seca |
+> Item 25.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 25.0 | | | REVOGADO |
+> Redação anterior dada ao item 25.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 25.0 | 21.025.00 | 8451.29.90 | Outras máquinas de secar de uso doméstico |
+> Item 26.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 26.0 | | | REVOGADO |
+> Redação anterior dada ao item 26.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 26.0 | 21.026.00 | 8451.90 | Partes de máquinas de secar de uso doméstico |
+> Item 27.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 27.0 | | | REVOGADO |
+> Redação anterior dada ao item 27.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 27.0 | 21.027.00 | 8452.10.00 | Máquinas de costura de uso doméstico |
+| 28.0 | 21.028.00 | 8471.30 | Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10 kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela |
+| 29.0 | 21.029.00 | 8471.4 | Outras máquinas automáticas para processamento de dados |
+| 30.0 | 21.030.00 | 8471.50.10 | Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída;baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500,00, por unidade |
+| 31.0 | 21.031.00 | 8471.60.5 | Unidades de entrada, exceto as classificadas no código 8471.60.54 |
+| 32.0 | 21.032.00 | 8471.60.90 | Outras unidades de entrada ou de saída, podendo conter, no mesmo corpo, unidades de memória |
+| 33.0 | 21.033.00 | 8471.70 | Unidades de memória |
+| 34.0 | 21.034.00 | 8471.90 | Outras máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições |
+| 35.0 | 21.035.00 | 8473.30 | Partes e acessórios das máquinas da posição 84.71 |
+| 36.0 | 21.036.00 | 8504.3 | Outros transformadores, exceto os classificados nos códigos 8504.33.00 e 8504.34.00 |
+| 37.0 | 21.037.00 | 8504.40.10 | Carregadores de acumuladores |
+| 38.0 | 21.038.00 | 8504.40.40 | Equipamentos de alimentação ininterrupta de energia (UPS ou "no break") |
+> Item 40.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 40.0 | | | REVOGADO |
+> Redação anterior dada ao item 40.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 40.0 | 21.040.00 | 8508 | Aspiradores |
+> Item 41.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 41.0 | | | REVOGADO |
+> Redação anterior dada ao item 41.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 41.0 | 21.041.00 | 8509 | Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes |
+> Item 42.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 42.0 | | | REVOGADO |
+> Redação anterior dada ao item 42.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 42.0 | 21.042.00 | 8509.80.10 | Enceradeiras |
+> Item 43.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 43.0 | | | REVOGADO |
+> Redação anterior dada ao item 43.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 43.0 | 21.043.00 | 8516.10.00 | Chaleiras elétricas |
+> Item 44.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 44.0 | | | REVOGADO |
+> Redação anterior dada ao item 44.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 44.0 | 21.044.00 | 8516.40.00 | Ferros elétricos de passar |
+| 45.0 | 21.045.00 | 8516.50.00 | Fornos de microondas |
+> Item 46.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 46.0 | | | REVOGADO |
+> Redação anterior dada ao item 46.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 46.0 | 21.046.00 | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, exceto os portáteis |
+> Item 47.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 47.0 | | | REVOGADO |
+> Redação anterior dada ao item 47.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 47.0 | 21.047.00 | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, portáteis |
+> Item 48.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 48.0 | | | REVOGADO |
+> Redação anterior dada ao item 48.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 48.0 | 21.048.00 | 8516.71.00 | Outros aparelhos eletrotérmicos de uso doméstico - Cafeteiras |
+> Item 49.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 49.0 | | | REVOGADO |
+> Redação anterior dada ao item 49.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 49.0 | 21.049.00 | 8516.72.00 | Outros aparelhos eletrotérmicos de uso doméstico - Torradeiras |
+> Item 50.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 50.0 | | | REVOGADO |
+> Redação anterior dada ao item 50.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 50.0 | 21.050.00 | 8516.79 | Outros aparelhos eletrotérmicos de uso doméstico |
+> Item 51.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 51.0 | | | REVOGADO |
+> Redação anterior dada ao item 51.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 51.0 | 21.051.00 | 8516.90.00 | Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos itens 43.0, 44.0, 45.0, 46.0, 47.0, 48.0, 49.0 e 50.0 |
+| 52.0 | 21.052.00 | 8517.11.00 | Aparelhos telefônicos por fio com unidade auscultador - microfone sem fio |
+| 53.0 | 21.053.00 | 8517.12.3 | Telefones para redes celulares, exceto por satélite e os de uso automotivo |
+| 54.0 | 21.054.00 | 8517.12 | Outros telefones para outras redes sem fio, exceto para redes de celulares e os de uso automotivo |
+| 55.0 | 21.055.00 | 8517.18.9 | Outros aparelhos telefônicos |
+| 56.0 | 21.056.00 | 8517.62.5 | Aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio, exceto os classificados nos códigos 8517.62.51, 8517.62.52 e 8517.62.53 |
+| 57.0 | 21.057.00 | 8518 | Microfones e seus suportes; altofalantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conjuntos ou sortidos constituídos por um microfone e um ou mais alto-falantes, amplificadores elétricos de audiofreqüência, aparelhos elétricos de amplificação de som; suas partes e acessórios; exceto os de uso automotivo |
+| 58.0 | 21.058.00 | 8519 8522 8527.1 | Aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia. Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo |
+| 59.0 | 21.059.00 | 8519.81.90 | Outros aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios; exceto os de uso automotivo |
+| 61.0 | 21.061.00 | 8521.90.90 | Outros aparelhos videofônicos de gravação ou reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo |
+| 62.0 | 21.062.00 | 8523.51.10 | Cartões de memória ("memory cards") |
+| 63.0 | 21.063.00 | 8523.52.00 | Cartões inteligentes ("smart cards") |
+| 65.0 | 21.065.00 | 8525.80.2 | Câmeras fotográficas digitais e câmeras de vídeo e suas partes |
+| 66.0 | 21.066.00 | 8527.9 | Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518 |
+| 67.0 | 21.067.00 | 8528.49.29 8528.59.20 8528.69 8528.61.00 | Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos |
+| 68.0 | 21.068.00 | 8528.51.20 | Outros monitores dos tipos utilizados exclusiva ou principalmente com uma máquina automática para processamento de dados da posição 84.71, policromáticos |
+| 69.0 | 21.069.00 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de raios catódicos) |
+| 70.0 | 21.070.00 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido) |
+| 71.0 | 21.071.00 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma |
+| 72.0 | 21.072.00 | 8528.7 | Outros aparelhos receptores de televisão não dotados de monitores ou display de vídeo |
+| 73.0 | 21.073.00 | 8528.7 | Outros aparelhos receptores de televisão não relacionados em outros itens deste anexo |
+| 74.0 | 21.074.00 | 9006.10 | Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão |
+| 75.0 | 21.075.00 | 9006.40.00 | Câmeras fotográficas para filmes de revelação e copiagem instantâneas |
+| 76.0 | 21.076.00 | 9018.90.50 | Aparelhos de diatermia |
+| 77.0 | 21.077.00 | 9019.10.00 | Aparelhos de massagem |
+| 78.0 | 21.078.00 | 9032.89.11 | Reguladores de voltagem eletrônicos |
+| 79.0 | 21.079.00 | 9504.50.00 | Consoles e máquinas de jogos de vídeo, exceto os classificados na subposição 9504.30 |
+| 80.0 | 21.080.00 | 8517.62.1 | Multiplexadores e concentradores |
+| 81.0 | 21.081.00 | 8517.62.22 | Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais |
+| 82.0 | 21.082.00 | 8517.62.39 | Outros aparelhos para comutação |
+| 83.0 | 21.083.00 | 8517.62.4 | Roteadores digitais, em redes com ou sem fio |
+| 84.0 | 21.084.00 | 8517.62.62 | Aparelhos emissores com receptor incorporado de sistema troncalizado ("trunking"), de tecnologia celular |
+| 85.0 | 21.085.00 | 8517.62.9 | Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento |
+| 86.0 | 21.086.00 | 8517.70.21 | Antenas próprias para telefones celulares portáteis, exceto as telescópicas |
+| 87.0 | 21.087.00 | 8214.90 8510 | Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar, e suas partes |
+> Item 88.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 88.0 | | | REVOGADO |
+> Redação anterior dada ao item 88.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 88.0 | 21.088.00 | 8414.5 | Ventiladores, exceto os de uso agrícola |
+> Item 90.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 90.0 | | | REVOGADO |
+> Redação anterior dada ao item 90.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 90.0 | 21.090.00 | 8414.60.00 | Coifas com dimensão horizontal máxima não superior a 120 cm |
+> Item 91.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 91.0 | | | REVOGADO |
+> Redação anterior dada ao item 91.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 91.0 | 21.091.00 | 8414.90.20 | Partes de ventiladores ou coifas aspirantes |
+| 92.0 | 21.092.00 | 8415.10 8415.8 | Máquinas e aparelhos de ar condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente |
+| 93.0 | 21.093.00 | 8415.10.11 | Aparelhos de ar-condicionado tipo Split System (sistema com elementos separados) com unidade externa e interna |
+| 94.0 | 21.094.00 | 8415.10.19 | Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora |
+| 95.0 | 21.095.00 | 8415.10.90 | Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora |
+| 96.0 | 21.096.00 | 8415.90.10 | Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora |
+| 97.0 | 21.097.00 | 8415.90.20 | Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora |
+| 98.0 | 21.098.00 | 8421.21.00 | Aparelhos elétricos para filtrar ou depurar água |
+> Item 99.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 99.0 | | | REVOGADO |
+> Redação anterior dada ao item 99.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 99.0 | 21.099.00 | 8424.30.10 8424.30.90 8424.90.90 | Lavadora de alta pressão e suas partes |
+> Item 100.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 100.0 | | | REVOGADO |
+> Redação anterior dada ao item 100.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 100.0 | 21.100.00 | 8467.21.00 | Furadeiras elétricas |
+> Item 101.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 101.0 | | | REVOGADO |
+> Redação anterior dada ao item 101.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 101.0 | 21.101.00 | 8516.2 | Aparelhos elétricos para aquecimento de ambientes |
+| 102.0 | 21.102.00 | 8516.31.00 | Secadores de cabelo |
+| 103.0 | 21.103.00 | 8516.32.00 | Outros aparelhos para arranjos do cabelo |
+| 104.0 | 21.104.00 | 8527 | Aparelhos receptores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, exceto os classificados na posição 8527.1, 8527.2 e 8527.9 que sejam de uso automotivo |
+| 105.0 | 21.105.00 | 8479.60.00 | Climatizadores de ar |
+| 106.0 | 21.106.00 | 8415.90.90 | Outras partes para máquinas e aparelhos de ar-condicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente |
+| 107.0 | 21.107.00 | 8525.80.19 | Câmeras de televisão e suas partes |
+> Item 108.0 revogado pelo Prot. ICMS 63/26, efeitoz a partir de 31.08.26.
+| 108.0 | | | REVOGADO |
+> Redação anterior dada ao item 108.0 pelo Prot. ICMS 16/16, efeitos de 01.06.16 até 31.07.26.
+| 108.0 | 21.108.00 | 8423.10.00 | Balanças de uso doméstico |
+| 109.0 | 21.109.00 | 8540 | Tubos e válvulas, eletrônicos, de cátodo quente, cátodo frio ou fotocátodo (por exemplo, tubos e válvulas, de vácuo, de vapor ou de gás, ampolas retificadoras de vapor de mercúrio, tubos catódicos, tubos e válvulas para câmeras de televisão) |
+| 110.0 | 21.110.00 | 8517 | Aparelhos elétricos para telefonia; outros aparelhos para transmissão ou recepção de voz, imagens ou outros dados, incluídos os aparelhos para comunicação em redes por fio ou redes sem fio (tal como uma rede local (LAN) ou uma rede de área estendida (WAN), incluídas suas partes, exceto os de uso automotivo e os classificados nos códigos 8517.62.51, 8517.62.52 e 8517.62.53 |
+| 111.0 | 21.111.00 | 8517 | Interfones, seus acessórios, tomadas e "plugs" |
+| 112.0 | 21.112.00 | 8529 | Partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 8525 a 8528; exceto as de uso automotivo |
+| 113.0 | 21.113.00 | 8531 | Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, quadros indicadores, aparelhos de alarme para proteção contra roubo ou incêndio); exceto os de uso automotivo e os classificados nas posições 8531.10 e 8531.80.00. |
+| 114.0 | 21.114.00 | 8531.10 | Aparelhos elétricos de alarme, para proteção contra roubo ou incêndio e aparelhos semelhantes, exceto os de uso automotivo |
+| 115.0 | 21.115.00 | 8531.80.00 | Outros aparelhos de sinalização acústica ou visual, exceto os de uso automotivo |
+| 116.0 | 21.116.00 | 8534.00 | Circuitos impressos, exceto os de uso automotivo |
+| 117.0 | 21.117.00 | 8541.40.11 8541.40.21 8541.40.22 | Diodos emissores de luz (LED), exceto diodos "laser" |
+| 118.0 | 21.118.00 | 8543.70.92 | Eletrificadores de cercas eletrônicos |
+| 119.0 | 21.119.00 | 9030.3 | Aparelhos e instrumentos para medida ou controle da tensão, intensidade, resistência ou da potência, sem dispositivo registrador; exceto os de uso automotivo |
+| 120.0 | 21.120.00 | 9030.89 | Analisadores lógicos de circuitos digitais, de espectro de frequência, frequencímetros, fasímetros, e outros instrumentos e aparelhos de controle de grandezas elétricas e detecção |
+| 121.0 | 21.121.00 | 9107.00 | Interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono |
+| 122.0 | 21.122.00 | 9405 | Aparelhos de iluminação (incluídos os projetores) e suas partes, não especificados nem compreendidos em outras posições; anúncios, cartazes ou tabuletas e placas indicadoras luminosos, e artigos semelhantes, contendo uma fonte luminosa fixa permanente, e suas partes não especificadas nem compreendidas em outras posições |
+
+> Redação Anterior ao Anexo Único pelo Prot. ICMS 14/14, efeitos a partir de 01.06.14 até 31.05.16 (Despacho 59/14).
+
+~~ANEXO ÚNICO~~
+
+~~| ITEM | NCM/SH | DESCRIÇÃO |~~
+~~| 1 | 7321.11.00 7321.81.00 7321.90.00 | Fogões de cozinha de uso doméstico e suas partes |~~
+~~| 2 | 8418.10.00 | Combinações de refrigeradores e congeladores ("freezers"), munidos de portas exteriores separadas |~~
+~~| 3 | 8418.21.00 | Refrigeradores do tipo doméstico, de compressão |~~
+~~| 4 | 8418.29.00 | Outros refrigeradores do tipo doméstico |~~
+~~| 5 | 8418.30.00 | Congeladores ("freezers") horizontais tipo arca, de capacidade não superior a 800 litros |~~
+~~| 6 | 8418.40.00 | Congeladores ("freezers") verticais tipo armário, de capacidade não superior a 900 litros |~~
+~~| 7 | 8418.50.10 8418.50.90 | Outros congeladores ("freezers") |~~
+~~| 8 | 8418.69.9 | Mini Adega e similares |~~
+~~| 9 | 8418.69.99 | Máquinas para produção de gelo |~~
+~~| 10 | 8418.99.00 | Partes dos Refrigeradores, Congeladores e Mini Adegas, descritos nos itens 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13 e 14 |~~
+~~| 11 | 8421.12 | Secadoras de roupa de uso doméstico |~~
+~~| 12 | 8421.19.90 | Outras secadoras de roupas e centrífugas para uso doméstico |~~
+~~| 13 | 8418.69.31 | Bebedouros refrigerados para água |~~
+~~| 14 | 8421.9 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens 17, 18 e 19 |~~
+~~| 15 | 8422.11.00 8422.90.10 | Máquinas de lavar louça do tipo doméstico e suas partes |~~
+~~| 16 | 8443.31 | Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina |~~
+~~| 17 | 8443.32 | Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede |~~
+~~| 18 | 8443.99 | Outras máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, suas partes e acessórios |~~
+~~| 19 | 8450.11.00 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg , em peso de roupa seca, inteiramente automáticas |~~
+~~| 20 | 8450.12.00 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado |~~
+~~| 21 | 8450.19.00 | Outras máquinas de lavar roupa,mesmo com dispositivos de secagem, de uso doméstico |~~
+~~| 22 | 8450.20 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade superior a 10 kg , em peso de roupa seca |~~
+~~| 23 | 8450.90 | Partes de máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico |~~
+~~| 24 | 8451.21.00 | Máquinas de secar de uso doméstico de capacidade não superior a 10kg, em peso de roupa seca |~~
+~~| 25 | 8451.29.90 | Outras máquinas de secar de uso doméstico |~~
+~~| 26 | 8451.90 | Partes de máquinas de secar de uso doméstico |~~
+~~| 27 | 8452.10.00 | Máquinas de costura de uso doméstico |~~
+~~| 28 | 8471.30 | Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela |~~
+~~| 29 | 8471.4 | Outras máquinas automáticas para processamento de dados |~~
+~~| 30 | 8471.50.10 | Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída;baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500,00, por unidade |~~
+~~| 31 | 8471.60.5 | Unidades de entrada, exceto as das posições 8471.60.54 |~~
+~~| 32 | 8471.60.90 | Outras unidades de entrada ou de saída, podendo conter, no mesmo corpo, unidades de memória |~~
+~~| 33 | 8471.70 | Unidades de memória |~~
+~~| 34 | 8471.90 | Outras máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições |~~
+~~| 35 | 8473.30 | Partes e acessórios das máquinas da posição 84.71 |~~
+~~| 36 | 8504.3 | Outros transformadores, exceto os produtos classificados nas posições 8504.33.00 e 8504.34.00 |~~
+~~| 37 | 8504.40.10 | Carregadores de acumuladores |~~
+~~| 38 | 8504.40.40 | Equipamentos de alimentação ininterrupta de energia (UPS ou "no break") |~~
+~~| 39 | 8508 | Aspiradores |~~
+~~| 40 | 8509 | Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes |~~
+~~| 41 | 8509.80.10 | Enceradeiras |~~
+~~| 42 | 8516.10.00 | Chaleiras elétricas |~~
+~~| 43 | 8516.40.00 | Ferros elétricos de passar |~~
+~~| 44 | 8516.50.00 | Fornos de microondas |~~
+~~| 45 | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, exceto os portáteis |~~
+~~| 46 | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras, portáteis |~~
+~~| 47 | 8516.71.00 | Outros aparelhos eletrotérmicos para uso doméstico - Cafeteiras |~~
+~~| 48 | 8516.72.00 | Outros aparelhos eletrotérmicos para uso doméstico - Torradeiras |~~
+~~| 49 | 8516.79 | Outros aparelhos eletrotérmicos para uso doméstico |~~
+~~| 50 | 8516.90.00 | Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos itens 52, 53, 54, 55, 56, 57 e 58 |~~
+~~| 51 | 8517.11.00 | Aparelhos telefônicos por fio com unidade auscultador- microfone sem fio |~~
+~~| 52 | 8517.12 | Telefones para redes celulares e para outras redes sem fio, exceto os de uso automotivo |~~
+~~| 53 | 8517.18.9 | Outros aparelhos telefônicos |~~
+~~| 54 | 8517.62.5 | Aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio, exceto os das posições 85 17.62.51, 8517.62.52 e 8517.62.53 |~~
+~~| 55 | 8518 | Microfones e seus suportes; altofalantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conj untos ou sortidos constituídos por um microfone e um ou mais alto-falantes, amplificadores elétricos de audiofreqüência, aparelhos elétricos de amplificação de som; suas partes e acessórios. Exceto os de uso automotivo. |~~
+~~| 56 | 8519 8522 8527.1 | Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios. Exceto os de uso automotivo; Aparelhos de radiodifusão suscetíveis de funcionarem sem fonte externa de energia. |~~
+~~| 57 | 8519.81.90 | Outros aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios. Exceto os de uso automotivo. |~~
+~~| 58 | 8521.90.90 | Aparelhos videofônicos de gravação ou reprodução, exceto de uso automotivo |~~
+~~| 59 | 8523.51.10 | Cartões de memória ("memory cards") |~~
+~~| 60 | 8523.52.00 | Cartões inteligentes ("smart cards") |~~
+~~| 61 | 8525.80.29 | Câmeras fotográficas digitais e câmeras de vídeo e suas partes |~~
+~~| 62 | 8527.9 | Outros aparelhos receptores para radiodifusão, mesmo combinados num invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, inclusive caixa acústica para Home Theaters classificados na posição 8518 |~~
+~~| 63 | 8528.49.29 8528.59.20 8528.69 | Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos |~~
+~~| 64 | 8528.51.20 | Outros monitores dos tipos utilizados exclusiva ou principalmente com uma máquina automática para processamento de dados da posição 84.71, policromáticos |~~
+~~| 65 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de raios catódicos). |~~
+~~| 66 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido) |~~
+~~| 67 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma. |~~
+~~| 68 | 8528.7 | Outros |~~
+~~| 69 | 9006.10 | Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão |~~
+~~| 70 | 9006.40.00 | Câmeras fotográficas para filmes de revelação e copiagem instantâneas |~~
+~~| 71 | 9018.90.50 | Aparelhos de diatermia |~~
+~~| 72 | 9019.10.00 | Aparelhos de massagem |~~
+~~| 73 | 9032.89.11 | Reguladores de voltagem eletrônicos |~~
+~~| 74 | 9504.50.00 | Jogos de vídeo dos tipos utilizáveis com receptor de televisão |~~
+~~| 75 | 8517.62.1 | Multiplexadores e concentradores |~~
+~~| 76 | 8517.62.22 | Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais |~~
+~~| 77 | 8517.62.39 | Outros aparelhos para comutação |~~
+~~| 78 | 8517.62.4 | Roteadores digitais, em redes com ou sem fio |~~
+~~| 79 | 8517.62.62 | Aparelhos emissores com receptor incorporado de sistema troncalizado ("trunking" ), de tecnologia celular |~~
+~~| 80 | 8517.62.9 | Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento |~~
+~~| 81 | 8517.70.21 | Antenas próprias para telefones celulares portáteis, exceto as telescópicas |~~
+~~| 82 | 8214.90 8510 | Aparelhos ou máquinas de barbear, máquinas de cortar o cabelo ou de tosquiar e aparelhos de depilar, e suas partes |~~
+~~| 83 | 8414.5 | Ventiladores, exceto os produtos de uso agrícola |~~
+~~| 84 | 8414.60.00 | Coifas com dimensão horizontal máxima não superior a 120 cm |~~
+~~| 85 | 8414.90.20 | Partes de ventiladores ou coifas aspirantes |~~
+~~| 86 | 8415.10 8415.8 | Máquinas e aparelhos de ar condicionado contendo um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluídos as máquinas e aparelhos em que a umidade não seja regulável separadamente e suas partes e peças |~~
+~~| 87 | 8415.10.11 | Aparelhos de ar-condicionado tipo Split System (sistema com elementos separados) com unidade externa e interna |~~
+~~| 88 | 8415.10.19 | Aparelhos de ar-condicionado com capacidade inferior ou igual a 30.000 frigorias/hora |~~
+~~| 89 | 8415.10.90 | Aparelhos de ar-condicionado com capacidade acima de 30.000 frigorias/hora |~~
+~~| 90 | 8415.90.10 | Unidades evaporadoras (internas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora |~~
+~~| 91 | 8415.90.20 | Unidades condensadoras (externas) de aparelho de ar-condicionado do tipo Split System (sistema com elementos separados), com capacidade inferior ou igual a 30.000 frigorias/hora |~~
+~~| 92 | 8421.21.00 | Aparelhos elétricos para filtrar ou depurar água (purificadores de água refrigerados) |~~
+~~| 93 | 8424.30.10 8424.30.90 8424.90.90 | Lavadora de alta pressão e suas partes |~~
+~~| 94 | 8467.21.00 | Furadeiras elétricas |~~
+~~| 95 | 8516.2 | Aparelhos elétricos para aquecimento de ambientes |~~
+~~| 96 | 8516.31.00 | Secadores de cabelo |~~
+~~| 97 | 8516.32.00 | Outros aparelhos para arranjos do cabelo |~~
+~~| 98 | 8518 | Outros alto -falantes mesmo montados nos receptáculos para veículos automotivos |~~
+~~| 99 | 8518.50.00 | Aparelhos elétricos de amplificação de som para veículos automotores |~~
+~~| 100 | 8527.21.90 8521.90.90 | Outros aparelhos receptores de radiodifusão que funcionem com fonte externa de energia; outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos, exceto os de uso automotivo. |~~
+~~| 101 | 8479.60.00 | Climatizadores de ar |~~
+~~| 102 | 8415.90.90 | Outras partes para máquinas e aparelhos de arcondicionado que contenham um ventilador motorizado e dispositivos próprios para modificar a temperatura e a umidade, incluindo as máquinas e aparelhos em que a umidade não seja regulável separadamente |~~
+
+> Redação original, efeitos até 31.05.14.
+
+~~ANEXO ÚNICO~~
+
+~~| ITEM | NBM/SH | DESCRIÇÃO |~~
+~~| 1 | 7321.11.00 7321.81.00 7321.90.00 | Fogões de cozinha de uso doméstico e suas partes |~~
+~~| 2 | 8418.10.00 | Combinações de refrigeradores e congeladores ("freezers"), munidos de portas exteriores separadas |~~
+~~| 3.1 | 8418.21.00 | Refrigeradores do tipo doméstico, de compressão |~~
+~~| 3.2 | 8418.29.00 | Outros refrigeradores do tipo doméstico |~~
+~~| 4 | 8418.30.00 | Congeladores ("freezers") horizontais tipo arca, de capacidade não superior a 800 litros |~~
+~~| 5 | 8418.40.00 | Congeladores ("freezers") verticais tipo armário, de capacidade não superior a 900 litros |~~
+~~| 6 | 8418.50.10 8418.50.90 | Outros congeladores ("freezers") |~~
+~~| 7.1 | 8418.69.9 | Mini Adega e similares |~~
+~~| 7.2 | 8418.69.99 | Máquinas para produção de gelo |~~
+~~| 8 | 8418.99.00 | Partes dos Refrigeradores, Congeladores e Mini Adegas, descritos nos itens 2, 3, 4, 5, 6 e 7 |~~
+~~| 9 | 8421.12 | Secadoras de roupa de uso doméstico |~~
+~~| 10 | 8421.19.90 | Outras secadoras de roupas e centrífugas para uso doméstico |~~
+~~| 11 | 8418.69.31 | Bebedouros refrigerados para água |~~
+~~| 12 | 8421.9 | Partes das secadoras de roupas e centrífugas de uso doméstico e dos aparelhos para filtrar ou depurar água, descritos nos itens 9, 10 e 11 |~~
+~~| 13 | 8422.11.00 8422.90.10 | Máquinas de lavar louça do tipo doméstico e suas partes |~~
+~~| 14 | 8443.31 | Máquinas que executem pelo menos duas das seguintes funções: impressão, cópia ou transmissão de telecópia (fax), capazes de ser conectadas a uma máquina automática para processamento de dados ou a uma rede |~~
+~~| 15 | 8443.32 | Outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, capazes de ser conectados a uma máquina automática para processamento de dados ou a uma rede |~~
+~~| 16 | 8443.99 | Outras máquinas e aparelhos de impressão por meio de blocos, cilindros e outros elementos de impressão da posição 84.42; e de outras impressoras, máquinas copiadoras e telecopiadores (fax), mesmo combinados entre si, suas partes e acessórios |~~
+~~| 17.1 | 8450.11 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade não superior a 10 kg, em peso de roupa seca, inteiramente automáticas |~~
+~~| 17.2 | 8450.12 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, com secador centrífugo incorporado |~~
+~~| 17.3 | 8450.19 | Outras máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico |~~
+~~| 17.4 | 8450.20 | Máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico, de capacidade superior a 10 kg, em peso de roupa seca |~~
+~~| 17.5 | 8450.90 | Partes de máquinas de lavar roupa, mesmo com dispositivos de secagem, de uso doméstico |~~
+~~| 18.1 | 8451.21.00 | Máquinas de secar de uso doméstico de capacidade não superior a 10 kg, em peso de roupa seca |~~
+~~| 18.2 | 8451.29.90 | Outras máquinas de secar de uso doméstico |~~
+~~| 18.3 | 8451.90 | Partes de máquinas de secar de uso doméstico |~~
+~~| 19 | 8452.10.00 | Máquinas de costura de uso doméstico |~~
+~~| 20 | 8471.30 | Máquinas automáticas para processamento de dados, portáteis, de peso não superior a 10kg, contendo pelo menos uma unidade central de processamento, um teclado e uma tela |~~
+~~| 21 | 8471.4 | Outras máquinas automáticas para processamento de dados |~~
+~~| 22 | 8471.50.10 | Unidades de processamento, de pequena capacidade, exceto as das subposições 8471.41 ou 8471.49, podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unidade de memória, unidade de entrada e unidade de saída; baseadas em microprocessadores, com capacidade de instalação, dentro do mesmo gabinete, de unidades de memória da subposição 8471.70, podendo conter múltiplos conectores de expansão ("slots"), e valor FOB inferior ou igual a US$ 12.500,00, por unidade |~~
+~~| 23 | 8471.60.5 | Unidades de entrada, exceto as das posições 8471.60.54 |~~
+~~| 24 | 8471.60.90 | Outras unidades de entrada ou de saída, podendo conter, no mesmo corpo, unidades de memória |~~
+~~| 25 | 8471.70 | Unidades de memória |~~
+~~| 26 | 8471.90 | Outras máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas em outras posições. |~~
+~~| 27 | 8473.30 | Partes e acessórios das máquinas da posição 84.71 |~~
+~~| 28 | 8504.3 | Outros transformadores, exceto os produtos classificados nas posições 8504.33.00 e 8504.34.00 |~~
+~~| 29 | 8504.40.10 | Carregadores de acumuladores |~~
+~~| 30 | 8504.40.40 | Equipamentos de alimentação ininterrupta de energia (UPS ou "no break") |~~
+~~| 31 | 85.08 | Aspiradores |~~
+~~| 32.1 | 85.09 | Aparelhos eletromecânicos de motor elétrico incorporado, de uso doméstico e suas partes |~~
+~~| 32.2 | 8509.80.10 | Enceradeiras |~~
+~~| 33 | 8516.10.00 | Chaleiras elétricas |~~
+~~| 34 | 8516.40.00 | Ferros elétricos de passar |~~
+~~| 35 | 8516.50.00 | Fornos de microondas |~~
+~~| 36 | 8516.60.00 | Outros fornos; fogareiros (incluídas as chapas de cocção), grelhas e assadeiras |~~
+~~| 37.1 | 8516.71 | Outros aparelhos eletrotérmicos para uso doméstico - Cafeteiras |~~
+~~| 37.2 | 8516.72 | Outros aparelhos eletrotérmicos para uso doméstico - Torradeiras |~~
+~~| 37.3 | 8516.79 | Outros aparelhos eletrotérmicos para uso doméstico |~~
+~~| 38 | 8516.90.00 | Partes das chaleiras, ferros, fornos e outros aparelhos eletrotérmicos da posição 85.16, descritos nos itens 33, 34, 35, 36 e 37 |~~
+~~| 39 | 8517.11 | Aparelhos telefônicos por fio com unidade auscultador-microfone sem fio |~~
+~~| 40 | 8517.12 | Telefones para redes celulares e para outras redes sem fio, exceto os de uso automotivo |~~
+~~| 41 | 8517.18.9 | Outros aparelhos telefônicos |~~
+~~| 42 | 8517.62.5 | Aparelhos para transmissão ou recepção de voz, imagem ou outros dados em rede com fio, exceto os das posições 8517.62.51, 8517.62.52 e 8517.62.53 |~~
+~~| 43 | 8518 | Microfones e seus suportes; alto-falantes, mesmo montados nos seus receptáculos, fones de ouvido (auscultadores), mesmo combinados com microfone e conjuntos ou sortidos constituídos por um microfone e um ou mais alto-falantes, amplificadores elétricos de audiofreqüência, aparelhos elétricos de amplificação de som; suas partes e acessórios. Exceto os de uso automotivo |~~
+~~| 44.1 | 8519 8522 | Aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios. Exceto os de uso automotivo |~~
+~~| 44.2 | 8519.81.90 | Outros aparelhos de gravação de som; aparelhos de reprodução de som; aparelhos de gravação e de reprodução de som; partes e acessórios. Exceto os de uso automotivo |~~
+~~| 45 | 8521.90.90 | Outros aparelhos videofônicos de gravação ou de reprodução, mesmo incorporando um receptor de sinais videofônicos |~~
+~~| 46 | 8523.51.10 | Cartões de memória ("memory cards") |~~
+~~| 47 | 8523.52.00 | Cartões inteligentes ("smart cards") |~~
+~~| 48 | 8525.80.29 | Câmeras fotográficas digitais e câmeras de vídeo e suas partes |~~
+~~| 49 | 85.27 | Aparelhos receptores para radiodifusão, mesmo combinados num mesmo invólucro, com um aparelho de gravação ou de reprodução de som, ou com um relógio, exceto os classificados na posição 8527.2 que sejam de uso automotivo |~~
+~~| 50 | 8528.49.29 8528.59.20 8528.69.00 | Monitores e projetores que não incorporem aparelhos receptores de televisão, policromáticos |~~
+~~| 51 | 8528.51.20 | Outros monitores dos tipos utilizados exclusiva ou principalmente com uma máquina automática para processamento de dados da posição 84.71, policromáticos |~~
+~~| 52.1 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de CRT (tubo de ráios catódicos) |~~
+~~| 52.2 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de LCD (Display de Cristal Líquido) |~~
+~~| 52.3 | 8528.7 | Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou reprodução de som ou de imagens - Televisores de Plasma |~~
+~~| 52.4 | 8528.7 | Outros |~~
+~~| 53 | 9006.10.00 | Câmeras fotográficas dos tipos utilizadas para preparação de clichês ou cilindros de impressão |~~
+~~| 54 | 9006.40.00 | Câmeras fotográficas para filmes de revelação e copiagem instantâneas |~~
+~~| 55 | 9018.90.50 | Aparelhos de diatermia |~~
+~~| 56 | 9019.10.00 | Aparelhos de massagem |~~
+~~| 57 | 9032.89.11 | Reguladores de voltagem eletrônicos |~~
+~~| 58 | 9504.10 | Jogos de vídeo dos tipos utilizáveis com receptor de televisão |~~
+~~| 59 | 8517.62.1 | Multiplexadores e concentradores |~~
+~~| 60 | 8517.62.22 | Centrais automáticas privadas, de capacidade inferior ou igual a 25 ramais |~~
+~~| 61 | 8517.62.39 | Outros aparelhos para comutação |~~
+~~| 62 | 8517.62.4 | Roteadores digitais, em redes com ou sem fio |~~
+~~| 63 | 8517.62.62 | Aparelhos emissores com receptor incorporado de sistema troncalizado (“trunking”), de tecnologia celular |~~
+~~| 64 | 8517.62.9 | Outros aparelhos de recepção, conversão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento |~~
+~~| 65 | 8517.70.21 | Antenas próprias para telefones celulares portáteis, exceto as telescópicas |~~
+
+RETIFICAÇÃO
+
+Publicada no DOU de 24.11.11.
+
+No parágrafo único da cláusula primeira do Protocolo ICMS 57/11, de 11 de agosto de 2011, publicado no DOU de 18 de agosto de 2011, Seção 1, página 46,
+
+onde se lê: “..., quando for o caso, os valores de frete, seguro, impostos, royalties relativos a franquias e outros encargos transferíveis ou cobrados do destinatário, ...”,
+
+leia-se: “..., quando for o caso, os valores de frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário,...”;
+
+RETIFICAÇÃO
+
+Publicada no DOU de 26.12.11.
+
+No Protocolo ICMS 57/11, de 11 de agosto de 2011, publicado no DOU de 18 de agosto de 2011, Seção 1, página 46 na cláusula primeira:
+
+onde se lê: “Cláusula primeira cláusula primeira Nas operações ...”,
+
+leia-se: “Cláusula primeira Nas operações...”.
+<<<DOC confaz/protocolo/protocolo-057-2013.md>>>
+---
+documento: "PROTOCOLO ICMS 57/13"
+tipo: protocolo
+numero: 57
+ano: 2013
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt057_13
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 57/13
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 57 , DE 24 DE MAIO DE 2013.
+
+· Publicado no DOU de 27.05.13, pelo Despacho 106/13
+
+Dispõe sobre a adesão do Estado do Acre ao Protocolo ICMS 20/05, que dispõe sobre a substituição tributária nas operações com sorvetes e com preparados para fabricação de sorvete em máquina.
+
+Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Distrito Federal, Espírito Santo, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe e Tocantins, neste ato representados por seus respectivos Secretários de Fazenda, Finanças ou Tributação, considerando o disposto nos art. 102 e 199, da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte:
+
+P R O T O C O L O
+
+Cláusula primeira Fica o Estado do Acre incluído nas disposições do Protocolo ICMS 20/05 , de 1º de julho de 2005.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
+<<<DOC confaz/protocolo/protocolo-057-2018.md>>>
+---
+documento: "PROTOCOLO ICMS 57/18"
+tipo: protocolo
+numero: 57
+ano: 2018
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-57-18
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 57/18
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 57/18, DE 29 DE AGOSTO DE 2018
+
+Publicado no DOU de 30.08.2018, pelo Despacho 111/18.
+
+Exclui o Estado de Roraima do Protocolo ICMS 10/92, que dispõe sobre a substituição tributária nas operações com cerveja, chope, refrigerante e xarope ou extrato concentrado destinado ao preparo de refrigerante em máquina pre-mix ou post-mix.
+
+Os Estados do Acre, Alagoas, Amapá, Amazonas, Ceará, Maranhão, Pará, Paraíba, Pernambuco, Piauí, Rio Grande do Norte, Roraima, Sergipe e Tocantins, neste ato representados por seus respectivos Secretários de Fazenda, Finanças ou Tributação, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), nos arts. 6º a 10 da Lei Complementar n. 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Fica excluído o Estado de Roraima do Protocolo ICMS 10/92, de 03 de abril de 1992.
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da sua publicação.
+<<<DOC confaz/protocolo/protocolo-057-2026.md>>>
+---
+documento: "PROTOCOLO ICMS 57/26"
+tipo: protocolo
+numero: 57
+ano: 2026
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt057_26
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 57/26
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS Nº 57, DE 1º DE JULHO DE 2026
+
+Publicado no DOU de 06.07.26, pelo Despacho 27/26.
+
+Altera o Protocolo ICMS nº 104, de 16 de outubro de 2008, que dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno.
+
+Os Estados de Alagoas e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira O item 69 do Anexo Único do Protocolo ICMS nº 104, de 16 de outubro de 2008, publicado no Diário Oficial da União de 24 de novembro de 2008, fica revogado.
+
+Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de agosto de 2026.
+
+Alagoas – Renata dos Santos, São Paulo - Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-058-1991.md>>>
+---
+documento: "PROTOCOLO ICMS 58/91"
+tipo: protocolo
+numero: 58
+ano: 1991
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt058_91
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 58/91
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 58/91
+
+Publicado no DOU de 11.12.91.
+
+Altera o Protocolo ICMS 11/91, de 21 de maio de 1991, que dispõe sobre substituição tributária nas operações com cerveja, refrigerantes, água mineral ou potável e gelo
+
+Os Estados do Acre, Bahia, Espírito Santo, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Rio Grande do Sul, Rio de Janeiro, Santa Catarina e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda ou Finanças, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira
+
+As alíneas "b" e "e" do item 1 do parágrafo primeiro da cláusula quarta do Protocolo ICMS 11/91 , de 21 de maio de 1991, passam a vigorar com a seguinte redação:
+
+"b) 70% (setenta por cento), quando se tratar de água mineral, gasosa ou não, ou potável, naturais, em garrafa plástica de 1.500 ml;
+
+e) 170% (cento e setenta por cento), quando se tratar de água mineral, gasosa ou não, ou potável, naturais, em garrafa de vidro, retornável ou não, com capacidade de até 500 ml;".
+
+Cláusula segunda
+
+Os itens 1 e 2 do parágrafo segundo da cláusula quarta do Protocolo ICMS 11/91 , de 21 de maio de 1991, passam a vigorar com a seguinte redação:
+
+"1. 140% (cento e quarenta por cento), nos casos das mercadorias referidas nas alíneas "a", "c", "d", "g" e "h";
+
+2. 250% (duzentos e cinqüenta por cento), no caso das mercadorias referidas na alínea "e";".
+
+Cláusula terceira
+
+Fica acrescentada a alínea "h" ao item 1 do parágrafo primeiro da cláusula quarta do Protocolo ICMS 11/91 , de 21 de maio de 1991, com a seguinte redação:
+
+"h) 100% (cem por cento), quando se tratar de água mineral, gasosa ou não, ou potável, naturais, em embalagem de vidro, não retornável, com capacidade de até 300 ml.".
+
+Cláusula quarta
+
+Fica acrescentado o item 4 ao parágrafo segundo da cláusula quarta do Protocolo ICMS 11/91 , de 21 de maio de 1991, com a seguinte redação:
+
+"4. 120% (cento e vinte por cento), no caso das mercadorias referidas na alínea "b".".
+
+Cláusula quinta
+
+Este Protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo seus efeitos a partir de 1º de janeiro de 1992.
+
+Brasília, DF, 5 de dezembro de 1991.
+<<<DOC confaz/protocolo/protocolo-058-2007.md>>>
+---
+documento: "PROTOCOLO ICMS 58/07"
+tipo: protocolo
+numero: 58
+ano: 2007
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt058_07
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 58/07
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+## PROTOCOLO ICMS 58, DE 28 DE SETEMBRO DE 2007
+
+· Publicado no DOU de 08.10.07, pelo Despacho 83/07 .
+
+· Alterado pelo Protocolo ICMS 66/07 .
+
+Dispõe sobre a adesão dos Estados do Ceará e do Piauí e do Distrito Federal ao Protocolo ICMS 13/06 que dispõe sobre a substituição tributária nas operações com vinhos e sidras.
+
+Os Estados de Alagoas, Amapá, Ceará, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Piauí e Tocantins e o Distrito Federal, neste ato representados pelos seus respectivos Secretários de Estado da Fazenda, de Receita e Controle e Gerente de Receita, reunidos em Florianópolis, SC, no dia 28 de setembro de 2007, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+P R O T O C O L O
+
+Cláusula primeira Ficam os Estados do Ceará e do Piauí e do Distrito Federal incluídos nas disposições contidas no Protocolo ICMS 13/06 , de 7 de julho de 2006
+
+Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos:
+
+> Nova redação dada ao inciso I da cláusula segunda pelo Protocolo ICMS 66/07, efeitos a partir de 05.11.07.
+
+I - a partir de 1º de novembro de 2007 para o Estado do Ceará;
+
+> Redação original, efeitos até 04.11.07.
+
+~~I - a partir de 1º de outubro de 2007 para o Estado do Ceará e;~~
+
+> Nova redação dada ao inciso II da cláusula segunda pelo Protocolo ICMS 66/07, efeitos a partir de 05.11.07.
+
+II - a partir de 1º de janeiro de 2008 para o Estado do Piauí e o Distrito Federal.
+
+> Redação original, efeitos até 04.11.07.
+
+~~II - a partir de 1º de novembro de 2007 para o Estado do Piauí e Distrito Federal.~~
 <<<DOC confaz/protocolo/protocolo-058-2011.md>>>
 ---
 documento: "PROTOCOLO ICMS 58/11"
@@ -6,7 +1455,7 @@ numero: 58
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt058_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 58/11
@@ -254,7 +1703,7 @@ numero: 58
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt058_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 58/13
@@ -294,7 +1743,7 @@ numero: 58
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-58-18
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 58/18
@@ -354,7 +1803,7 @@ numero: 58
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt058_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 58/26
@@ -384,7 +1833,7 @@ numero: 59
 ano: 1991
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/1991/pt059_91
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/91
@@ -420,7 +1869,7 @@ numero: 59
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt059_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/12
@@ -455,7 +1904,7 @@ numero: 59
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt059_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/13
@@ -495,7 +1944,7 @@ numero: 59
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT059_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/15
@@ -525,7 +1974,7 @@ numero: 59
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt059_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/16
@@ -553,7 +2002,7 @@ numero: 59
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-59-18
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/18
@@ -583,7 +2032,7 @@ numero: 59
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt059_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 59/26
@@ -624,7 +2073,7 @@ numero: 60
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt060_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 60/11
@@ -1023,7 +2472,7 @@ numero: 60
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt060_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 60/13
@@ -1063,7 +2512,7 @@ numero: 60
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt060_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 60/26
@@ -1093,7 +2542,7 @@ numero: 61
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt061_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/08
@@ -1121,7 +2570,7 @@ numero: 61
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt061_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/10
@@ -1167,7 +2616,7 @@ numero: 61
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt061_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/11
@@ -1201,7 +2650,7 @@ numero: 61
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt061_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/12
@@ -1261,7 +2710,7 @@ numero: 61
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt061_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/13
@@ -1301,7 +2750,7 @@ numero: 61
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT061_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/15
@@ -1329,7 +2778,7 @@ numero: 61
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt061_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/16
@@ -1371,7 +2820,7 @@ numero: 61
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt061_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 61/26
@@ -1409,7 +2858,7 @@ numero: 62
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt062_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 62/07
@@ -1445,7 +2894,7 @@ numero: 62
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt062_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 62/10
@@ -1475,7 +2924,7 @@ numero: 62
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt062_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 62/12
@@ -1533,7 +2982,7 @@ numero: 62
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-62-18
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 62/18
@@ -1563,7 +3012,7 @@ numero: 62
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt062_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 62/21
@@ -1593,7 +3042,7 @@ numero: 62
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt062_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 62/26
@@ -1623,7 +3072,7 @@ numero: 63
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt063_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/07
@@ -1721,7 +3170,7 @@ numero: 63
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt063_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/08
@@ -1749,7 +3198,7 @@ numero: 63
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt063_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/10
@@ -1793,7 +3242,7 @@ numero: 63
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt063_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/16
@@ -1849,7 +3298,7 @@ numero: 63
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-63-18
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/18
@@ -1879,7 +3328,7 @@ numero: 63
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt063_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/19
@@ -1958,7 +3407,7 @@ numero: 63
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt063_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 63/26
@@ -1988,7 +3437,7 @@ numero: 64
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt064_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 64/07
@@ -2016,7 +3465,7 @@ numero: 64
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt064_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 64/10
@@ -2044,7 +3493,7 @@ numero: 64
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT064_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 64/15
@@ -2467,7 +3916,7 @@ numero: 64
 ano: 2021
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2021/pt064_21
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 64/21
@@ -2653,7 +4102,7 @@ numero: 64
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt064_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 64/26
@@ -2683,7 +4132,7 @@ numero: 65
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt065_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 65/22
@@ -2713,7 +4162,7 @@ numero: 65
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt065_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 65/26
@@ -2743,7 +4192,7 @@ numero: 66
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt066_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 66/26
@@ -2782,7 +4231,7 @@ numero: 67
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt067_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 67/14
@@ -2814,7 +4263,7 @@ numero: 67
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt067_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 67/16
@@ -2842,7 +4291,7 @@ numero: 67
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt067_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 67/26
@@ -2881,7 +4330,7 @@ numero: 68
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt068_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 68/08
@@ -2991,7 +4440,7 @@ numero: 68
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt068_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 68/26
@@ -3021,7 +4470,7 @@ numero: 69
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt069_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 69/09
@@ -3049,7 +4498,7 @@ numero: 69
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt069_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 69/26
@@ -3088,7 +4537,7 @@ numero: 70
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt070_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 70/07
@@ -3118,7 +4567,7 @@ numero: 70
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt070_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 70/11
@@ -3509,7 +4958,7 @@ numero: 70
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt070_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 70/13
@@ -3547,7 +4996,7 @@ numero: 70
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT070_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 70/15
@@ -3583,7 +5032,7 @@ numero: 70
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt070_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 70/22
@@ -3619,7 +5068,7 @@ numero: 70
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt070_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 70/26
@@ -3649,7 +5098,7 @@ numero: 71
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt071_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 71/07
@@ -3679,7 +5128,7 @@ numero: 71
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt071_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 71/11
@@ -3924,7 +5373,7 @@ numero: 71
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt071_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 71/12
@@ -3954,7 +5403,7 @@ numero: 71
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt071_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 71/14
@@ -3998,7 +5447,7 @@ numero: 71
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT071_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 71/15
@@ -4034,7 +5483,7 @@ numero: 71
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt071_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 71/26
@@ -4064,7 +5513,7 @@ numero: 72
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt072_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 72/07
@@ -4129,7 +5578,7 @@ numero: 72
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt072_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 72/08
@@ -4175,7 +5624,7 @@ numero: 72
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt072_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 72/12
@@ -4205,7 +5654,7 @@ numero: 72
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT072_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 72/15
@@ -4235,7 +5684,7 @@ numero: 72
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt072_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 72/26
@@ -4265,7 +5714,7 @@ numero: 73
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt073_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 73/07
@@ -4368,7 +5817,7 @@ numero: 73
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/PT073_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 73/14
@@ -4428,7 +5877,7 @@ numero: 73
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT073_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 73/15
@@ -4470,7 +5919,7 @@ numero: 73
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt073_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 73/26
@@ -4500,7 +5949,7 @@ numero: 74
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt074_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 74/07
@@ -4528,7 +5977,7 @@ numero: 74
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt074_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 74/08
@@ -4592,7 +6041,7 @@ numero: 74
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt074_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 74/09
@@ -4630,7 +6079,7 @@ numero: 74
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt074_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 74/10
@@ -4658,7 +6107,7 @@ numero: 74
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT074_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 74/15
@@ -4688,7 +6137,7 @@ numero: 74
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt074_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 74/26
@@ -4718,7 +6167,7 @@ numero: 75
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt075_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 75/07
@@ -4746,7 +6195,7 @@ numero: 75
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt075_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 75/09
@@ -4784,7 +6233,7 @@ numero: 75
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt075_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 75/26
@@ -4814,7 +6263,7 @@ numero: 76
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt076_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 76/09
@@ -4862,7 +6311,7 @@ numero: 76
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt076_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 76/10
@@ -4900,7 +6349,7 @@ numero: 76
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt076_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 76/11
@@ -5054,7 +6503,7 @@ numero: 76
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt076_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 76/12
@@ -5084,7 +6533,7 @@ numero: 76
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt076_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 76/26
@@ -5114,7 +6563,7 @@ numero: 77
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt077_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 77/08
@@ -5208,7 +6657,7 @@ numero: 77
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt077_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 77/09
@@ -5250,7 +6699,7 @@ numero: 77
 ano: 2014
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt077_14
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 77/14
@@ -5364,7 +6813,7 @@ numero: 77
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT077_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 77/15
@@ -5394,7 +6843,7 @@ numero: 77
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt077_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 77/26
@@ -5424,7 +6873,7 @@ numero: 78
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt078_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 78/09
@@ -5466,7 +6915,7 @@ numero: 78
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt078_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 78/12
@@ -5496,7 +6945,7 @@ numero: 78
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt078_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 78/26
@@ -5526,7 +6975,7 @@ numero: 79
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt079_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 79/08
@@ -5590,7 +7039,7 @@ numero: 79
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt079_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 79/09
@@ -5632,7 +7081,7 @@ numero: 79
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT079_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 79/15
@@ -5662,7 +7111,7 @@ numero: 79
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt079_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 79/16
@@ -5731,7 +7180,7 @@ numero: 79
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt079_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 79/26
@@ -5771,7 +7220,7 @@ numero: 80
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt080_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 80/13
@@ -5799,7 +7248,7 @@ numero: 80
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT080_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 80/15
@@ -5909,7 +7358,7 @@ numero: 80
 ano: 2016
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2016/pt080_16
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 80/16
@@ -5983,7 +7432,7 @@ numero: 80
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt080_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 80/26
@@ -6013,7 +7462,7 @@ numero: 81
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt081_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 81/12
@@ -6081,7 +7530,7 @@ numero: 81
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt081_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 81/26
@@ -6111,7 +7560,7 @@ numero: 82
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt082_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 82/10
@@ -6180,7 +7629,7 @@ numero: 82
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt082_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 82/13
@@ -6401,7 +7850,7 @@ numero: 82
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT082_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 82/15
@@ -6459,7 +7908,7 @@ numero: 82
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-82-18
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 82/18
@@ -6487,7 +7936,7 @@ numero: 82
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt082_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 82/19
@@ -6525,7 +7974,7 @@ numero: 82
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt082_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 82/22
@@ -6557,7 +8006,7 @@ numero: 82
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt082_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 82/26
@@ -6587,7 +8036,7 @@ numero: 83
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt083_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 83/08
@@ -6644,7 +8093,7 @@ numero: 83
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt083_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 83/09
@@ -6688,7 +8137,7 @@ numero: 83
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt083_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 83/10
@@ -6734,7 +8183,7 @@ numero: 83
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt083_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 83/12
@@ -6764,7 +8213,7 @@ numero: 83
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt083_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 83/22
@@ -6796,7 +8245,7 @@ numero: 83
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt083_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 83/26
@@ -6848,7 +8297,7 @@ numero: 84
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt084_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/07
@@ -6866,7 +8315,7 @@ numero: 84
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt084_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/10
@@ -6894,7 +8343,7 @@ numero: 84
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt084_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/11
@@ -7078,7 +8527,7 @@ numero: 84
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt084_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/12
@@ -7128,7 +8577,7 @@ numero: 84
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt084_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/13
@@ -7158,7 +8607,7 @@ numero: 84
 ano: 2015
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2015/PT084_15
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/15
@@ -7186,7 +8635,7 @@ numero: 84
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt084_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 84/19
@@ -7218,7 +8667,7 @@ numero: 84
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt084_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/22
@@ -7250,7 +8699,7 @@ numero: 84
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2025/pt084_25
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/25
@@ -7290,7 +8739,7 @@ numero: 84
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt084_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 84/26
@@ -7327,7 +8776,7 @@ numero: 85
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt085_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/07
@@ -7355,7 +8804,7 @@ numero: 85
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt085_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/08
@@ -7475,7 +8924,7 @@ numero: 85
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt085_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/10
@@ -7523,7 +8972,7 @@ numero: 85
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt085_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/11
@@ -7788,7 +9237,7 @@ numero: 85
 ano: 2012
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt085_12
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/12
@@ -7828,7 +9277,7 @@ numero: 85
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt085_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/13
@@ -7856,7 +9305,7 @@ numero: 85
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt085_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/22
@@ -7888,7 +9337,7 @@ numero: 85
 ano: 2025
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2025/pt085_25
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/25
@@ -7920,7 +9369,7 @@ numero: 85
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt085_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 85/26
@@ -7982,7 +9431,7 @@ numero: 86
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt086_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 86/07
@@ -8010,7 +9459,7 @@ numero: 86
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt086_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 86/10
@@ -8040,7 +9489,7 @@ numero: 86
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt086_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 86/11
@@ -8084,7 +9533,7 @@ numero: 86
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt086_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 86/13
@@ -8114,7 +9563,7 @@ numero: 86
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt086_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 86/22
@@ -8347,7 +9796,7 @@ numero: 86
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt086_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 86/26
@@ -8451,7 +9900,7 @@ numero: 87
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt087_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 87/07
@@ -8479,7 +9928,7 @@ numero: 87
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt087_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 87/08
@@ -8643,7 +10092,7 @@ numero: 87
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt087_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 87/22
@@ -8719,7 +10168,7 @@ numero: 87
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt087_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 87/26
@@ -8751,7 +10200,7 @@ numero: 88
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt088_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 88/07
@@ -8835,7 +10284,7 @@ numero: 88
 ano: 2018
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2018/protocolo-icms-88-18
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 88/18
@@ -8867,7 +10316,7 @@ numero: 88
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt088_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 88/22
@@ -8899,7 +10348,7 @@ numero: 88
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt088_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 88/26
@@ -8929,7 +10378,7 @@ numero: 89
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt089_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 89/07
@@ -9105,7 +10554,7 @@ numero: 89
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt089_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 89/08
@@ -9135,7 +10584,7 @@ numero: 89
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt089_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 89/19
@@ -9173,7 +10622,7 @@ numero: 89
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt089_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 89/26
@@ -9217,7 +10666,7 @@ numero: 90
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt090_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 90/13
@@ -9253,7 +10702,7 @@ numero: 90
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt090_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 90/26
@@ -9320,7 +10769,7 @@ numero: 91
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt091_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 91/19
@@ -9348,7 +10797,7 @@ numero: 91
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt091_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 91/22
@@ -9378,7 +10827,7 @@ numero: 91
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt091_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 91/26
@@ -9408,7 +10857,7 @@ numero: 92
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt092_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 92/09
@@ -10094,7 +11543,7 @@ numero: 92
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt092_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 92/11
@@ -10847,7 +12296,7 @@ numero: 92
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt092_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 92/26
@@ -10877,7 +12326,7 @@ numero: 93
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt093_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 93/11
@@ -11058,7 +12507,7 @@ numero: 93
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt093_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 93/26
@@ -11104,7 +12553,7 @@ numero: 94
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt094_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 94/11
@@ -11224,7 +12673,7 @@ numero: 94
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt094_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 94/19
@@ -11254,7 +12703,7 @@ numero: 94
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt094_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 94/22
@@ -11296,7 +12745,7 @@ numero: 94
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt094_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 94/26
@@ -11326,7 +12775,7 @@ numero: 95
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt095_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 95/07
@@ -11354,7 +12803,7 @@ numero: 95
 ano: 2008
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt095_08
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 95/08
@@ -11566,7 +13015,7 @@ numero: 95
 ano: 2011
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2011/pt095_11
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 95/11
@@ -11664,7 +13113,7 @@ numero: 95
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt095_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 95/19
@@ -11694,7 +13143,7 @@ numero: 95
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt095_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 95/22
@@ -11744,7 +13193,7 @@ numero: 95
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt095_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 95/26
@@ -11774,7 +13223,7 @@ numero: 96
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt096_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 96/19
@@ -11804,7 +13253,7 @@ numero: 96
 ano: 2022
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2022/pt096_22
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 96/22
@@ -11854,7 +13303,7 @@ numero: 96
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt096_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 96/26
@@ -11884,7 +13333,7 @@ numero: 97
 ano: 2010
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2010/pt097_10
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 97/10
@@ -12346,7 +13795,7 @@ numero: 97
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt097_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 97/19
@@ -12382,7 +13831,7 @@ numero: 97
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt097_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 97/26
@@ -12404,6 +13853,74 @@ Cláusula primeira O Protocolo ICMS nº 33, de 17 de julho de 2014, publicado no
 Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 2026.
 
 Rio de Janeiro – Guilherme Macedo Reis Mercês, São Paulo – Samuel Yoshiaki Oliveira Kinoshita.
+<<<DOC confaz/protocolo/protocolo-098-2008.md>>>
+---
+documento: "PROTOCOLO ICMS 98/08"
+tipo: protocolo
+numero: 98
+ano: 2008
+orgao: CONFAZ
+fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt098_08
+extraido_em: "2026-12-18"
+---
+
+# PROTOCOLO ICMS 98/08
+
+> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
+
+PROTOCOLO ICMS 98, DE 30 DE SETEMBRO DE 200 8
+
+Publicado no DOU de 17.10.08, pelo Despacho nº 78/08 .
+
+Dispõe sobre a substituição tributária nas operações com rações para animais domésticos.
+
+Os Estados de Pernambuco e o de São Paulo , neste ato representados pelos seus respectivos Secretários de Estado de Fazenda, reunidos em Recife-PE, no dia 30 de setembro de 2008, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87/96, de 13 de setembro de 1996, resolvem celebrar o seguinte
+
+PROTOCOLO
+
+Cláusula primeira Nas operações interestaduais com rações tipo "pet" para animais domésticos, classificadas na posição 2309 da Nomenclatura Comum do Mercosul - NCM, destinadas ao Estado de Pernambuco ou ao Estado de São Paulo, por importador ou industrial fabricante localizados nestes Estados, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS) relativo às operações subseqüentes.
+
+Parágrafo único. Para efeito desta cláusula é obrigatória a inscrição do estabelecimento remetente no Cadastro de Contribuintes do Estado de Pernambuco e de São Paulo.
+
+Cláusula segunda O regime de que trata este protocolo não se aplica:
+
+I – à transferência da mercadoria entre estabelecimentos do importador ou do industrial fabricante qualificados como substitutos tributários;
+
+II – às operações remetidas por estabelecimentos industriais ou importadores destinadas a estabelecimentos industriais ou importadores, qualificados como sujeitos passivos por substituição.
+
+Parágrafo único. Na hipótese desta cláusula, a substituição tributária caberá ao estabelecimento destinatário que promover a saída da mercadoria para estabelecimento de pessoa diversa.
+
+Cláusula terceira A base de cálculo do imposto, para os fins de substituição tributária, será o valor correspondente ao preço máximo de venda a varejo fixado por autoridade competente, ou na falta deste, o preço sugerido ao público pelo fabricante ou importador, acrescido, em ambos os casos, do valor do frete quando não incluído no preço.
+
+§ 1º Na hipótese de não haver preço máximo ou sugerido de venda a varejo fixado nos termos do caput desta cláusula, a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, de 63,59% (sessenta e três virgula cinqüenta e nove por cento) sobre o referido montante.
+
+§ 2º Na impossibilidade de inclusão do valor do frete na composição da base de cálculo, o recolhimento do imposto correspondente será efetuado pelo estabelecimento destinatário, acrescido do percentual de que trata o parágrafo anterior.
+
+§ 3º O contribuinte industrial encaminhará listas atualizadas dos preços referidos no caput, se for o caso, em meio magnético ou eletrônico ao órgão fazendário, da unidade Federada de destino das mercadorias, responsável pelo controle sobre as operações sujeitas à substituição tributária.
+
+Cláusula quarta O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas, sobre a base cálculo prevista neste Protocolo, deduzindo-se, do valor obtido, o imposto devido pela operação própria do remetente.
+
+Cláusula quinta O imposto retido pelo sujeito passivo por substituição será recolhido até o dia 9 (nove) do mês subseqüente ao da remessa da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, na forma do Convênio ICMS 81/93, de 10 de setembro de 1993, ou através de Documento de Arrecadação Estadual – DAE, disponível no “site” da Secretaria da Fazenda do Estado de Pernambuco (www.sefaz.pe.gov.br).
+
+Cláusula sexta O sujeito passivo por substituição informará à Secretaria de Estado de Fazenda de Pernambuco, até o dia 15 (quinze) de cada mês, o montante das operações abrangidas por este protocolo, efetuadas no mês anterior, bem como o valor do imposto retido.
+
+Cláusula sétima Este protocolo poderá ser denunciado, em conjunto ou isoladamente, pelos signatários, desde que comunicado com antecedência mínima de 30 (trinta) dias.
+
+Cláusula oitava Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União.
+
+§ 1º No tocante às operações interestaduais destinadas a contribuintes situados no Estado de São Paulo, será definido por ato do Secretário da Fazenda o momento em que a sistemática prevista neste protocolo passará a produzir os seus efeitos, ocasião em que deverão ser feitos os ajustes necessários neste instrumento.
+
+§ 2º No tocante às operações interestaduais destinadas a contribuintes situados no Estado de Pernambuco, e nas suas operações internas, será definido por ato do Secretário da Fazenda o momento em que a sistemática prevista neste Protocolo passará a produzir os seus efeitos, ocasião em que deverão ser feitos os ajustes necessários neste instrumento.
+
+Cláusula nona O disposto neste protocolo fica condicionado a que:
+
+I – haja previsão expressa em lei estadual das mercadorias sujeitas à substituição tributária;
+
+II – as operações internas com as mercadorias mencionadas neste instrumento estejam submetidas à substituição tributária;
+
+III – na hipótese de utilização de margem de valor adicionado para determinação da base de cálculo da substituição tributária, as margens utilizadas nas operações interestaduais sejam iguais àquelas praticadas nas operações internas.
+
+Parágrafo único. Fica permitido o ajuste da margem de valor agregado de modo a tornar equivalente a tributação em razão da diferença da alíquota interestadual e da alíquota interna.
 <<<DOC confaz/protocolo/protocolo-098-2009.md>>>
 ---
 documento: "PROTOCOLO ICMS 98/09"
@@ -12412,7 +13929,7 @@ numero: 98
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt098_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 98/09
@@ -12969,7 +14486,7 @@ numero: 98
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt098_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 98/19
@@ -13005,7 +14522,7 @@ numero: 98
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt098_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 98/26
@@ -13035,7 +14552,7 @@ numero: 99
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt099_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 99/07
@@ -13201,7 +14718,7 @@ numero: 99
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt099_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 99/26
@@ -13233,7 +14750,7 @@ numero: 100
 ano: 2007
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2007/pt100_07
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 100/07
@@ -13301,7 +14818,7 @@ numero: 100
 ano: 2013
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/pt100_13
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 100/13
@@ -13333,7 +14850,7 @@ numero: 100
 ano: 2019
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2019/pt100_19
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # Protocolo ICMS 100/19
@@ -13361,7 +14878,7 @@ numero: 100
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt100_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 100/26
@@ -13391,7 +14908,7 @@ numero: 101
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt101_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 101/09
@@ -13423,7 +14940,7 @@ numero: 101
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt101_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 101/26
@@ -13477,7 +14994,7 @@ numero: 102
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt102_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 102/09
@@ -13511,7 +15028,7 @@ numero: 102
 ano: 2026
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt102_26
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 102/26
@@ -13541,7 +15058,7 @@ numero: 103
 ano: 2009
 orgao: CONFAZ
 fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2009/pt103_09
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 ---
 
 # PROTOCOLO ICMS 103/09
@@ -13565,817 +15082,3 @@ Cláusula primeira O inciso VII do § 2º da cláusula primeira do Protocolo ICM
 Cláusula segunda O disposto neste protocolo não se aplica ao Estado do Mato Grosso.
 
 Cláusula terceira Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de setembro de 2009.
-<<<DOC confaz/protocolo/protocolo-103-2012.md>>>
----
-documento: "PROTOCOLO ICMS 103/12"
-tipo: protocolo
-numero: 103
-ano: 2012
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2012/pt103_12
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 103/12
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 103, DE 16 DE AGOSTO DE 2012
-
-Publicado no DOU de 17.08.12, pelo Despacho 155/12.
-
-Alterado pelos Prots. ICMS 19/13, 67/14, 52/15 , 06/16 e 05/17, 26/19, 63/19, 6/24 e 6/26.
-
-Adesão do MA pelo Prot. ICMS 70/13, efeitos a partir de 01.09.13.
-
-Adesão do RJ pelo Prot. ICMS 67/14, efeitos a partir da data prevista no decreto RJ nº 45167, de 2 de março de 2015.
-
-Adesão de AL e BA pelo Prot. ICMS 52/15, efeitos a partir de 01.09.15.
-
-Denúncia da BA, pelo Despacho 147/16, efeitos a partir de 01.10.16.
-
-Adesão do PA e outras alterações pelo Prot. ICMS 21/19, efeitos a partir de 01.07.19.
-
-Exclusão de SC pelo Prot. ICMS 33/20, além de outras alterações, efeitos a partir de 01.01.21.
-
-Adesão do AP pelo Prot. ICMS 02/21, além de outras alterações, efeitos a partir de 01.04.21.
-
-Alterado pelo Prot. ICMS 10/21, que alterou o Prot. ICMS 02/21, efeitos a partir de 19.02.21.
-
-Adesão de SC pelo Prot. ICMS 1/24, efeitos a partir de 01.04.24.
-
-Vide cláusula terceira do Prot. ICMS 6/26, para operações convalidadas por MG e RS.
-
-Dispõe sobre a substituição tributária nas operações com bebidas quentes.
-
-> Nova Redação dada ao preâmbulo pelo Prot. ICMS 6/26, efeitos a partir de 10.02.26.
-
-Os Estados de Alagoas, Amapá, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraná, Rio de Janeiro, Rio Grande do Sul e Santa Catarina, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, e o disposto no Convênio ICMS nº 142, de 14 de dezembro de 2018, resolvem celebrar o seguinte
-
-> Redação original, efeitos até 09.02.26.
-
-~~Os Estados de Espírito Santo, Minas Gerais, Paraná, Rio Grande do Sul e Santa Catarina, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996 e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte~~
-
-PROTOCOLO
-
-> Nova redação dada ao caput da cláusula primeira pelo Prot. ICMS 1/24, efeitos a partir de 01.04.24.
-
-Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Alagoas, Amapá, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraná, Rio de Janeiro, Rio Grande do Sul e Santa Catarina, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e intermunicipal e de Comunicação – ICMS – relativo às operações subsequentes.
-
-> Redação anterior dada ao caput pelo Prot. ICMS 2/21, efeitos entre 01.04.21 até 31.03.21.
-
-~~Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Alagoas, Amapá, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraná, Rio de Janeiro e Rio Grande do Sul, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e intermunicipal e de Comunicação – ICMS relativo às operações subsequentes.~~
-
-> Redação anterior dada ao caput pelo Prot. ICMS 33/20, efeitos entre 01.01.21 e 31.03.21.
-
-~~Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Alagoas, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraná, Rio de Janeiro e Rio Grande do Sul, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e intermunicipal e de Comunicação – ICMS relativo às operações subsequentes.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Prot. ICMS 21/19, efeitos entre 01.07.19 e 31.12.20.
-
-~~Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Alagoas, Espírito Santo, Maranhão, Minas Gerais, Pará, Paraná, Rio de Janeiro, Rio Grande do Sul e Santa Catarina, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e intermunicipal e de Comunicação – ICMS relativo às operações subsequentes.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Prot. ICMS 52/15, efeitos até 30.06.19.
-
-~~Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Alagoas, Espírito Santo, Minas Gerais, Paraná, Rio de Janeiro, Rio Grande do Sul, Maranhão e Santa Catarina, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações subsequentes.~~
-
-> Redação anterior dada ao caput da cláusula primeira pelo Prot. ICMS 67/14, efeitos da data prevista em decreto do Poder Executivo até 30.08.15.
-
-~~Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Espírito Santo, Minas Gerais, Paraná, Rio de Janeiro, Rio Grande do Sul e Santa Catarina, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações subsequentes.~~
-
-> Redação original, efeitos até a data anterior à prevista no decreto do Poder Executivo.
-
-~~Cláusula primeira Nas operações interestaduais com as mercadorias listadas no Anexo Único deste protocolo, destinadas aos Estados de Espírito Santo, Minas Gerais, Paraná, Rio Grande do Sul e Santa Catarina, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações subsequentes.~~
-
-§ 1º O disposto no caput aplica-se também em relação ao imposto devido pela diferença entre a alíquota interna e a interestadual, na hipótese de entrada, em estabelecimento de contribuinte, decorrente de operação interestadual de mercadoria destinada a uso ou consumo.
-
-> Revogação do § 2º pelo Prot. ICMS 6/26, efeitos a partir de 10.02.26.
-
-§ 2º REVOGADO
-
-> Redação original, efeitos até 09.02.26.
-
-~~§ 2º Nas operações com as mercadorias de que trata o caput realizadas entre os Estados de Minas Gerais e Rio Grande do Sul aplicam-se as disposições contidas no Protocolo ICMS 96/09, de 23 de julho de 2009.~~
-
-§ 3º O disposto no caput aplica-se às remessas da mercadoria constante do item IV do Anexo Único, quando originária do Estado de Minas Gerais, a partir de 1º de janeiro de 2013.
-
-> Revogação do § 4º da cláusula primeira pelo Prot ICMS 05/17, produzindo efeitos a partir de 01.06.17
-
-§ 4º [REVOGADO]
-
-> Redação anterior do § 4º dada pelo Prot. ICMS 52/15, efeitos até 31.05.17.
-
-~~§ 4º Nas operações com as mercadorias de que trata o caput realizadas entre os Estados de Alagoas, Bahia, Espírito Santo, Maranhão e Minas Gerais aplicam-se as disposições contidas no Protocolo ICMS 14/06, de 7 de julho de 2006.~~
-
-Cláusula segunda O disposto neste protocolo não se aplica:
-
-I – às transferências promovidas pelo industrial, ou pelo importador, às mercadorias por ele diretamente importadas, para outro estabelecimento da mesma pessoa jurídica, exceto varejista;
-
-II – às operações que destinem mercadorias a estabelecimento industrial para emprego em processo de industrialização como matéria-prima, produto intermediário ou material de embalagem;
-
-III – às operações que destinem mercadorias a sujeito passivo por substituição que seja fabricante da mesma mercadoria;
-
-> Acrescido o inciso IV à cláusula segunda pelo Protoc. ICMS 06/16, efeitos a partir de 25.02.2016.
-
-IV- às operações interestaduais destinadas a contribuinte detentor de regime especial de tributação que lhe atribua a responsabilidade pela retenção e recolhimento do ICMS devido por substituição tributária pelas saídas de mercadorias que promover.
-
-> Nova redação dada ao inciso V da cláusula segunda pelo Prot. ICMS 6/24, com efeitos a partir de 01.05.24.
-
-V - às operações com bens e mercadorias classificados no CEST 02.024.00, quando tiverem como origem ou destino o Estado do Rio Grande do Sul;
-
-> Redação anterior dada pelo Prot. ICMS 63/19, com efeitos a partir de 01.11.19 até 30.04.24.
-
-~~V - às operações interestaduais com bens e mercadorias classificados no CEST 02.024.00:~~
-
-~~a) quando tiverem como destino o Estado do Rio Grande do Sul e Paraná; e~~
-
-~~Alínea b revogada pelo Prot. ICMS 33/20, com efeitos a partir de 01.01.21.~~
-
-~~b) REVOGADO.~~
-
-~~Redação da alínea b, dada pelo Prot. ICMS 63/19, efeitos a partir de 01.11.19 até a revogação.~~
-
-~~b) destinadas ao Estado de Santa Catarina ou dele originárias, exceto quando destinadas ao Estado de Minas Gerais.~~
-
-> Inciso incluído pelo Prot. ICMS 63/19, com efeitos a partir de 01.11.19.
-
-VI - às operações com bens e mercadorias classificados no CEST 02.024.00, quando tiverem como destino o Estado do Paraná.
-
-> Inclusão do inciso VII à cláusula segunda pelo Prot. ICMS 6/24, com efeitos a partir de 01.04.24.
-
-VII - às operações com bens e mercadorias classificados no CEST 02.024.00, quando tiverem como origem ou destino o Estado Santa Catarina.
-
-> Nova Redação dada pelo Prot. ICMS 63/19, com efeitos a partir de 01.11.19.
-
-§ 1º Nas hipóteses dos incisos I a IV desta cláusula, a sujeição passiva por substituição tributária caberá ao estabelecimento destinatário, devendo tal circunstância ser indicada no campo "Informações Complementares" do respectivo documento fiscal.
-
-~~Redação anterior, efeitos até 31.10.19.~~
-
-~~§ 1º Na hipótese desta cláusula, a sujeição passiva por substituição tributária caberá ao estabelecimento destinatário, devendo tal circunstância ser indicada no campo "Informações Complementares" do respectivo documento fiscal.~~
-
-§ 2º Na hipótese de saída interestadual em transferência com destino a estabelecimento distribuidor, atacadista ou depósito, o disposto no inciso I somente se aplica se o estabelecimento destinatário operar exclusivamente com mercadorias recebidas em transferência do remetente.
-
-> Acrescido o §3º à cláusula segunda pelo Protoc. ICMS 19/2013, efeitos a partir da data prevista em Decreto do Poder Executivo.
-
-§ 3º Em substituição ao disposto no inciso I, o disposto neste Protocolo não se aplica às operações entre estabelecimentos de empresas interdependentes e às transferências, que destinem mercadorias a estabelecimento de contribuinte localizado nos Estados do Paraná oudo Rio Grande do Sul, exceto se o destinatário for exclusivamente varejista.
-
-> Acrescido o § 4º à cláusula segunda pelo Protoc. ICMS 19/2013, efeitos a partir da data prevista em Decreto do Poder Executivo.
-
-§ 4º Para fins do disposto nesta cláusula, consideram-se estabelecimentos de empresas interdependentes quando:
-
-a) uma delas, por si, seus sócios ou acionistas, e respectivos cônjuges e filhos menores, for titular de mais de 50% (cinqüenta por cento) do capital da outra;
-
-b) uma delas tiver participação na outra de 15% (quinze por cento) ou mais do capital social, por si, seus sócios ou acionistas, bem assim por intermédio de parentes destes até o segundo grau e respectivos cônjuges, se a participação societária for de pessoa física (Lei federal 4.502/64, art. 42, I, e Lei federal 7.798/89, art. 9°);
-
-c) uma mesma pessoa fizer parte de ambas, na qualidade de diretor, ou sócio com funções de gerência, ainda que exercidas sob outra denominação (Lei federal 4.502/64, art. 42, II);
-
-d) uma tiver vendido ou consignado à outra, no ano anterior, mais de 20% (vinte por cento), no caso de distribuição com exclusividade em determinada área do território nacional, e mais de 50% (cinqüenta por cento), nos demais casos, do seu volume de vendas (Lei federal 4.502/64, art. 42, III);
-
-e) uma delas, por qualquer forma ou título, for a única adquirente, de um ou de mais de um dos produtos da outra, ainda quando a exclusividade se refira à padronagem, marca ou tipo do produto (Lei federal 4.502/64, art. 42, parágrafo único, I);
-
-f) uma vender à outra, mediante contrato de participação ou ajuste semelhante, produto que tenha fabricado ou importado (Lei federal 4.502/64, art. 42, parágrafo único, II).
-
-Cláusula terceira A base de cálculo do imposto, para os fins de substituição tributária, será o valor correspondente ao preço a consumidor constante na legislação do Estado de destino da mercadoria para suas operações internas com produto mencionado no Anexo Único deste protocolo.
-
-§ 1º Em substituição ao valor de que trata o caput, a legislação do Estado de destino da mercadoria poderá fixar a base de cálculo do imposto como sendo o preço praticado pelo remetente, incluídos os valores correspondentes a frete, seguro, impostos, contribuições e outros encargos transferíveis ou cobrados do destinatário, ainda que por terceiros, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula “MVA ajustada = [(1+ MVA ST original) x (1 - ALQ inter) / (1- ALQ intra)] -1”, onde:
-
-I - “MVA ST original” é a margem de valor agregado prevista na legislação do Estado do destinatário para suas operações internas com produto mencionado no Anexo Único deste protocolo.
-
-II -“ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;
-
-III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias listadas no Anexo Único.
-
-§ 2º Na hipótese de a “ALQ intra” ser inferior à “ALQ inter”, deverá ser aplicada a “MVA – ST original”, sem o ajuste previsto no § 1º.
-
-§ 3º Na impossibilidade de inclusão do valor do frete, seguro ou outro encargo na composição da base de cálculo, o recolhimento do imposto correspondente a essas parcelas será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado previstos nesta cláusula.
-
-Cláusula quarta O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas na unidade federada de destino, sobre a base cálculo prevista neste protocolo, deduzindo-se, do valor obtido, o imposto devido pela operação própria do remetente.
-
-Cláusula quinta O imposto retido pelo sujeito passivo por substituição regulamente inscrito no cadastro de contribuintes na unidade federada de destino será recolhido até o dia 9 (nove) do mês subseqüente ao da remessa da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais – GNRE, na forma do Convênio ICMS 81/93, de 10 de setembro de 1993, ou documento de arrecadação do Estado de destino.
-
-Cláusula sexta Fica condicionada a aplicação deste Protocolo à mercadoria para a qual exista previsão da substituição tributária na legislação interna do Estado signatário de destino.
-
-Parágrafo único. Os Estados signatários acordam em adequar as margens de valor agregado ajustadas para equalizar a carga tributária em razão da diferença entre a efetiva tributação da operação própria e a alíquota interna na unidade federada destinatária, com relação às entradas de mercadorias provenientes de outras unidades da Federação.
-
-Cláusula sétima Este protocolo poderá ser denunciado, em conjunto ou isoladamente, pelos signatários, desde que comunicado com antecedência mínima de 30 (trinta) dias.
-
-Cláusula oitava Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir da data prevista em decreto do Poder Executivo do Estado destinatário.
-
-> Nova Redação dada pelo Prot. ICMS 63/19, com efeitos a partir de 01.11.19.
-
-ANEXO ÚNICO
-
-| ITEM | CEST | NCM/SH | DESCRIÇÃO |
-| 1.0 | 02.001.00 | 2205 2208.90.00 | Aperitivos, amargos, bitter e similares |
-| 2.0 | 02.002.00 | 2208.90.00 | Batida e similares |
-| 3.0 | 02.003.00 | 2208.90.00 | Bebida ice |
-| 4.0 | 02.004.00 | 2207.20 2208.40.00 | Cachaça e aguardentes |
-| 5.0 | 02.005.00 | 2205 2206.00.90 2208.90.00 | Catuaba e similares |
-| 6.0 | 02.006.00 | 2208.20.00 | Conhaque, brandy e similares |
-| 7.0 | 02.007.00 | 2206.00.90 2208.90.00 | Cooler |
-| 8.0 | 02.008.00 | 2208.50.00 | Gim (gin) e genebra |
-| 9.0 | 02.009.00 | 2205 2206.00.90 2208.90.00 | Jurubeba e similares |
-| 10.0 | 02.010.00 | 2208.70.00 | Licores e similares |
-| 11.0 | 02.011.00 | 2208.20.00 | Pisco |
-| 12.0 | 02.012.00 | 2208.40.00 | Rum |
-| 13.0 | 02.013.00 | 2206.00.90 | Saquê |
-| 14.0 | 02.014.00 | 2208.90.00 | Steinhaeger |
-| 15.0 | 02.015.00 | 2208.90.00 | Tequila |
-| 16.0 | 02.016.00 | 2208.30 | Uísque |
-| 17.0 | 02.017.00 | 2205 | Vermute e similares |
-| 18.0 | 02.018.00 | 2208.60.00 | Vodka |
-| 19.0 | 02.019.00 | 2208.90.00 | Derivados de vodka |
-| 20.0 | 02.020.00 | 2208.90.00 | Arak |
-| 21.0 | 02.021.00 | 2208.20.00 | Aguardente vínica / grappa |
-| 22.0 | 02.022.00 | 2206.00.10 | Sidra e similares |
-| 23.0 | 02.023.00 | 2205 2206.00.90 2208.90.00 | Sangrias e coquetéis |
-| 24.0 | 02.024.00 | 2204 | Vinhos de uvas frescas, incluindo os vinhos enriquecidos com álcool; mostos de uvas. |
-| 999.0 | 02.999.00 | 2205 2206 2207 2208 | Outras bebidas alcoólicas não especificadas nos itens anteriores |
-
-~~Redação anterior, efeitos até 31.10.19.~~
-
-~~ANEXO ÚNICO~~
-
-~~I. APERITIVOS, AMARGOS, BITTER E SIMILARES~~
-
-~~II. BATIDA E SIMILARES~~
-
-~~III. BEBIDA ICE~~
-
-~~IV. CACHAÇA~~
-
-~~V. CATUABA~~
-
-~~VI. CONHAQUE, BRANDY E SIMILARES~~
-
-~~VII. COOLER~~
-
-~~VIII. GIN~~
-
-~~IX. JURUBEBA E SIMILARES~~
-
-~~X. LICORES E SIMILARES~~
-
-~~XI. PISCO~~
-
-~~XII. RUN~~
-
-~~XIII. SAQUE~~
-
-~~XIV. STEINHAEGER~~
-
-~~XV. TEQUILA~~
-
-~~XVI. UÍSQUE~~
-
-~~XVII. VERMUTE E SIMILARES~~
-
-~~XVIII. VODKA~~
-
-~~XIX. DERIVADOS DE VODKA~~
-
-~~XX. ARAK~~
-
-~~XXI. AGUARDENTE VÍNICA / GRAPPA~~
-
-~~XXII. SIDRA E SIMILARES~~
-
-~~XXIII. SANGRIAS E COQUETÉIS~~
-
-~~XXIV. VINHOS~~
-<<<DOC confaz/protocolo/protocolo-103-2013.md>>>
----
-documento: "PROTOCOLO ICMS 103/13"
-tipo: protocolo
-numero: 103
-ano: 2013
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2013/protocolo-icms-103-13
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 103/13
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 103, DE 11 DE OUTUBRO DE 2013
-
-• Publicado no DOU de 18.10.13
-
-Altera o Protocolo ICMS 11/91, que dispõe sobre a substituição tributária nas operações com cerveja, refrigerantes, água mineral ou potável e gelo.
-
-Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Goiás, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Rondônia, Roraima, Santa Catarina, São Paulo, Sergipe, Tocantins e o Distrito Federal, neste ato representados por seus Secretários de Fazenda, Finanças ou Tributação, tendo em vista o disposto no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, conjugado com as disposições do art. 199 da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), resolvem celebrar o seguinte:
-
-P R O T O C O L O
-
-Cláusula primeira Fica revogado o § 3º da cláusula quarta do Protocolo ICMS 11/91, de 21 de maio de 1991.
-
-Cláusula segunda Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do mês subseqüente a data da sua publicação.
-<<<DOC confaz/protocolo/protocolo-103-2014.md>>>
----
-documento: "PROTOCOLO ICMS 103/14"
-tipo: protocolo
-numero: 103
-ano: 2014
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2014/pt103_14
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 103/14
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-PROTOCOLO ICMS 103, DE 5 DE DEZEMBRO DE 2014
-
-Publicado no DOU de 19.12.14, pelo Despacho 231/14.
-
-Vide Despacho 23/15, que estabelece aplicação em GO a partir de 01.04.15.
-
-Vide Portaria 10/15, que estabelece aplicação no PI a partir de 01.07.15.
-
-Vide Despacho 128/15, quanto à aplicação no PI a partir de 01.09.15.
-
-Vide Despacho 105/16, quanto à aplicação no PI a partir de 01.09.16.
-
-Vide Despacho 146/16, quanto à aplicação no PI a partir de 1.10.16.
-
-Altera o Protocolo ICMS 41/08, que dispõe sobre a substituição tributária nas operações interestaduais com autopeças.
-
-Os Estados de Acre, Alagoas, Amapá, Amazonas, Bahia, Espírito Santo, Goiás, Maranhão, Mato Grosso, Minas Gerais, Pará, Paraíba, Paraná, Piauí, Rio de Janeiro, Rio Grande do Sul, Roraima, Santa Catarina e São Paulo e o Distrito Federal, neste ato representados pelos Secretários de Fazenda, Finanças ou Tributação e Gerente de Receita, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional, Lei nº 5.172, de 25 de outubro de 1966, e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-## P R O T O C O L O
-
-Cláusula primeira O § 2° da cláusula segunda do Protocolo ICMS 41/08, de 4 de abril de 2008, passa a vigorar com a seguinte redação:
-
-“§ 2º A MVA-ST original é:
-
-I – 36,56% (trinta e seis inteiros e cinquenta e seis centésimos por cento), tratando-se de:
-
-a) saída de estabelecimento de fabricante de veículos automotores, para atender índice de fidelidade de compra de que trata o art. 8º da Lei federal nº 6.729, de 28 de novembro de 1979;
-
-b) saída de estabelecimento de fabricante de veículos, máquinas e equipamentos agrícolas ou rodoviários, cuja distribuição seja efetuada de forma exclusiva, mediante contrato de fidelidade.
-
-II – 71,78% (setenta e um inteiros e setenta e oito centésimos por cento): nos demais casos.”.
-
-Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir do primeiro dia do segundo mês subsequente ao da publicação.
-
-Parágrafo único. Para as operações destinadas ao Estado do Rio de Janeiro a partir da data prevista em decreto do Poder Executivo.
-<<<DOC confaz/protocolo/protocolo-103-2026.md>>>
----
-documento: "PROTOCOLO ICMS 103/26"
-tipo: protocolo
-numero: 103
-ano: 2026
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2026/pt103_26
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 103/26
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS Nº 103, DE 14 DE SETEMBRO DE 2026
-
-Publicado no DOU de 15.09.26, pelo Despacho 43/26.
-
-Revoga o Protocolo ICMS nº 94, de 16 de dezembro de 2011, que dispõe sobre a substituição tributária nas operações com materiais elétricos.
-
-O Estado do Maranhão e São Paulo, neste ato representados pelos seus respectivos Secretários de Fazenda, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966) e no art. 9º da Lei Complementar nº 87, de 13 de setembro de 1996, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira O Protocolo ICMS nº 94, de 16 de dezembro de 2011, publicado no Diário Oficial da União de 22 de dezembro de 2011, fica revogado.
-
-Cláusula segunda Este protocolo entra em vigor na data da sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de outubro de 2026.
-
-Maranhão – Marcellus Ribeiro Alves, São Paulo – Samuel Yoshiaki Oliveira Kinoshita.
-<<<DOC confaz/protocolo/protocolo-104-2008.md>>>
----
-documento: "PROTOCOLO ICMS 104/08"
-tipo: protocolo
-numero: 104
-ano: 2008
-orgao: CONFAZ
-fonte: https://www.confaz.fazenda.gov.br/legislacao/protocolos/2008/pt104_08
-extraido_em: "2026-12-17"
----
-
-# PROTOCOLO ICMS 104/08
-
-> Convenção: `~~texto~~` = redação ANTERIOR (histórico, não vigente). Linhas iniciadas por `>` são notas de alteração do CONFAZ ("Nova redação dada…", "Redação anterior…", efeitos).
-
-## PROTOCOLO ICMS 104, DE 16 DE OUTUBRO DE 2008
-
-Publicado no DOU de 24.11.08, pelo Despacho 91/08 .
-
-Vide, quanto à aplicação no Estado de AL, os Despachos 108/08, 08/09, 20/09, 43/09, 101/09, 130/09, 166/09, 222/09, 279/09, 358/09, 426/09, 538/09, 682/09, 163/10, 374/10, 403/10, 424/10, 443/10, 482/10, 07/11, 21/11, 54/11, 106/11, 135/11, 152/11, 198/11, 228/11, 22/12 , 61/12 , 112/12 .
-
-Alterado pelo Prot. ICMS 21/09, 133/12, 72/13, 13/15, 89/22, 68/25, 44/26 e 57/26.
-
-Dispõe sobre a substituição tributária nas operações com materiais de construção, acabamento, bricolagem ou adorno.
-
-Os Estados de Alagoas e São Paulo , neste ato representados pelos seus respectivos Secretários de Fazenda, reunidos em Maceió, no dia 16 de novembro de 2008, considerando o disposto nos arts. 102 e 199 do Código Tributário Nacional (Lei n. 5.172, de 25 de outubro de 1966), e no art. 9º da Lei Complementar n. 87/96, de 13 de setembro de 1996 e o disposto nos Convênios ICMS 81/93, de 10 de setembro de 1993, e 70/97, de 25 de julho de 1997, resolvem celebrar o seguinte
-
-P R O T O C O L O
-
-Cláusula primeira Nas operações interestaduais com as mercadorias listadas nos Anexos I e II com a respectiva classificação Nomenclatura Comum do Mercosul / Sistema Harmonizado - NCM / SH , destinadas ao Estado de Alagoas ou ao Estado de São Paulo, fica atribuída ao estabelecimento remetente, na qualidade de sujeito passivo por substituição tributária, a responsabilidade pela retenção e recolhimento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações subseqüentes.
-
-> Revogado o § 1º da cláusula primeira pelo Prot. ICMS 133/12, efeitos a partir de 01.11.12.
-
-§ 1º REVOGADO
-
-> Redação original, efeitos até 31/10/12.
-
-~~§ 1º O disposto neste protocolo aplica-se às operações com os produtos listados:~~
-
-~~I - no Anexo I, destinadas a contribuinte estabelecido no Estado de Alagoas;~~
-
-~~II - no Anexo II, destinadas a contribuinte estabelecido no Estado de São Paulo.~~
-
-§ 2º O disposto no caput aplica-se também à diferença entre a alíquota interna e a interestadual sobre a base de cálculo da operação própria, acrescida, quando for o caso, de frete, seguro, impostos, taxas de franquia e outros encargos transferíveis ou cobrados do destinatário, na hipótese de entrada, em estabelecimento de contribuinte, de mercadoria destinada a uso ou consumo, decorrente de operação interestadual.
-
-§ 3ºNo tocante às operações interestaduais destinadas a contribuintes situados no Estado de São Paulo, será definido por ato do Secretário da Fazenda o momento em que a sistemática prevista neste protocolo passará a produzir os seus efeitos, ocasião em que poderão ser feitos os ajustes necessários neste instrumento.
-
-> Nova redação dada à cláusula segunda pelo Prot. ICMS 133/12, efeitos a partir de 01.11.12.
-
-Cláusula segunda A base de cálculo do imposto, para os fins de substituição tributária, será o valor correspondente ao preço único ou máximo de venda a varejo fixado pelo órgão público competente.
-
-§ 1º Inexistindo o valor de que trata o caput , a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, incluídos os valores correspondentes a frete, seguro, impostos, contribuições, e outros encargos transferíveis ou cobrados do destinatário, ainda que por terceiros, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula:
-
-“MVA ajustada = [(1+ MVA ST original) x (1 - ALQ inter) / (1- ALQ intra)] -1”, onde:
-
-I - “MVA ST original” é a margem de valor agregado indicada no Anexo Único deste protocolo;
-
-II - “ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;
-
-III - “ALQ intra” é o coeficiente correspondente à alíquota interna ou ao percentual de carga tributária efetiva, quando este for inferior à alíquota interna, praticada pelo contribuinte substituto da unidade federada de destino, nas operações com as mesmas mercadorias listadas no Anexo Único.
-
-§ 2º Na hipótese de a “ALQ intra” ser inferior à “ALQ inter”, deverá ser aplicada a “MVA – ST original”, sem o ajuste previsto no § 1º.
-
-§ 3º Na impossibilidade de inclusão do valor do frete, seguro ou outro encargo na composição da base de cálculo, o recolhimento do imposto correspondente a essas parcelas será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado previstos nesta cláusula.
-
-> Redação original, efeitos até 31/10/12.
-
-~~Cláusula segunda A base de cálculo do imposto, para os fins de substituição tributária, será o valor correspondente ao preço máximo de venda a varejo fixado pelo órgão público competente, ou na falta deste, o preço final a consumidor sugerido ou divulgado pelo industrial, pelo importador ou por entidade representativa dos respectivos segmentos econômicos, aprovado em portaria da respectiva Secretaria de Estado de Fazenda, acrescido, em ambos os casos, do valor do frete, quando não incluído no preço.~~
-
-~~§ 1º Inexistindo o valor de que trata o caput , a base de cálculo corresponderá ao montante formado pelo preço praticado pelo remetente, acrescido dos valores correspondentes a frete, seguro, impostos, contribuições, taxas de franquia e outros encargos transferíveis ou cobrados do destinatário, adicionado da parcela resultante da aplicação, sobre o referido montante, do percentual de margem de valor agregado ajustada (“MVA Ajustada”), calculado segundo a fórmula: “MVA ajustada = [(1+ MVA-ST original) x (1 - ALQ inter) / (1- ALQ intra)] -1”, onde:~~
-
-~~I - “MVA-ST original” é a margem de valor agregado indicada nos Anexos I e II deste protocolo;~~
-
-~~II - “ALQ inter” é o coeficiente correspondente à alíquota interestadual aplicável à operação;~~
-
-~~III - “ALQ intra” é o coeficiente correspondente à alíquota prevista para as operações substituídas, na unidade federada de destino.~~
-
-~~§ 2º Nas operações interestaduais o remetente deverá adotar as MVAs ajustadas indicadas nos Anexos I e II deste protocolo.~~
-
-~~§ 3º Nas demais hipóteses, o remetente deverá calcular a correspondente MVA ajustada na forma do § 1º desta cláusula.~~
-
-~~§ 4º Na impossibilidade de inclusão do valor do frete na composição da base de cálculo, o recolhimento do imposto correspondente será efetuado pelo estabelecimento destinatário, acrescido dos percentuais de margem de valor agregado ajustada definidos nos Anexos I e II deste protocolo.~~
-
-~~§ 5º A unidade federada de destino poderá determinar que a base de cálculo para fins de substituição tributária seja a média ponderada dos preços a consumidor final usualmente praticados em seu mercado varejista.~~
-
-> Acrescido o § 4° à clausula segunda pelo Prot. ICMS 89/22, efeitos a partir de 01.02.23.
-
-§ 4º Nas operações destinadas ao estado de Alagoas, a MVA-ST original a ser aplicada é a prevista em sua legislação interna para os produtos mencionados no Anexo Único deste protocolo.
-
-Claúsula terceira O imposto a ser retido pelo sujeito passivo por substituição será calculado mediante a aplicação da alíquota vigente para as operações internas, sobre a base cálculo prevista neste Protocolo, deduzindo-se, do valor obtido, o imposto devido pela operação própria do remetente.
-
-Cláusula quarta O imposto retido pelo sujeito passivo por substituição regularmente inscrito no cadastro de contribuintes do Estado destinatário será recolhido até o dia 9 (nove) do mês subseqüente ao da remessa da mercadoria, mediante Guia Nacional de Recolhimento de Tributos Estaduais - GNRE, na forma do Convênio ICMS 81/93 , de 10 de setembro de 1993, ou através de documento de arrecadação previsto na legislação do Estado destinatário.
-
-> Revogada a cláusula quinta pelo Prot. ICMS 72/13, efeitos a partir de 30.07.13.
-
-Claúsula quinta REVOGADA
-
-> Redação original, efeitos até 29.07.13.
-
-~~Cláusula quinta As mercadorias sujeitas ao regime de substituição tributária de que trata este protocolo serão objeto de emissão de documento específico, não podendo conter mercadorias não sujeitas ao regime.~~
-
-Cláusula sexta O disposto neste protocolo fica condicionado a que:
-
-I - haja previsão, nas respectivas legislações estaduais, da substituição tributária, para as mercadorias nele previstas;
-
-II - as operações internas com as mercadorias mencionadas neste instrumento estejam submetidas à substituição tributária.
-
-Parágrafo único. Os Estados signatários acordam em adaptar de modo uniforme a fórmula da margem de valor agregado ajustada prevista na cláusula terceira com relação às entradas de mercadorias de outras unidades da Federação.
-
-Cláusula sétima O estabelecimento que efetuar a retenção do imposto remeterá à Secretaria da Fazenda do Estado de origem o arquivo digital previsto no Convênio ICMS nº 57, de 28 de junho de 1995 , até o dia 15 (quinze) do mês subseqüente, com todas as informações de operações interestaduais realizadas com o Estado de destino do mês imediatamente anterior, devendo aquele Estado disponibilizar ao fisco de destino o referido arquivo até o último dia do mês de entrega do arquivo.
-
-§ 1º O arquivo previsto nesta cláusula poderá ser substituído por listagem em meio magnético, a critério do fisco.
-
-§ 2º Fica dispensado da obrigação de que trata esta cláusula o estabelecimento que estiver obrigado à emissão de Nota Fiscal Eletrônica, nos termos do Ajuste SINIEF nº 7, de 30 de setembro de 2005 , e do Protocolo ICMS nº 10, de 18 de abril de 2007 .
-
-Cláusula oitava Este protocolo poderá ser denunciado, em conjunto ou isoladamente, pelos signatários, desde que comunicado com antecedência mínima de 30 (trinta) dias.
-
-Cláusula nona Este protocolo entra em vigor na data de sua publicação no Diário Oficial da União, produzindo efeitos a partir de 1º de janeiro de 2009.
-
-> Acrescentado o Anexo Único, com efeitos a partir de 01/11/12.
-
-## ANEXO ÚNICO
-
-| Item | Descrição das mercadorias | NCM/SH | MVA-ST original (%) |
-> Item 1 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 1 | Ardósia, em qualquer formato, com até 2m2, e suas obras | 2514.00.00, | 59 |~~
-~~| 6802 |~~
-~~| 6803 |~~
-| 2 | Cal para construção civil | 25.22 | 43 |
-| 3 | Revestimentos de PVC e outros plásticos; forro, sancas e afins de PVC, para uso na construção civil | 39.16 | 57 |
-| 4 | Tubos, e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso na construção civil | 39.17 | 36 |
-| 5 | Revestimento de pavimento de PVC e outros plásticos | 39.18 | 56 |
-| 6 | Chapas, folhas, tiras, fitas, películas e outras formas planas, auto-adesivas, de plásticos, mesmo em rolos, para uso na construção civil | 39.19 | 58 |
-| 7 | Veda rosca, lona plástica, fitas isolantes e afins | 39.19, | 52 |
-| 39.20, |
-| 39.21 |
-| 8 | Telhas plásticas, chapas, laminados plásticos em bobina, para uso na construção civil | 39.21 | 53 |
-| 9 | Banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos | 39.22 | 49 |
-| 10 | Artefatos de higiene / toucador de plástico | 39.24 | 80 |
-| 11 | Telhas, cumeeiras e caixas d’água de polietileno e outros plásticos | 3925.10.00, 3925.90.00 | 46 |
-| 12 | Portas, janelas e afins, de plástico | 3925.20.00 | 43 |
-> Item 13 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 13 | Postigos, estores (incluídas as venezianas) e artefatos semelhantes e suas partes | 3925.30.00 | 75 |~~
-| 14 | Outras obras de plástico, para uso na construção civil | 3926.90 | 45 |
-> Item 15 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 15 | Fitas emborrachadas | 4005.91.90 | 35 |~~
-> Item 16 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 16 | Tubos de borracha vulcanizada não endurecida, mesmo providos dos respectivos acessórios (por exemplo, juntas, cotovelos, flanges, uniões) para uso na construção civil | 40.09 | 70 |~~
-> Item 17 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 17 | Revestimentos para pavimentos (pisos) e capachos de borracha vulcanizada não endurecida | 4016.91.00 | 101 |~~
-| 18 | Juntas, gaxetas e semelhantes, de borracha vulcanizada não endurecida | 4016.93.00 | 74 |
-> Item 19 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 19 | Folhas para folheados (incluídas as obtidas por corte de madeira estratificada), folhas para compensados (contraplacados) ou para outras madeiras estratificadas semelhantes e outras madeiras, serradas longitudinalmente, cortadas em folhas ou desenroladas, mesmo aplainadas, polidas, unidas pelas bordas ou pelas extremidades, de espessura não superior a 6mm | 4408 | 77 |~~
-> Item 20 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 20 | Pisos de madeira | 44.09 | 36 |~~
-> Item 21 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 21 | Painéis de partículas, painéis denominados "oriented strand board" (OSB) e painéis semelhantes (por exemplo, "waferboard"), de madeira ou de outras matérias lenhosas, recobertos na superfície com papel impregnado de melamina, mesmo aglomeradas com resinas ou com outros aglutinantes orgânicos, em ambas as faces, com película protetora na face superior e trabalho de encaixe nas quatro laterais, dos tipos utilizados para pavimentos | 4410.11.21 | 43 |~~
-> Item 22 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 22 | Pisos laminados com base de MDF (Médium Density Fiberboard) e/ou madeira | 44.11 | 45 |~~
-> Item 23 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 23 | Obras de marcenaria ou de carpintaria para construções, incluídos os painéis celulares, os painéis montados para revestimento de pavimentos (pisos) e as fasquias para telhados "shingles e shakes", de madeira | 44.18 | 40 |~~
-> Item 24 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 24 | Persianas de madeiras | 44.18, | 52 |~~
-~~| 44.21 |~~
-| 25 | Papel de parede e revestimentos de parede semelhantes; papel para vitrais | 48.14 | 79 |
-| 26 | Tapetes e outros revestimentos para pavimentos (pisos), de matérias têxteis, tufados, mesmo confeccionados | 57.03 | 54 |
-> Item 27 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 27 | Tapetes e outros revestimentos para pavimentos (pisos), de feltro, exceto os tufados e os flocados, mesmo confeccionados | 57.04 | 46 |~~
-> Item 28 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 28 | Linóleos, mesmo recortados revestimentos para pavimentos (pisos) constituídos por um induto ou recobrimento aplicado sobre suporte têxtil, mesmo recortados | 59.04 | 93 |~~
-> Item 29 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 29 | Persianas de materiais têxteis | 6303.99.00 | 48 |~~
-> Item 30 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 30 | Ladrilhos de mármores, travertinos, lajotas, quadrotes, alabastro, ônix e outras rochas carbonáticas, e ladrilhos de granito, cianito, charnokito, diorito, basalto e outras rochas silicáticas, com área de até 2m2 | 68.02 | 71 |~~
-> Item 31 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 31 | Abrasivos naturais ou artificiais, em pó ou em grãos, aplicados sobre matérias têxteis, papel, cartão ou outras matérias, mesmo recortados, costurados ou reunidos de outro modo | 68.05 | 67 |~~
-> Item 32 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 32 | Painéis, chapas, ladrilhos, blocos e semelhantes, de fibras vegetais, de palha ou de aparas, partículas, serragem (serradura) ou de outros desperdícios de madeira, aglomerados com cimento, gesso ou outros aglutinantes minerais, para uso na construção civil | 6808.00.00 | 101 |~~
-> Item 33 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-| 33 | REVOGADO | - | - |
-> Redação anterior dada ao item 33 pelo Prot. ICMS 13/15, efeitos de 14.04.15 at[e 31.12.25.
-~~| 33 | Obras de gesso ou de composições à base de gesso, exceto as imagens religiosas, decorativas e estatuetas, classificadas no NCM/SH 6809.90.00 | 68.09 | 34 |~~
-> Redação original, efeitos até 13.4.15.
-~~| 33 | Obras de gesso ou de composições à base de gesso | 68.09 | 34 |~~
-> Item 34 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 34 | Obras de cimento, de concreto ou de pedra artificial, mesmo armadas, exceto poste acima de 3 m de altura e tubos, laje, pré laje e mourões | 6810.11.00 6810.9 | 58 |~~
-| 35 | Caixas d'água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto - COM FRETE INCLUÍDO NA BASE DE CÁLCULO DE RETENÇÃO | 68.11 | 41 |
-| 35.1 | Caixas d'água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto - SEM FRETE INCLUÍDO NA BASE DE CÁLCULO DE RETENÇÃO | 68.11 | 56 |
-> Item 36 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 36 | Tijolos, placas (lajes), ladrilhos e outras peças cerâmicas de farinhas siliciosas fósseis ("kieselghur", tripolita, diatomita, por exemplo) ou de terras siliciosas semelhantes | 6901.00.00 | 101 |~~
-> Item 37 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 37 | Tijolos, placas (lajes), ladrilhos e peças cerâmicas semelhantes, para construção, refratários, que não sejam de farinhas siliciosas fósseis nem de terras siliciosas semelhantes | 69.02 | 81 |~~
-> Item 38 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 38 | Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica - COM FRETE INCLUÍDO NA BASE DE CÁLCULO DE RETENÇÃO | 69.04 | 40 |~~
-> Item 38.1 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 38.1 | Tijolos para construção, tijoleiras, tapa-vigas e produtos semelhantes, de cerâmica - SEM FRETE INCLUÍDO NA BASE DE CÁLCULO DE RETENÇÃO | 69.04 | 76 |~~
-> Item 39 revogado pelo Prot. ICMS 44/26, efeitos a partir de 01.07.26.
-~~| 39 | Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para construção civil - COM FRETE INCLUÍDO NA BASE DE CÁLCULO DE RETENÇÃO | 69.05 | 44 |~~
-> Item 39.1 revogado pelo Prot. ICMS 44/26, efeitos a partir de 01.07.26.
-~~| 39.1 | Telhas, elementos de chaminés, condutores de fumaça, ornamentos arquitetônicos, de cerâmica, e outros produtos cerâmicos para construção civil - SEM FRETE INCLUÍDO NA BASE DE CÁLCULO DE RETENÇÃO | 69.05 | 69 |~~
-| 40 | Tubos, calhas ou algerozes e acessórios para canalizações, de cerâmica | 6906.00.00 | 91 |
-| 41 | Ladrilhos e placas de cerâmica, exclusivamente para pavimentação ou revestimento | 69.07, | 53 |
-| 69.08 |
-| 42 | Pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica | 69.10 | 40 |
-| 43 | Artefatos de higiene/toucador de cerâmica | 6912.00.00 | 83 |
-> Item 44 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 44 | Vidro vazado ou laminado, em chapas, folhas ou perfis, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho | 70.03 | 42 |~~
-> Item 45 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 45 | Vidro estirado ou soprado, em folhas, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho | 70.04 | 101 |~~
-> Item 46 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 46 | Vidro flotado e vidro desbastado ou polido em uma ou em ambas as faces, em chapas ou em folhas, mesmo com camada absorvente, refletora ou não, mas sem qualquer outro trabalho | 70.05 | 45 |~~
-> Item 47 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 47 | Vidros temperados | 7007.19.00 | 44 |~~
-> Item 48 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 48 | Vidros laminados | 7007.29.00 | 46 |~~
-> Item 49 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 49 | Vidros isolantes de paredes múltiplas | 70.08 | 46 |~~
-> Item 50 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 50 | Espelhos de vidro, mesmo emoldurados, excluídos os de uso automotivo | 70.09 | 42 |~~
-| 51 | Barras próprias para construções, exceto vergalhões | , | 39 |
-| 7308.90.10 |
-| 51.1 | Vergalhões | 7214.20.00 | 41 |
-| 52 | Fios de ferro ou aço não ligados, não revestidos, mesmo polidos cordas, cabos, tranças (entrançados), lingas e artefatos semelhantes, de ferro ou aço, não isolados para usos elétricos | 7217.10.90, | 44 |
-| 7312 |
-| 53 | Outros fios de ferro ou aço, não ligados, galvanizados | 7217.20.90 | 42 |
-| 54 | Acessórios para tubos (inclusive uniões, cotovelos, luvas ou mangas), de ferro fundido, ferro ou aço | 73.07 | 37 |
-| 55 | Portas e janelas, e seus caixilhos, alizares e soleiras de ferro fundido, ferro ou aço | 7308.30.00 | 40 |
-| 56 | Material para andaimes, para armações (cofragens) e para escoramentos, (inclusive armações prontas, para estruturas de concreto armado ou argamassa armada), eletrocalhas e perfilados de ferro fundido, ferro ou aço, próprios para construção, exceto treliças de aço | 7308.40.00, | 65 |
-| 7308.90 |
-| 56.1 | Treliças de aço | 7308.40.00 | 38 |
-| 57 | Caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro ou aço, próprias para a construção civil; pias, banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido, ferro ou aço | 73.10 | 89 |
-| 58 | Arame farpado, de ferro ou aço arames ou tiras, retorcidos, mesmo farpados, de ferro ou aço, dos tipos utilizados em cercas | 7313.00.00 | 46 |
-| 59 | Telas metálicas, grades e redes, de fios de ferro ou aço | 73.14 | 39 |
-| 60 | Correntes de rolos, de ferro fundido, ferro ou aço | 7315.11.00 | 101 |
-| 61 | Outras correntes de elos articulados, de ferro fundido, ferro ou aço | 7315.12.90 | 101 |
-| 62 | Correntes de elos soldados, de ferro fundido, de ferro ou aço | 7315.82.00 | 68 |
-| 63 | Tachas, pregos, percevejos, escápulas, grampos ondulados ou biselados e artefatos semelhantes, de ferro fundido, ferro ou aço, mesmo com a cabeça de outra matéria, exceto cobre | 7317.00 | 44 |
-| 64 | Parafusos, pinos ou pernos, roscados, porcas, tira-fundos, ganchos roscados, rebites, chavetas, cavilhas, contrapinos, arruelas (incluídas as de pressão) e artefatos semelhantes, de ferro fundido, ferro ou aço | 73.18 | 51 |
-| 65 | Esponjas, esfregões, luvas e artefatos semelhantes para limpeza, polimento e usos semelhantes, de ferro ou aço | 73.23 | 101 |
-| 66 | Artefatos de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço | 73.24 | 62 |
-| 67 | Outras obras moldadas, de ferro fundido, ferro ou aço, para uso na construção civil | 73.25 | 86 |
-| 68 | Abraçadeiras | 73.26 | 80 |
-> Item 81 revogado pelo Prot. ICMS 57/26, efeitos a partir de 01.08.26.
-~~| 69 | Tubos de cobre e suas ligas, para instalações de água quente e gás, de uso na construção civil | 7411.10.10 | 35 |~~
-| 70 | Acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas) de cobre e suas ligas, para uso na construção civil | 74.12 | 33 |
-| 71 | Tachas, pregos, percevejos, escápulas e artefatos semelhantes, de cobre, ou de ferro ou aço com cabeça de cobre, parafusos, pinos ou pernos, roscados, porcas, ganchos roscados, rebites, chavetas, cavilhas, contrapinos, arruelas (incluídas as de pressão), e artefatos semelhantes, de cobre | 74.15 | 62 |
-| 72 | Artefatos de higiene/toucador de cobre | 7418.20.00 | 46 |
-| 73 | Manta de subcobertura aluminizada | 7607.19.90 | 59 |
-| 74 | Acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas), de alumínio, para uso na construção civil | 7609.00.00 | 66 |
-| 75 | Construções e suas partes (por exemplo, pontes e elementos de pontes, torres, pórticos ou pilones, pilares, colunas, armações, estruturas para telhados, portas e janelas, e seus caixilhos, alizares e soleiras, balaustradas), de alumínio, exceto as construções préfabricadas da posição 94.06; chapas, barras, perfis, tubos e semelhantes, de alumínio, próprios para construções | 76.10 | 38 |
-| 76 | Artefatos de higiene / toucador de alumínio | 7615.20.00 | 73 |
-| 77 | Outras obras de alumínio, próprias para construções, incluídas as persianas | 76.16 | 45 |
-| 78 | Outras guarnições, ferragens e artigos semelhantes de metais comuns, para construções, inclusive puxadores, exceto persianas de alumínio constantes do item 81 | 76.16, 8302.4 | 47 |
-| 79 | Cadeados, fechaduras e ferrolhos (de chave, de segredo ou elétricos), de metais comuns, incluídas as suas partes fechos e armações com fecho, com fechadura, de metais comuns chaves para estes artigos, de metais comuns excluídos os de uso automotivo | | 54 |
-| 83.01 |
-| 80 | Dobradiças de metais comuns, de qualquer tipo | 8302.10.00 | 58 |
-> Item 81 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 81 | Pateras, porta-chapéus, cabides, e artigos semelhantes de metais comuns | 8302.50.00 | 51 |~~
-| 82 | Tubos flexíveis de metais comuns, mesmo com acessórios, para uso na construção civil | 83.07 | 62 |
-| 83 | Fios, varetas, tubos, chapas, eletrodos e artefatos semelhantes, de metais comuns ou de carbonetos metálicos, revestidos exterior ou interiormente de decapantes ou de fundentes, para soldagem (soldadura) ou depósito de metal ou de carbonetos metálicos fios e varetas de pós de metais comuns aglomerados, para metalização por projeção | 83.11 | 60 |
-> Item 84 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 84 | Aquecedores de água não elétricos, de aquecimento instantâneo ou de acumulação | 8419.1 | 42 |~~
-| 85 | Torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes | 84.81 | 47 |
-> Item 86 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 86 | Partes de máquinas e aparelhos para soldadura forte ou fraca e de máquinas e aparelhos para soldar metais por resistência | 8515.1, 8515.2, 8515.90.00 | 65 |~~
-> Item 87 revogado pelo Prot. ICMS 68/25, efeitos a partir de 01.01.26.
-~~| 87 | Banheira de hidromassagem | 90.19 | 43 |~~
-
-> Revogado o Anexo I pelo Prot. ICMS 133/12, efeitos a partir de 01/11/12.
-
-> Redação dada ao Anexo I pelo Prot. ICMS 21/09, de 15.05.09 até 31/10/12.
-
-> ANEXO I: OPERAÇÕES DESTINADAS AO ESTADO DE ALAGOAS
-
-~~| NCM/SH | DESCRIÇÃO | MVA ORIGINAL % | MVA(%) AJUSTADA CF. ALÍQUOTA INTERNA DO ESTADO DESTINO |~~
-~~| 12% | 17% |~~
-~~| 25.22 | Cal para construção civil | 34,84 | - | 51,09 |~~
-~~| 3816.00.1 | argamassas, seladoras, massas para revestimento, aditivos para argamassas e afins | 33,53 | - | 49,62 |~~
-~~| 39.16 | revestimentos de PVC e outros plásticos; forro, sancas e afins de PVC, para uso na construção civil | 61,79 | - | 81,28 |~~
-~~| 39.17 | tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso na construção civil | 30,74 | - | 46,49 |~~
-~~| 39.18 | revestimento de pavimento de PVC e outros plásticos | 32,97 | - | 48,99 |~~
-~~| 39.19 | chapas, folhas, tiras, fitas, películas e outras formas planas, auto-adesivas, de plásticos, mesmo em rolos, para uso na construção civil; veda rosca, lona plástica, fitas isolantes e afins | 81,49 | - | 103,36 |~~
-~~| 39.20 39.21 | veda rosca, lona plástica, fitas isolantes e afins | 28,17 | - | 43,61 |~~
-~~| 39.21 | telhas plásticas, chapas, laminados plásticos em bobina, para uso na construção civil | 81,49 | - | 103,36 |~~
-~~| 39.22 | banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos | 39,28 | - | 56,06 |~~
-~~| 39.24 | artefatos de higiene/toucador de plástico | 74,51 | - | 95,54 |~~
-~~| 3925.10.00 e 3925.90.00 | telhas, cumeeiras e caixas d’água de polietileno e outros plásticos | 43,84 | - | 61,17 |~~
-~~| 3926.90 | outras obras de plástico, para uso na construção civil | 30,48 | - | 46,20 |~~
-~~| 4005.91.90 | fitas emborrachadas | 27,14 | - | 42,46 |~~
-~~| 40.09 | tubos de borracha vulcanizada não endurecida, mesmo providos dos respectivos acessórios (por exemplo, juntas, cotovelos, flanges, uniões) para uso na construção civil | 42,35 | - | 59,50 |~~
-~~| 4016.91.00 | revestimentos para pavimentos (pisos) e capachos de borracha vulcanizada não endurecida | 81,49 | - | 103,36 |~~
-~~| 48.14 | papel de parede e revestimentos de parede semelhantes; papel para vitrais | 51,13 | - | 69,34 |~~
-~~| 68.05 | abrasivos naturais ou artificiais, em pó ou em grãos, aplicados sobre matérias têxteis, papel, cartão ou outras matérias, mesmo recortados, costurados ou reunidos de outro modo | 35,90 | - | 52,27 |~~
-~~| 68.11 | caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto | 57,35 | - | 76,31 |~~
-~~| 69.10 | pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica | 34,29 | - | 50,47 |~~
-~~| 6912.00.00 | artefatos de higiene/toucador de cerâmica | 57,10 | - | 76,03 |~~
-~~| 70.16 | blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para construção; cubos, pastilhas e outros artigos semelhantes | 61,20 | - | 80,62 |~~
-~~| 73.10 | caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro ou aço, próprias para a construção civil; pias, banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido, ferro ou aço | 58,53 | - | 77,63 |~~
-~~| 73.24 | artefatos de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço | 56,93 | - | 75,84 |~~
-~~| 73.25 | outras obras moldadas, de ferro fundido, ferro ou aço, para uso na construção civil | 56,93 | - | 75,84 |~~
-~~| 7411.10.10 | tubos de cobre e suas ligas, para instalações de água quente e gás, de uso na construção civil | 27,67 | - | 43,05 |~~
-~~| 74.12 | acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas) de cobre e suas ligas, para uso na construção civil | 27,67 | - | 43,05 |~~
-~~| 7418.20.00 | artefatos de higiene/toucador de cobre | 40,79 | - | 57,75 |~~
-~~| 7607.19.90 | manta de subcobertura aluminizada | 34,19 | - | 50,36 |~~
-~~| 76.08 | tubos de alumínio, para uso na construção civil | 14,49 | - | 28,28 |~~
-~~| 7609.00.00 | acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas), de alumínio, para uso na construção civil | 39,96 | - | 56,82 |~~
-~~| 7615.20.00 | artefatos de higiene/toucador de alumínio | 81,49 | - | 103,36 |~~
-~~| 8419.1 | aquecedores de água não elétricos, de aquecimento instantâneo ou de acumulação | 29,67 | - | 45,29 |~~
-~~| 84.81 | torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes | 30,18 | - | 45,86 |~~
-~~| 85.16 | aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros elétricos e suas partes | 37,09 | - | 53,61 |~~
-~~| 85.35 | aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, corta- circuitos, pára- raios, limitadores de tensão, eliminadores de onda, tomadas de corrente e outros conectores, caixas de junção), para tensão superior a 1.000V | 45,09 | - | 62,57 |~~
-~~| 85.36 - exceto posição 8536.50.90 | aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta- circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas | 33,54 | - | 49,63 |~~
-~~| 85.37 | quadros, painéis, consoles, cabinas, armários e outros suportes com dois ou mais aparelhos das posições 85.35 ou 85.36, para comando elétrico ou distribuição de energia elétrica | 40,31 | - | 57,21 |~~
-~~| 85.38 | partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 85.35, 85.36 ou 85.37 | 40,31 | - | 57,21 |~~
-~~| 8543.70.92 | eletrificadores de cercas | 81,49 | - | 103,36 |~~
-~~| 8544.49.00 | fios e cabos elétricos, para tensão não superior a 1000V, de uso na construção civil | 37,17 | - | 53,70 |~~
-~~| 85.46 | isoladores de qualquer matéria, para usos elétricos | 31,15 | - | 46,95 |~~
-~~| 85.47 | peças isolantes inteiramente de matérias isolantes, ou com simples peças metálicas de montagem (suportes roscados, por exemplo) incorporadas na massa, para máquinas, aparelhos e instalações elétricas, exceto os isoladores da posição 85.46; tubos isoladores e suas peças de ligação, de metais comuns, isolados interiormente | 63,94 | - | 83,69 |~~
-~~| 90.19 | banheira de hidromassagem | 31,70 | - | 47,57 |~~
-~~| 9107.00 | interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono (timer) | 30,69 | - | 46,44 |~~
-
-> Redação original, efeitos até 14.05.09:
-
-~~ANEXO I: OPERAÇÕES DESTINADAS AO ESTADO DE ALAGOAS~~
-
-~~| NCM/SH | DESCRIÇÃO | MVA ORIGINAL % | MVA(%) AJUSTADA CF. ALÍQUOTA INTERNA DO ESTADO DESTINO |~~
-~~| 12% | 17% |~~
-~~| 25.22 | Cal para construção civil | 34,84 | - | 51,09 |~~
-~~| 3214.90.00, 3816.00.1, 3824.40.00 e 3824.50.00 | argamassas, seladoras, massas para revestimento, aditivos para argamassas e afins | 33,53 | - | 49,62 |~~
-~~| 3910.00 | silicones em formas primárias, para uso na construção civil | 54,37 | - | 72,97 |~~
-~~| 39.16 | revestimentos de PVC e outros plásticos; forro, sancas e afins de PVC, para uso na construção civil | 61,79 | - | 81,28 |~~
-~~| 39.17 | tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso na construção civil | 30,74 | - | 46,49 |~~
-~~| 39.18 | revestimento de pavimento de PVC e outros plásticos | 32,97 | - | 48,99 |~~
-~~| 39.19 | chapas, folhas, tiras, fitas, películas e outras formas planas, auto-adesivas, de plásticos, mesmo em rolos, para uso na construção civil; veda rosca, lona plástica, fitas isolantes e afins | 81,49 | - | 103,36 |~~
-~~| 39.20 39.21 | veda rosca, lona plástica, fitas isolantes e afins | 28,17 | - | 43,61 |~~
-~~| 39.21 | telhas plásticas, chapas, laminados plásticos em bobina, para uso na construção civil | 81,49 | - | 103,36 |~~
-~~| 39.22 | banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos | 39,28 | - | 56,06 |~~
-~~| 39.24 | artefatos de higiene/toucador de plástico | 74,51 | - | 95,54 |~~
-~~| 3925.10.00 e 3925.90.00 | telhas, cumeeiras e caixas d’água de polietileno e outros plásticos | 43,84 | - | 61,17 |~~
-~~| 3926.90 | outras obras de plástico, para uso na construção civil | 30,48 | - | 46,20 |~~
-~~| 4005.91.90 | fitas emborrachadas | 27,14 | - | 42,46 |~~
-~~| 40.09 | tubos de borracha vulcanizada não endurecida, mesmo providos dos respectivos acessórios (por exemplo, juntas, cotovelos, flanges, uniões) para uso na construção civil | 42,35 | - | 59,50 |~~
-~~| 4016.91.00 | revestimentos para pavimentos (pisos) e capachos de borracha vulcanizada não endurecida | 81,49 | - | 103,36 |~~
-~~| 48.14 | papel de parede e revestimentos de parede semelhantes; papel para vitrais | 51,13 | - | 69,34 |~~
-~~| 68.05 | abrasivos naturais ou artificiais, em pó ou em grãos, aplicados sobre matérias têxteis, papel, cartão ou outras matérias, mesmo recortados, costurados ou reunidos de outro modo | 35,90 | - | 52,27 |~~
-~~| 6807.10.00 | manta asfáltica | 34,44 | - | 50,64 |~~
-~~| 68.11 | caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto | 57,35 | - | 76,31 |~~
-~~| 69.10 | pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica | 34,29 | - | 50,47 |~~
-~~| 6912.00.00 | artefatos de higiene/toucador de cerâmica | 57,10 | - | 76,03 |~~
-~~| 70.16 | blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para construção; cubos, pastilhas e outros artigos semelhantes | 61,20 | - | 80,62 |~~
-~~| 73.10 | caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro ou aço, próprias para a construção civil; pias, banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido, ferro ou aço | 58,53 | - | 77,63 |~~
-~~| 73.24 | artefatos de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço | 56,93 | - | 75,84 |~~
-~~| 73.25 | outras obras moldadas, de ferro fundido, ferro ou aço, para uso na construção civil | 56,93 | - | 75,84 |~~
-~~| 7411.10.10 | tubos de cobre e suas ligas, para instalações de água quente e gás, de uso na construção civil | 27,67 | - | 43,05 |~~
-~~| 74.12 | acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas) de cobre e suas ligas, para uso na construção civil | 27,67 | - | 43,05 |~~
-~~| 7418.20.00 | artefatos de higiene/toucador de cobre | 40,79 | - | 57,75 |~~
-~~| 7607.19.90 | manta de subcobertura aluminizada | 34,19 | - | 50,36 |~~
-~~| 76.08 | tubos de alumínio, para uso na construção civil | 14,49 | - | 28,28 |~~
-~~| 7609.00.00 | acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas), de alumínio, para uso na construção civil | 39,96 | - | 56,82 |~~
-~~| 7615.20.00 | artefatos de higiene/toucador de alumínio | 81,49 | - | 103,36 |~~
-~~| 8419.1 | aquecedores de água não elétricos, de aquecimento instantâneo ou de acumulação | 29,67 | - | 45,29 |~~
-~~| 84.81 | torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes | 30,18 | - | 45,86 |~~
-~~| 85.16 | aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros elétricos e suas partes | 37,09 | - | 53,61 |~~
-~~| 85.35 | aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, corta- circuitos, pára- raios, limitadores de tensão, eliminadores de onda, tomadas de corrente e outros conectores, caixas de junção), para tensão superior a 1.000V | 45,09 | - | 62,57 |~~
-~~| 85.36 - exceto posição 8536.50.90 | aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta- circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas | 33,54 | - | 49,63 |~~
-~~| 85.37 | quadros, painéis, consoles, cabinas, armários e outros suportes com dois ou mais aparelhos das posições 85.35 ou 85.36, para comando elétrico ou distribuição de energia elétrica | 40,31 | - | 57,21 |~~
-~~| 85.38 | partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 85.35, 85.36 ou 85.37 | 40,31 | - | 57,21 |~~
-~~| 8543.70.92 | eletrificadores de cercas | 81,49 | - | 103,36 |~~
-~~| 8544.49.00 | fios e cabos elétricos, para tensão não superior a 1000V, de uso na construção civil | 37,17 | - | 53,70 |~~
-~~| 85.46 | isoladores de qualquer matéria, para usos elétricos | 31,15 | - | 46,95 |~~
-~~| 85.47 | peças isolantes inteiramente de matérias isolantes, ou com simples peças metálicas de montagem (suportes roscados, por exemplo) incorporadas na massa, para máquinas, aparelhos e instalações elétricas, exceto os isoladores da posição 85.46; tubos isoladores e suas peças de ligação, de metais comuns, isolados interiormente | 63,94 | - | 83,69 |~~
-~~| 90.19 | banheira de hidromassagem | 31,70 | - | 57,56 |~~
-~~| 9107.00 | interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono (timer) | 30,69 | - | 46,44 |~~
-
-> Revogado o Anexo II pelo Prot. ICMS 133/12, efeitos a partir de 01/11/12.
-
-> Redação original, efeitos até 31/10/12:
-
-> ANEXO II: OPERAÇÕES DESTINADAS AO ESTADO DE SÃO PAULO
-
-~~| NCM/SH | DESCRIÇÃO | MVA ORIGINAL % | MVA AJUSTADA CF. ALÍQUOTA INTERNA DO ESTADO DESTINO % |~~
-~~| 12% | 18% |~~
-~~| 25.22 | Cal para construção civil | 34,84 | - | 44,71 |~~
-~~| 3214.90.00, 3816.00.1, 3824.40.00 e 3824.50.00 | argamassas, seladoras, massas para revestimento, aditivos para argamassas e afins | 33,53 | 33,53 | 43,30 |~~
-~~| 3910.00 | silicones em formas primárias, para uso na construção civil | 54,37 | - | 65,67 |~~
-~~| 39.16 | revestimentos de PVC e outros plásticos; forro, sancas e afins de PVC, para uso na construção civil | 61,79 | - | 73,63 |~~
-~~| 39.17 | tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plásticos, para uso na construção civil | 30,74 | 30,74 | 40,31 |~~
-~~| 39.18 | revestimento de pavimento de PVC e outros plásticos | 32,97 | 32,97 | 42,70 |~~
-~~| 39.19 | chapas, folhas, tiras, fitas, películas e outras formas planas, auto-adesivas, de plásticos, mesmo em rolos, para uso na construção civil; veda rosca, lona plástica, fitas isolantes e afins | 81,49 | 81,49 | 94,77 |~~
-~~| 39.20 39.21 | veda rosca, lona plástica, fitas isolantes e afins | 28,17 | 28,17 | 37,55 |~~
-~~| 39.21 | telhas plásticas, chapas, laminados plásticos em bobina, para uso na construção civil | 81,49 | 81,49 | 94,77 |~~
-~~| 39.22 | banheiras, boxes para chuveiros, pias, lavatórios, bidês, sanitários e seus assentos e tampas, caixas de descarga e artigos semelhantes para usos sanitários ou higiênicos, de plásticos | 39,28 | 39,28 | 49,47 |~~
-~~| 39.24 | artefatos de higiene/toucador de plástico | 74,51 | - | 87,28 |~~
-~~| 3925.10.00 e 3925.90.00 | telhas, cumeeiras e caixas d’água de polietileno e outros plásticos | 43,84 | 43,84 | 54,36 |~~
-~~| 3926.90 | outras obras de plástico, para uso na construção civil | 30,48 | - | 40,03 |~~
-~~| 4005.91.90 | fitas emborrachadas | 27,14 | - | 36,44 |~~
-~~| 40.09 | tubos de borracha vulcanizada não endurecida, mesmo providos dos respectivos acessórios (por exemplo, juntas, cotovelos, flanges, uniões) para uso na construção civil | 42,35 | - | 52,77 |~~
-~~| 4016.91.00 | revestimentos para pavimentos (pisos) e capachos de borracha vulcanizada não endurecida | 81,49 | - | 94,77 |~~
-~~| 48.14 | papel de parede e revestimentos de parede semelhantes; papel para vitrais | 51,13 | - | 62,19 |~~
-~~| 68.05 | abrasivos naturais ou artificiais, em pó ou em grãos, aplicados sobre matérias têxteis, papel, cartão ou outras matérias, mesmo recortados, costurados ou reunidos de outro modo | 35,90 | - | 45,84 |~~
-~~| 6807.10.00 | manta asfáltica | 34,44 | - | 44,28 |~~
-~~| 68.11 | caixas d’água, tanques e reservatórios e suas tampas, telhas, calhas, cumeeiras e afins, de fibrocimento, cimento-celulose ou semelhantes, contendo ou não amianto | 57,35 | 57,35 | 68,86 |~~
-~~| 69.10 | pias, lavatórios, colunas para lavatórios, banheiras, bidês, sanitários, caixas de descarga, mictórios e aparelhos fixos semelhantes para usos sanitários, de cerâmica | 34,29 | 34,29 | 44,12 |~~
-~~| 6912.00.00 | artefatos de higiene/toucador de cerâmica | 57,10 | - | 68,60 |~~
-~~| 70.16 | blocos, placas, tijolos, ladrilhos, telhas e outros artefatos, de vidro prensado ou moldado, mesmo armado, para construção; cubos, pastilhas e outros artigos semelhantes | 61,20 | - | 73,00 |~~
-~~| 73.10 | caixas diversas (tais como caixa de correio, de entrada de água, de energia, de instalação) de ferro ou aço, próprias para a construção civil; pias, banheiras, lavatórios, cubas, mictórios, tanques e afins de ferro fundido, ferro ou aço | 58,53 | 58,53 | 70,13 |~~
-~~| 73.24 | artefatos de higiene ou de toucador, e suas partes, de ferro fundido, ferro ou aço | 56,93 | - | 68,41 |~~
-~~| 73.25 | outras obras moldadas, de ferro fundido, ferro ou aço, para uso na construção civil | 56,93 | - | 68,41 |~~
-~~| 7411.10.10 | tubos de cobre e suas ligas, para instalações de água quente e gás, de uso na construção civil | 27,67 | - | 37,01 |~~
-~~| 74.12 | acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas) de cobre e suas ligas, para uso na construção civil | 27,67 | - | 37,01 |~~
-~~| 7418.20.00 | artefatos de higiene/toucador de cobre | 40,79 | - | 51,09 |~~
-~~| 7607.19.90 | manta de subcobertura aluminizada | 34,19 | - | 44,01 |~~
-~~| 76.08 | tubos de alumínio, para uso na construção civil | 14,49 | - | 22,87 |~~
-~~| 7609.00.00 | acessórios para tubos (por exemplo, uniões, cotovelos, luvas ou mangas), de alumínio, para uso na construção civil | 39,96 | - | 50,20 |~~
-~~| 7615.20.00 | artefatos de higiene/toucador de alumínio | 81,49 | - | 94,77 |~~
-~~| 8419.1 | aquecedores de água não elétricos, de aquecimento instantâneo ou de acumulação | 29,67 | - | 39,16 |~~
-~~| 84.81 | torneiras, válvulas (incluídas as redutoras de pressão e as termostáticas) e dispositivos semelhantes, para canalizações, caldeiras, reservatórios, cubas e outros recipientes | 30,18 | 30,18 | 39,71 |~~
-~~| 85.16 | aquecedores elétricos de água, incluídos os de imersão, chuveiros ou duchas elétricos, torneiras elétricas, resistências de aquecimento, inclusive as de duchas e chuveiros elétricos e suas partes | 37,09 | - | 47,12 |~~
-~~| 85.35 | aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, corta- circuitos, pára- raios, limitadores de tensão, eliminadores de onda, tomadas de corrente e outros conectores, caixas de junção), para tensão superior a 1.000V | 45,09 | 45,09 | 55,71 |~~
-~~| 85.36 - exceto posição 8536.50.90 | aparelhos para interrupção, seccionamento, proteção, derivação, ligação ou conexão de circuitos elétricos (por exemplo, interruptores, comutadores, relés, corta- circuitos, eliminadores de onda, plugues e tomadas de corrente, suportes para lâmpadas e outros conectores, caixas de junção), para uma tensão não superior a 1.000V; conectores para fibras ópticas, feixes ou cabos de fibras ópticas | 33,54 | 33,54 | 43,31 |~~
-~~| 85.37 | quadros, painéis, consoles, cabinas, armários e outros suportes com dois ou mais aparelhos das posições 85.35 ou 85.36, para comando elétrico ou distribuição de energia elétrica | 40,31 | 40,31 | 50,58 |~~
-~~| 85.38 | partes reconhecíveis como exclusiva ou principalmente destinadas aos aparelhos das posições 85.35, 85.36 ou 85.37 | 40,31 | 40,31 | 50,58 |~~
-~~| 8543.70.92 | eletrificadores de cercas | 81,49 | | 94,77 |~~
-~~| 8544.49.00 | fios e cabos elétricos, para tensão não superior a 1000V, de uso na construção civil | 37,17 | 37,17 | 47,21 |~~
-~~| 85.46 | isoladores de qualquer matéria, para usos elétricos | 31,15 | - | 40,75 |~~
-~~| 85.47 | peças isolantes inteiramente de matérias isolantes, ou com simples peças metálicas de montagem (suportes roscados, por exemplo) incorporadas na massa, para máquinas, aparelhos e instalações elétricas, exceto os isoladores da posição 85.46; tubos isoladores e suas peças de ligação, de metais comuns, isolados interiormente | 63,94 | - | 75,94 |~~
-~~| 90.19 | banheira de hidromassagem | 31,70 | - | 41,34 |~~
-~~| 9107.00 | interruptores horários e outros aparelhos que permitam acionar um mecanismo em tempo determinado, munidos de maquinismo de aparelhos de relojoaria ou de motor síncrono (timer) | 30,69 | | 40,25 |~~
-| 40,25 | | | |

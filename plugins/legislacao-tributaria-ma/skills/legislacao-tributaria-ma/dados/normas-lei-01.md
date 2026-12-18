@@ -8,7 +8,7 @@ ementa: "Dispõe sobre a reorganização administrativa da Secretaria de Estado 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/3712
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1835,7 +1835,7 @@ ementa: "Institui o Domicílio Tributário Eletrônico."
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/3808
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -1946,7 +1946,7 @@ ementa: "Institui o Programa de Desenvolvimento Industrial e de Integração Eco
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4275
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2153,7 +2153,7 @@ ementa: "Dispõe sobre a criação do Programa de Estímulo à Cidadania Tribut�
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4132
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 3.4
@@ -2348,7 +2348,7 @@ ementa: "Dispõe sobre tratamento tributário aplicável à cadeia produtiva da 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10301
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2537,7 +2537,7 @@ ementa: "Cria Programa Especial de Desenvolvimento para municípios maranhenses 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/3986
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2647,7 +2647,7 @@ ementa: "Institui, no âmbito do Programa Mais Empresas, o subprograma Mais Log�
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4033
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2756,7 +2756,7 @@ ementa: "Institui o Programa de Parcelamento de Débitos Fiscais relacionados ao
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4182
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2843,7 +2843,7 @@ ementa: "Dispõe sobre os produtos que compõem a cesta básica no âmbito do Es
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10467
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -2952,7 +2952,7 @@ ementa: "Dispõe sobre a utilização e transferência dos saldos credores acumu
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10489
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -3049,7 +3049,7 @@ ementa: "Institui o Programa Mais Empregos e concede crédito presumido do ICMS 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4448
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3124,7 +3124,7 @@ ementa: "Institui, no âmbito do Programa ''Minha Casa, Meu Maranhão'', o ''Che
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4450
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3229,7 +3229,7 @@ ementa: "Dispõe sobre antecipação do ICMS nas saídas internas de aves."
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10540
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3302,7 +3302,7 @@ ementa: "Institui o Programa de Incentivo ao Desenvolvimento dos Centros de Dist
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10576
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3419,7 +3419,7 @@ ementa: "Institui o diferimento do ICMS para as indústrias de esmagamento e pro
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_10597
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3473,7 +3473,7 @@ ementa: "Institui sistemática de tributação para instalação e operação de
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4896
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3582,7 +3582,7 @@ ementa: "Institui tratamento tributário para complexo siderúrgico de produçã
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4897
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -3811,7 +3811,7 @@ ementa: "Institui sistemática de tributação, no âmbito do Imposto sobre Oper
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4918
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 1.5
@@ -4044,7 +4044,7 @@ ementa: "Dispõe sobre a criação do Programa 'Maranhão Solidário' e dá outr
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/5046
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 98.7
@@ -4107,7 +4107,7 @@ ementa: "Dispõe sobre o Programa Mais Produção e Abastecimento e dá outras p
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/5047
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4218,7 +4218,7 @@ ementa: "Institui o Código de Defesa do Contribuinte do Estado do Maranhão."
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/5379
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4501,7 +4501,7 @@ ementa: "Dispõe sobre a prorrogação do prazo de validade das certidões negat
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/7487
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4543,7 +4543,7 @@ ementa: "Institui o Programa de Pagamento e Parcelamento de Créditos Tributári
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11367
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4667,7 +4667,7 @@ ementa: "Dispõe sobre a utilização e transferência dos saldos credores acumu
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_11382
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -4776,7 +4776,7 @@ ementa: "Altera a Lei nº 7.799, de 19 de dezembro de 2002 , que dispõe sobre o
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/6283
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -4923,7 +4923,7 @@ ementa: "Institui o Parcelamento Especial de débitos, tributários e não tribu
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12339
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5109,7 +5109,7 @@ ementa: "Institui, no âmbito da Secretaria de Estado da Fazenda - SEFAZ, o Prog
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_12591
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS, CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5227,7 +5227,7 @@ ementa: "Cria o Sistema de Apoio à Indústria e ao Comércio Exterior do Estado
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_6429
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -5368,7 +5368,7 @@ ementa: "Institui o Cadastro Estadual de Inadimplentes e dá outras providência
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/1156
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma anterior ao RICMS/2003 (vigência não verificada)"
 percentual_tachado: 0.0
@@ -5493,7 +5493,7 @@ ementa: "Dispõe sobre a concessão de diferimento do ICMS para usina produtora 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7323
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma anterior ao RICMS/2003 (vigência não verificada)"
 percentual_tachado: 0.0
@@ -5584,7 +5584,7 @@ ementa: "Estabelece normas para a cobrança administrativa da dívida do Estado 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7382
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma anterior ao RICMS/2003 (vigência não verificada)"
 percentual_tachado: 0.0
@@ -5655,7 +5655,7 @@ ementa: "Concede diferimento do ICMS nas operações de importação do exterior
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7769
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma anterior ao RICMS/2003 (vigência não verificada)"
 percentual_tachado: 0.0
@@ -5736,7 +5736,7 @@ ementa: "Institui o Programa de Recuperação Fiscal Maranhense – REFIM e disp
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7938
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5904,7 +5904,7 @@ ementa: "Dispõe sobre diferimento do ICMS para usinas siderúrgicas integradas 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_7977
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -5998,7 +5998,7 @@ ementa: "Cria o Fundo de Fortalecimento da Administração Tributária - FUNAT, 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/2340
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 12.2
@@ -6114,7 +6114,7 @@ ementa: "Institui o Fundo Maranhense de Combate à Pobreza, cria o Comitê de Po
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/1336
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 71.6
@@ -6721,7 +6721,7 @@ ementa: "Dispõe sobre concessão de crédito presumido relativo ao ICMS, nas sa
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_8212
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6784,7 +6784,7 @@ ementa: "Dispõe sobre o parcelamento de débitos fiscais decorrentes da falta d
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_8271
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "CTE"
 situacao: "vigente (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -6967,7 +6967,7 @@ ementa: "Inclui o Anexo 8.6 ao Anexo 8.0 do Regulamento do ICMS, que institui o 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/1570
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "RICMS"
 situacao: "alteradora (incorporada)"
 percentual_tachado: 0.0
@@ -7046,7 +7046,7 @@ ementa: "Estabelece a cobrança do ICMS nos termos da Lei Complementar nº 123, 
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_8574
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7103,7 +7103,7 @@ ementa: "Dispõe sobre a utilização e transferência dos saldos credores acumu
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_8616
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -7292,7 +7292,7 @@ ementa: "Dispõe sobre o parcelamento de débitos fiscais de que trata o art. 79
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/1773
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7347,7 +7347,7 @@ ementa: "Dispõe sobre a redução de base de cálculo do ICMS na prestação de
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/2761
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7436,7 +7436,7 @@ ementa: "Institui sistemática de tributação do imposto sobre operações rela
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9027
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -7571,7 +7571,7 @@ ementa: "Dispõe sobre a tributação do ICMS relativamente às operações real
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9094
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -7720,7 +7720,7 @@ ementa: "Institui o Programa de Estímulo à Cidadania Fiscal do Estado do Maran
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9120
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -7928,7 +7928,7 @@ ementa: "Cria o Programa de Incentivo às Atividades Industriais e Tecnológicas
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/6612
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -8077,7 +8077,7 @@ ementa: "Dispõe sobre tratamento tributário aplicável à agroindústria de av
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9126
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "REVOGADA"
 percentual_tachado: 0.0
@@ -8203,7 +8203,7 @@ ementa: "Dispõe sobre a concessão de incentivo fiscal para contribuinte de ICM
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/5206
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
@@ -8276,7 +8276,7 @@ ementa: "Dispõe sobre a concessão de incentivo fiscal para contribuinte de ICM
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://app.stc.ma.gov.br/legisla/consulta/publicacao/4713
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 14.1
@@ -8353,7 +8353,7 @@ ementa: "Institui sistemática especial de tributação do ICMS para instalaçã
 orgao: Estado do Maranhão (lei estadual)
 fonte: https://arquivos.al.ma.leg.br:8443/ged/legislacao/LEI_9463
 atualizado_na_fonte: "2026-12-17"
-extraido_em: "2026-12-17"
+extraido_em: "2026-12-18"
 remete_a: "nada (norma autônoma)"
 situacao: "autônoma (sem revogação identificada)"
 percentual_tachado: 0.0
